@@ -1,0 +1,275 @@
+{
+ "geradoEm": "2026-11-29T09:19:00.305Z",
+ "idSapl": 38696,
+ "rotulo": "Lei municipal nº 11.395, de 27 de dezembro de 2012",
+ "baseConferida": true,
+ "anexosNoOriginal": [
+  {
+   "rotulo": "ANEXO",
+   "grafico": false
+  }
+ ],
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 11395/2012@2012-12-27",
+   "data": "2012-12-27",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 11395/2012@2013-05-14",
+   "data": "2013-05-14",
+   "fonte": {
+    "idSapl": 38881,
+    "rotulo": "Lei municipal nº 11.429, de 14 de maio de 2013"
+   },
+   "comandosAplicados": 4
+  },
+  {
+   "indice": 2,
+   "id": "l 11395/2012@2013-06-18",
+   "data": "2013-06-18",
+   "fonte": {
+    "idSapl": 38924,
+    "rotulo": "Lei municipal nº 11.440, de 18 de junho de 2013"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica o Ex ecutivo Municipal autorizado a contratar, com instituições bancárias mantidas pelo Governo Federal – Caixa Econômica Federal (CEF) ou Banco do Brasil –, com recursos transferidos pelo Banco Nacional de Desenvolvimento Econômico e Social, operações de crédito até o limite de R$ 461.923.415,52 (quatrocentos e sessenta e um milhões, novecentos e vinte e três mil, quatrocentos e quinze reais e cinquenta e dois centavos), destinados à execução dos projetos de mobilidade urbana associados à Copa do Mundo de 2014.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os recursos oriundos das operações de crédito contratadas com base no caput deste artigo referem-se aos projetos relacionados no Anexo desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Município de Porto Alegre dará como garantia ao valor referido no caput desde artigo o Fundo de Participação dos Municípios e o Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Produção de Serviços de Transporte Interestadual, Intermunicipal e de Comunicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica o Poder Executivo autorizado a oferecer em contragarantia ao valor referido no caput deste artigo as parcelas que se fizerem necessárias do produto da arrecadação tributária municipal, inclusive as quotas-partes das prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação e do Fundo de Participação dos Municípios, nos termos do § 4º do art. 167 da Constituição Federal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.429/2013"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "A operação de crédito referida no caput deste artigo será contratada com garantia da União, ficando o Executivo Municipal autorizado a oferecer em contragarantia ao valor referido no caput deste artigo as cotas de repartição das receitas tributárias previstas nos arts. 158 e 159 da Constituição Federal, complementadas pelas receitas próprias de impostos estabelecidas no art. 156 da Constituição Federal, nos termos do § 4º do art. 167 da Constituição Federal, bem como outras garantias em direito admitidas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.440/2013"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º-A",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Para pagamento do principal, dos juros, dos demais encargos financeiros e das despesas da operação de crédito, ficam o Banco do Bra- sil (BB) ou a Caixa Econômica Federal (CEF) autorizados a debitarem na contacorrente de titularidade do Município de Porto Alegre, mantida em sua agência, a ser indicada no contrato, onde serão efetuados os créditos dos recursos do Município de Porto Alegre, os montantes necessários à amortização e ao pagamento final da dívida, nos prazos contratualmente estipulados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.429/2013"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1-A/par-1",
+   "pai": "art-1-A",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Se os recursos do Município de Porto Alegre não forem depositados no BB ou na CEF, fica a instituição financeira depositária autorizada a debitar, e posteriormente transferir, os recursos a crédito do BB ou da CEF, nos montantes necessários à amortização e ao pagamento final da dívida, nos prazos contratualmente estipulados, na forma estabelecida no caput deste artigo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.429/2013"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1-A/par-2",
+   "pai": "art-1-A",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Fica dispensada a emissão da nota de empenho para o pagamento do principal, dos encargos financeiros e das despesas referidas no caput deste artigo, nos termos do § 1º do art. 60 da Lei Federal nº 4.320, de 17 de março de 1964.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.429/2013"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica o Executivo Municipal autorizado a abrir créditos adicionais até o limite previsto no art. 1º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os prazos de amortização e carência, os encargos financeiros e outras condições de vencimento e liquidação da dívida a serem contratados obedecerão às normas pertinentes estabelecidas pelas autoridades monetárias federais e, notadamente, ao que dispõe a Resolução do Senado Federal nº 43, de 21 de dezembro de 2001, e alterações posteriores, bem como às normas específicas da CEF.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Executivo Municipal encaminhará à Câmara Municipal de Porto Alegre, dentro de 60 (sessenta) dias, contados da contratação das operações de crédito autorizadas por esta Lei, cópia dos respectivos instrumentos contratuais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 41788,
+    "rotulo": "Lei municipal nº 12.456, de 10 de outubro de 2018"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": []
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1/par-2",
+   "desde": "2013-05-14"
+  },
+  {
+   "id": "art-1-A",
+   "desde": "2013-05-14"
+  },
+  {
+   "id": "art-1-A/par-1",
+   "desde": "2013-05-14"
+  },
+  {
+   "id": "art-1-A/par-2",
+   "desde": "2013-05-14"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 38881,
+   "rotulo": "Lei municipal nº 11.429, de 14 de maio de 2013",
+   "data": "2013-05-14"
+  },
+  {
+   "idSapl": 38924,
+   "rotulo": "Lei municipal nº 11.440, de 18 de junho de 2013",
+   "data": "2013-06-18"
+  }
+ ],
+ "anexosAlterados": [
+  {
+   "alteradora": {
+    "idSapl": 41788,
+    "rotulo": "Lei municipal nº 12.456, de 10 de outubro de 2018"
+   },
+   "data": "2018-10-10",
+   "artigo": 1,
+   "trecho": "Fica alterado o Anexo da Lei nº 11.395, de 27 de dezembro de 2012, e alterações posteriores, conforme o Anexo desta Lei."
+  }
+ ]
+}

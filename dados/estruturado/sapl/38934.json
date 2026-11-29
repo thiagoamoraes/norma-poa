@@ -1,0 +1,53 @@
+{
+ "idSapl": 38934,
+ "rotulo": "Lei municipal nº 11.445, de 27 de junho de 2013",
+ "sha256Origem": "5196ea1fe4868bc71963d0f755a5a6d108c318d809574bdfcbc307b1119d3662",
+ "estruturadoEm": "2026-11-29T09:18:47.938Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11445",
+  "ano": "2013",
+  "data": "2013-06-27",
+  "epigrafe": "LEI Nº 11.445, DE 27 DE JUNHO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Concede o título de Cidadão de Porto Alegre ao senhor Luiz Jair Cardoso.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido o título de Cidadão de Porto Alegre ao senhor Luiz Jair Cardoso, nos termos da Lei nº 9.659, de 22 de dezembro de 2004."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação. PREFEITURA M INICIPAL DE PORTO ALEGRE, 27 de junho de 2013. José Fortunati, Prefeito. Registre-se e publique-se. Urbano Schmitt, Secretário Municipal de Gestão."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.931,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

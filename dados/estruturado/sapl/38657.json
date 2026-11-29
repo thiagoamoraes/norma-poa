@@ -1,0 +1,70 @@
+{
+ "idSapl": 38657,
+ "rotulo": "Lei municipal nº 11.386, de 11 de dezembro de 2012",
+ "sha256Origem": "948a87f1650d2e4e8105bc9fbf655f49e545c3cf8b3b5b90f085c4c969b10f3e",
+ "estruturadoEm": "2026-11-29T09:18:49.133Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11386",
+  "ano": "2012",
+  "data": "2012-12-11",
+  "epigrafe": "LEI Nº 11.386, DE 11 DE DEZEMBRO DE 2012.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Autoriza o Executivo Municipal a abrir crédito suplementar no valor de R$ 1.700.000,00 (um milhão e setecentos mil reais).",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 11 de dezembro\nde 2012.\nJosé Fortunati,\nPrefeito.\nMaria José Costa Rodrigues da Silva,\nCoordenadora-Geral do Gabinete de\nProgramação Orçamentária, em exercício.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado a abrir crédito suplementar no valor de R$ 1.700.000,00 (um milhão e setecentos mil reais), de acordo com o Anexo desta Lei, que expõe a classificação orçamentária do crédito e seu respectivo recurso."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\nPROGRAMA: 137 - Mais Recursos, Mais Serviços\nCrédito: 1301-04.0122.137.2538 – PUBLIC IDADE – SMF\nÓrgão Executor – SMF/SECRETAR IA MUNIC IPAL DA FAZENDA\n3390 – OUTRAS DESPESAS CORRENTES                     R$ 1.700.000,00\nRecurso: Programa: 9999 – RESERVAS\nÓrgão Executor – RC/RESERVA DE CONTINGÊNCIA\n2200-99.0999.9999.9999 – RESERVA DE CONTINGÊNCIA\n9999 – RESERVA DE CONTINGÊNC IA E RESERVA DO RPPS R$ 1.700.000,00\nValor Total:                                          R$ 1.700.000,00"
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_preservado_nao_interpretado"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 9,
+     "caracteres": 476,
+     "graficoOuTitulo": false
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

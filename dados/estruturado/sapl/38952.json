@@ -1,0 +1,79 @@
+{
+ "idSapl": 38952,
+ "rotulo": "Lei municipal nº 11.456, de 03 de julho de 2013",
+ "sha256Origem": "fd44cc71ccfd6de6a9ff48432e2d34b04cc148974ef6122d3bbae346940ba599",
+ "estruturadoEm": "2026-11-29T09:18:47.894Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11456",
+  "ano": "2013",
+  "data": "2013-07-03",
+  "epigrafe": "LEI Nº 11.456, DE 3 DE JULHO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  }
+ },
+ "ementa": "Altera os arts. 9º, 20 e 26 da Lei nº 5.811, de 8 de dezembro de 1986 – que estabelece o Sistema de Classificação de Cargos e Funções da Câmara Municipal de Porto Alegre e dá outras providências –, e alterações posteriores, alterando os códigos de identificação que indicam os padrões de vencimento dos cargos de Vigilante I e de Vigilante II no Quadro dos Cargos Efetivos e extinguindo a função gratificada de Chefe da Central de Monitoramento.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o § 3° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei nº 11.456, de 3 de julho de 2013, como segue:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO\nALEGRE, 3 DE JULHO DE 2013.\nVer. Thiago Duarte,\nPresidente.\nRegistre-se e publique-se:\nVer. Mario Manfro,\n1º Secretário.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterado de 4 (quatro) para 5 (cinco) o código de identificação que indica o padrão de vencimento dos cargos de Vigilante I no Quadro dos Cargos Efetivos da Câmara Municipal Porto Alegre, constante no art. 9º da Lei nº 5.811, de 8 de dezembro de 1986, e alterações posteriores."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica alterado de 5 (cinco) para 5a (cinco letra a) o código de identificação que indica o padrão de vencimento dos cargos de Vigilante II no Quadro dos Cargos Efetivos da Câmara Municipal Porto Alegre, constante no art. 9º da Lei nº 5.811, de 1986, e alterações posteriores."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica extinta, no Quadro dos Cargos em Comissão e Funções Gratificadas da Câmara Municipal Porto Alegre, constante no art. 20 da Lei nº 5.811, de 1986, e alterações posteriores, a função gratificada de Chefe da Central de Monitoramento, código 2.1.2.3, no item Função Geral."
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Ficam excluídas, no Anexo à Lei nº 5.811, de 1986, e alterações posteriores, as especificações da função gratificada referida no caput deste artigo."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Fica incluído, na tabela referida no art. 26 da Lei nº 5.811, de 1986, e alterações posteriores, padrão 5a (cinco letra a), correspondendo ao valor de R$ 1.075,30 (mil e setenta e cinco reais e trinta centavos)."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a contar de 1º de novembro de 2013."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 6,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "geradoEm": "2026-11-29T09:19:00.642Z",
+ "idSapl": 39204,
+ "rotulo": "Lei municipal nº 11.533, de 02 de janeiro de 2014",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 11533/2014@2014-01-02",
+   "data": "2014-01-02",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 11533/2014@2019-09-10",
+   "data": "2019-09-10",
+   "fonte": {
+    "idSapl": 42222,
+    "rotulo": "Lei municipal nº 12.594, de 10 de setembro de 2019"
+   },
+   "comandosAplicados": 2
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criado, nos termos desta Lei, o Programa Parada Segura.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Programa criado por esta Lei destina-se a incentivar medidas e iniciativas que visem à segurança de usuários do transporte coletivo por ônibus do Município de Porto Alegre, mormente daqueles que se desloquem ou residam em locais distantes das paradas e que estejam no trajeto original das linhas de ônibus.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Empresa Pública de Transporte e Circulação (EPTC) orientará os motoristas do transporte coletivo por ônibus para o embarque e o desembarque de passageiros fora das paradas regulamentares em horários especiais e noturnos, sendo autorizados, em caráter precário, pela autoridade do setor.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O disposto no caput deste artigo não se aplica:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico/inc-I",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "de segundas-feiras a sábados, das 5h (cinco horas) às 22h (vinte e duas horas);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "de segundas-feiras a sábados, das 5h (cinco horas) às 21h (vinte e uma horas);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.594/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico/inc-II",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "nos domingos e nos feriados, das 6h (seis horas) às 21h (vinte e uma horas);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "em domingos e feriados, das 6h (seis horas) às 20h (vinte horas);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.594/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico/inc-III",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "na área compreendida entre a Segunda Perimetral – Avenida José de Alencar, Avenida Silva Só, Rua Félix da Cunha, Rua Mariante, Avenida Azenha, Avenida Princesa Isabel, Avenida Goethe, Avenida Farrapos e Avenida São Pedro – e as margens do estuário Guaíba;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico/inc-IV",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "nos corredores e nas faixas exclusivas para ônibus; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico/inc-V",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "quando conflitar com a legislação de trânsito, especialmente no tocante à circulação e à parada de veículos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Caberá à EPTC a fiscalização do cumprimento desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A EPTC promoverá ações de divulgação desta Lei nos veículos de transporte público, nos locais de maior fluxo de passageiros e em seus prédios, prepostos e autorizados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica revogada a Lei nº 8.493, de 18 de maio de 2000.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 50704,
+    "rotulo": "Lei municipal nº 14.391, de 03 de dezembro de 2025"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "endereço-pai \"parágrafo único do inc. iii do parágrafo único do art. 2º\" não encontrado — não é possível inserir \"inc. iii do parágrafo único do inc. iii do parágrafo único do art. 2º\"",
+   "enderecos": [
+    "art-2/par-unico/inc-III"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-2/par-unico/inc-III",
+   "desde": "2025-12-03"
+  }
+ ]
+}

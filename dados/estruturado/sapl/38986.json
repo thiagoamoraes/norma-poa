@@ -1,0 +1,100 @@
+{
+ "idSapl": 38986,
+ "rotulo": "Lei municipal nº 11.466, de 29 de julho de 2013",
+ "sha256Origem": "f475c8af129f7022b2eacdee92e14623b8b55c5d24d88a475af0e04cbf144f35",
+ "estruturadoEm": "2026-11-29T09:18:47.869Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11466",
+  "ano": "2013",
+  "data": "2013-07-29",
+  "epigrafe": "LEI Nº 11.466, DE 29 DE JULHO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui o monitoramento dos veículos integrantes da frota do transporte individual por táxi do Município de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 29 de julho de 2013.\nJosé Fortunati,\nPrefeito.\nVanderlei Luis Cappellari,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o monitoramento em tempo real dos veículos da frota do transporte individual por táxi do Município de Porto Alegre, a ser gerido e fiscalizado pela Secretaria Municipal dos Transportes (SMT) e pela Empresa Pública de Transporte e Circulação (EPTC)."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O sistema de monitoramento apurará os dados estatísticos necessários para o dimensionamento da frota de táxis e deverá estar acompanhado de dispositivo de segurança preventiva a ser acionado pelos condutores na iminência de ocorrência de atos criminosos contra o prefixo."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Compete à SMT e à EPTC a responsabilidade pela estrutura de apoio, material e pessoal, necessária para o correto funcionamento do sistema de monitoramento da frota de táxis."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Compete aos permissionários do serviço de táxi, no prazo máximo de 180 (cento e oitenta) dias, contados da data de publicação desta Lei, a aquisição dos equipamentos embarcados e a manutenção mensal do serviço de transmissão necessários para o repasse dos dados à SMT e à EPTC."
+  },
+  {
+   "id": "art-4/par-1",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "É facultado à SMT e EPTC estabelecer, no edital de seleção da empresa operadora do serviço de monitoramento, critério de julgamento que resulte na diminuição ou isenção, aos permissionários, dos custos de aquisição e manutenção dos equipamentos e de transmissão dos dados, mediante autorização de veiculação de publicidade interna nos prefixos."
+  },
+  {
+   "id": "art-4/par-2",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "No prazo referido no caput deste artigo, os prefixos deverão comprovar à SMT e à EPTC a aquisição, a instalação e o pleno funcionamento dos equipamentos e do sistema de transmissão de dados."
+  },
+  {
+   "id": "art-4/par-3",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "texto": "A eventual existência de outros equipamentos de monitoramento ou rastreamento veicular, derivada de ato de vontade do permissionário ou de imposição do ponto de estacionamento de táxi ou de tele-rádio-táxi, não supre a necessidade de instalação do sistema de monitoramento instituído por esta Lei, ante a imprescindibilidade de controle pleno da SMT e da EPTC sobre os dados apurados e a diversidade de tecnologias existentes na área em questão."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "O Executivo regulamentará esta Lei em 90 (noventa) dias, contados da data de sua publicação."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 9,
+   "cobertura": 0.972,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

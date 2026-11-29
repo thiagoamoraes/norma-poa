@@ -1,0 +1,77 @@
+{
+ "idSapl": 39183,
+ "rotulo": "Lei municipal nº 11.521, de 26 de dezembro de 2013",
+ "sha256Origem": "f2a89ab5ab88ccfcdab20080a5b5ac456f7b84693bcfb4a68a668e0297e8122b",
+ "estruturadoEm": "2026-11-29T09:18:46.916Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11521",
+  "ano": "2013",
+  "data": "2013-12-26",
+  "epigrafe": "LEI Nº 11.521, DE 26 DE DEZEMBRO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Revoga os arts. 1º, 2º e 4º da Lei nº 11.456, de 3 de julho de 2013; repristina os efeitos da Lei nº 5.811, de 8 de dezembro de 1986, e alterações posteriores, quanto aos aspectos alterados por aquela Lei; e altera os requisitos para recrutamento do cargo em comissão ou da função gratificada de Diretor Legislativo.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 26 de dezembro\nde 2013.\nJosé Fortunati,\nPrefeito.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam revogados os arts. 1º, 2º e 4º da Lei nº 11.456, de 3 de julho de 2013, e ficam repristinados os efeitos da Lei nº 5.811, de 8 de dezembro de 1986, e alterações posteriores, quanto aos aspectos alterados por aquela Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Ficam alterados, no Anexo à Lei nº 5.811, de 1986, e alterações posteriores, os requisitos para recrutamento do cargo em comissão ou da função gratificada de Diretor Legislativo, conforme Anexo desta Lei."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de novembro de 2013."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\n“ESPECIFICAÇÕES DE CARGO EM COMISSÃO OU FUNÇÃO\nGRATIFICADA\nQUADRO: DE CARGOS EM COMISSÃO E FUNÇÕES GRATIFI-CADAS\nCARGO EM COM ISSÃO OU FUNÇÃO GRATIFICADA: DIRETOR\nLEGISLATIVO\nFUNÇÃO: GERAL\nCÓDIGO: CC-2.3.1.8 OU FG-2.3.1.7\n..................................................................................................\nREQUIS ITOS PARA O RECRUTAMENTO: diploma de curso superior.\n.........................................................................................” (NR)"
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_preservado_nao_interpretado"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 10,
+     "caracteres": 467,
+     "graficoOuTitulo": false
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "idSapl": 39204,
+ "rotulo": "Lei municipal nº 11.533, de 02 de janeiro de 2014",
+ "sha256Origem": "b94d2445c7b936015a1f53443690293717e5fc25fa7fb47c4d8ab97e7b3540fd",
+ "estruturadoEm": "2026-11-29T09:18:46.888Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11533",
+  "ano": "2014",
+  "data": "2014-01-02",
+  "epigrafe": "LEI Nº 11.533, DE 2 DE JANEIRO DE 2014.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Cria o Programa Parada Segura e revoga a Lei nº 8.493, de 18 de maio de 2000.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 2 de janeiro de 2014.\nSebastião Melo,\nPrefeito, em exercício.\nCarlos Pires,\nSecretario Municipal dos Transportes, em exercício.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica criado, nos termos desta Lei, o Programa Parada Segura."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O Programa criado por esta Lei destina-se a incentivar medidas e iniciativas que visem à segurança de usuários do transporte coletivo por ônibus do Município de Porto Alegre, mormente daqueles que se desloquem ou residam em locais distantes das paradas e que estejam no trajeto original das linhas de ônibus."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A Empresa Pública de Transporte e Circulação (EPTC) orientará os motoristas do transporte coletivo por ônibus para o embarque e o desembarque de passageiros fora das paradas regulamentares em horários especiais e noturnos, sendo autorizados, em caráter precário, pela autoridade do setor."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O disposto no caput deste artigo não se aplica:"
+  },
+  {
+   "id": "art-2/par-unico/inc-I",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "de segundas-feiras a sábados, das 5h (cinco horas) às 22h (vinte e duas horas);"
+  },
+  {
+   "id": "art-2/par-unico/inc-II",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "nos domingos e nos feriados, das 6h (seis horas) às 21h (vinte e uma horas);"
+  },
+  {
+   "id": "art-2/par-unico/inc-III",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "na área compreendida entre a Segunda Perimetral – Avenida José de Alencar, Avenida Silva Só, Rua Félix da Cunha, Rua Mariante, Avenida Azenha, Avenida Princesa Isabel, Avenida Goethe, Avenida Farrapos e Avenida São Pedro – e as margens do estuário Guaíba;"
+  },
+  {
+   "id": "art-2/par-unico/inc-IV",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "nos corredores e nas faixas exclusivas para ônibus; e"
+  },
+  {
+   "id": "art-2/par-unico/inc-V",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "texto": "quando conflitar com a legislação de trânsito, especialmente no tocante à circulação e à parada de veículos."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Caberá à EPTC a fiscalização do cumprimento desta Lei."
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A EPTC promoverá ações de divulgação desta Lei nos veículos de transporte público, nos locais de maior fluxo de passageiros e em seus prédios, prepostos e autorizados."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Fica revogada a Lei nº 8.493, de 18 de maio de 2000."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 13,
+   "cobertura": 0.943,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

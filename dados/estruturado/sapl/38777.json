@@ -1,0 +1,70 @@
+{
+ "idSapl": 38777,
+ "rotulo": "Lei municipal nº 11.413, de 05 de fevereiro de 2013",
+ "sha256Origem": "a07b19dc18b481caa42b458ef2520337e8fa903c87dc6aa86658b0abe888a023",
+ "estruturadoEm": "2026-11-29T09:18:48.045Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11413",
+  "ano": "2013",
+  "data": "2013-02-05",
+  "epigrafe": "LEI Nº 11.413, DE 5 DE FEVEREIRO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Inclui o evento Rodeio de Poetas Crioulos no Anexo II da Lei nº 10.903, de 31 de maio de 2010 – que institui o Calendário de Eventos de Porto Alegre e o Calendário Mensal de Atividades de Porto Alegre, dispõe sobre a gestão desses Calendários e revoga legislação sobre o tema –, e alterações posteriores, a ser realizado no último final de semana de junho.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 5 de fevereiro de 2013.\nJosé Fortunati,\nPrefeito.\nLuiz Fernando Moraes,\nSecretário Municipal de Turismo.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluído o evento Rodeio de Poetas Crioulos no Anexo II da Lei nº 10.903, de 31 de maio de 2010, e alterações posteriores, conforme Anexo desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\nJUNHO\nPERÍODO               EVENTO        DESCR IÇÃO E LOCAL DO EVENTO\nÚltimo final de se-   RODEIO DE Realizado anualmente, desde o ano de\nmana                  POETAS    1957, pela Estância da Poesia Crioula, o\nCRIOULOS  Rodeio de Poetas Crioulos é uma solenidade formal, na qual um sócio-poeta que\nesteja na “Estância do Infinito” é homenageado como patrono espiritual.\nLocal: (*)"
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_preservado_nao_interpretado"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 7,
+     "caracteres": 377,
+     "graficoOuTitulo": false
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

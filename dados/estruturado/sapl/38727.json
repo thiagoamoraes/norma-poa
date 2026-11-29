@@ -1,0 +1,71 @@
+{
+ "idSapl": 38727,
+ "rotulo": "Lei municipal nº 11.410, de 08 de janeiro de 2013",
+ "sha256Origem": "349a11ca7bb7a0afe53cba66b324d3c7ed7e56a07fcdf20ed17bf2ddd36c34a3",
+ "estruturadoEm": "2026-11-29T09:18:48.053Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11410",
+  "ano": "2013",
+  "data": "2013-01-08",
+  "epigrafe": "LEI Nº 11.410, DE 8 DE JANEIRO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Inclui a efeméride Dia do Imigrante Japonês no Calendário de Datas Comemorativas e de Conscientização do Município de Porto Alegre – Lei nº 10.904, de 31 de maio de 2010, e alterações posteriores –, no dia 18 de agosto.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 8 de janeiro de 2013.\nJosé Fortunati,\nPrefeito.\nLuiz Fernando Moraes,\nSecretário Municipal de Turismo.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluída a efeméride Dia do Imigrante Japonês no Calendário de Datas Comemorativas e de Conscientização do Município de Porto Alegre – Lei nº 10.904, de 31 de maio de 2010, e alterações posteriores –, conforme o Anexo desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\nAGOSTO\nDia 18   Dia do Imigrante Japonês",
+   "semTexto": true
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_grafico_nao_lido"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.955,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 2,
+     "caracteres": 39,
+     "graficoOuTitulo": true
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

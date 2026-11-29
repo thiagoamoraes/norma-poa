@@ -1,0 +1,60 @@
+{
+ "idSapl": 38713,
+ "rotulo": "Lei municipal nº 11.407, de 02 de janeiro de 2013",
+ "sha256Origem": "ff71b8e878ede4c71a2ebc415a9f7cd84f8ae75d14031f48697e71b273fbdc39",
+ "estruturadoEm": "2026-11-29T09:18:48.075Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11407",
+  "ano": "2013",
+  "data": "2013-01-02",
+  "epigrafe": "LEI Nº 11.407, DE 2 DE JANEIRO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Inclui §§ 1º e 2º no art. 1º e altera o § 1º do art. 4º da Lei nº 11.093, de 27 de junho de 2011, dispondo sobre a obrigatoriedade de instalação de medidores individuais de consumo de gás nas edificações condominiais, residenciais e comerciais, bem como nas de uso misto, que possuam centrais de distribuição de gás.",
+ "preambulo": null,
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 2 de janeiro de 2013.\nJosé Fortunati,\nPrefeito.\nMauro Zacher,\nSecretária Municipal de Obras e Viação.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam incluídos §§ 1º e 2º no art. 1º da Lei nº 11.093, de 27 de junho de 2011, conforme segue:",
+   "blocoDeAlteracao": "“Art. 1º .....................................................................................\n§ 1º Dispensam-se do cumprimento do disposto no caput deste artigo as edificações existentes e os projetos de edificação protocolados e aprovados até a data de publicação desta Lei.\n§ 2º Os projetos de edificações protocolados e ainda não aprovados\naté a data da publicação desta Lei, a critério de seus interessados, serão restituídos para as adequações necessárias, recebendo tratamento prioritário quando de\nsua reapresentação.” (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica alterado o § 1º do art. 4º da Lei nº 11.093, de 2011, conforme segue:",
+   "blocoDeAlteracao": "“Art. 4º .....................................................................................\n§ 1º A forma de cálculo do rateio será definida de acordo com o\ndisposto na convenção do condomínio ou em legislação especial, ou em ambos.\n.........................................................................................” (NR)"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.962,
+   "blocosDeAlteracao": 2,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

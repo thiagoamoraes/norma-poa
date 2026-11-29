@@ -1,0 +1,71 @@
+{
+ "idSapl": 38977,
+ "rotulo": "Lei municipal nº 11.465, de 19 de julho de 2013",
+ "sha256Origem": "203feffee14369140139eaa64899b1e62c0125cfddbe0b52440bafebf66caf1b",
+ "estruturadoEm": "2026-11-29T09:18:47.872Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11465",
+  "ano": "2013",
+  "data": "2013-07-19",
+  "epigrafe": "LEI Nº 11.465, DE 19 DE JULHO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Inclui a efeméride Dia Internacional da Bachata no Calendário de Datas Comemorativas e de Conscientização do Município de Porto Alegre – Lei nº 10.904, de 31 de maio de 2010, e alterações posteriores –, no domingo próximo do dia 30 de maio.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 19 de julho de 2013.\nJosé Fortunati,\nPrefeito.\nLuiz Fernando Moraes,\nSecretário Municipal de Turismo.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluída a efeméride Dia Internacional da Bachata no Calendário de Datas Comemorativas e de Conscientização do Município de Porto Alegre – Lei nº 10.904, de 31 de maio de 2010, e alterações posteriores –, conforme o Anexo desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\nMAIO\nNo domingo próximo do dia 30, podendo Dia Internacional da Bachata\nser em maio ou junho.",
+   "semTexto": true
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_grafico_nao_lido"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.958,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 3,
+     "caracteres": 91,
+     "graficoOuTitulo": true
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "idSapl": 38779,
+ "rotulo": "Lei municipal nº 11.415, de 05 de fevereiro de 2013",
+ "sha256Origem": "ec20bf5d93cc754227e8143c7583176e53aa7df6af2240814526979e8ebbf925",
+ "estruturadoEm": "2026-11-29T09:18:48.040Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11415",
+  "ano": "2013",
+  "data": "2013-02-05",
+  "epigrafe": "LEI Nº 11.415, DE 5 DE FEVEREIRO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Inclui as efemérides Dia Municipal do Cirurgião Vascular e Semana Municipal da Saúde Vascular no Calendário de Datas Comemorativas e de Conscientização do Município de Porto Alegre – Lei nº 10.904, de 31 de maio de 2010, e alterações posteriores –, no dia 17 de agosto e na semana que incluir esse dia, respectivamente.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 5 de fevereiro de 2013.\nJosé Fortunati,\nPrefeito.\nLuiz Fernando Moraes,\nSecretário Municipal de Turismo.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam incluídas as efemérides Dia Municipal do Cirurgião Vascular e Semana Municipal da Saúde Vascular no Calendário de Datas Comemorativas e de Conscientização do Município de Porto Alegre – Lei nº 10.904, de 31 de maio de 2010, e alterações posteriores –, conforme o Anexo desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A Semana Municipal da Saúde Vascular compreenderá as seguintes atividades:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "ampla campanha de conscientização da população sobre a prevenção de doenças vasculares;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "celebração de parcerias com entidades médicas, universidades, sindicatos e demais entidades da sociedade civil, para a organização de debates e palestras sobre as formas de prevenir doenças vasculares; e"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "realização de outros procedimentos úteis para a consecução dos objetivos desta Lei."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\nAGOSTO\nDia 17                           Dia Municipal do Cirurgião Vascular\nNa semana que incluir o dia 17   Semana Municipal da Saúde Vascular",
+   "semTexto": true
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_grafico_nao_lido"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 7,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 3,
+     "caracteres": 141,
+     "graficoOuTitulo": true
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

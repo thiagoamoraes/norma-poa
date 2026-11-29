@@ -1,0 +1,71 @@
+{
+ "idSapl": 39049,
+ "rotulo": "Lei municipal nº 11.479, de 25 de setembro de 2013",
+ "sha256Origem": "55dff20e5e3811441569664cc06fc4d4a24ef323f331b93f12c563ec6fbb916d",
+ "estruturadoEm": "2026-11-29T09:18:47.840Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11479",
+  "ano": "2013",
+  "data": "2013-09-25",
+  "epigrafe": "LEI Nº 11.479, DE 25 DE SETEMBRO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Inclui a efeméride Dia Municipal dos Trabalhadores e das Trabalhadoras nas Indústrias da Construção Pesada do Rio Grande do Sul no Calendário de Datas Comemorativas e de Conscientização do Município de Porto Alegre – Lei nº 10.904, de 31 de maio de 2010, e alterações posteriores –, no dia 4 de maio.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 25 de setembro\nde 2013.\nSebastião Melo,\nPrefeito, em exercício.\nLuiz Fernando Moraes,\nSecretário Municipal de Turismo.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluída a efeméride Dia Municipal dos Trabalhadores e das Trabalhadoras nas Indústrias da Construção Pesada do Rio Grande do Sul no Calendário de Datas Comemorativas e de Conscientização do Município de Porto Alegre – Lei nº 10.904, de 31 de maio de 2010, e alterações posteriores –, conforme o Anexo desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\nMAIO\nDia 4   Dia Municipal dos Trabalhadores e das Trabalhadoras nas\nIndústrias da Construção Pesada do Rio Grande do Sul",
+   "semTexto": true
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_grafico_nao_lido"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 3,
+     "caracteres": 119,
+     "graficoOuTitulo": true
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

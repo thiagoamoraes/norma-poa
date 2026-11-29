@@ -1,0 +1,62 @@
+{
+ "idSapl": 39215,
+ "rotulo": "Lei municipal nº 11.541, de 06 de janeiro de 2014",
+ "sha256Origem": "37a5a16b0fe26d89cfec8044aa8a0d1e9172d382681951522f973a5c1c1ba827",
+ "estruturadoEm": "2026-11-29T09:18:46.864Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11541",
+  "ano": "2013",
+  "data": "2013-01-06",
+  "epigrafe": "LEI Nº 11.541, DE 6 DE JANEIRO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Inclui § 4º no art. 14 e §§ 1º e 2º no art. 15 da Lei nº 8.133, de 12 de janeiro de 1998 – que dispõe sobre o Sistema de Transporte e Circulação no Município de Porto Alegre, adequando a legislação municipal à federal, em especial ao Código de Trânsito Brasileiro –, alterada pela Lei nº 8.323, de 7 de julho de 1999, estabelecendo categorias de linhas do serviço de transporte coletivo.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 6 de janeiro de 2014.\nSebastião Melo,\nPrefeito, em exercício.\nVanderlei Luis Cappellari,\nSecretario Municipal dos Transportes.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluído § 4º no art. 14 da Lei nº 8.133, de 12 de janeiro de 1998, alterada pela Lei nº 8.323, de 7 de julho de 1999, conforme segue:",
+   "blocoDeAlteracao": "“Art. 14. ....................................................................................\n...................................................................................................\n§ 4º São categorias de linhas do serviço de transporte coletivo, entre outras:\nI – comum;\nII – rápida;\nIII – direta;\nIV – transversal; e\nV – alimentadora.” (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Ficam incluídos §§ 1º e 2º no art. 15 da Lei nº 8.133, de 1998, alterada pela Lei nº 8.323, de 1999, conforme segue:",
+   "blocoDeAlteracao": "“Art. 15 .....................................................................................\n§ 1º É coletivo comum o transporte de passageiros executado em\ntodos os bairros do Município de Porto Alegre e operado em todas as paradas\nlocalizadas no trajeto, desde a origem até o destino da linha.\n§ 2º É coletivo direto o transporte de passageiros executado em\nbairros afastados mais de 20km (vinte quilômetros) do Centro Histórico de Porto\nAlegre e operado ex clusivamente em paradas localizadas no bairro de origem e\nno bairro de destino da linha.” (NR)"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "data_diverge_do_catalogo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.97,
+   "blocosDeAlteracao": 2,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

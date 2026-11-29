@@ -1,0 +1,53 @@
+{
+ "idSapl": 38933,
+ "rotulo": "Lei municipal nº 11.444, de 27 de junho de 2013",
+ "sha256Origem": "29f6b20796db4e3c7ef839eebdcf87fe92fafeed9873b8c2ca2a3e55c6173beb",
+ "estruturadoEm": "2026-11-29T09:18:47.940Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11444",
+  "ano": "2013",
+  "data": "2013-06-27",
+  "epigrafe": "LEI Nº 11.444, DE 27 DE JUNHO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Concede o título de Cidadã de Porto Alegre ao senhor Rogério Gastal Xavier.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido o título de Cidadã de Porto Alegre ao senhor Rogério Gastal Xavier, nos termos da Lei nº 9.659, de 22 de dezembro de 2004."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação. PREFEITURA M INICIPAL DE PORTO ALEGRE, 27 de junho de 2013. José Fortunati, Prefeito. Registre-se e publique-se. Urbano Schmitt, Secretário Municipal de Gestão."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.931,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

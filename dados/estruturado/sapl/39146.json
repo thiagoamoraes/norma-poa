@@ -1,0 +1,120 @@
+{
+ "idSapl": 39146,
+ "rotulo": "Lei municipal nº 11.516, de 04 de dezembro de 2013",
+ "sha256Origem": "e2b05928afd873d1c65704022852f2c6d2d12d5885e1fc6d88434975f2ec994e",
+ "estruturadoEm": "2026-11-29T09:18:47.641Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11516",
+  "ano": "2013",
+  "data": "2013-12-04",
+  "epigrafe": "LEI Nº 11.516, DE 4 DE DEZEMBRO DE 2013.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Inclui a efeméride Semana Municipal de Atenção à Saúde da Mulher no Calendário de Datas Comemorativas e de Conscientização do Município de Porto Alegre – Lei nº 10.904, de 31 de maio de 2010, e alterações posteriores –, na semana que incluir o dia 28 de maio.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 4 de dezembro\nde 2013.\nJosé Fortunati,\nPrefeito.\nLuiz Fernando Moraes,\nSecretário Municipal de Turismo.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluída a efeméride Semana Municipal de Atenção à Saúde da Mulher no Calendário de Datas Comemorativas e de Conscientização do Município de Porto Alegre – Lei nº 10.904, de 31 de maio de 2010, e alterações posteriores –, conforme o Anexo desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Na Semana Municipal de Atenção à Saúde da Mulher, deverão ser realizadas atividades voltadas:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "à cultura;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "à prevenção de doenças;"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "à prática de exercícios físicos; e"
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "ao esclarecimento sobre cuidados com a nutrição e a higiene."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Dentre as atividades previstas no caput deste artigo, o Executivo Municipal deverá oferecer orientação e encaminhamento para consultas e exames no Sistema Único de Saúde (SUS)."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Os órgãos do Executivo Municipal envolvidos na programação da Semana instituída por esta Lei deverão, prioritariamente, atentar para que as ações sejam efetivadas nos locais em que a população mais necessite dessas orientações."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\nMAIO\nSemana que incluir o dia 28   Semana Municipal de Atenção à Saúde da Mulher",
+   "semTexto": true
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_grafico_nao_lido"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 10,
+   "cobertura": 0.951,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 2,
+     "caracteres": 79,
+     "graficoOuTitulo": true
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}
