@@ -1,0 +1,107 @@
+{
+ "geradoEm": "2026-11-29T06:29:27.036Z",
+ "idSapl": 39294,
+ "rotulo": "Lei municipal nº 11.575, de 12 de fevereiro de 2014",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 11575/2014@2014-02-12",
+   "data": "2014-02-12",
+   "fonte": null
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "No art. 2º da Lei nº 11.213, de 6 de fevereiro de 2012, fica alterado o caput do parágrafo único, e ficam incluídos incs. I e II nesse caput, conforme segue: “Art. 2º .....................................................................................",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ex cetuam-se ao disposto no caput deste artigo:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-I",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a Feira do Peixe da Cidade de Porto Alegre, realizada no final de março ou no início de abril; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-II",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a Feira de Economia Solidária de Natal, realizada de 17 a 22 de dezembro.” (NR)",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": [],
+ "descartadas": [
+  {
+   "alteradora": {
+    "idSapl": 41794,
+    "rotulo": "Lei municipal nº 12.458, de 26 de outubro de 2018"
+   },
+   "motivo": "a ementa cita esta lei, mas os comandos de alteração são de outra"
+  }
+ ]
+}

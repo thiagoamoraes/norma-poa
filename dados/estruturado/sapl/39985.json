@@ -1,0 +1,88 @@
+{
+ "idSapl": 39985,
+ "rotulo": "Lei municipal nº 11.819, de 15 de abril de 2015",
+ "sha256Origem": "8f6b59f8c24989403b6a874cafcc3ad754d1400b5a763f54dfffefb1d409fdc8",
+ "estruturadoEm": "2026-11-29T06:29:14.267Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11819",
+  "ano": "2015",
+  "data": "2015-04-15",
+  "epigrafe": "PROC. Nº 0720/14",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  }
+ },
+ "cabecalhoTexto": "PLL Nº 070/14 LEI Nº 11.819, DE 15 DE ABRIL DE 2015.",
+ "ementa": "Institui o Programa Banco do Livro no Município de Porto Alegre.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os §§ 5º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei nº 11.819, de 15 de abril de 2015, como segue:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO\nALEGRE, 15 DE ABRIL DE 2015.\nVer. Mauro Pinheiro,\nPresidente.\nRegistre-se e publique-se:\nVer. Delegado Cleiton,\n1º Secretário.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído, no Município de Porto Alegre, o Programa Banco do Livro, a ser coordenado pela Secretaria Municipal de Educação (Smed)."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "São objetivos do Programa Banco do Livro:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "desenvolver ações para o incentivo à doação de livros, revistas e CDs;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "receber doações de livros, revistas e CDs e redistribuí-los, preferencialmente, para bibliotecas públicas e bibliotecas escolares; e"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "VETADO.",
+   "vetado": true
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Os doadores de livros, revistas e CDs receberão o certificado de Amigo do Livro."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 7,
+   "cobertura": 0.958,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

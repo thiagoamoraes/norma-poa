@@ -1,0 +1,53 @@
+{
+ "idSapl": 39858,
+ "rotulo": "Lei municipal nº 11.777, de 13 de janeiro de 2015",
+ "sha256Origem": "cd3fa8ceaaa2d3fcdb877269496a7454bc5a5ad01f4825e012b497c23eb3b531",
+ "estruturadoEm": "2026-11-29T06:29:14.366Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11777",
+  "ano": "2015",
+  "data": "2015-01-07",
+  "epigrafe": "LEI Nº 11.777, DE 7 DE JANEIRO DE 2015.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Declara de utilidade pública a Associação dos Componentes da Banda Marcial São João – Acoban.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 7 de janeiro de 2015.\nJosé Fortunati,\nPrefeito.\nCleci Jurach,\nSecretária Municipal de Educação.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarada de utilidade pública a Associação dos Componentes da Banda Marcial São João – Acoban –, com sede nesta Capital, nos termos da Lei n° 2.926, de 12 de julho de 1966, e alterações posteriores."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "data_diverge_do_catalogo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.941,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

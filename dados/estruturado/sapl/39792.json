@@ -1,0 +1,70 @@
+{
+ "idSapl": 39792,
+ "rotulo": "Lei municipal nº 11.744, de 19 de dezembro de 2014",
+ "sha256Origem": "52a462c98c19023822268dc466f2e884d8cadadcac393eb202a7ea7b0c99b543",
+ "estruturadoEm": "2026-11-29T06:29:14.477Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11744",
+  "ano": "2014",
+  "data": "2014-12-19",
+  "epigrafe": "LEI Nº 11.744, DE 19 DE DEZEMBRO DE 2014.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Inclui o evento Cavalgada do Guerreiro no Anexo II da Lei nº 10.903, de 31 de maio de 2010 –Calendário de Eventos de Porto Alegre e Calendário Mensal de Atividades de Porto Alegre –, e alterações posteriores, realizado na semana entre os dias 16 e 23 de abril.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 19 de dezembro\nde 2014.\nJosé Fortunati,\nPrefeito.\nLuiz Fernando Moraes,\nSecretário Municipal de Turismo.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluído o evento Cavalgada do Guerreiro no Anexo II da Lei nº 10.903, de 31 de maio de 2010 – Calendário de Eventos de Porto Alegre e Calendário Mensal de Atividades de Porto Alegre –, e alterações posteriores, conforme o Anexo desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\nABRIL\nPERÍODO              EVENTO        DESCR IÇÃO E LOCAL DO\nEVENTO\nNa semana entre os dias CAVALGADA DO   Cavalgada com saída da Aca-\n16 e 23 de abril.       GUERREIRO      demia de Polícia da Brigada\nMilitar.\nLocal: Paróquia Nossa Senhora Aparecida. (Estrada Barro\nVermelho)"
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_preservado_nao_interpretado"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 8,
+     "caracteres": 271,
+     "graficoOuTitulo": false
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

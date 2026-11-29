@@ -1,0 +1,72 @@
+{
+ "idSapl": 39759,
+ "rotulo": "Lei municipal nº 11.733, de 08 de dezembro de 2014",
+ "sha256Origem": "5a6783aa69921fbb880637eec3216ef67de0cead7217fac58b796adf11bd6c3a",
+ "estruturadoEm": "2026-11-29T06:29:14.502Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11733",
+  "ano": "2014",
+  "data": "2014-12-08",
+  "epigrafe": "LEI Nº 11.733, DE 8 DE DEZEMBRO DE 2014.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Maurícia de Matos o logradouro não cadastrado conhecido como Beco Um – Rua Chico Pedro –, localizado no Bairro Camaquã.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 8 de dezembro\nde 2014.\nJosé Fortunati,\nPrefeito.\nCristiano Tatsch,\nSecretario Municipal de Urbanismo.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.\nCROQUI\nJosé Fortunati.\nCristiano Tastch\n001.039258.14.9                          08.12.2014",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Maurícia de Matos o logradouro não cadastrado conhecido como Beco Um – Rua Chico Pedro –, localizado no Bairro Camaquã, nos termos da Lei Complementar nº 320, de 2 de maio de 1994, e alterações posteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome do logradouro, os seguintes dizeres: Líder comunitária."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua de publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.936,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art2º"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "idSapl": 39931,
+ "rotulo": "Lei municipal nº 11.802, de 06 de março de 2015",
+ "sha256Origem": "482f500f8043ab657bef31fd93a9cdd3379cbbdc9e47658cf92d57e1ae9595db",
+ "estruturadoEm": "2026-11-29T06:29:14.318Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11802",
+  "ano": "2015",
+  "data": "2015-03-06",
+  "epigrafe": "LEI Nº 11.802, DE 6 DE MARÇO DE 2015.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Inclui o evento Festa do Ridículo, realizado na primeira quinzena de novembro, no Anexo II da Lei nº 10.903, de 31 de maio de 2010 – Calendário de Eventos de Porto Alegre e Calendário Mensal de Atividades de Porto Alegre –, e alterações posteriores.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 6 de março de 2015.\nJosé Fortunati,\nPrefeito.\nJosé Olmiro Oliveira Peres,\nSecretário Municipal de Turismo.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluído o evento Festa do Ridículo no Anexo II da Lei nº 10.903, de 31 de maio de 2010 – Calendário de Eventos de Porto Alegre e Calendário Mensal de Atividades de Porto Alegre –, e alterações posteriores, conforme o Anexo desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\nNOVEMBRO\nPERÍODO               EVENTO          DESCR IÇÃO E LOCAL DO\nEVENTO\nPrimeira quinzena.   FESTA DO R IDÍCU- Realizado há mais de trinta anos, o\nLO                evento anual caracteriza-se pela\nmanifestação cultural da comunidade do Bairro Belém Novo e pelo\nfomento à economia e ao turismo.\nLocal: Bairro Belém Novo."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_preservado_nao_interpretado"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.965,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 8,
+     "caracteres": 317,
+     "graficoOuTitulo": false
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

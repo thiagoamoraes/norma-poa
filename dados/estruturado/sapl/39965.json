@@ -1,0 +1,92 @@
+{
+ "idSapl": 39965,
+ "rotulo": "Lei municipal nº 11.814, de 01 de abril de 2015",
+ "sha256Origem": "0acb01ea9e89629c7cbc5bc8fcfb181c33e947863df42260d67237dd2fe19887",
+ "estruturadoEm": "2026-11-29T06:29:14.277Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11814",
+  "ano": "2015",
+  "data": "2015-04-01",
+  "epigrafe": "LEI Nº 11.814, DE 1º DE ABRIL DE 2015.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Desafeta área de uso comum do povo localizada na Rua Umbu, autoriza o Executivo Municipal a transmitir a propriedade dessa área, por dação em pagamento, alienação ou qualquer outro ato oneroso, ao Grupo Hospitalar Conceição e revoga a Lei nº 5.655, de 25 de outubro de 1985.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 1º de abril de 2015.\nJosé Fortunati,\nPrefeito.\nCláudio Dilda,\nSecretário Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica desafetada do uso comum do povo a área localizada na Rua Umbu descrita como “Uma área com 3.150,77m² (três mil, cento e cinquenta virgula setenta e sete metros quadrados), com formato irregular, destinada a implantação de leito viário e de área verde, proveniente do loteamento Vila Ipiranga, localizada sobre a Praça Sad y da Conceição e de parte do leito viário da Rua Umbu (Praça Sad y da Conceição), com as seguintes medidas e confrontações: a sul mede 134,02m (cento e trinta e quatro vírgula zero dois metros), limitando-se com o imóvel nº 596 da Av. Francisco Trein (Hospital Nossa Senhora da Conceição); a leste mede 17,82m (dezessete vírgula oitenta e dois metros), limitando-se com os imóveis n. 493, 487 e 481 da Rua Álvares Cabral; a norte mede 135,66m (cento e trinta e cinco vírgula sessenta e seis metros) em dois segmentos: o primeiro, partindo da divisa leste, medindo, em curva sinuosa, 20m (vinte metros), e o segundo segmento medindo 115,66m (cento e quinze virgula sessenta e seis metros), sendo que o primeiro segmento limita-se com o leito viário da Rua Umbu e com área verde denominada Praça Sad y da Conceição, e o segundo limita-se com área verde denominada de Praça Sad y da Conceição; e a oeste mede 24,02m (vinte e quatro virgula zero dois metros), limitando-se com o alinhamento da Av. Francisco Trein, no quarteirão formado pela Av. Francisco Trein e pelas Ruas Umbu, Alvares Cabral, Sape, Adão Baino, Marechal Frota e Marco Polo, no Bairro Cristo Redentor”, conforme Anexo desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica o Executivo Municipal autorizado a transmitir a propriedade da área descrita no art. 1º desta Lei ao Grupo Hospitalar Conceição, para que, sobre ele, seja construído centro de oncologia que atenderá o Plano de Expansão de Radioterapia do Sistema Único de Saúde – SUS – em Porto Alegre, após a devida avaliação da área, nos termos da legislação vigente."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A transmissão autorizada no caput deste artigo será efetivada por dação em pagamento, alienação ou qualquer outro ato oneroso."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Fica revogada a Lei nº 5.655, de 25 de outubro de 1985."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO",
+   "semTexto": true
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_grafico_nao_lido"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 0,
+     "caracteres": 0,
+     "graficoOuTitulo": true
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

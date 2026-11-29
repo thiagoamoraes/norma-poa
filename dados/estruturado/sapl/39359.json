@@ -1,0 +1,101 @@
+{
+ "idSapl": 39359,
+ "rotulo": "Lei municipal nº 11.596, de 02 de abril de 2014",
+ "sha256Origem": "1bc25206dd275af4ba0d270b2d53a3b52d58358d32ab01f2ec8631f57a95242a",
+ "estruturadoEm": "2026-11-29T06:29:14.942Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11596",
+  "ano": "2014",
+  "data": "2014-04-02",
+  "epigrafe": "LEI Nº 11.596, DE 2 DE ABRIL DE 2014.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Proíbe os cidadãos de utilizarem máscara ou qualquer meio capaz de ocultar o rosto com o propósito de impedir sua identificação em manifestações públicas no Município de Porto Alegre e normatiza o direito constitucional dos cidadãos à participação em reuniões públicas.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 2 de abril de 2014.\nJosé Fortunati,\nPrefeito.\nJosé Freitas,\nSecretário Municipal de Segurança.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam os cidadãos proibidos de utilizar máscara ou qualquer meio capaz de ocultar o rosto com o propósito de impedir sua identificação em manifestações públicas no Município de Porto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O direito constitucional do cidadão à participação em reunião pública para manifestação de pensamento será exercido:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "pacificamente;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "sem o porte ou o uso de quaisquer armas;"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "sem o uso de máscaras ou qualquer meio capaz de ocultar o rosto ou dificultar sua identificação; e"
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "VETADO.",
+   "vetado": true
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Para os fins do disposto no inc. II do caput deste artigo, consideram-se armas as de fogo ou brancas, as pedras, os bastões, os tacos e similares."
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "VETADO ."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 9,
+   "cobertura": 0.954,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

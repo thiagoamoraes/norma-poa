@@ -1,0 +1,70 @@
+{
+ "idSapl": 39501,
+ "rotulo": "Lei municipal nº 11.647, de 24 de junho de 2014",
+ "sha256Origem": "1cff61ff149c9bb0470f66faa624804dcda7f1c0924707196c80778ffb10cc50",
+ "estruturadoEm": "2026-11-29T06:29:14.819Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11647",
+  "ano": "2014",
+  "data": "2014-06-24",
+  "epigrafe": "LEI Nº 11.647, DE 24 DE JUNHO DE 2014.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Inclui o evento Festa de Nossa Senhora do Carmo no Anexo II da Lei nº 10.903, de 31 de maio de 2010 – Calendário de Eventos de Porto Alegre e Calendário Mensal de Atividades de Porto Alegre –, e alterações posteriores, no dia 16 de julho ou no domingo seguinte.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 24 de junho de 2014.\nJosé Fortunati,\nPrefeito.\nLuiz Fernando Moraes,\nSecretário Municipal de Turismo.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluído o evento Festa de Nossa Senhora do Carmo no Anexo II da Lei nº 10.903, de 31 de maio de 2010, e alterações posteriores, conforme o Anexo desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\nJULHO\nDESCR IÇÃO E LOCAL DO\nPERÍODO            EVENTO\nEVENTO\nDia 16 ou no do- FESTA DE NOSSA Essa festa é realizada desde o\nmingo seguinte   SENHORA     DO ano de 1989, quando foi fundado\nCARMO          o Centro Calabrese do Rio Grande do Sul, com o objetivo de\nmanter a cultura e as tradições\ndos calabreses residentes em\nnossa Cidade. No dia da Festa, é\ncelebrada uma santa missa com\ncantos gregorianos, e após é oferecido um almoço com pratos\ntípicos.\nLocal: Capela Nossa Senhora do\nCarmo (Avenida Loureiro da Silva, Bairro Cidade Baixa)."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_preservado_nao_interpretado"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.968,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 15,
+     "caracteres": 527,
+     "graficoOuTitulo": false
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

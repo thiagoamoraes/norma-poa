@@ -1,0 +1,67 @@
+{
+ "idSapl": 39952,
+ "rotulo": "Lei municipal nº 11.806, de 25 de março de 2015",
+ "sha256Origem": "a33eb3c0f27c832da9a8409aaf54a8d20fce6597bd8826928815c2d4731744a1",
+ "estruturadoEm": "2026-11-29T06:29:14.307Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11806",
+  "ano": "2015",
+  "data": "2015-03-25",
+  "epigrafe": "PROC. Nº 0251/14",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  }
+ },
+ "cabecalhoTexto": "PLL Nº 015/14 LEI Nº 11.806, DE 25 DE MARÇO DE 2015.",
+ "ementa": "Obriga as empresas concessionárias do serviço de transporte coletivo por ônibus no Município de Porto Alegre, públicas ou privadas, a manter em funcionamento os condicionadores de ar dos veículos que o possuam, altera a al. i do caput do art. 10 da Lei nº 2.758, de 4 de dezembro de 1964, e alterações posteriores, incluindo condicionadores de ar no rol de características mínimas para inclusão de veículos na frota de prestação desse serviço, e dá outras providências.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os §§ 5º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei nº 11.806, de 25 de março de 2015, como segue:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO\nALEGRE, 25 DE MARÇO DE 2015.\nVer. Mauro Pinheiro,\nPresidente.\nRegistre-se e publique-se:\nVer. Delegado Cleiton,\n1º Secretário.\nJPCP/RPD",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam as empresas concessionárias do serviço de transporte coletivo por ônibus no Município de Porto Alegre, públicas ou privadas, obrigadas a manter em funcionamento os condicionadores de ar dos veículos que o possuam, em todas as linhas e em todos os horários, com temperatura do ar no interior do veículo entre 20ºC (vinte graus Celsius) e 24ºC (vinte e quatro graus Celsius)."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Nos veículos referidos no caput deste artigo, os condicionadores de ar deverão estar equipados permanentemente com filtro de ar, e o sistema de condicionamento de ar deverá receber limpeza geral no mínimo a cada 6 (seis) meses."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica alterada a al. i do caput do art. 10 da Lei nº 2.758, de 4 de dezembro de 1964, e alterações posteriores, conforme segue:",
+   "blocoDeAlteracao": "“Art. 10. ....................................................................................................................\n....................................................................................................................................\ni) possuir condicionador de ar com capacidade adequada ao tamanho do veículo,\nequipado com filtro de ar e dispositivo de regulagem de temperatura visível aos passageiros;\n.........................................................................................................................” (NR)"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.974,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

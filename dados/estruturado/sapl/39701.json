@@ -1,0 +1,60 @@
+{
+ "idSapl": 39701,
+ "rotulo": "Lei municipal nº 11.711, de 30 de outubro de 2014",
+ "sha256Origem": "953a494487c210f6fd7bfbdac116fb4c260b80017c092f93417eb13721b1fbed",
+ "estruturadoEm": "2026-11-29T06:29:14.548Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11711",
+  "ano": "2014",
+  "data": "2014-11-03",
+  "epigrafe": "LEI Nº 11.711, DE 3 DE NOVEMBRO DE 2014.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Parque Esportivo Ipanema José Trindade o equipamento público localizado na Avenida Cavalhada, 6735, Bairro Ipanema.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 3 de novembro\nde 2014.\nJosé Fortunati,\nPrefeito.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Parque Esportivo Ipanema José Trindade o equipamento público localizado na Avenida Cavalhada, 6735, Bairro Ipanema."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome do equipamento, os seguintes dizeres: Homenagem ao tradicionalista fundador do CTG Descendência Farrapa."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "data_diverge_do_catalogo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.928,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

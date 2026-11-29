@@ -1,0 +1,58 @@
+{
+ "idSapl": 39876,
+ "rotulo": "Lei municipal nº 11.785, de 23 de janeiro de 2015",
+ "sha256Origem": "9e39673c1e04249e3f2fa70070fcb819b77a304e5b60f99af3592c856a3c71d0",
+ "estruturadoEm": "2026-11-29T06:29:14.356Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11785",
+  "ano": "2015",
+  "data": "2015-01-23",
+  "epigrafe": "LEI Nº 11.785, DE 23 DE JANEIRO DE 2015.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Extingue, quando vagar, o cargo efetivo de Oficial     de   Manutenção,     código 1.1.1.4a.5, do Quadro dos Cargos Efetivos da Câmara Municipal de Porto Alegre, constante do art. 9º da Lei nº 5.811, de 8 de dezembro de 1986, e alterações posteriores, e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 23 de janeiro de 2015.\nSebastião Melo,\nPrefeito, em exercício.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica extinto, quando vagar, o cargo efetivo de Oficial de Manutenção, código 1.1.1.4a.5, do Quadro dos Cargos Efetivos da Câmara Municipal de Porto Alegre, constante do art. 9º da Lei nº 5.811, de 8 de dezembro de 1986, e alterações posteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Por ocasião da extinção do cargo referido no caput deste artigo, ficam excluídas suas especificações do Anexo da Lei nº 5.811, de 1986, e alterações posteriores, bem como fica excluída sua classe do conjunto de classes mencionadas no caput do art. 47 dessa Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.947,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

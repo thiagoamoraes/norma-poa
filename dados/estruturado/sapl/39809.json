@@ -1,0 +1,70 @@
+{
+ "idSapl": 39809,
+ "rotulo": "Lei municipal nº 11.752, de 30 de dezembro de 2014",
+ "sha256Origem": "d2d49df1cf02873e5610e603360e6e750e2a0e1052dcc5b982114a1c05a79db0",
+ "estruturadoEm": "2026-11-29T06:29:14.426Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11752",
+  "ano": "2014",
+  "data": "2014-12-30",
+  "epigrafe": "LEI Nº 11.752, DE 30 DE DEZEMBRO DE 2014.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera a ementa, inclui art. 10-A e revoga os arts. 14, 15, 16, 17 e 18 e os Anexos I e II na Lei nº 8.267, de 29 de dezembro de 1998, e alterações posteriores, incluindo exigências ao licenciamento ambiental no Município de Porto Alegre e excluindo a Taxa de Licenciamento Ambiental (TLA).",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 30 de dezembro\nde 2014.\nJosé Fortunati,\nPrefeito.\nCláudio Dilda,\nSecretário Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterada a ementa da Lei nº 8.267, de 29 de dezembro de 1998, e alterações posteriores, conforme segue:",
+   "blocoDeAlteracao": "“Dispõe sobre o licenciamento ambiental no Município de Porto\nAlegre.” (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica incluído o art. 10-A na Lei nº 8.267, de 1998, conforme segue:",
+   "blocoDeAlteracao": "“Art. 10-A. A Secretaria Municipal do Meio Ambiente exigirá:\nI – para análise do processo de licenciamento ou autorização ambiental, comprovante do pagamento da respectiva taxa; e\nII – para expedição de Licença de Operação, além do atendimento\ndo disposto no inc. I do caput deste artigo:\na) comprovante de inscrição da pessoa física ou jurídica no Cadastro Técnico Estadual de Atividades Potencialmente Poluidoras ou Utilizadoras\nde Recursos Ambientais;\nb) pagamento da Tax a de Controle e Fiscalização Ambiental de Porto Alegre – TCFA-POA –; e\nc) relatório de atividades potencialmente poluidoras e utilizadoras\nde recursos ambientais, conforme estabelecem a legislação federal, a estadual e\na municipal.\nParágrafo único. Excetua-se do disposto no inc. II do caput deste\nartigo a comprovação de inscrição no Cadastro Técnico Estadual de Atividades\nPotencialmente Poluidoras ou Utilizadoras de Recursos Ambientais, em caso de\nesse não estar implementado pela Secretaria Estadual do Meio Ambiente do Estado do Rio Grande do Sul.”"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor 90 (noventa) dias após a data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Ficam revogados os arts. 14, 15, 16, 17 e 18 e os Anexos I e II da Lei nº 8.267, de 29 de dezembro de 1998."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "revogacao_nao_interpretada"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.972,
+   "blocosDeAlteracao": 2,
+   "revogacoesNaoLidas": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}
