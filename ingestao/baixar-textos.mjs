@@ -19,7 +19,7 @@ import { writeFile, appendFile, mkdir, readdir, readFile } from 'node:fs/promise
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
-import { filaDeDownload } from './sapl-comum.mjs';
+import { filaDeDownload, urlDoTextoDaLei, idsResolvidos } from './sapl-comum.mjs';
 import { requisitar, prazoEsgotado, lerJsonl, agora, ErroDefinitivo, ErroTemporario } from './sapl-io.mjs';
 
 // Falhas de rede/servidor seguidas, em arquivos DIFERENTES, que indicam a fonte fora do ar:
@@ -85,7 +85,7 @@ async function main() {
     catalogo.push(...(await lerJsonl(path.join(DIR_CATALOGO, f))));
   }
   const indice = await lerJsonl(ARQ_INDICE);
-  const resolvidos = new Set(indice.filter((l) => l.situacao === 'baixado' || l.situacao === 'erro_definitivo').map((l) => l.idSapl));
+  const resolvidos = idsResolvidos(indice, catalogo);
   const falhasPorId = new Map();
   for (const l of indice) if (l.situacao === 'falha_temporaria') falhasPorId.set(l.idSapl, (falhasPorId.get(l.idSapl) || 0) + 1);
   const prioridade = [];
@@ -107,7 +107,7 @@ async function main() {
   for (const r of fila) {
     if (feitos >= maxArquivos) { console.log(`${agora()} limite de ${maxArquivos} arquivos atingido.`); break; }
     if (prazoEsgotado()) { console.log(`${agora()} prazo esgotado.`); break; }
-    const url = new URL(r.texto.url).href; // codifica espaços de links antigos
+    const url = new URL(urlDoTextoDaLei(r).url).href; // codifica espaços de links antigos; anexo gráfico com link do SIREL baixa o HTML (decisão 69)
     const base = { idSapl: r.idSapl, rotulo: r.rotulo, url, em: null };
     try {
       const { bytes, contentType } = await requisitar(url, 'binario');

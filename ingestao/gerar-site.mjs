@@ -9,6 +9,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { lerJsonl, agora } from './sapl-io.mjs';
 import { VINCULOS_QUE_ALTERAM, alteradorasPelaEmenta } from './historico.mjs';
+import { urlDoTextoDaLei } from './sapl-comum.mjs';
 
 const NOMES = { 1: 'Lei Orgânica', 2: 'Emenda à Lei Orgânica', 6: 'Lei Complementar', 5: 'Lei' };
 const ultimo = new Map();
@@ -28,7 +29,7 @@ const normas = [...ultimo.values()]
   .map((r) => [r.idSapl, r.tipoSapl, r.numero, r.data, (r.ementa || '').replace(/\s+/g, ' ').trim(),
     baixados.has(r.idSapl) ? 2 : r.texto?.url ? 1 : 0,
     situacao[r.idSapl] === 'aceita' ? 1 : situacao[r.idSapl] === 'revisar' ? 2 : 0,
-    r.texto?.url || '',
+    urlDoTextoDaLei(r).url || '', // anexo gráfico nunca é ligado na página (decisão 69)
     (r.indexacao || '').split(/[;\r\n]+/).map((s) => s.trim()).filter(Boolean).join('; '),
     existsSync(`./dados/historico/sapl/${r.idSapl}.json`) ? 1 : 0,
     revogadas[r.idSapl] || 0]);

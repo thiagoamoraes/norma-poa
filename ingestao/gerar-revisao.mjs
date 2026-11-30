@@ -17,6 +17,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { lerJsonl, agora } from './sapl-io.mjs';
 import { epocaDaNorma } from './estrutura.mjs';
+import { urlDoTextoDaLei } from './sapl-comum.mjs';
 import { prepararTextoExtraido } from './extracao-texto.mjs';
 import { ancorarConferencia } from './revisao-ancoras.mjs';
 import { dataDoFecho } from './revisao.mjs';
@@ -70,7 +71,7 @@ for (const f of (await readdir(DIR_EST)).filter((f) => /^\d+\.json$/.test(f))) {
     return o;
   });
   const especiais = a.itens.filter((i) => ['cabecalho', 'ementa', 'preambulo', 'fecho'].includes(i.ref)).map((i) => ({ ref: i.ref, situacao: i.situacao, ini: i.ini, fim: i.fim }));
-  const urlFonte = cat.texto?.url || null;
+  const urlFonte = urlDoTextoDaLei(cat).url || null; // decisão 69: o anexo gráfico não é ligado
   const norma = {
     idSapl: reg.idSapl, rotulo: reg.rotulo, tipo: NOMES[cat.tipoSapl] || String(cat.tipoSapl), numero: cat.numero, data: cat.data,
     motivos: reg.verificacao.motivos, avisos: reg.verificacao.avisos, urlFonte,

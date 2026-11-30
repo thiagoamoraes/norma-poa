@@ -18,7 +18,7 @@
 import { readFile, writeFile, readdir, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
-import { filaDeDownload } from './sapl-comum.mjs';
+import { filaDeDownload, idsResolvidos } from './sapl-comum.mjs';
 
 export const LIMITE_MB_AVISO = 800;
 const DIA = 86_400_000;
@@ -87,7 +87,7 @@ export function avaliarSituacao(e) {
   if (adiados > 0) proximas.push(`${adiados} arquivo(s) digitalizado(s) grande(s) esperam um passe de OCR próprio: ROTEIRO.md, tarefa 3 (parte que falta).`);
   if (falhasTemp > 0) proximas.push(`${falhasTemp} arquivo(s) tiveram o download adiado por falha da fonte (\`falha_temporaria\` em \`dados/textos/sapl/_indice.jsonl\`); são tentados de novo sozinhos. Só é preciso agir se o número crescer noite após noite.`);
   const semExtracao = (e.textos?.porSituacao?.formato_sem_extracao || 0) + (e.textos?.porSituacao?.falha_na_extracao || 0);
-  if (semExtracao > 0) proximas.push(`${semExtracao} arquivo(s) baixado(s) sem extração de texto (formato não suportado ou falha): conferir \`dados/textos/sapl/_indice.jsonl\`.`);
+  if (semExtracao > 0) proximas.push(`${semExtracao} arquivo(s) baixado(s) sem extração de texto (formato não suportado ou falha): conferir \`dados/textos/sapl/_indice.jsonl\`. Lei em .doc/.odt sem link do SIREL fica só em aviso (decisão 70); anexo gráfico com link do SIREL é refeito pelo HTML (decisão 69).`);
   if (alertas.length) proximas.unshift('Resolver os alertas acima antes de qualquer outra coisa.');
   if (!proximas.length) proximas.push(emDia ? 'Nada a fazer além da conferência semanal (ROTEIRO.md, seção 10-B).' : 'Aguardar a coleta: a carga ainda está em andamento.');
 
@@ -145,7 +145,7 @@ async function main() {
     porSituacao[s] = (porSituacao[s] || 0) + 1;
     if (l.situacao === 'baixado' && l.em) { const d = l.em.slice(0, 10); porDia[d] = (porDia[d] || 0) + 1; }
   }
-  const resolvidos = new Set([...indice.values()].filter((l) => l.situacao === 'baixado' || l.situacao === 'erro_definitivo').map((l) => l.idSapl));
+  const resolvidos = idsResolvidos([...indice.values()], [...catalogo.values()]);
   const fila = filaDeDownload([...catalogo.values()], resolvidos).length;
 
   const e = {

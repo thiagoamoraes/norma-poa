@@ -8,6 +8,8 @@
 //
 // Nada aqui toca no norma-core.js nem é importado por ele.
 
+import { extensaoDaUrl } from './extracao-texto.mjs';
+
 /** Tipos de norma do SAPL (campo `tipo`) no escopo da fase inicial. */
 export const ESCOPO_INICIAL = {
   1: 'lei_organica',
@@ -141,6 +143,43 @@ export function normalizarVinculoSapl(v) {
  * ver `dados/catalogo/prioridade-download.txt`); quem falhou 3 vezes ou mais
  * volta ao lugar normal, para um arquivo que a fonte não entrega não travar a fila.
  */
+// ─── Qual arquivo é o texto da lei (decisão 69) ───────────────────────────────
+
+const EXTENSOES_COM_EXTRACAO = new Set(['pdf', 'html', 'htm', 'docx']);
+
+/**
+ * Endereço do arquivo que traz o TEXTO da lei. Normalmente é `texto.url`. Quando o arquivo próprio do registro não tem extração (anexo
+ * em ppt/jpg/doc/odt/sem extensão) e o campo `observacao` traz o link do HTML do SIREL ("…/sirel/Norma_N_AAAAMMDD_1.html"), o texto da
+ * lei é esse HTML e o anexo gráfico nunca é baixado nem aberto (decisão 69). Devolve { url, origem: 'arquivo' | 'link_sirel' | 'sem_arquivo' }.
+ */
+export function urlDoTextoDaLei(registro) {
+  const propria = registro?.texto?.url || null;
+  if (!propria) return { url: null, origem: 'sem_arquivo' };
+  if (!EXTENSOES_COM_EXTRACAO.has(extensaoDaUrl(propria))) {
+    const m = /href="(https?:\/\/[^"\s]+\/sirel\/Norma_[^"\s]+\.html?)"/i.exec(String(registro.observacao || ''));
+    if (m) return { url: m[1], origem: 'link_sirel' };
+  }
+  return { url: propria, origem: 'arquivo' };
+}
+
+/**
+ * Ids já resolvidos no índice de textos (linha `baixado` ou `erro_definitivo`). Para registro cujo texto é o link do SIREL, só vale a
+ * linha que baixou ESSE endereço: o anexo baixado antes não resolve (a lei é refeita uma vez).
+ */
+export function idsResolvidos(indice, registros) {
+  const ultimo = new Map();
+  for (const r of registros) ultimo.set(r.idSapl, r);
+  const res = new Set();
+  for (const l of indice) {
+    if (l.situacao !== 'baixado' && l.situacao !== 'erro_definitivo') continue;
+    const r = ultimo.get(l.idSapl);
+    const d = r ? urlDoTextoDaLei(r) : null;
+    if (d && d.origem === 'link_sirel' && new URL(l.url).href !== new URL(d.url).href) continue;
+    res.add(l.idSapl);
+  }
+  return res;
+}
+
 export function filaDeDownload(registros, resolvidos, falhasPorId = new Map(), prioridade = []) {
   const posicao = new Map();
   for (const id of prioridade) if (Number.isFinite(id) && !posicao.has(id)) posicao.set(id, posicao.size);
