@@ -1,0 +1,480 @@
+{
+ "geradoEm": "2026-11-30T06:29:11.514Z",
+ "idSapl": 37939,
+ "rotulo": "Lei municipal nº 11.180, de 28 de dezembro de 2011",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 11180/2011@2011-12-28",
+   "data": "2011-12-28",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 11180/2011@2014-12-30",
+   "data": "2014-12-30",
+   "fonte": {
+    "idSapl": 39812,
+    "rotulo": "Lei municipal nº 11.755, de 30 de dezembro de 2014"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 2,
+   "id": "l 11180/2011@2020-03-06",
+   "data": "2020-03-06",
+   "fonte": {
+    "idSapl": 42468,
+    "rotulo": "Lei Complementar municipal nº 877, de 06 de março de 2020"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criada, no âmbito do Departamento Municipal de Previdência dos Servidores Públicos do Município de Porto Alegre (Previmpa), a Gratificação Previdenciária (GPrev), devida aos servidores em efetivo ex ercício nessa Autarquia.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O valor da GPrev corresponderá ao percentual de alcance de metas anuais de resultado cujos critérios de aferição serão estabelecidos por decreto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "O valor da GPrev corresponderá ao percentual de alcance de metas quadrimestrais de resultado, cujos critérios de aferição serão estabelecidos por decreto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 877/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As metas de resultado serão avaliadas por indicadores de desempenho na execução das rotinas do Previmpa e na ampliação das receitas arrecadadas, considerados em conjunto ou separadamente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O valor da GPrev será calculado de acordo com o cargo ocupado pelo servidor, proporcionalmente ao percentual de alcance das metas de que trata o art. 2º desta Lei, tendo como limite máximo mensal o valor equivalente aos seguintes índices aplicados sobre o vencimento básico inicial dos cargos de nível superior:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "cargos de nível superior: 1,75 (um vírgula setenta e cinco);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "cargos de nível médio: 0,875 (zero vírgula oitocentos e setenta e cinco); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "cargos de nível fundamental: 0,4 (zero vírgula quatro).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para fins de percepção da GPrev, equiparam-se a cargo de nível médio os cargos do grupo técnico-profissional.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os servidores não convocados para Regime Especial de Trabalho (RET) perceberão 30% (trinta por cento) do valor da GPrev estipulada para cada mês, correspondente ao seu cargo, não lhes sendo aplicados os índices referidos neste artigo e no art. 7º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O custeio da GPrev fica limitado a 20% (vinte por cento) do valor mensal da Taxa de Administração prevista na Lei Complementar nº 478, de 26 de setembro de 2002, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Na hipótese de o valor mensal global da GPrev exceder o limite de que trata o caput deste artigo, o valor individual da GPrev será reduzido proporcionalmente, de forma que o montante do valor da gratificação permaneça dentro do limite estabelecido.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ressalvadas as hipóteses de aposentadoria cujos proventos são calculados em conformidade com os §§ 3º e 17 do art. 40 da Constituição Federal, a GPrev será incorporada aos proventos de aposentadoria do servidor que atenda às seguintes condições, conjuntamente:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-I",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "tenha estado no efetivo exercício de suas funções no Previmpa, nos últimos 5 (cinco) anos consecutivos imediatamente anteriores à aposentadoria; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-II",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "tenha percebido a GPrev por, no mínimo, 2 (dois) anos consecutivos e a esteja percebendo por ocasião da aposentadoria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A GPrev fica estendida ao servidor aposentado com paridade anteriormente à vigência desta Lei, desde que tenha estado no efetivo exercício de suas funções, no Previmpa, nos últimos 5 (cinco) anos de atividade, por ocasião da aposentadoria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-unico",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O valor da GPrev pago a aposentados e pensionistas é irredutível.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O servidor no desempenho de função gratificada (FG) ou cargo em comissão (CC) no Previmpa terá o valor mensal da GPrev apurado na forma dos arts. 2º e 3º desta Lei, acrescido dos seguintes índices, de acordo com o padrão da FG ou do CC, observado o limite de que trata o art. 4º desta Lei: Padrão FG/CC       Índice 3              0,3 4              0,4 5              0,5 6            0,8 7            1,0 8            1,2",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-unico",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O acréscimo de que trata este artigo não integrará proventos de aposentadoria e não sofrerá incidência de contribuição previdenciária.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Observado o contido no parágrafo único do art. 7º desta Lei, a GPrev será objeto de desconto de contribuição previdenciária na forma da lei, não servindo para base de cálculo de qualquer outra vantagem.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A GPrev será considerada para fins de cálculo da gratificação natalina, do terço constitucional de férias e da conversão em pecúnia de terço de férias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Aplica-se à GPrev o disposto no art. 48 da Lei nº 8.986, de 2 de outubro de 2002, considerando-se, para efeitos de pagamento, a integralidade do valor que perceberia o servidor, caso estivesse em atividade.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Gprev não será devida ao diretor-geral do Previmpa, titular ou em substituição, na forma do art. 69 da Lei Complementar nº 133, de 31 de dezembro de 1985, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/par-unico",
+   "pai": "art-11",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Excetua-se ao disposto no caput deste artigo a hipótese em que servidor ativo do Município ocupe o cargo de Diretor-Geral, na condição de titular ou em substituição, e opte pela remuneração de seu cargo efetivo, caso em que será devida a GPrev, na forma desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.755/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 42468,
+    "rotulo": "Lei Complementar municipal nº 877, de 06 de março de 2020"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 765, de 2015\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"765\",\"ano\":\"2015\",\"chave\":\"lc 765/2015\"}, versão: l 11180/2011) | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-32/par-2",
+    "art-9",
+    "art-10",
+    "art-4"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-4",
+   "desde": "2020-03-06"
+  },
+  {
+   "id": "art-4/par-unico",
+   "desde": "2020-03-06"
+  },
+  {
+   "id": "art-9",
+   "desde": "2020-03-06"
+  },
+  {
+   "id": "art-10",
+   "desde": "2020-03-06"
+  }
+ ]
+}

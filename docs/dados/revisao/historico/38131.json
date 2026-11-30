@@ -1,0 +1,1485 @@
+{
+ "geradoEm": "2026-11-30T06:29:11.613Z",
+ "idSapl": 38131,
+ "rotulo": "Lei municipal nº 11.245, de 04 de abril de 2012",
+ "baseConferida": true,
+ "anexosNoOriginal": [
+  {
+   "rotulo": "ANEXO",
+   "grafico": false
+  }
+ ],
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 11245/2012@2012-04-04",
+   "data": "2012-04-04",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 11245/2012@2016-06-30",
+   "data": "2016-06-30",
+   "fonte": {
+    "idSapl": 40729,
+    "rotulo": "Lei municipal nº 12.088, de 30 de junho de 2016"
+   },
+   "comandosAplicados": 30
+  },
+  {
+   "indice": 2,
+   "id": "l 11245/2012@2019-12-09",
+   "data": "2019-12-09",
+   "fonte": {
+    "idSapl": 42348,
+    "rotulo": "Lei municipal nº 12.647, de 09 de dezembro de 2019"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 3,
+   "id": "l 11245/2012@2023-10-11",
+   "data": "2023-10-11",
+   "fonte": {
+    "idSapl": 47392,
+    "rotulo": "Lei municipal nº 13.659, de 11 de outubro de 2023"
+   },
+   "comandosAplicados": 9
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criada, no âmbito do Departamento Municipal de Água e Esgotos (DMAE), a Gratificação por Desempenho de Atividade Essencial (GDAE), devida aos servidores em efetivo exercício nessa autarquia.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica a percepção da GDAE:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "vedada às classes de cargos de provimento efetivo de Assessor para Assuntos Jurídicos, Procurador, Médico Clínico-Geral, Médico Especialista, Engenheiro, Engenheiro Agrônomo, Engenheiro Florestal, Engenheiro de Operações, Engenheiro Químico, Arquiteto, Geólogo, Geógrafo e Técnico Administrativo (Arquiteto, Engenheiro, Engenheiro Agrônomo e Engenheiro Florestal), previstas nas Leis n o s 6.309, de 28 de dezembro de 1988, e alterações posteriores, 6.310, de 28 de dezembro de 1988, e alterações posteriores, 6.203, de 3 de outubro de 1988, e alterações posteriores, 6.410, de 9 de junho de 1989, e alterações posteriores, e 8.509, de 1º de junho de 2000;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "vedada às classes de cargos de provimento efetivo, previstas nas Leis nos 6.309, de 28 de dezembro de 1988, e alterações posteriores, 6.310, de 28 de dezembro de 1988, e alterações posteriores, 6.203, de 3 de outubro de 1988, e alterações posteriores, 6.410, de 9 de junho de 1989, e alterações posteriores, e 8.509, de 1° de junho de 2000, de:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-a",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Médico Clínico-Geral;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-b",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Médico Especialista;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-c",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Engenheiro;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-d",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Engenheiro Agrônomo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-e",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "e)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Engenheiro Florestal;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-f",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "f)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Engenheiro de Operações;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-g",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "g)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Engenheiro Químico;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-h",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "h)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Arquiteto;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-i",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "i)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Geólogo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-j",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "j)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Geógrafo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-k",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "k)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Biólogo; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-l",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "l)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Técnico Administrativo – Arquiteto, Engenheiro, Engenheiro Agrônomo e Engenheiro Florestal –;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "incompatível com a percepção da gratificação instituída pela Lei nº 7.690, de 31 de outubro de 1995, e alterações posteriores;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "não cumulativa com qualquer outra gratificação que vier a ser criada com o objetivo de aferir resultados; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "não extensiva aos servidores adidos de outras esferas da Federação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica o valor da GDAE composto de 1 (uma) parte fixa e de 1 (uma) parte variável.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O valor da parte fixa da GDAE corresponde a:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1/inc-I",
+   "pai": "art-3/par-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "32% (trinta e dois por cento) sobre o vencimento básico inicial do cargo, para servidores detentores de cargo de padrão 02 a 07 e celetistas convocados para Regime Especial de Trabalho (RET); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "42% (quarenta e dois por cento) sobre o vencimento básico inicial do cargo, para servidores detentores de cargo de padrão 02 a 07, detentores de cargo em extinção de nível fundamental, médio ou técnico e celetistas convocados para Regime Especial de Trabalho (RET); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1/inc-II",
+   "pai": "art-3/par-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "32% (trinta e dois por cento) sobre o vencimento básico inicial do cargo acrescido de 1 (uma) vez o valor do vencimento básico inicial do servidor, para detentores de cargo de padrão de nível superior e E14 convocados para RET.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "42% (quarenta e dois por cento) sobre o vencimento básico inicial do cargo acrescido de 1 (uma) vez o valor do vencimento básico inicial do servidor, para detentores de cargo de padrão de nível superior e detentores de cargo em extinção de nível superior, convocados para RET.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os servidores não convocados para RET perceberão 75% (setenta e cinco por cento) do valor da gratificação estipulada para cada mês, correspondente ao vencimento básico inicial de seu cargo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-3",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A percepção da parte fixa ocorrerá a partir de 1º de julho de 2012, observando-se que:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-3/inc-I",
+   "pai": "art-3/par-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a despesa decorrente da aplicação da parte fixa, durante o ano de 2012, deverá ser coberta com receitas correntes adicionais ao valor total projetado no orçamento desse ano fiscal; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-3/inc-II",
+   "pai": "art-3/par-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "se o valor pago superar a receita adicional prevista no inc. I deste parágrafo, o excedente será compensado na meta financeira semestral que definirá a parcela variável a ser paga a partir de janeiro de 2013.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A parte variável da GDAE corresponde ao percentual de alcance de metas semestrais de resultado, avaliadas por indicadores de desempenho na execução das rotinas do DMAE, na ampliação das receitas arrecadadas e na redução de custeio, considerados em conjunto ou separadamente pelo Sistema de Gestão (SG), do DMAE, conforme critérios de aferição estabelecidos por decreto, observando-se que:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "A parte variável da GDAE corresponde ao percentual de alcance da meta financeira, considerando o alcance de metas semestrais de resultado, avaliadas por indicadores de desempenho na execução das rotinas do DMAE, na ampliação das receitas arrecadadas e na redução de custeio, considerados em conjunto ou separadamente pelo Sistema de Gestão (SG), do DMAE, conforme critérios estabelecidos por decreto, observando-se que:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4/inc-I",
+   "pai": "art-3/par-4",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "o valor da parte variável é de, no máximo, 68% (sessenta e oito por cento) do vencimento básico inicial do cargo do servidor, sendo seu montante fixado anualmente com base na proporção alcançada da meta financeira estabelecida pelo SG;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "o valor da parte variável é de, no máximo, 68% (sessenta e oito por cento) do vencimento básico inicial do cargo do servidor;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4/inc-II",
+   "pai": "art-3/par-4",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "para a fixação da meta financeira referida no inc. I deste parágrafo, serão considerados um investimento não inferior a 15% (quinze por cento) da receita corrente projetada, o pagamento dos juros, a amortização da dívida e o pagamento integral das despesas com pessoal ativo e inativo, correspondendo no mínimo ao montante necessário para o pagamento do valor máximo da parte variável da GDAE;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "para fixação da meta financeira, será considerado o montante necessário para pagamento integral do valor máximo da parte variável da GDAE para os servidores ativos e inativos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4/inc-III",
+   "pai": "art-3/par-4",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "as metas das equipes serão pactuadas pelos servidores e os respectivos chefes de seção, com apoio da Coordenação de Planejamento do DMAE;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "na fixação da proporção alcançada da meta financeira, deverão ser garantidos os investimentos e as transferências extraorçamentárias, excluindo parte das receitas e das despesas extraordinárias originadas em exercícios anteriores, conforme critérios estabelecidos em decreto, sendo o percentual publicado anualmente por instrução normativa do diretor-geral do DMAE;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4/inc-IV",
+   "pai": "art-3/par-4",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "as metas serão divulgadas a todos os servidores do DMAE e estarão disponíveis para acompanhamento por meio do SG;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "as metas das equipes serão pactuadas pelos servidores e pelos respectivos coordenadores ou gerentes, com apoio da Gerência da Gestão Estratégia (GEST), do DMAE;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4/inc-V",
+   "pai": "art-3/par-4",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "para fins de percepção da parte variável, serão realizadas avaliações semestrais relativas a metas institucionais e por equipes, cujos critérios serão definidos por decreto;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "as metas serão divulgadas a todos os servidores do DMAE e estarão disponíveis para acompanhamento por meio do SG;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4/inc-VI",
+   "pai": "art-3/par-4",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "o valor da parte variável será devido, a partir do mês seguinte ao da avaliação, ao servidor que atender às metas por equipe; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "para fins de percepção da parte variável, serão realizadas avaliações semestrais relativas a metas institucionais e por equipes, cujos critérios serão definidos por decreto;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4/inc-VII",
+   "pai": "art-3/par-4",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "no mês em que o servidor não apresentar assiduidade plena, a percepção da parte variável não lhe será devida.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "o valor da parte variável será devido, a partir do mês seguinte ao da avaliação, ao servidor que atender às metas por equipe; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4/inc-VIII",
+   "pai": "art-3/par-4",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "no mês em que o servidor não apresentar assiduidade plena, a percepção da parte variável não lhe será devida, sendo que este requisito não prejudicará os índices necessários para fins de aposentadoria, exceto se durante o semestre o servidor não tiver percebido a parte variável por pelo menos 3 (três) meses.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica assegurada a percepção da GDAE, calculada pela média dos percentuais dos 12 (doze) meses anteriores ao afastamento, nas situações previstas nos incisos do art. 76 da Lei Complementar nº 133, de 31 de dezembro de 1985, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ressalvadas as hipóteses de aposentadoria cujos proventos são calculados em conformidade com os §§ 3º e 17 do art. 40 da Constituição Federal, com a redação dada pela Emenda Constitucional nº 41, de 19 de dezembro de 2003, a GDAE será incorporada aos proventos de aposentadoria do servidor que atenda às seguintes condições, conjuntamente:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "o ......................................................................................................................",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-I",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "ter efetivo exercício de suas funções no DMAE, por 5 (cinco) anos consecutivos ou 10 (dez) anos intercalados; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-II",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "ter percebido a gratificação mencionada no caput deste artigo pelo prazo mínimo de 2 (dois) anos consecutivos e a estar percebendo por ocasião da aposentadoria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "ter percebido a gratificação mencionada no caput deste artigo pelo prazo mínimo 5 (cinco) anos ininterruptos ou 10 (dez) anos intercalados, e nos 12 (doze) meses imediatamente anteriores à aposentadoria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-1",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Nos primeiros 5 (cinco) anos, contados da vigência desta Lei, serão computados integralmente os tempos não concomitantes de percepção de Gratificação de Incentivo Técnico (GIT) e GDAE, para fins de implementação do quinquênio ou do decênio necessário à incorporação dos proventos, concedendo-se as vantagens referentes àquela que esteja percebendo por ocasião da aposentadoria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-2",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ao servidor detentor de cargo de nível superior que nos 2 (dois) primeiros anos de vigência desta Lei houver implementado as condições previstas no inc. I do caput deste artigo fica assegurada a incorporação da parcela acrescida, correspondente a 1 (uma) vez o valor do vencimento básico inicial do cargo do servidor, referida no inc. II do § 1º do art. 3º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-3",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "A parte variável da GDAE, a ser incorporada aos proventos, corresponde à média dos 10 (dez) índices semestrais efetivamente percebidos pelo servidor imediatamente anteriores à aposentadoria, sendo que o percentual incorporado aos proventos não sofrerá acréscimo ou redução.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-4",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "A partir da concessão da Licença para Aguardar Aposentadoria (LAA), o percentual da parte variável da GDAE, percebido pelo servidor, não sofrerá acréscimo ou redução.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A GDAE fica estendida ao servidor aposentado anteriormen-te à vigência desta Lei, desde que tenha estado no efetivo ex ercício de suas funções, no DMAE, pelos últimos 5 (cinco) anos consecutivos ou 10 (dez) anos intercalados de atividade, por ocasião da aposentadoria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-unico",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "A GDAE a ser incorporada nos termos do caput deste artigo será composta da parte fixa, conforme valores estabelecidos no § 1º do art. 3º, e da parte variável, no percentual máximo pago aos ativos em janeiro de 2013, não sofrendo, a partir de então, acréscimo ou redução",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O servidor no desempenho de função gratificada (FG) ou de cargo em comissão (CC) no DMAE terá o valor mensal da GDAE apurado na forma do art. 3º desta Lei, acrescido dos seguintes índices, calculados sobre o vencimento inicial do padrão NS, de acordo com o padrão da FG ou do CC, observado, no que couber, o disposto nos §§ 1º a 4º do art. 3º desta Lei:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-I",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "0,1 (zero vírgula um), em caso de padrão 1;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "0,2 (zero vírgula dois), em caso de padrão 1;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.659/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-II",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "0,2 (zero vírgula dois), em caso de padrão 2;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "0,4 (zero vírgula quatro), em caso de padrão 2;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.659/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-III",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "0,3 (zero vírgula três), em caso de padrão 3;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "0,6 (zero vírgula seis), em caso de padrão 3;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.659/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-IV",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "0,4 (zero vírgula quadro), em caso de padrão 4;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "0,8 (zero vírgula oito), em caso de padrão 4;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.659/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-V",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "0,5 (zero vírgula cinco), em caso de padrão 5;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "1,0 (um vírgula zero), em caso de padrão 5;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.659/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-VI",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "0,6 (zero vírgula seis), em caso de padrão 6;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "1,1 (um vírgula um), em caso de padrão 6;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.659/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-VII",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "0,8 (zero vírgula oito), em caso de padrão 7; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "1,3 (um vírgula três), em caso de padrão 7; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.659/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-VIII",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "1,0 (um vírgula zero), em caso de padrão 8.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "1,5 (um vírgula cinco), em caso de padrão 8.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.659/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-1",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para fins de percepção da parte variável, serão realizadas avaliações semestrais relativas a metas gerenciais e individuais, cujos critérios serão definidos por decreto, e desde que alcançadas as metas econômico-financeiras.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-2",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A vedação prevista no art. 2º, I, desta Lei, apenas para fins de percepção do acréscimo previsto no caput deste artigo, não se aplica aos servidores das classes de cargos de provimento efetivo de Assessor para Assuntos Jurídicos, Procurador, Médico Clínico Geral, Médico Especialista, Engenheiro, Engenheiro Agrônomo, Engenheiro Florestal, Engenheiro de Operações, Engenheiro Químico, Arquiteto, Geólogo, Geógrafo e Técnico Administrativo (Arquiteto, En- genheiro, Engenheiro Agrônomo e Engenheiro Florestal) que estiverem em exercício de FG ou CC.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "As vedações previstas no inc. I do caput do art. 2º desta Lei não se aplicam para fins de percepção do acréscimo previsto no caput deste artigo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.088/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-3",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O acréscimo de que trata o caput deste artigo não integrará proventos de aposentadoria e nem sofrerá incidência de contribuição previdenciária.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-4",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Do valor apurado conforme o caput deste artigo será devida mensalmente uma parte fixa de 42% (quarenta e dois por cento) e uma parte variável de, no máximo, 88% (oitenta e oito por cento), não incidindo as faixas previstas nas alíneas a, b e c do inc. I do § 4º do art. 3º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.659/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A GDAE constitui-se em parcela autônoma, não podendo servir de base de cálculo para gratificações por regime especial de trabalho, adicionais de tempo de serviço ou qualquer outra vantagem pecuniária, à exceção da gratificação natalina, do terço constitucional de férias e de conversão em pecúnia do terço de férias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam extintos todos os CCs e as FGs existentes no DMAE.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 12.647/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/par-1",
+   "pai": "art-9",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam extintos, à medida que vagarem, os CCs constantes no item 1.3 do Anexo III da Lei nº 6.203, de 3 de outubro de 1988, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 12.647/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/par-2",
+   "pai": "art-9",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para os servidores ocupantes dos CCs referidos no § 1º deste artigo que percebam, na data de vigência desta Lei, as vantagens de que trata o art. 129, §§ 2º e 3º, da Lei Complementar nº 133, de 31 de dezembro de 1985, e alterações posteriores, serão mantidos, em sua remuneração, os respectivos valores, enquanto se mantiverem nesses CCs.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 12.647/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/par-3",
+   "pai": "art-9",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O provimento das FGs correspondentes aos CCs em extinção referidos no § 1º deste artigo somente poderá ocorrer após a vacância destes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 12.647/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica alterado o Anexo III da Lei nº 6.203, de 1988, e alterações posteriores, conforme Anexo desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei será regulamentada no prazo de 90 (noventa) dias, contados da data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data da sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 47392,
+    "rotulo": "Lei municipal nº 13.659, de 11 de outubro de 2023"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "endereço-pai \"§ 4º do inc. i do § 4º do art. 3º\" não encontrado — não é possível inserir \"inc. i do § 4º do inc. i do § 4º do art. 3º\" | endereço-pai \"inc. i do § 4º do inc. i do § 4º do art. 3º\" não encontrado — não é possível inserir \"al. a) do inc. i do § 4º do inc. i do § 4º do art. 3º\" | endereço-pai \"inc. i do § 4º do inc. i do § 4º do art. 3º\" não encontrado — não é possível inserir \"al. b) do inc. i do § 4º do inc. i do § 4º do art. 3º\" | endereço-pai \"inc. i do § 4º do inc. i do § 4º do art. 3º\" não encontrado — não é possível inserir \"al. c) do inc. i do § 4º do inc. i do § 4º do art. 3º\"",
+   "enderecos": [
+    "art-3/par-4/inc-I/par-4/inc-I",
+    "art-3/par-4/inc-I/par-4/inc-I/ali-a",
+    "art-3/par-4/inc-I/par-4/inc-I/ali-b",
+    "art-3/par-4/inc-I/par-4/inc-I/ali-c"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 49768,
+    "rotulo": "Lei municipal nº 14.194, de 06 de fevereiro de 2025"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 15 de dezembro de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 15 de dezembro de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 2.312, de 1961\",\"tipoAto\":\"LEI\",\"numero\":\"2312\",\"ano\":\"1961\",\"chave\":\"l 2312/1961\"}, versão: l 11245/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.203, de 3 de outubro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6203\",\"ano\":\"1988\",\"chave\":\"l 6203/1988\"}, versão: l 11245/2012) | operação \"indeterminado\" não gera alteração na árvore desta lei | operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-3/par-1/inc-III",
+    "art-4",
+    "art-5/par-1",
+    "art-6",
+    "art-7",
+    "art-8",
+    "art-35",
+    "art-35/par-4",
+    "art-43/par-1",
+    "art-15/inc-I"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-4",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-5/par-1",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-6",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7/inc-I",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7/inc-II",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7/inc-III",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7/inc-IV",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7/inc-V",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7/inc-VI",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7/inc-VII",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7/inc-VIII",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7/par-1",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7/par-2",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7/par-3",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-8",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-6/par-unico",
+   "desde": "2025-02-06"
+  },
+  {
+   "id": "art-7/par-4",
+   "desde": "2025-02-06"
+  }
+ ]
+}

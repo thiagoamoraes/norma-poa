@@ -1,0 +1,399 @@
+{
+ "geradoEm": "2026-11-30T06:29:13.660Z",
+ "idSapl": 37661,
+ "rotulo": "Lei municipal nº 11.139, de 11 de outubro de 2011",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 11139/2011@2011-10-11",
+   "data": "2011-10-11",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 11139/2011@2016-06-16",
+   "data": "2016-06-16",
+   "fonte": {
+    "idSapl": 40710,
+    "rotulo": "Lei municipal nº 12.078, de 16 de junho de 2016"
+   },
+   "comandosAplicados": 3
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam estabelecidos, nos termos desta Lei, procedimentos para o uso de piscinas ao ar livre, públicas ou privadas, destinadas a adultos ou crianças e fixadas em residências ou condomínios, no Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica obrigatório, para o acesso às piscinas referidas no caput do art. 1º desta Lei, o uso de obstáculo contínuo e rígido como cerca ou mureta, com, pelo menos, 0,65m (zero vírgula sessenta e cinco metro) de altura, em toda sua extensão.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O limite definido no caput deste artigo poderá ser garantido com a utilização de estruturas móveis de contenção, desde que aprovadas em laudos técnicos que garantam eficácia na prevenção de acidentes com bebês.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os projetos e a execução do sistema de recirculação e tratamento de água das piscinas existentes no Município de Porto Alegre obedecerão à NBR nº 10.339, da Associação Brasileira de Normas Técnicas (ABNT), e a todas as demais normas de segurança que a substituam ou complementem, atendendo às exigências técnicas de higiene, segurança e conforto aos usuários.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam vedadas a utilização ou a construção de trampolins de qualquer tipo em piscinas que não tenham a profundidade mínima de 3,5m (três vírgula cinco metros) na área de salto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os projetos de iluminação interna das piscinas devem empregar instalações de 12V (doze volts), com luminárias blindadas e que disponham de fio terra.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As bordas das piscinas e as áreas de circulação em seu entorno devem ser projetadas com o uso de material ou revestimento que lhes aumente significativamente a aderência, diminuindo os riscos de quedas dos usuários.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Enquanto não atendidas as exigências desta Lei, as piscinas não poderão ser utilizadas durante o período em que a recirculação e o tratamento de água estiverem sendo processados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "VETADO.",
+     "situacao": "vetado",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/inc-X",
+   "pai": "art-8",
+   "tipo": "inciso",
+   "rotulo": "X –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "ralos com proteção antissucção; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.078/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/inc-XI",
+   "pai": "art-8",
+   "tipo": "inciso",
+   "rotulo": "XI –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "dispositivos que interrompam automaticamente o processo de sucção e que possam funcionar de forma automática e manual.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.078/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/par-unico",
+   "pai": "art-8",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Para o seu acionamento manual, os dispositivos referidos no inc. XI do caput deste artigo deverão localizar-se em área sinalizada com placas, inclusive em braile, bem como em área de fácil alcance, inclusive para crianças e pessoas com mobilidade reduzida.”",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.078/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "VETADO.",
+     "situacao": "vetado",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A não observância às disposições desta Lei sujeitará o infrator, sucessivamente, às seguintes penalidades:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/inc-I",
+   "pai": "art-10",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "advertência;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/inc-II",
+   "pai": "art-10",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "auto de infração;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/inc-III",
+   "pai": "art-10",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "multa de 3 (três) a 35 (trinta e cinco) Unidades Financeiras Municipais (UFMs);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/inc-IV",
+   "pai": "art-10",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "interdição por tempo mínimo de 30 (trinta) dias; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/inc-V",
+   "pai": "art-10",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "interdição até o cumprimento das normas legais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/par-unico",
+   "pai": "art-10",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O processo administrativo de imposição das sanções estipuladas neste artigo deverá ser precedido de advertência por escrito, por meio da qual se dará à parte ou ao interessado conhecimento de providência ou medida que lhe caiba realizar.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A aplicação das sanções previstas no art. 10 desta Lei, no que couber, obedecerá ao rito e às gradações previstas nos Capítulos II e IV da Lei Complementar nº 284, de 27 de outubro de 1992 – Código de Edificações do Município de Porto Alegre –, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os valores resultantes das multas oriundas desta Lei serão destinados ao Fundo Municipal da Criança e do Adolescente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

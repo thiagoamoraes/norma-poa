@@ -1,0 +1,1195 @@
+{
+ "geradoEm": "2026-11-30T06:29:11.598Z",
+ "idSapl": 38128,
+ "rotulo": "Lei municipal nº 11.242, de 04 de abril de 2012",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 11242/2012@2012-04-04",
+   "data": "2012-04-04",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 11242/2012@2020-03-06",
+   "data": "2020-03-06",
+   "fonte": {
+    "idSapl": 42468,
+    "rotulo": "Lei Complementar municipal nº 877, de 06 de março de 2020"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 2,
+   "id": "l 11242/2012@2020-03-27",
+   "data": "2020-03-27",
+   "fonte": {
+    "idSapl": 42517,
+    "rotulo": "Lei municipal nº 12.702, de 27 de março de 2020"
+   },
+   "comandosAplicados": 13
+  },
+  {
+   "indice": 3,
+   "id": "l 11242/2012@2025-02-04",
+   "data": "2025-02-04",
+   "fonte": {
+    "idSapl": 49749,
+    "rotulo": "Lei municipal nº 14.193, de 04 de fevereiro de 2025"
+   },
+   "comandosAplicados": 20
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criada a Gratificação de Incentivo ao Desempenho (GID), devida aos servidores que estejam em efetivo ex ercício na Secretaria Municipal de Administração (SMA).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Fica criada a Gratificação de Incentivo ao Desempenho (GID), devida aos servidores que estejam em efetivo exercício nas unidades de trabalho abaixo listadas:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A percepção da gratificação instituída por este artigo é incompatível com a percepção da Verba de Consultoria Jurídico-Administrativa, prevista na Lei nº 10.791, de 15 de dezembro de 2009, bem como com a percepção da Gratificação de Alcance de Metas dos Serviços Públicos de Engenharia, Arquitetura e Afins (GAM), prevista na Lei nº 11.192, de 5 de janeiro de 2012.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "A percepção da gratificação instituída por esta Lei não é acumulável, em atividade ou na aposentadoria, com as parcelas remuneratórias previstas:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-I",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Gabinete do Secretário (GS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-II",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Escola de Gestão Pública (EGP) e suas unidades de trabalho;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-III",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Comissão Permanente de Sindicância (CPS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-IV",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Assessoria Técnica (ASSETEC);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-V",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Diário Oficial Eletrônico de Porto Alegre (DOPA-e);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-VI",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Diretoria-Geral de Pessoas (DGPES) e suas unidades de trabalho;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-VII",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Coordenação de Frota (CF), da Diretoria-Geral de Ativos e Locações (DGAL);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-VIII",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Diretoria-Geral de Desenvolvimento Organizacional (DGDO) e suas unidades de trabalho; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-IX",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "IX –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Coordenação de Administração e Serviços (CASE) e suas unidades de trabalho.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-X",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "X –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "na Lei nº 11.964, de 30 de novembro de 2015, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Secretaria Municipal de Administração e Patrimônio (SMAP):",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I/ali-a",
+   "pai": "art-1/inc-I",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Gabinete do Secretário (GS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I/ali-b",
+   "pai": "art-1/inc-I",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Escola de Gestão Pública (EGP) e suas unidades de trabalho;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I/ali-c",
+   "pai": "art-1/inc-I",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Comissão Permanente de Sindicância (CPS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I/ali-d",
+   "pai": "art-1/inc-I",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Assessoria Técnica (ASSETEC);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I/ali-e",
+   "pai": "art-1/inc-I",
+   "tipo": "alinea",
+   "rotulo": "e)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Diário Oficial Eletrônico de Porto Alegre (DOPA-e);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I/ali-f",
+   "pai": "art-1/inc-I",
+   "tipo": "alinea",
+   "rotulo": "f)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Diretoria de Gestão de Pessoas (DGPES) e suas unidades de trabalho;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I/ali-g",
+   "pai": "art-1/inc-I",
+   "tipo": "alinea",
+   "rotulo": "g)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Coordenação de Frota (CF) e suas unidades de trabalho, da Diretoria de Gestão do Patrimônio (DGPAT);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I/ali-h",
+   "pai": "art-1/inc-I",
+   "tipo": "alinea",
+   "rotulo": "h)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Coordenação de Estruturas Organizacionais e Processos (CEOP) e suas unidades de trabalho; i ) Coordenação de Gestão Documental (CGD) e suas unidades de trabalho;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I/ali-j",
+   "pai": "art-1/inc-I",
+   "tipo": "alinea",
+   "rotulo": "j)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Coordenação de Administração e Serviços (CASE) e suas unidades de trabalho;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I/ali-k",
+   "pai": "art-1/inc-I",
+   "tipo": "alinea",
+   "rotulo": "k)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Gerência de Saúde do Servidor Municipal (GSSM) e suas unidades de trabalho;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I/ali-l",
+   "pai": "art-1/inc-I",
+   "tipo": "alinea",
+   "rotulo": "l)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Diretoria de Seleção e Provimento (DSP) e suas unidades de trabalho.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Secretaria Municipal de Planejamento e Gestão (SMPG):",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-a",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Gabinete do Secretário (GS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-b",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Assessoria Técnica (ASSETEC);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-c",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Unidade de Administração e Serviços (UASE);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-d",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Diretoria de Planejamento e Gestão de Tecnologias da Informação e Comunicação (DGTI).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O valor da GID será apurado com base nos percentuais de alcance das metas de gestão, de redução da despesa geral e de pessoal e da eficiência administrativa, cujos critérios e indicadores serão definidos por meio de decreto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As metas e os indicadores referidos no art. 2º desta Lei serão estipulados quadrimestralmente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O pagamento será realizado mensalmente, a partir do mês subsequente ao do resultado aferido.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criado o Comitê de Avaliação de Metas (CAM), que será regulamentado por decreto, vinculado à SMA, para estabelecer os limites das metas e os pesos dos indicadores, bem como realizar avaliação e aferição dos índices de desempenho da Secretaria, conforme estabelecido no art. 2º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 877/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O CAM será composto por:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 877/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico/inc-I",
+   "pai": "art-4/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "2/3 (dois terços) de servidores municipais da Administração Centralizada, com conhecimento em sistema de medição de indicadores de desempenho, indicados e designados por portaria do prefeito; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 877/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico/inc-II",
+   "pai": "art-4/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "1/3 (um terço) de servidores municipais detentores de cargos efetivos da SMA, com conhecimento em sistema de medição de indicadores de desempenho, indicados pelo titular da pasta e designados por portaria do prefeito.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 877/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O valor da GID será calculado de acordo com o cargo ocupado pelo servidor convocado para regime de tempo integral ou dedicação exclusiva, proporcionalmente ao percentual de alcance das metas de que trata o art. 2º desta Lei, tendo como limite máximo mensal o valor equivalente aos seguintes índices:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-I",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "1 (um), aplicado sobre o vencimeto básico inicial referência “A” das classes de cargos cuja exigência para provimento seja o ensino superior, utilizando como referência o padrão salarial Nível Superior, sendo extensivo aos cargos comissionados, com idêntica exigência;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-II",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "1,2 (um vírgula dois), aplicado sobre o vencimento básico inicial referência “A” das classes de cargos cuja exigência para provimento seja o ensino médio e técnico-           -profissional, utilizando como referência o padrão salarial nível 6 (seis), sendo extensivo aos cargos comissionados, com idêntica exigência; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-III",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "1,2 (um vírgula dois), aplicado sobre o vencimento básico inicial referência “A” das classes de cargos cuja exigência para provimento seja o ensino fundamental completo ou incompleto, utilizando como referência o padrão salarial nível 4 (quatro), sendo extensivo aos cargos comissionados, com idêntica exigência.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-unico",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O servidor em regime normal de 30 (trinta) horas semanais perceberá 3/4 (três quartos) do valor da GID correspondente ao valor básico inicial de seu cargo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-2",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "O servidor investido no cargo de médico ou médico especialista, independentemente da carga horária, perceberá valor da GID, no limite mensal máximo do índice 1 (um), aplicado sobre o vencimento básico inicial referência \"A\".",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A GID constitui-se de parcela autônoma, não servindo de base de cálculo para qualquer outra vantagem pecuniária, à exceção da gratificação natalina e do terço constitucional de férias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ao servidor abrangido por esta Lei será assegurada a percepção integral da GID em caso de afastamento com base em qualquer dos incisos do art. 73 da Lei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores, ou dos incs. I a III, VI e XII a XVII do art. 76 da Lei Complementar nº 133, de 31 de dezembro de 1985, e alterações posteriores, ou no art. 45 da Lei Orgânica do Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A GID será incorporada pelo servidor efetivo que venha a se aposentar com direito à paridade constitucional, seguindo as regras constitucionais transitórias, desde que percebida por 5 (cinco) anos consecutivos ou 10 (dez) anos intercalados e que a esteja percebendo por ocasião da aposentadoria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/par-unico",
+   "pai": "art-8",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para fins de incorporação aos proventos, será utilizada como base de cálculo a média aritmética dos índices atingidos e efetivamente percebidos a título da referida gratificação nos últimos 12 (doze) meses anteriores à aposentadoria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/par-2",
+   "pai": "art-8",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Para fins da incorporação prevista no caput deste artigo, em relação aos servidores que tiverem sua lotação alterada da Secretaria Municipal de Saúde para a Secretaria Municipal de Administração e Patrimônio, em decorrência da transferência da GSSM, será computado o tempo de percepção da Gratificação de Incentivo à Qualidade da Gestão do SUS e da Gratificação de Incentivo à Qualidade da Atenção no SUS.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.193/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os benefícios de aposentadoria e pensão, com direito à paridade constitucional, originários do efetivo exercício de funções na SMA em atividades de gestão, administração de pessoal e de eficiência administrativa serão revisados para concessão da GID, desde que comprovado pelo servidor o exercício, a qualquer tempo, das atividades pelo prazo de 5 (cinco) anos consecutivos ou 10 (dez) anos intercalados, observado o disposto no art. 5º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Os benefícios de aposentadoria e pensão concedidos até 5 de abril de 2012, com direito à paridade constitucional, serão revisados para concessão da GID, desde que comprovado pelo servidor o efetivo exercício de funções na extinta Secretaria Municipal de Administração (SMA), em atividades de gestão, administração de pessoal e de eficiência administrativa, pelo prazo de 5 (cinco) anos consecutivos ou 10 (dez) anos intercalados e por ocasião da aposentadoria, observado o disposto no art. 5º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As despesas decorrentes desta Lei correrão por conta de dotações orçamentárias próprias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica o Executivo Municipal autorizado a abrir créditos suplementares para aplicação desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A percepção da GID somente ocorrerá após a publicação do decreto de que trata o art. 2º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei será regulamentada no prazo de 60 (sessenta) di-as, contados da data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 14.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 42468,
+    "rotulo": "Lei Complementar municipal nº 877, de 06 de março de 2020"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 765, de 2015\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"765\",\"ano\":\"2015\",\"chave\":\"lc 765/2015\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.180, de 2011\",\"tipoAto\":\"LEI\",\"numero\":\"11180\",\"ano\":\"2011\",\"chave\":\"l 11180/2011\"}, versão: l 11242/2012) | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-32/par-2",
+    "art-2",
+    "art-9",
+    "art-10"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 42517,
+    "rotulo": "Lei municipal nº 12.702, de 27 de março de 2020"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "endereço \"inc. i do parágrafo único do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"inc. ii do parágrafo único do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"inc. iii do parágrafo único do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"inc. iv do parágrafo único do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"inc. v do parágrafo único do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"inc. vi do parágrafo único do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"inc. vii do parágrafo único do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"inc. viii do parágrafo único do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"inc. ix do parágrafo único do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | operação \"indeterminado\" não gera alteração na árvore desta lei | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.964, de 30 de novembro de 2015\",\"tipoAto\":\"LEI\",\"numero\":\"11964\",\"ano\":\"2015\",\"chave\":\"l 11964/2015\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.400, de 27 de dezembro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11400\",\"ano\":\"2012\",\"chave\":\"l 11400/2012\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.400, de 27 de dezembro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11400\",\"ano\":\"2012\",\"chave\":\"l 11400/2012\"}, versão: l 11242/2012) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.400, de 27 de dezembro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11400\",\"ano\":\"2012\",\"chave\":\"l 11400/2012\"}, versão: l 11242/2012)",
+   "enderecos": [
+    "art-1/par-unico/inc-I",
+    "art-1/par-unico/inc-II",
+    "art-1/par-unico/inc-III",
+    "art-1/par-unico/inc-IV",
+    "art-1/par-unico/inc-V",
+    "art-1/par-unico/inc-VI",
+    "art-1/par-unico/inc-VII",
+    "art-1/par-unico/inc-VIII",
+    "art-1/par-unico/inc-IX",
+    "art-1",
+    "art-1/inc-I",
+    "art-1/inc-II",
+    "art-1/inc-II/ali-a",
+    "art-1/inc-II/ali-b",
+    "art-1/inc-II/ali-c",
+    "art-1/inc-III",
+    "art-1/inc-IV",
+    "art-2",
+    "art-2/par-1",
+    "art-5/par-unico/inc-I",
+    "art-5/par-unico",
+    "art-11",
+    "art-12-A",
+    "art-12-A/inc-I",
+    "art-12-A/inc-II",
+    "art-12-A/inc-III",
+    "art-12-A/inc-IV",
+    "art-12-A/inc-V",
+    "art-12-A/inc-VI",
+    "art-12-A/inc-VII",
+    "art-12-A/inc-VIII",
+    "art-12-A/inc-IX",
+    "art-12-A/inc-X",
+    "art-3",
+    "art-14/inc-I",
+    "art-14/inc-II",
+    "art-14/inc-III"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/par-unico",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-2",
+   "desde": "2020-03-06"
+  },
+  {
+   "id": "art-3",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-3/par-unico",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-5/par-unico",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-9",
+   "desde": "2020-03-06"
+  },
+  {
+   "id": "art-10",
+   "desde": "2020-03-06"
+  },
+  {
+   "id": "art-11",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/par-unico/inc-I",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/par-unico/inc-II",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/par-unico/inc-III",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/par-unico/inc-IV",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/par-unico/inc-V",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/par-unico/inc-VI",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/par-unico/inc-VII",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/par-unico/inc-VIII",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/par-unico/inc-IX",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/par-unico/inc-X",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-I",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-I/ali-a",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-I/ali-b",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-I/ali-c",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-I/ali-d",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-I/ali-e",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-I/ali-f",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-I/ali-g",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-I/ali-h",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-I/ali-j",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-I/ali-k",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-I/ali-l",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-II",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-II/ali-a",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-II/ali-b",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-II/ali-c",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-1/inc-II/ali-d",
+   "desde": "2020-03-27"
+  }
+ ]
+}

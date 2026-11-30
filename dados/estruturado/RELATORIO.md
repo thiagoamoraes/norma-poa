@@ -1,15 +1,15 @@
 # Estruturação — relatório
 
-Gerado em 2026-11-29T09:18:49.154Z por `ingestao/estruturar.mjs` (versão do estruturador: 32). Não editar à mão.
+Gerado em 2026-11-30T06:29:01.707Z por `ingestao/estruturar.mjs` (versão do estruturador: 32). Não editar à mão.
 
 Uma norma só é **aceita** quando passa em todas as conferências: cabeçalho igual ao do catálogo (número, data, tipo), artigos numerados sem salto, rótulos iguais aos do texto de origem, nenhum texto fora da árvore, fecho presente. O resto vai para **revisar**, com o motivo.
 
-Textos baixados: 4271 · com texto extraído e estruturados: 4253
+Textos baixados: 4590 · com texto extraído e estruturados: 4558
 
 | Situação | Normas | % |
 |---|---|---|
-| aceita | 3765 | 88.5% |
-| revisar | 488 | 11.5% |
+| aceita | 4047 | 88.8% |
+| revisar | 511 | 11.2% |
 
 ## Por época (corte: sanção da LC 611, 03/02/2009)
 
@@ -17,7 +17,7 @@ Antes do corte a técnica legislativa era outra: falhas de compilação são esp
 
 | Época | Aceitas | A revisar | Taxa de aceitação |
 |---|---|---|---|
-| recente | 3563 | 192 | 94.9% |
+| recente | 3845 | 215 | 94.7% |
 | antiga | 202 | 296 | 40.6% |
 
 ## Revisão humana
@@ -26,12 +26,12 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Situação | Recentes | Antigas | Total |
 |---|---|---|---|
-| aceita motor | 3563 | 202 | 3765 |
+| aceita motor | 3845 | 202 | 4047 |
 | aceita humano | 0 | 0 | 0 |
 | corrigida | 0 | 0 | 0 |
 | defeito de fonte | 0 | 0 | 0 |
 | encaminhada | 0 | 0 | 0 |
-| pendente | 192 | 296 | 488 |
+| pendente | 215 | 296 | 511 |
 | desatualizada | 0 | 0 | 0 |
 
 
@@ -40,20 +40,20 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Motivo | Normas |
 |---|---|
-| `rotulo_nao_confere_com_a_origem` | 70 |
-| `data_diverge_do_catalogo` | 41 |
-| `cabecalho_nao_reconhecido` | 31 |
-| `sem_fecho` | 27 |
+| `rotulo_nao_confere_com_a_origem` | 73 |
+| `data_diverge_do_catalogo` | 46 |
+| `cabecalho_nao_reconhecido` | 32 |
+| `sem_fecho` | 29 |
 | `promulgacao_parcial` | 21 |
+| `tabela_no_corpo` | 17 |
+| `sem_artigos` | 14 |
 | `bloco_sem_fechamento_de_aspas` | 13 |
-| `sem_artigos` | 13 |
-| `fecho_com_texto_demais` | 12 |
+| `fecho_com_texto_demais` | 13 |
 | `trecho_nao_localizado_na_origem` | 11 |
 | `numero_diverge_do_catalogo` | 9 |
+| `endereco_repetido` | 9 |
 | `bloco_de_alteracao_sem_dono` | 8 |
 | `texto_fora_da_arvore` | 8 |
-| `tabela_no_corpo` | 7 |
-| `endereco_repetido` | 7 |
 | `rotulo_embutido_no_texto` | 7 |
 | `alteracao_sem_aspas_nao_delimitada` | 6 |
 | `aspa_de_abertura_ausente` | 5 |
@@ -64,22 +64,22 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Motivo | Normas | % do total |
 |---|---|---|
-| `rotulo_nao_confere_com_a_origem` | 266 | 6.3% |
-| `cabecalho_nao_reconhecido` | 243 | 5.7% |
-| `sem_fecho` | 158 | 3.7% |
-| `trecho_nao_localizado_na_origem` | 65 | 1.5% |
+| `rotulo_nao_confere_com_a_origem` | 269 | 5.9% |
+| `cabecalho_nao_reconhecido` | 244 | 5.4% |
+| `sem_fecho` | 160 | 3.5% |
+| `trecho_nao_localizado_na_origem` | 65 | 1.4% |
+| `fecho_com_texto_demais` | 53 | 1.2% |
 | `bloco_de_alteracao_sem_dono` | 53 | 1.2% |
 | `texto_fora_da_arvore` | 53 | 1.2% |
-| `fecho_com_texto_demais` | 52 | 1.2% |
-| `data_diverge_do_catalogo` | 44 | 1% |
-| `sem_artigos` | 43 | 1% |
-| `tabela_no_corpo` | 41 | 1% |
-| `promulgacao_parcial` | 34 | 0.8% |
+| `tabela_no_corpo` | 51 | 1.1% |
+| `data_diverge_do_catalogo` | 49 | 1.1% |
+| `sem_artigos` | 44 | 1% |
+| `promulgacao_parcial` | 34 | 0.7% |
 | `bloco_sem_fechamento_de_aspas` | 30 | 0.7% |
 | `rotulo_embutido_no_texto` | 16 | 0.4% |
+| `endereco_repetido` | 11 | 0.2% |
 | `alteracao_sem_aspas_nao_delimitada` | 9 | 0.2% |
 | `numero_diverge_do_catalogo` | 9 | 0.2% |
-| `endereco_repetido` | 9 | 0.2% |
 | `tipo_sem_suporte` | 8 | 0.2% |
 | `aspa_de_abertura_ausente` | 5 | 0.1% |
 
@@ -147,15 +147,15 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 
 | Aviso | Normas | % do total |
 |---|---|---|
-| `tem_anexo` | 921 | 21.7% |
-| `anexo_preservado_nao_interpretado` | 489 | 11.5% |
-| `anexo_grafico_nao_lido` | 433 | 10.2% |
-| `cabecalho_fora_do_padrao` | 233 | 5.5% |
-| `texto_de_ocr` | 78 | 1.8% |
-| `revogacao_nao_interpretada` | 64 | 1.5% |
-| `paragrafo_numerado_sem_irmao` | 28 | 0.7% |
+| `tem_anexo` | 937 | 20.6% |
+| `anexo_preservado_nao_interpretado` | 505 | 11.1% |
+| `anexo_grafico_nao_lido` | 434 | 9.5% |
+| `cabecalho_fora_do_padrao` | 245 | 5.4% |
+| `texto_de_ocr` | 80 | 1.8% |
+| `revogacao_nao_interpretada` | 66 | 1.4% |
+| `paragrafo_numerado_sem_irmao` | 28 | 0.6% |
 | `dispositivo_muito_longo` | 19 | 0.4% |
-| `possivel_dispositivo_embutido` | 15 | 0.4% |
+| `possivel_dispositivo_embutido` | 15 | 0.3% |
 
 ## Fila de revisão — recentes (prioridade; só pendentes e desatualizadas)
 
@@ -351,6 +351,29 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - Lei municipal nº 11.441, de 21 de junho de 2013 (`38927`): sem_fecho
 - Lei municipal nº 11.440, de 18 de junho de 2013 (`38924`): sem_fecho
 - Lei municipal nº 11.429, de 14 de maio de 2013 (`38881`): bloco_sem_fechamento_de_aspas
+- Lei municipal nº 11.367, de 29 de outubro de 2012 (`38584`): endereco_repetido
+- Lei municipal nº 11.353, de 26 de setembro de 2012 (`38512`): cabecalho_nao_reconhecido, fecho_com_texto_demais
+- Lei municipal nº 11.348, de 13 de setembro de 2012 (`38484`): tabela_no_corpo
+- Lei municipal nº 11.328, de 03 de agosto de 2012 (`38397`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 11.266, de 24 de abril de 2012 (`38187`): sem_fecho
+- Lei municipal nº 11.254, de 04 de abril de 2012 (`38140`): tabela_no_corpo
+- Lei municipal nº 11.243, de 04 de abril de 2012 (`38129`): tabela_no_corpo
+- Lei municipal nº 11.235, de 27 de março de 2012 (`38113`): tabela_no_corpo
+- Lei municipal nº 11.214, de 13 de fevereiro de 2012 (`38030`): data_diverge_do_catalogo
+- Lei municipal nº 11.209, de 26 de janeiro de 2012 (`38005`): tabela_no_corpo
+- Lei municipal nº 11.205, de 16 de janeiro de 2012 (`37986`): tabela_no_corpo
+- Lei municipal nº 11.212, de 13 de janeiro de 2012 (`37984`): data_diverge_do_catalogo
+- Lei municipal nº 11.187, de 04 de janeiro de 2012 (`37957`): tabela_no_corpo
+- Lei municipal nº 11.149, de 03 de novembro de 2011 (`37731`): endereco_repetido
+- Lei municipal nº 11.145, de 26 de outubro de 2011 (`37717`): data_diverge_do_catalogo
+- Lei municipal nº 11.135, de 03 de outubro de 2011 (`37649`): tabela_no_corpo
+- Lei municipal nº 11.110, de 11 de agosto de 2011 (`37469`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 11.108, de 09 de agosto de 2011 (`37465`): sem_artigos, sem_fecho
+- Lei municipal nº 11.101, de 25 de julho de 2011 (`37432`): tabela_no_corpo
+- Lei municipal nº 11.096, de 11 de julho de 2011 (`37408`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 11.091, de 22 de junho de 2011 (`37376`): data_diverge_do_catalogo
+- Lei municipal nº 11.116, de 28 de maio de 2011 (`37332`): data_diverge_do_catalogo
+- Lei municipal nº 11.073, de 16 de maio de 2011 (`37309`): tabela_no_corpo
 
 ## Fila de revisão — antigas (antes da LC 611; revisão humana esperada)
 

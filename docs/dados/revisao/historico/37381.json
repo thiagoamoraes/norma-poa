@@ -1,0 +1,231 @@
+{
+ "geradoEm": "2026-11-30T06:29:11.441Z",
+ "idSapl": 37381,
+ "rotulo": "Lei municipal nº 11.093, de 27 de junho de 2011",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 11093/2011@2011-06-27",
+   "data": "2011-06-27",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 11093/2011@2013-01-02",
+   "data": "2013-01-02",
+   "fonte": {
+    "idSapl": 38713,
+    "rotulo": "Lei municipal nº 11.407, de 02 de janeiro de 2013"
+   },
+   "comandosAplicados": 3
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica inst ituída, no Município de Porto Ale gre, a o brigator iedade d e inst alação de medido res individuais de consu mo de gás na s edificações condominiais, resid enc iais e comercia is, bem como nas de uso misto, que po ss uam centra is d e distrib uição de gás.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Dispensam-se do cumprimento do disposto no caput deste artigo as edificações existentes e os projetos de edificação protocolados e aprovados até a data de publicação desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.407/2013"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Os projetos de edificações protocolados e ainda não aprovados até a data da publicação desta Lei, a critério de seus interessados, serão restituídos para as adequações necessárias, recebendo tratamento prioritário quando de sua reapresentação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.407/2013"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os projeto s de edificações co ndominiais devem prever, na planta de distr ibuição d e gás:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "1 (um) medidor de gás para a afer ição do consumo to tal do co ndomínio; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "1 (um) medido r de gás por unidade de morad ia para a afer ição do consumo de gás ind ividu al.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "VETADO.",
+     "situacao": "vetado",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Nas edificações o nd e houver aqu ecimento centra l de águ a, deverá s er instalad o, em cad a unidade, 1 (um) medidor de água qu ente para cada colu na de água qu ente, com o objet ivo de realizar o rateio da desp e sa decorrente do consumo de gás o u de outro combustíve l utilizado para o aquecimento da águ a.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-1",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A fo rma de cálcu lo do rateio será definid a em a ss embleia de condomínio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "A forma de cálculo do rateio será definida de acordo com o disposto na convenção do condomínio ou em legislação especial, ou em ambos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.407/2013"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-2",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Deverá ser inst a lado 1 (u m) medidor individual d e co nsu mo de gás para a apur ação do co nsumo d a central de aqu ecimento de água.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Todos os equipamentos de medição a q ue se refere esta Lei deverão ser p repar ados para o uso de telemetria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

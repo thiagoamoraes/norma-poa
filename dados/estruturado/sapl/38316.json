@@ -1,0 +1,79 @@
+{
+ "idSapl": 38316,
+ "rotulo": "Lei municipal nº 11.305, de 27 de junho de 2012",
+ "sha256Origem": "81d56d564d8567cabe89885a0f74b14bfa3842cb2fc79d431d7259acc4a8b593",
+ "estruturadoEm": "2026-11-30T06:29:00.178Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11305",
+  "ano": "2012",
+  "data": "2012-06-27",
+  "epigrafe": "LEI Nº 11.305, DE 27 DE JUNHO DE 2012.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Fixa, como Gratificação de Incentivo Técnico (GIT), por produtividade, percentuais do valor do vencimento básico do Padrão 12 e revoga o art. 4º da Resolução nº 1.316, de 5 de junho de 1996, e a Resolução de Mesa nº 435, de 11 de abril de 2011, alterada pela Resolução de Mesa nº 437, de 20 de abril de 2011.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 27 de junho de 2012.\nJosé Fortunati,\nPrefeito.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam fixados, nos termos da Resolução n° 1.316, de 5 de junho de 1996, os seguintes percentuais do valor do vencimento básico do Padrão 12 (doze), como Gratificação de Incentivo Técnico (GIT), por produtividade:"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "62,6% (sessenta e dois vírgula seis por cento), em caso de servidor convocado para regime especial de trabalho de tempo integral; e"
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "85% (oitenta e cinco por cento), em caso de servidor convocado para regime especial de trabalho de dedicação exclusiva."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A despesa decorrente da aplicação desta Lei correrá à conta de dotações orçamentárias específicas."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de maio de 2012."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Ficam revogados o art. 4º da Resolução nº 1.316, de 5 de junho de 1996, e a Resolução de Mesa n° 435, de 11 de abril de 2011, alterada pela Resolução de Mesa nº 437, de 20 de abril de 2011."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

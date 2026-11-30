@@ -1,0 +1,114 @@
+{
+ "idSapl": 38235,
+ "rotulo": "Lei municipal nº 11.278, de 14 de maio de 2012",
+ "sha256Origem": "88e501442f639f381d34880e403afe21679c8740d7cefe11745b4e976a8a5b80",
+ "estruturadoEm": "2026-11-30T06:29:00.253Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11278",
+  "ano": "2012",
+  "data": "2012-05-14",
+  "epigrafe": "LEI Nº 11.278, DE 14 DE MAIO DE 2012.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui o Programa Público de Acesso ao Emprego para as Pessoas com Deficiência (PPAEPCD) e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 14 de maio de 2012.\nJosé Fortunati,\nPrefeito.\nAracy Maria da Silva Ledo,\nSecretária Municipal de Acessibilidade e Inclusão Social.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído, no Município de Porto Alegre, o Programa Público de Acesso ao Emprego para as Pessoas com Deficiência (PPAEPCD)."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Constituem ações do PPAEPCD:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "criar um banco de dados, visando ao cadastramento de pessoas com deficiência (PCDs); e"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "instituir o Sistema de Conscientização, Incentivo e Qualificação Profissional, visando a despertar nas PCDs o interesse pela sua capacitação às necessidades do mercado de trabalho, possibilitando-lhes maior renda financeira e independência em relação aos programas assistenciais do Governo."
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Para o desenvolvimento de ações do PPAEPCD, poderão ser realizadas parcerias com instituições públicas ou privadas, associações, entidades civis ou organizações não governamentais."
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "As PCDs poderão inserir seus dados curriculares diretamente no banco de dados referido no inc. I do caput deste artigo."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "A participação no PPAEPCD fica condicionada às seguintes comprovações:"
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "ser PCD; e"
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "residir no Município de Porto Alegre."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "O banco de dados referido no inc. I do caput do art. 2º desta Lei ficará disponível às empresas e aos órgãos públicos, a fim de auxiliar na observação do disposto no art. 93 da Lei Federal nº 8.213, de 24 de julho de 1991, e alterações posteriores."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 11,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

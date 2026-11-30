@@ -1,0 +1,71 @@
+{
+ "idSapl": 38313,
+ "rotulo": "Lei municipal nº 11.302, de 27 de junho de 2012",
+ "sha256Origem": "5fa9812d33fd51fca4dbc443a0d9a20d1bb7ad197bf824a4937b0d89eae1da3a",
+ "estruturadoEm": "2026-11-30T06:29:00.188Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11302",
+  "ano": "2012",
+  "data": "2012-06-27",
+  "epigrafe": "LEI Nº 11.302, DE 27 DE JUNHO DE 2012.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera, no Anexo da Lei nº 5.811, de 8 de dezembro de 1986 – que estabelece o Sistema de Classificação de Cargos e Funções da Câmara Municipal de Porto Alegre e dá outras providências –, e alterações posteriores, os requisitos para o provimento da função gratificada de Coordenador da Assessoria Administrativa.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 27 de junho de 2012.\nJosé Fortunati,\nPrefeito.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam alterados, no Anexo da Lei nº 5.811, de 8 de dezembro de 1986, e alterações posteriores, os requisitos para o provimento da função gratificada de Coordenador da Assessoria Administrativa, conforme o Anexo desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO À LEI Nº 11.302.\n“ESPECIFICAÇÕES DE FUNÇÃO GRATIFICADA\nQUADRO: DE CARGOS EM COM ISSÃO E FUNÇÕES GRATIFICADAS\nFUNÇÃO GRATIFICADA DE: COORDENADOR DA ASSESSORIA ADMINISTRATIVA\nFUNÇÃO: GERAL\nCÓDIGO: 2.2.1.7\n....................................................................................................................\n.......................................\nREQUIS ITOS PARA O PROVIMENTO: ser funcionário estável da Câmara Municipal e ter concluído curso superior em Administração Pública ou de Empresas\nou pós-graduação em áreas da Administração.\n....................................................................................................................\n............................” (NR)",
+   "titulo": "À LEI Nº 11.302."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_preservado_nao_interpretado"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.968,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 11,
+     "caracteres": 674,
+     "graficoOuTitulo": false
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

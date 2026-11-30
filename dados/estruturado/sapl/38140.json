@@ -1,0 +1,78 @@
+{
+ "idSapl": 38140,
+ "rotulo": "Lei municipal nº 11.254, de 04 de abril de 2012",
+ "sha256Origem": "ff899f7a9bf8d4eb0e6b2a16846fe867a4949aadaef97f781762804db87ace3e",
+ "estruturadoEm": "2026-11-30T06:29:00.305Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11254",
+  "ano": "2012",
+  "data": "2012-04-04",
+  "epigrafe": "LEI Nº 11.254, DE 4 DE ABRIL DE 2012.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Cria 1 (uma) função gratificada de Assessor Técnico, 2 (duas) funções gratificadas de Assistente e 1 (uma) função gratificada de Assistente Técnico, que passam a integrar a letra c do Anexo I da Lei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores, e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 4 de abril de 2012.\nJosé Fortunati,\nPrefeito.\nSônia Vaz Pinto,\nSecretária Municipal de Administração.\nRoberto Bertoncini,\nSecretário Municipal da Fazenda.\nRegistre-se e publique-se.\nMaurício Gomes da Cunha,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico, em exercício.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam criadas as seguintes funções gratificadas, que passam a integrar a letra c do Anexo I da Lei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores: Quantidade                Denominação Básica                    Código 1                      Assessor Técnico                     2.1.1.7 2                          Assistente                       2.1.1.5 1                      Assistente Técnico                   2.1.1.6"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias próprias do Executivo Municipal."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As funções gratificadas criadas no art. 1º desta Lei serão lotadas na estrutura da Secretaria do Planejamento Municipal (SPM)."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "O Executivo Municipal publicará, no prazo máximo de 60 (sessenta) dias, contados da data de publicação desta Lei, decreto para regulamentar a lotação das funções gratificadas criadas no art. 1º desta Lei."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "tabela_no_corpo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.962,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 4,
+    "ate": 23
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

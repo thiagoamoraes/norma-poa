@@ -1,0 +1,107 @@
+{
+ "idSapl": 37602,
+ "rotulo": "Lei municipal nº 11.130, de 19 de setembro de 2011",
+ "sha256Origem": "3a48a173e17f20868886be8217614ffa069842ad958ad15dfd1007fe8efb9016",
+ "estruturadoEm": "2026-11-30T06:29:01.540Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11130",
+  "ano": "2011",
+  "data": "2011-09-19",
+  "epigrafe": "LEI Nº 11.130, DE 19 DE SETEMBRO DE 2011.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Obriga os hipermercados, os supermercados e similares a realizarem o serviço de acondicionamento das mercadorias compradas pelos seus clientes e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 19 de setembro\nde 2011.\nJosé Fortunati,\nPrefeito.\nValter Nagelstein\nSecretário Municipal da Produção,\nIndústria e Comércio.\nRegistre-se e publique-se.\nUrbano Schmitt,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam os hipermercados, os supermercados e similares obrigados a realizar o serviço de acondicionamento das mercadorias compradas pelos seus clientes."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Para os efeitos desta Lei, entende-se por acondicionamento o empacotamento ou a colocação de mercadorias em sacolas."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Excluem-se da obrigatoriedade de que trata o caput deste artigo os estabelecimentos que tenham até 12 (doze) máquinas registradoras."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os estabelecimentos de que trata o caput do art. 1º desta Lei deverão afixar, em seu interior, cartazes informando aos seus clientes a obrigatoriedade de que trata esta Lei."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O não cumprimento do disposto nesta Lei sujeitará o estabelecimento infrator às seguintes penalidades:"
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "advertência, na primeira infração;"
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "multa de 400 (quatrocentas) UFMs (Unidades Financeiras Municipais), na primeira reincidência; e"
+  },
+  {
+   "id": "art-3/inc-III",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "multa de 800 (oitocentas) UFMs e cassação do alvará, na segunda reincidência."
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Considera-se reincidência a infração cometida dentro do mesmo ano civil."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 10,
+   "cobertura": 0.949,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

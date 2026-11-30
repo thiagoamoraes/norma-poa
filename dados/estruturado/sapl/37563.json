@@ -1,0 +1,61 @@
+{
+ "idSapl": 37563,
+ "rotulo": "Lei municipal nº 11.123, de 09 de setembro de 2011",
+ "sha256Origem": "c66ff269644bddc782f377d51b1825d1fcf8666d78ab2c0232babc342f5aa1f5",
+ "estruturadoEm": "2026-11-30T06:29:01.559Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "11123",
+  "ano": "2011",
+  "data": "2011-09-09",
+  "epigrafe": "LEI Nº 11.123 , DE 9 DE S ETEMBRO DE 2011.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Mauro Gu edes de Oli vei ra o logradou ro pú blico cadastrado con hecido co mo Ru a Mil Quinh entos e Um, l ocalizado no Bairro Jardim Lind oia. O PREF EITO MUN ICIPAL DE PO RTO ALEGRE Faço sab er que a Câmara Mu nicipa l aprovo u e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Or gâ nica d o Municíp io, sanc iono a se guinte Lei:",
+ "preambulo": null,
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 9 de setembro de 2011.\nJ osé Fortunati,\nPrefeito .\nMárcio Bins E l y,\nSecretário do Planejam ento Municip al.\nRegistre-se e pub lique-se.\nUrba no Schmitt,\nSecretár io Municipa l de Gestão e\nAcomp anhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Mauro Guedes de Oliveira o logr adou ro público cad astrado conhecido como Rua Mil Quinhe ntos e Um, loca lizad o no Bairro J ardim Lindoia, nos t ermos da Le i Complement ar nº 320, d e 2 de maio de 1 994, e altera ções p osteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As p lacas deno mina tivas co nterão , abaixo do nome do logradouro, os segu inte s d izere s: Arquiteto Emérit o."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.939,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

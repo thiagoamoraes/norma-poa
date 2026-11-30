@@ -1,0 +1,653 @@
+{
+ "geradoEm": "2026-11-30T06:29:11.584Z",
+ "idSapl": 38074,
+ "rotulo": "Lei municipal nº 11.229, de 06 de março de 2012",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 11229/2012@2012-03-06",
+   "data": "2012-03-06",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 11229/2012@2021-08-18",
+   "data": "2021-08-18",
+   "fonte": {
+    "idSapl": 43302,
+    "rotulo": "Lei municipal nº 12.854, de 18 de agosto de 2021"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 2,
+   "id": "l 11229/2012@2022-11-24",
+   "data": "2022-11-24",
+   "fonte": {
+    "idSapl": 45058,
+    "rotulo": "Lei municipal nº 13.312, de 24 de novembro de 2022"
+   },
+   "comandosAplicados": 5
+  },
+  {
+   "indice": 3,
+   "id": "l 11229/2012@2024-07-01",
+   "data": "2024-07-01",
+   "fonte": {
+    "idSapl": 48818,
+    "rotulo": "Lei municipal nº 13.967, de 01 de julho de 2024"
+   },
+   "comandosAplicados": 7
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituído o Bônus-Moradia, destinado à indenização e ao reassentamento de famílias ocupantes de áreas de risco ou residentes em áreas que deverão ser liberadas para permitir a execução de obras de infraestrutura urbana no Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "O Bônus-Moradia também poderá ser considerado instrumento da política habitacional do Município, sendo concedido em casos de demanda prioritária, se houver previsão orçamentária, para famílias devidamente cadastradas, nos termos da lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.312/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Para os efeitos do § 1º deste artigo, terão prioridade as famílias:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.312/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2/inc-I",
+   "pai": "art-1/par-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "com crianças com idade igual ou inferior a 14 (quatorze) anos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.312/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2/inc-II",
+   "pai": "art-1/par-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "com pessoas vítimas de violência; ou",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.312/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2/inc-III",
+   "pai": "art-1/par-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "com pessoas com autismo ou deficiência.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.312/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2/inc-IV",
+   "pai": "art-1/par-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "chefiadas por mulheres.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.967/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-3",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "No cadastramento da família, serão informados o procedimento para o benefício e os documentos relativos à aquisição do imóvel para avaliação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.967/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para beneficiar-se com o Bônus-Moradia, as famílias interessadas residentes nas áreas referidas no art. 1º desta Lei deverão estar previamente cadastradas e não ter tido sua moradia permutada ou indenizada anteriormente pelo Poder Público.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Bônus-Moradia somente poderá ser utilizado:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "para aquisição de imóveis residenciais novos ou usados, situados fora de áreas de risco ou de preservação, adequados ao uso, devendo ser demonstrados a propriedade ou a posse do imóvel a ser adquirido e seu desembaraço de quaisquer ônus; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "para aquisição de imóveis residenciais novos ou usados, situados fora de áreas de risco ou de preservação, adequados ao uso, devendo ser demonstrados a propriedade ou a posse do imóvel a ser adquirido e seu desembaraço de quaisquer ônus, conforme regulamentado por Decreto; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.967/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "se for conveniente à Administração Pública Municipal e houver a respectiva e prévia dotação orçamentária.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Será permitida a utilização do Bônus-Moradia para a aquisição de imóvel de valor superior, hipótese em que a família será única e exclusivamente responsável pelo pagamento da diferença.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Em caso de a avaliação das benfeitorias superar o valor do Bônus-Moradia, a família poderá optar pela modalidade de indenização no valor exato da respectiva avaliação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-3",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Em caso de o valor do imóvel ser inferior ao valor do Bônus-Moradia, a família não receberá qualquer crédito relativo a essa diferença.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Todo imóvel a ser adquirido com a utilização de Bônus-Moradia deverá ser previamente avaliado pelos técnicos municipais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Todo imóvel a ser adquirido com a utilização de Bônus-Moradia deverá ser previamente avaliado quanto ao seu valor por profissional habilitado e devidamente credenciado junto ao Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.967/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os técnicos referidos no caput deste artigo avaliarão as condições de habitabilidade dos imóveis.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.967/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O pagamento do Bônus-Moradia será efetuado diretamente ao dono do imóvel adquirido, mediante emissão de cheque administrativo ou depósito bancário, após a lavratura da Escritura Pública.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-1",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O pagamento do Bônus-Moradia observará ao disposto nos §§ 2º e 3º do art. 2º da Lei nº 10.443, de 23 de maio de 2008.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-2",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O valor do Bônus-Moradia indenizará as benfeitorias existentes em cada habitação até a data do cadastro definitivo, conforme laudo de avaliação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A família beneficiada com o Bônus-Moradia terá o prazo de 15 (quinze) dias para desocupar a habitação junto à área de risco e transferir-se para imóvel adquirido, sob pena de desfazimento do negócio e perda do direito ao Bônus-Moradia.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-unico",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica o Ex ecutivo Municipal responsável pela demolição imediata do imóvel quando da desocupação desse no prazo determinado no caput deste artigo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Escritura Pública de Compra e Venda de Bem Imóvel com Encargo referente à aplicação do Bônus-Moradia será lavrada com os ônus e as obrigações ao beneficiário, conforme segue:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-I",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "permanecer no imóvel adquirido pelo prazo mínimo de 5 (cinco) anos, a partir da data de assinatura da Escritura Pública;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-II",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "declarar expressamente ao Executivo Municipal a quitação das benfeitorias existentes no seu antigo imóvel; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-III",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "formalizar o recebimento do imóvel no estado em que se encontra, mediante a utilização do Bônus-Moradia.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-unico",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Dentro do prazo referido no inc. I do caput deste artigo, o beneficiário somente poderá transferir para terceiros o imóvel adquirido se houver anuência do Executivo Municipal, sob pena de reverter o referido imóvel ao domínio público, para seu reaproveitamento nos programas habitacionais do Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Entre as famílias individualmente cadastradas, fica permitida a unificação de seus respectivos Bônus-Moradia no limite de até 2 (dois), para aquisição em conjunto de imóvel de maior valor.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Entre as famílias individualmente cadastradas, fica permitida a unificação de seus respectivos Bônus-Moradia para aquisição em conjunto de imóvel de maior valor.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.854/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/par-unico",
+   "pai": "art-8",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A unificação referida no caput deste artigo dependerá de parecer social prévio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Uma vez contemplada com o Bônus-Moradia, a família não poderá mais ser incluída nos programas habitacionais do Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/par-unico",
+   "pai": "art-9",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Fica excepcionalizada a vedação do caput deste artigo nos casos de inutilização total para moradia de imóvel adquirido anteriormente por meio do Bônus-Moradia, em virtude de situação de emergência ou estado de calamidade pública, conforme regulamentado em Decreto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.967/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As despesas decorrentes da execução desta Lei, incluindo-se as despesas com tributos, cartorárias e registrais, correrão à conta das dotações próprias consignadas no Orçamento do Executivo Municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10-A",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Fica o Executivo Municipal autorizado a abrir crédito especial e extraordinário na Lei Orçamentária Anual (LOA), obedecidas as prescrições contidas nos incs. I a IV do § 1º do art. 43 da Lei Federal nº 4.320, de 17 de março de 1964, e alterações posteriores, para fazer frente às despesas com o benefício instituído por esta Lei, bem como proceder às alterações necessárias no Plano Plurianual (PPA) e na Lei de Diretrizes Orçamentárias (LDO).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.967/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "VETADO.",
+     "situacao": "vetado",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}
