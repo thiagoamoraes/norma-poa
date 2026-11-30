@@ -1,0 +1,54 @@
+{
+ "idSapl": 36773,
+ "rotulo": "Lei municipal nº 10.909, de 08 de junho de 2010",
+ "sha256Origem": "8a3242fea20059cc6ea863a0fd8f751a32a4173126bdee36025b769834748c78",
+ "estruturadoEm": "2026-11-30T09:18:51.271Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10909",
+  "ano": "2010",
+  "data": "2010-06-08",
+  "epigrafe": "LEI Nº 10.909, DE 8 DEJUNHO DE 2010.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Concede o título de Cidadão de Porto Alegre aodoutor José Francisco Bergamaschi.",
+ "preambulo": "O PREFEITOMUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipalno uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica doMunicípio, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 8 dejunho de 2010.\nJosé Fortunati,\nPrefeito.\nRegistre-se epublique-se.\nNewton Baggio,\nSecretárioMunicipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido o título de Cidadão de PortoAlegre ao doutor José Francisco Bergamaschi, nos termos da Lei nº 9.659, de 22 dedezembro de 2004."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de suapublicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.936,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "geradoEm": "2026-11-30T09:19:05.250Z",
+ "idSapl": 36930,
+ "rotulo": "Lei municipal nº 10.958, de 30 de setembro de 2010",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10958/2010@2010-09-30",
+   "data": "2010-09-30",
+   "fonte": null
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criado o Programa Antipichação, destinadoà restauração de monumentos, muros e fachadas de imóveis públicos e particularesobjetos de pichação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Programa Antipichação, para sua consecução,priorizará convênios com instituições que desenvolvam programas e projetosressocialização e inserção social de adolescentes e jovens em conflito com",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A restauração de que trata o art. 1º desta Leiconsistirá na:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "eliminação das marcas existentes; ou",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "pintura integral, mediante o fornecimento do respectivo material por parte doproprietário do imóvel.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica resguardado o grafite como distinto depichação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de suapublicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 51753,
+    "rotulo": "Lei Complementar municipal nº 1.080, de 18 de agosto de 2026"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 12, de 7 de janeiro de 1975\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"12\",\"ano\":\"1975\",\"chave\":\"lc 12/1975\"}, versão: l 10958/2010) | operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-91-A/par-2"
+   ]
+  }
+ ],
+ "aConferir": []
+}

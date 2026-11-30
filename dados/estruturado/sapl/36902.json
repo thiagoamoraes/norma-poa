@@ -1,0 +1,62 @@
+{
+ "idSapl": 36902,
+ "rotulo": "Lei municipal nº 10.952, de 02 de setembro de 2010",
+ "sha256Origem": "c928ae7cb41cc2e47379b33671dcdcb832134682122fb5ca0eb555b8a1467e36",
+ "estruturadoEm": "2026-11-30T09:18:51.176Z",
+ "versaoEstruturador": 32,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10952",
+  "ano": "2010",
+  "data": "2010-09-02",
+  "epigrafe": "LEI Nº 10.952, DE 2 DESETEMBRO DE 2010.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Revoga o inc. VII e inclui inc.XIX no art. 1ºda Lei nº 8.689, de 28 de dezembro de 2000, e alterações posteriores, retirando a verbade representação do posto de confiança de Coordenador-Geral do Gabinete dede Recursos e Investimentos (GCRI), do Gabinete do Prefeito (GP), e concedendo-a ao postode confiança de Coordenador-Geral do Gabinete de Inovação e Tecnologia –Inovapoa/GP.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTOALEGRE Façosaber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere oinciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 2 de setembro de 2010.\nJoséFortunati,\nPrefeito.\nSôniaVaz Pinto,\nSecretáriaMunicipal de Administração.\nRegistre-se e publique-se.\nNewton Baggio,\nSecretário Municipal de Gestãoe\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluído inc. XIX noart. 1º da Lei nº 8.689, de 28 de dezembro de 2000, e alterações posteriores, conformesegue:",
+   "blocoDeAlteracao": "“Art. 1º .....................................................................................\n...................................................................................................\nXIX – Coordenador-Geral doGabinete de Inovação e Tecnologia – Inovapoa/GP;\n.........................................................................................”(NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor nadata de sua publicação, retroagindo seus efeitos a 1º de julho de 2009."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica revogado o inc. VII doart. 1º da Lei nº 8.689, de 28 de dezembro de 2000, e alterações posteriores."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.957,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

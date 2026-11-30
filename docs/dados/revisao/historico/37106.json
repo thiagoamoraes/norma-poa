@@ -1,0 +1,471 @@
+{
+ "geradoEm": "2026-11-30T09:19:02.652Z",
+ "idSapl": 37106,
+ "rotulo": "Lei municipal nº 11.029, de 03 de janeiro de 2011",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 11029/2011@2011-01-03",
+   "data": "2011-01-03",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 11029/2011@2014-11-03",
+   "data": "2014-11-03",
+   "fonte": {
+    "idSapl": 39706,
+    "rotulo": "Lei municipal nº 11.710, de 03 de novembro de 2014"
+   },
+   "comandosAplicados": 3
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituído o Diário Oficial Eletrônico dePorto Alegre, DOPA-e, como meio oficial de comunicação, publicidade e divulgação dosatos dos Poderes Executivo e Legislativo do Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O DOPA-e substituirá integralmente a versãoimpressa das publicações oficiais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O DOPA-e será publicado na rede mundialcomputadores, nos sítios eletrônicos da Prefeitura Municipal de Porto Alegre – PMPA– e da Câmara Municipal de Porto Alegre – CMPA –, respectivamente www.portoalegre.rs.gov.bre www.camarapoa.rs.gov.br, e poderá ser consultado por qualquer interessado, em qualquerlugar com equipamento que permita acesso à internet, sem custos e independentemente dequalquer tipo de cadastramento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O DOPA-e, composto de 2 (dois) cadernos – um do Executivo e outroLegislativo –, será disponibilizado diariamente, de segunda a sexta-feira,das 10h (dez horas), exceto nos feriados nacionais, estaduais e municipaisMunicípio de Porto Alegre, e nos dias em que, mediante divulgação, não houverexpediente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O DOPA-e será disponibilizado diariamente, de segunda a sexta-feira, a partir das 10 (dez) horas, exceto nos feriados nacionais, estaduais e municipais que ocorram no Município de Porto Alegre, e nos dias em que, mediante divulgação, não houver expediente, e será composto de:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.710/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-1/inc-I",
+   "pai": "art-2/par-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "1 (um) caderno do Poder Executivo Municipal, contendo atos, portarias, editais e demais publicações legais dos órgãos da Administração Direta e das entidades da Administração Indireta; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.710/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-1/inc-II",
+   "pai": "art-2/par-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "1 (um) caderno do Poder Legislativo Municipal, contendo atos, portarias, editais e demais publicações legais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.710/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A data constante no DOPA-e corresponderá à data de sua disponibilização.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-3",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O primeiro dia útil seguinte à data em que o DOPA-e for disponibilizado éconsiderado como data de publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-4",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Excetua-se à disponibilização referida no § 1º deste artigo a ediçãoextraordinária do DOPA-e, por deliberação do Prefeito Municipal ou, por delegação, doseu Secretário Municipal de Administração ou do Presidente da CMPA ou, pordo seu Diretor-Geral.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O DOPA-e será assinado digitalmente, obedecendoaos requisitos de autenticidade, integridade, validade jurídica e interoperabilidade daInfraestrutura de Chaves Públicas Brasileiras (ICP-Brasil).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Incumbe ao Prefeito Municipal, ou ao seuSecretário Municipal de Administração, e ao Presidente da CMPA, ou ao seuDiretor-Geral, respectivamente, a assinatura dos cadernos do Executivo e do Legislativo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Mediante ato específico, poderão ser designadosservidores, que, por delegação, assinarão digitalmente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Após a publicação do DOPA-e, os documentos nãopoderão sofrer modificações ou suspensões. Parágrafoúnico. Eventuais retificações deverão constarde novapublicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A responsabilidade pelo conteúdo remetido àpublicação é do ente ou da unidade que o produziu.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Incumbe à Companhia de Processamento deDados doMunicípio de Porto Alegre (PROCEMPA) prover o funcionamento e a manutençãoinformatizados, bem como a responsabilidade pelas cópias de segurança do DOPA-e. Parágrafoúnico. As publicações do DOPA-e serão de guardapermanente, para fins de arquivamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "No caso de indisponibilidade de acesso ao DOPA-e,ocasionado por incidentes de qualquer ordem cuja duração seja de 4h (quatro horas),contínuas ou intercaladas, no período das 10h (dez horas) às 18h (dezoitohoras),haverá invalidação da edição por ato do Prefeito Municipal ou do SecretárioMunicipal de Administração. Parágrafoúnico. No caso previsto do caput deste artigo, os documentos serão publicadosna edição subsequente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As normas e os procedimentos paraoperacionalização e controle das disposições desta Lei deverão ser detalhados pormeio de decreto e ordem de serviço.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Eventuais omissões serão resolvidas conformesegue:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-I",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "as atinentes ao Executivo, pelo Prefeito ou, por delegação, pelo SecretárioMunicipal de Administração; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-II",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "as atinentes ao Legislativo, pelo Presidente da CMPA ou, por delegação,pelo seuDiretor-Geral.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Nos 30 (trinta) dias anteriores àdisponibilização da primeira edição do DOPA-e, a PMPA e a CMPA darão amplapublicidade à mudança de sistemática de divulgação oficial, mediante publicação deavisos na versão impressa do Diário Oficial de Porto Alegre (DOPA) e em seus sítioseletrônicos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A primeira edição do DOPA-e ocorrerá emmaio de 2011.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam criadas, na Gerência do Diário Oficial(GDO), da Coordenação de Administração e Serviços (CASE), da Secretaria Municipal deAdministração (SMA), 4 (quatro) funções gratificadas de Editor (1.1.1.4),que passam aintegrar o quadro de funções gratificadas da letra c do Anexo I da Lei nº6.309, de 28de dezembro de 1988, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12/par-1",
+   "pai": "art-12",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam extintas, do quadro de funçõesgratificadas da letra c do anexo I da Lei nº 6.309, de 1988, e alteraçõesposteriores,1 (uma) função gratificada de Responsável por Atividades (1.1.1.3) e 3 (três)funções gratificadas de Encarregado (1.1.1.2).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12/par-2",
+   "pai": "art-12",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As alterações decorrentes deste artigodeverãoser regulamentadas por meio de decreto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As despesas com a execução desta Lei correrão àconta das dotações orçamentárias próprias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 14.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor em 31 de março de 2011.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

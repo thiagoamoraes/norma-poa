@@ -1,0 +1,860 @@
+{
+ "geradoEm": "2026-11-30T09:19:02.567Z",
+ "idSapl": 37032,
+ "rotulo": "Lei municipal nº 10.996, de 07 de dezembro de 2010",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10996/2010@2010-12-07",
+   "data": "2010-12-07",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10996/2010@2013-02-19",
+   "data": "2013-02-19",
+   "fonte": {
+    "idSapl": 38793,
+    "rotulo": "Lei municipal nº 11.420, de 19 de fevereiro de 2013"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 2,
+   "id": "l 10996/2010@2021-12-30",
+   "data": "2021-12-30",
+   "fonte": {
+    "idSapl": 43582,
+    "rotulo": "Lei municipal nº 12.944, de 30 de dezembro de 2021"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 3,
+   "id": "l 10996/2010@2024-06-11",
+   "data": "2024-06-11",
+   "fonte": {
+    "idSapl": 48688,
+    "rotulo": "Lei municipal nº 13.946, de 11 de junho de 2024"
+   },
+   "comandosAplicados": 11
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituído o Vou à Escola, programamunicipal que objetiva garantir transporte escolar gratuito aos alunos daspúblicas municipais ou estaduais de Ensino Fundamental ou de Ensino Médio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica instituído o Vou à Escola, programa municipal que objetiva garantir transporte escolar gratuito aos alunos das escolas públicas municipais, estaduais ou federais de Ensino Fundamental ou de Ensino Médio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.420/2013"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Fica instituído o Vou à Escola, programa municipal que objetiva garantir transporte escolar gratuito às crianças e aos estudantes ocupantes de vagas públicas, ou a que elas se equivalem, inclusive nas instituições estaduais, federais ou comunitárias de Educação Infantil, Ensino Fundamental ou de Ensino Médio, bem como aos acompanhantes dos estudantes matriculados nas Escolas de Educação Infantil e Ensino Fundamental.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.946/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Vou àEscola destina-se aos alunos carentes que não conseguirem vaga em escola próxima à suaresidência e que não possam arcar com o custo da passagem escolar, bem como aos alunoscom necessidades especiais educacionais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "O custeio do transporte dos beneficiários do Programa Vou à Escola observará o valor integral da tarifa social única do Serviço de Transporte Coletivo por Ônibus do Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.944/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-3",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "O acompanhamento dos estudantes ocorrerá para aqueles regularmente matriculados em turmas de Educação Infantil e Ensino Fundamental.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.946/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para participar do Vou à Escola, oestar matriculado e frequentando as aulas em escola pública de Ensino Fundamental ou deEnsino Médio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Para participar do Vou à Escola, o aluno deve estar matriculado e frequentando as aulas nas instituições de Educação Infantil, de Ensino Fundamental ou de Ensino Médio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.946/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A inclusão dos alunos no Vou à Escola obedeceráaos seguintes critérios:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "o aluno não ter conseguido vaga em escola próximaà sua residência;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "o aluno ter idade entre 7 (sete) e24 (vinte equatro) anos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "o aluno ter idade entre 0 (zero) e 24 (vinte e quatro) anos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.946/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a distância mínima viária entre aescola e aresidência do aluno corresponder a:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III/ali-a",
+   "pai": "art-3/inc-III",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "1km (um quilômetro), em caso de o aluno ter até 12(doze) anos de idade;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III/ali-b",
+   "pai": "art-3/inc-III",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "1,5km (um vírgula cinco quilômetro), em caso de o alunoter idade entre 12 (doze) anos e 1 (um) dia e 14 (quatorze) anos incompletos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III/ali-c",
+   "pai": "art-3/inc-III",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "2km (dois quilômetros), em caso de o alunoentre 14 (quatorze) anos e 24 (vinte e quatro) anos; ou",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III/ali-d",
+   "pai": "art-3/inc-III",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "1km (um quilômetro), em caso de o aluno estar matriculadono turno da noite e ter até 24 (vinte e quatro) anos de idade; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-IV",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "o aluno contar com renda familiar per capitainferior a meio salário mínimo nacional.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Oscritérios referidos nos incs. I a IV do caput deste artigo não se aplicam em casode aluno com deficiência ou doença crônica que justifique o benefício comdistânciainferior.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Paraos fins de aferição da renda familiar mencionada no inc. IV do caput desteartigo, considerar-se-á família o núcleo de pessoas formado por, no mínimo, 1 (um) dospais ou responsável legal, filhos ou dependentes que estejam sob sua tutela ou guarda,devidamente formalizados pelo Juízo competente, bem como parentes ou outros indivíduosque residam com o grupo, sob o mesmo teto, e contribuam economicamente para suasubsistência.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-3",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "O corte etário a que se refere o 5º deste artigo não será considerado nas situações em que a/o acompanhante seja a mãe e/ou pai da criança.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.946/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Para o público da Educação Infantil, devido à necessidade de universalização da etapa, o critério utilizado será apenas a distância entre a residência e a escola.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.946/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-5",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 5º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "É possível a utilização do cartão Vou à Escola pelos acompanhantes, maiores de 18 (dezoito) anos, dos alunos, desde que comprovem, junto à solicitação de cadastro ao Programa, a condição de responsável legal ou sejam por este autorizados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.946/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-6",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 6º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Para o público infantil de 0 (zero) a 7 (sete) anos incompletos, a utilização do cartão Vou à Escola se dará obrigatoriamente com responsável legal ou responsáveis que sejam por este autorizados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.946/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A implantação e a operacionalização do Vou àEscola reger-se-á pelas seguintes diretrizes:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "busca de vaga em escolapróxima à residência do aluno;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-II",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "responsabilização pelotransporte e pela frequência de aluno, na hipótese de não concordância comtransferência para escola próxima à sua residência, mediante assinatura decompromisso;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-III",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "elaboração derelatório de cadastramento da demanda pelas escolas junto à comunidade emque seinserem, em conformidade com os critérios estabelecidos nesta Lei;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-IV",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "conferência pelo órgãoexecutivo competente dos relatórios de cadastramento encaminhados pelas escolas econfecção dos cartões de identificação, que deverão conter o horário de aulas e alinha de ônibus a ser utilizada pelo beneficiário do Vou à Escola;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-V",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "acompanhamento escolar,por meio de planilhas que serão encaminhadas aos órgãos competentes, ondeserãoregistrados o nome dos alunos usuários, sua frequência às aulas e as transferênciasocorridas; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "acompanhamento escolar, por meio do sistema de informação educacional em uso na Secretaria Municipal de Educação, onde constará registro com nome dos alunos usuários, frequência às aulas e transferências ocorridas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.946/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-VI",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "encaminhamento docadastro dos alunos usuários e de créditos correspondentes a até 40 (quarenta)passagens mensais por aluno, de acordo com sua frequência às aulas, para os postos dosconsórcios das empresas de transporte coletivo urbano.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Averificação de existência de vaga em escola próxima à residência do alunousuáriodo Vou à Escola deverá ser efetuada anualmente, sob pena de extinção do benefício.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-VII",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "encaminhamento do cadastro dos acompanhamentos dos usuários e de créditos correspondentes a até 80 (oitenta) créditos eletrônicos não acumuláveis mensais por acompanhante, de acordo com a frequência dos alunos, para os postos dos consórcios das empresas de transporte coletivo urbano.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.946/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criada a Comissão Coordenadora do Vou àEscola, de caráter consultivo, normativo e deliberativo, a ser constituídarepresentantes das seguintes entidades:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-I",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Conselho Tutelar;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-II",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Conselho Municipal dosDireitos da Criança e do Adolescente;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-III",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "ConselhoMunicipal deEducação (CME);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-IV",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "entidade de representação dos estudantes;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-V",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Conselho Municipal deTransportes Urbanos (COMTU);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-VI",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Secretaria Municipal deEducação (SMED); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-VII",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "EmpresaPública deTransporte e Circulação (EPTC).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os pais ou os responsáveis pelo aluno deverãoautorizar por escrito a adesão desse ao Vou à Escola.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Em caso de o aluno ter 5 (cinco) faltasconsideradas injustificadas pela diretoria da escola, esta comunicará o fato aos pais doaluno.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-unico",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Permanecendoa infrequência, a direção da escola notificará o Conselho Tutelar correspondente, paraque sejam tomadas medidas que superem as dificuldades que impeçam a frequência do alunoàs aulas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Município de Porto Alegre realizará convêniocom o Estado do Rio Grande do Sul, para fins de financiamento das despesasexecução desta Lei, no que diz respeito aos alunos das escolas públicas municipais eestaduais de Ensino Médio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/par-1",
+   "pai": "art-8",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Medianteconvênio, o Município de Porto Alegre assumirá as ações de execução efiscalização do Vou à Escola no nível do Ensino Médio, desde que essas despesas sejamfinanciadas pelo Estado do Rio Grande do Sul.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/par-2",
+   "pai": "art-8",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Nãoocorrendo a realização do convênio com o Estado do Rio Grande do Sul, o Município dePorto Alegre desobrigar-se-á da realização do Vou à Escola no nível do Ensino Médio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Município de Porto Alegre manterá, comdotação orçamentária própria, o Vou à Escola para os alunos das escolas públicas nonível do Ensino Fundamental.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "O Município de Porto Alegre manterá, com dotação orçamentária própria, o Vou à Escola para os alunos e respectivos acompanhantes, à exceção da etapa do Ensino Médio, cujas despesas são financiadas pelo Estado do Rio Grande do Sul, nos termos do § 1º do art. 8º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.946/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data desuapublicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 38793,
+    "rotulo": "Lei municipal nº 11.420, de 19 de fevereiro de 2013"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 43582,
+    "rotulo": "Lei municipal nº 12.944, de 30 de dezembro de 2021"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 8.133, de 12 de janeiro de 1998\",\"tipoAto\":\"LEI\",\"numero\":\"8133\",\"ano\":\"1998\",\"chave\":\"l 8133/1998\"}, versão: l 10996/2010) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 8.133, de 12 de janeiro de 1998\",\"tipoAto\":\"LEI\",\"numero\":\"8133\",\"ano\":\"1998\",\"chave\":\"l 8133/1998\"}, versão: l 10996/2010) | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-32-B",
+    "art-32-B/par-unico"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 48688,
+    "rotulo": "Lei municipal nº 13.946, de 11 de junho de 2024"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}
