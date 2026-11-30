@@ -2,8 +2,8 @@
  "idSapl": 37408,
  "rotulo": "Lei municipal nº 11.096, de 11 de julho de 2011",
  "sha256Origem": "5cf58322c75b4b0879075f4f37fb3006a8f7630e08a5fcf221338769cf13ad15",
- "estruturadoEm": "2026-11-30T06:29:01.643Z",
- "versaoEstruturador": 32,
+ "estruturadoEm": "2026-11-30T09:33:51.388Z",
+ "versaoEstruturador": 33,
  "cabecalho": {
   "tipoAto": "LEI",
   "numero": "11096",
@@ -129,20 +129,48 @@
    "pai": "art-2",
    "tipo": "inciso",
    "rotulo": "XIV –",
-   "texto": "estabele cer prazo p ara atendim ento das demandas; X V – ampliar co bertura de atend ime nto, ilumina ndo pontos escuros do Município de Porto Ale gre e elimina ndo a existênc ia de ruas sem ilumina ção púb lica; X VI – imp leme ntar p lanos d e manutenç ão corretiva, p re vent iva e predit iva; X VII – me lhorar o s ist ema de cadastro da red e de ilu mina ção pública, implement ando o sistem a de georrefer enc iam ento dos pontos; X VIII – aprimorar a ilum inação em pont os turístico s, mo nume ntos, obras e edificações cu lturais e históricas;"
+   "texto": "estabele cer prazo p ara atendim ento das demandas;"
   },
   {
    "id": "art-2/inc-XV",
    "pai": "art-2",
    "tipo": "inciso",
    "rotulo": "XV –",
-   "texto": "distr ibuir, de forma equilibrada e s ocia lmente justa, os inve stimentos na manute nção e na amp liação do ser viço de iluminação p ública, de mod o a atend er sat isfato ria mente a to da a popu lação; e"
+   "texto": "ampliar co bertura de atend ime nto, ilumina ndo pontos escuros do Município de Porto Ale gre e elimina ndo a existênc ia de ruas sem ilumina ção púb lica;"
   },
   {
    "id": "art-2/inc-XVI",
    "pai": "art-2",
    "tipo": "inciso",
    "rotulo": "XVI –",
+   "texto": "imp leme ntar p lanos d e manutenç ão corretiva, p re vent iva e predit iva;"
+  },
+  {
+   "id": "art-2/inc-XVII",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "XVII –",
+   "texto": "me lhorar o s ist ema de cadastro da red e de ilu mina ção pública, implement ando o sistem a de georrefer enc iam ento dos pontos;"
+  },
+  {
+   "id": "art-2/inc-XVIII",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "XVIII –",
+   "texto": "aprimorar a ilum inação em pont os turístico s, mo nume ntos, obras e edificações cu lturais e históricas;"
+  },
+  {
+   "id": "art-2/inc-XIX",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "XIX –",
+   "texto": "distr ibuir, de forma equilibrada e s ocia lmente justa, os inve stimentos na manute nção e na amp liação do ser viço de iluminação p ública, de mod o a atend er sat isfato ria mente a to da a popu lação; e"
+  },
+  {
+   "id": "art-2/inc-XX",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "XX –",
    "texto": "tornar o serviço de ilu minação pública do Município de Porto Ale gre cada vez mais re speit ado pelo u su ário, tanto pela q ualidade co mo pela rapidez no atendime nto às nece ss idad es e às exigências da popu lação."
   },
   {
@@ -430,7 +458,7 @@
    "pai": null,
    "tipo": "artigo",
    "rotulo": "Art. 11.",
-   "texto": "1. As áreas de co nflito como traves sia d e ped estre s, cruz a-me ntos de nível, int ercâmb io s e túneis deverão ser tratad as de acordo com as condiçõ es p articu lares e stabele cidas na NBR 5101 – ABNT ou em su as re spect ivas no rmas específicas. Parágrafo ún ico. Nas áreas a que se re fere o capu t deste artigo, deverá s er dad a atenção especial ao tipo de fonte d e luz, configuração de inst alação, de iluminânc ia, de luminâ nc ia e de uniformid ade."
+   "texto": "As áreas de co nflito como traves sia d e ped estre s, cruz a-me ntos de nível, int ercâmb io s e túneis deverão ser tratad as de acordo com as condiçõ es p articu lares e stabele cidas na NBR 5101 – ABNT ou em su as re spect ivas no rmas específicas. Parágrafo ún ico. Nas áreas a que se re fere o capu t deste artigo, deverá s er dad a atenção especial ao tipo de fonte d e luz, configuração de inst alação, de iluminânc ia, de luminâ nc ia e de uniformid ade."
   },
   {
    "id": "art-12",
@@ -504,32 +532,17 @@
   }
  ],
  "verificacao": {
-  "situacao": "revisar",
-  "motivos": [
-   "rotulo_nao_confere_com_a_origem"
-  ],
+  "situacao": "aceita",
+  "motivos": [],
   "avisos": [],
   "metricas": {
    "artigos": 18,
-   "dispositivos": 69,
-   "cobertura": 0.977,
+   "dispositivos": 73,
+   "cobertura": 0.975,
    "blocosDeAlteracao": 0,
    "lacunas": [],
    "naoLocalizados": [],
-   "rotulosDivergentes": [
-    {
-     "rotulo": "XV –",
-     "naOrigem": "XIX"
-    },
-    {
-     "rotulo": "XVI –",
-     "naOrigem": "XX"
-    },
-    {
-     "rotulo": "Art. 11.",
-     "naOrigem": "Art1"
-    }
-   ]
+   "rotulosDivergentes": []
   }
  }
 }

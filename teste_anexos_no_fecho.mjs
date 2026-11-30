@@ -42,9 +42,10 @@ const anexos = (e) => e.dispositivos.filter((d) => d.tipo === 'anexo');
 // (b) fecho com texto demais
 {
   const { e } = roda(36255);
-  ok('id 36255 (real): fecho de ~24 mil caracteres (quadro de tabela depois da assinatura, sem cabeçalho de anexo) agora reprova com fecho_com_texto_demais', e.verificacao.situacao === 'revisar' && e.verificacao.motivos.includes('fecho_com_texto_demais'));
+  // decisão 62 (R-D7) corrige a 40: o cabeçalho "Anexo N" existe, em caixa mista; o quadro é anexo preservado, não fecho com texto demais
+  ok('id 36255 (real): quadro de ~24 mil caracteres sob cabeçalho "Anexo N" (caixa mista) é anexo preservado: aceita, sem fecho_com_texto_demais', e.verificacao.situacao === 'aceita' && !e.verificacao.motivos.includes('fecho_com_texto_demais') && e.verificacao.avisos.includes('anexo_preservado_nao_interpretado'));
   const { e: e2 } = roda(40148);
-  ok('id 40148 (real, fecho de 1.308 caracteres com quadro): idem', e2.verificacao.motivos.includes('fecho_com_texto_demais'));
+  ok('id 40148 (real, fecho de 1.308 caracteres com quadro): idem (decisão 62)', !e2.verificacao.motivos.includes('fecho_com_texto_demais') && e2.verificacao.avisos.includes('anexo_preservado_nao_interpretado'));
   const { e: e3 } = roda(42659);
   ok('id 42659 (real, Câmara, 1.021 caracteres de carimbo de assinatura eletrônica SEI): NÃO reprova (carimbo não conta)', !e3.verificacao.motivos.includes('fecho_com_texto_demais') && e3.verificacao.situacao === 'aceita');
   ok('(sintético) o carimbo não conta, mas texto de verdade antes dele conta', tamanhoDoFechoSemCarimbo('PORTO ALEGRE, 1º de março de 2020.\nNome,\nCargo.\nDocumento assinado eletronicamente por Fulano, em 1/3/2020 ' + 'x'.repeat(900)) < 100 && tamanhoDoFechoSemCarimbo('PORTO ALEGRE, 1º de março de 2020.\n' + 'texto '.repeat(150)) > 600);

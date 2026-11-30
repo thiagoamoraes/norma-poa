@@ -55,7 +55,7 @@ export function introsDeAlteracaoSemBloco(artigos) {
 }
 
 /** Mudar este número faz o estruturar.mjs reprocessar tudo. */
-export const VERSAO_ESTRUTURADOR = 32;
+export const VERSAO_ESTRUTURADOR = 33;
 const RE_ROTULO_EMBUTIDO = /[:;]\s*(?:e\s+|ou\s+)?(?:[IVXLCDM]{1,9}|(?=[IVXLCDM]*l)[IVXLCDMl]{1,9})\s*[–—-]\s+\S/;
 
 export const alnum = (s) => (s || '').normalize('NFC').replace(/[^\p{L}\p{N}]/gu, '');
@@ -110,12 +110,30 @@ export function classificarAnexosNoFecho(fecho) {
  * texto bruto preservado (linhas exatas, sem interpretar células) e `vetado` quando o corpo é só "VETADO.". Não interpreta
  * tabela nem lê imagem; só dá identidade e fronteira.
  */
-export function dividirFechoEAnexos(fecho) {
+export function dividirFechoEAnexos(fecho, articulado = '') {
   const L = String(fecho || '').split('\n');
   const re = /^\s*ANEXO\b(?:\s+(?:[IVXLCDM]+|\d+[A-Z]?(?:\.\d+)*|ÚNICO|UNICO))?\b/;
   const idx = [];
   L.forEach((l, k) => { if (re.test(l) && l.trim().length <= 140) idx.push(k); });
+  // R-D7 (decisão 62): cabeçalho de anexo em CAIXA MISTA ("Anexo 2", "Anexo 1 à Lei Complementar nº 626."), só com as duas travas:
+  // (1) o fecho antes do 1º cabeçalho tem no máximo 600 caracteres; (2) o articulado cita "Anexo N" com o mesmo N. Sem isso a linha
+  // continua sendo texto do fecho (uma linha de quadro que comece por "Anexo 3 …" não vira anexo).
+  if (!idx.length) {
+    const reMista = /^\s*Anexo\s+(?:([IVXLCDM]+|\d+(?:\.\d+)*|[ÚU]nico))\b(?:\s+(?:à|a|da)\s+Lei\b.*)?\.?$/;
+    const mistos = [];
+    L.forEach((l, k) => { const m = reMista.exec(l); if (m && l.trim().length <= 140 && new RegExp('\\bAnexo\\s+' + m[1].replace(/\./g, '\\.') + '\\b', 'i').test(String(articulado))) mistos.push(k); });
+    if (mistos.length && L.slice(0, mistos[0]).join('\n').trim().length <= 600) {
+      idx.push(...mistos);
+      const reMistaRotulo = /^\s*Anexo\s+(?:[IVXLCDM]+|\d+(?:\.\d+)*|[ÚU]nico)\b/;
+      return montarAnexos(L, idx, reMistaRotulo);
+    }
+  }
   if (!idx.length) return { fecho: String(fecho || ''), anexos: [] };
+  return montarAnexos(L, idx, re);
+}
+
+/** Monta os nós de anexo a partir das linhas do fecho e dos índices dos cabeçalhos (usado pelo cabeçalho estrito e pelo de caixa mista). */
+function montarAnexos(L, idx, re) {
   const anexos = idx.map((k, n) => {
     const linhas = L.slice(k, idx[n + 1] ?? L.length);
     const cab = L[k].trim();
@@ -140,7 +158,9 @@ export const slugDoAnexo = (rotulo) => String(rotulo || 'anexo').toLowerCase().n
  */
 export function tamanhoDoFechoSemCarimbo(fecho) {
   const L = String(fecho || '').split('\n');
-  const i = L.findIndex((l) => /^\s*(?:Documento assinado eletronicamente|Assinado (?:eletronicamente|digitalmente)|A autenticidade deste documento)/i.test(l) || /\(CMPA\)\s+\d+\s+SEI\b/.test(l));
+  // R-D6 (decisão 62): "Documento assinado eletronicamente por" e "A autenticidade deste documento" valem em QUALQUER ponto da linha
+  // (o OCR põe sujeira antes: "| , “4 Documento assinado eletronicamente…"); o corte continua no 1º carimbo e o que vem antes conta.
+  const i = L.findIndex((l) => /^\s*(?:Assinado (?:eletronicamente|digitalmente))/i.test(l) || /Documento assinado eletronicamente por|A autenticidade deste documento/i.test(l) || /\(CMPA\)\s+\d+\s+SEI\b/.test(l));
   return (i >= 0 ? L.slice(0, i) : L).join('\n').trim().length;
 }
 
@@ -306,7 +326,7 @@ export function estruturarNorma(texto, registro, opcoes = {}) {
     }
   };
   andar(doc.artigos, null);
-  const { fecho: fechoReal, anexos: anexosLidos } = dividirFechoEAnexos(doc.fecho);
+  const { fecho: fechoReal, anexos: anexosLidos } = dividirFechoEAnexos(doc.fecho, texto);
   trechos.push(fechoReal || '');
   // anexos: nó próprio na raiz, texto bruto preservado, rótulo ESCRITO (decisões 35 e 38)
   for (const x of anexosLidos) {

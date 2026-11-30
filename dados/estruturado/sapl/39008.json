@@ -2,8 +2,8 @@
  "idSapl": 39008,
  "rotulo": "Lei Complementar municipal nº 717, de 20 de agosto de 2013",
  "sha256Origem": "7f04fb30969f5244d62b747477b3f035069814dd63aedc324a02ca7c3a893c92",
- "estruturadoEm": "2026-11-28T06:29:31.799Z",
- "versaoEstruturador": 32,
+ "estruturadoEm": "2026-11-30T09:33:21.727Z",
+ "versaoEstruturador": 33,
  "cabecalho": {
   "tipoAto": "LEI COMPLEMENTAR",
   "numero": "717",
@@ -17,7 +17,7 @@
  },
  "ementa": "Institui Área Especial de Interesse Ambiental sobre área do Morro Santa Teresa, com identificação de Área de Proteção do Ambiente Natural, de Área de Interesse Cultural, bem como institui Área Especial de Interesse Social, e dá outras providências.",
  "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei Complementar:",
- "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 20 de agosto de 2013.\nJosé Fortunati,\nPrefeito.\nUrbano Schmitt,\nSecretário Municipal de Gestão.\nAnexo 1",
+ "fecho": "PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 20 de agosto de 2013.\nJosé Fortunati,\nPrefeito.\nUrbano Schmitt,\nSecretário Municipal de Gestão.",
  "dispositivos": [
   {
    "id": "art-1",
@@ -193,17 +193,36 @@
    "tipo": "artigo",
    "rotulo": "Art. 9º",
    "texto": "Esta Lei Complementar entra em vigor na data da sua publicação."
+  },
+  {
+   "id": "anexo-1",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "Anexo 1",
+   "texto": "Anexo 1",
+   "semTexto": true
   }
  ],
  "verificacao": {
   "situacao": "aceita",
   "motivos": [],
-  "avisos": [],
+  "avisos": [
+   "anexo_grafico_nao_lido"
+  ],
   "metricas": {
    "artigos": 9,
-   "dispositivos": 25,
+   "dispositivos": 26,
    "cobertura": 0.982,
    "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "Anexo 1",
+     "linhas": 0,
+     "caracteres": 0,
+     "graficoOuTitulo": true
+    }
+   ],
+   "totalDeAnexos": 1,
    "lacunas": [],
    "naoLocalizados": [],
    "rotulosDivergentes": []

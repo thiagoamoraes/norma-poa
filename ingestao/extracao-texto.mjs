@@ -236,8 +236,58 @@ export function desfazerHifenizacao(texto) {
  * histórico): quebra de página vira quebra de linha e a hifenização de fim de
  * linha é desfeita. O arquivo .txt guardado NÃO é alterado.
  */
+// ---- Rótulo mal lido, corrigido no PREPARO do texto lido (decisão 65; o .txt guardado não muda) ----
+const ROMANOS = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 };
+function romanoParaNumero(r) {
+  if (!/^(?=[IVXLCDM])M{0,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})$/.test(r)) return null;
+  let n = 0;
+  for (let i = 0; i < r.length; i++) { const v = ROMANOS[r[i]], w = ROMANOS[r[i + 1]] || 0; n += v < w ? -v : v; }
+  return n;
+}
+/**
+ * Corrige quatro leituras ruins do início de linha, SÓ quando o número corrigido é exatamente o SUCESSOR do anterior (sem a trava, um
+ * artigo engolido passaria por bom): "Art," com vírgula; espaço dentro do número ("Art. 2 6."); inciso com glifo "l" no lugar de "I"
+ * ("l -", "Vll", "Vlll"), espaço dentro do romano ("X V –") ou travessão duplo ("VI --"). E a citação "§ 1°, da Constituição" que começa
+ * linha no meio de uma frase é emendada à linha anterior (não é parágrafo). Só troca o rótulo; o resto da linha fica como está.
+ * Ids reais: 48213, 47934, 37517, 37491, 42524, 37422.
+ */
+export function corrigirRotulosMalLidos(texto) {
+  const linhas = String(texto).split('\n');
+  const saida = [];
+  let ultArt = 0, ultInc = 0;
+  for (const linha of linhas) {
+    let l = linha;
+    let m;
+    // citação de parágrafo no início de linha, no meio de frase
+    if ((m = /^(\s*)(§\s*\d+\s*[º°]?\s*,\s+(?:da|do)\s+(?:Constituição|Lei|Código)\b.*)$/.exec(l))) {
+      let k = saida.length - 1; while (k >= 0 && !saida[k].trim()) k--;
+      if (k >= 0 && !/[.:;!?]\s*$/.test(saida[k])) { saida[k] = saida[k].replace(/\s+$/, '') + ' ' + m[2]; saida.length = k + 1; continue; }
+    }
+    // artigo: "Art," ou algarismos separados por espaço, só se for o sucessor do artigo anterior
+    if ((m = /^(\s*)Art([.,])\s*(\d(?:\s\d){0,3}|\d+)\s*([º°])?(?=[\s.]|$)/.exec(l))) {
+      const dig = m[3].replace(/\s/g, ''), n = Number(dig);
+      if ((m[2] === ',' || /\s/.test(m[3])) && ultArt && n === ultArt + 1) {
+        l = m[1] + 'Art. ' + dig + (m[4] || '') + l.slice(m[0].length);
+        ultArt = n;
+      } else if (m[2] === '.' && !/\s/.test(m[3])) ultArt = n;
+      ultInc = 0;
+    } else if (/^\s*(?:§|Parágrafo único)/.test(l)) ultInc = 0;
+    // inciso
+    else if ((m = /^(\s*)((?:[IVXLCDMl](?:\s(?=[IVXLCDMl]))?){1,9})\s*([–—]|-{1,2})\s+(?=\S)/.exec(l))) {
+      const bruto = m[2], roman = bruto.replace(/\s/g, '').replace(/l/g, 'I'), n = romanoParaNumero(roman);
+      const limpo = /^[IVXLCDM]+$/.test(bruto) && m[3].length === 1;
+      if (n !== null) {
+        if (limpo) ultInc = n;
+        else if (n === ultInc + 1) { l = m[1] + roman + ' – ' + l.slice(m[0].length); ultInc = n; }
+      }
+    }
+    saida.push(l);
+  }
+  return saida.join('\n');
+}
+
 export function prepararTextoExtraido(texto) {
-  return removerCopiasDoDocumento(restaurarFechoComEspacamentoEstragado(juntarFechoQuebrado(separarDispositivosEmbutidos(juntarAberturaDeBlocoPartida(desfazerHifenizacao(removerRuidoDePagina(colarPontoDoArtigo(separarArtigoDoPreambulo(cp1252ParaUnicode(String(texto))))).replace(/\f/g, '\n')).texto))))).texto;
+  return removerCopiasDoDocumento(restaurarFechoComEspacamentoEstragado(juntarFechoQuebrado(separarDispositivosEmbutidos(juntarAberturaDeBlocoPartida(desfazerHifenizacao(removerRuidoDePagina(colarPontoDoArtigo(separarArtigoDoPreambulo(corrigirRotulosMalLidos(cp1252ParaUnicode(String(texto)))))).replace(/\f/g, '\n')).texto))))).texto;
 }
 
 /**
@@ -313,6 +363,15 @@ export function cp1252ParaUnicode(texto) {
  * não deixada em branco; se tinha o `\f` de início de página, o `\f` passa para a linha seguinte.
  * Roda ANTES de trocar `\f` por quebra de linha.
  */
+// Ruído de impressão do SEI da Câmara colado ao texto (decisão 62, R-D4; estende a decisão 22): três linhas de máquina, só a linha INTEIRA
+// (depois do trim): a URL de impressão com a paginação "1/2"; "dd/mm/aaaa  SEI/CMPA - 0179885 - Lei (CMPA)"; e o rodapé
+// "Lei (CMPA) 0840140  SEI 020.00015/2024-33 / pg. 1". Medido em 27/11/2026: 169, 169 e 33 linhas em 88 normas; nada dentro de linha com
+// outro texto. O carimbo de assinatura do fecho ("Documento assinado eletronicamente…", "A autenticidade…") NÃO é tocado (decisão 40).
+const RE_RUIDO_SEI = [
+  /^https:\/\/sei\.camarapoa\.rs\.gov\.br\/sei\/controlador\.php\?acao=documento_imprimir_web\S*\s+\d+\/\d+$/,
+  /^\d{2}\/\d{2}\/\d{4}(?:,?\s*\d{2}:\d{2})?\s+SEI\/CMPA - \d+ - .{1,40}$/,
+  /^(?:Lei|Lei Complementar|Emenda|Resolução|Decreto Legislativo)[^()]{0,20}\(CMPA\)\s+\d{6,8}\s+SEI\s+[\d./-]+\s*\/\s*pg\.\s*\d+$/,
+];
 export function removerRuidoDePagina(texto) {
   const linhas = String(texto).split('\n');
   const reCarimbo = /^\s*(?:PROC\.?\s*N[º°o.]*\s*[\d./-]+\s*(?:(?:PLCL|PLCE|PLL|PLE|PELO|PR)\s*N[º°o.]*\s*[\d./-]+\s*)?|(?:PLCL|PLCE|PLL|PLE|PELO|PR)\s*N[º°o.]*\s*[\d./-]+\s*)$/i;
@@ -331,6 +390,7 @@ export function removerRuidoDePagina(texto) {
     let tira = false;
     if (/^ *\d{1,3} *$/.test(limpa) && +limpa.trim() === paginaDaLinha && !numeroJaTirado.has(paginaDaLinha)) { numeroJaTirado.add(paginaDaLinha); tira = true; }
     if (reCarimbo.test(limpa) && conta.get(limpa.trim()) >= 2) tira = true;
+    if (RE_RUIDO_SEI.some((re) => re.test(limpa.trim()))) tira = true;
     pagina += (l.match(/\f/g) || []).length;
     if (tira) { if (l.startsWith('\f')) fPendente = true; }
     else { saida.push(fPendente && !l.startsWith('\f') ? '\f' + l : l); fPendente = false; }

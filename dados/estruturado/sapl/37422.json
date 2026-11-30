@@ -2,8 +2,8 @@
  "idSapl": 37422,
  "rotulo": "Lei Complementar municipal nº 677, de 19 de julho de 2011",
  "sha256Origem": "42ae1d68d39d20a1836c933553ea4fb13d508432564a9b54b12040323e4fdaf1",
- "estruturadoEm": "2026-11-28T06:29:32.340Z",
- "versaoEstruturador": 32,
+ "estruturadoEm": "2026-11-30T09:33:22.464Z",
+ "versaoEstruturador": 33,
  "cabecalho": {
   "tipoAto": "LEI COMPLEMENTAR",
   "numero": "677",
@@ -282,7 +282,7 @@
    "pai": null,
    "tipo": "artigo",
    "rotulo": "Art. 26.",
-   "texto": "6. A GIM ser á co ncedida ao s ser vidores inat ivos que co mprovarem ter exercido , a qualquer tempo, regime espec ial de trab alho de tempo int egra l ou de d edicaç ão exclus iva, ou a carga horár ia sema nal de trabalho estabelecida para os c ar gos previstos nest a Lei Complement ar, p elo prazo de 5 (ci nco) anos consecutivo s ou 10 (dez) anos intercalados."
+   "texto": "A GIM ser á co ncedida ao s ser vidores inat ivos que co mprovarem ter exercido , a qualquer tempo, regime espec ial de trab alho de tempo int egra l ou de d edicaç ão exclus iva, ou a carga horár ia sema nal de trabalho estabelecida para os c ar gos previstos nest a Lei Complement ar, p elo prazo de 5 (ci nco) anos consecutivo s ou 10 (dez) anos intercalados."
   },
   {
    "id": "art-27",
@@ -354,8 +354,7 @@
  "verificacao": {
   "situacao": "revisar",
   "motivos": [
-   "tabela_no_corpo",
-   "rotulo_nao_confere_com_a_origem"
+   "tabela_no_corpo"
   ],
   "avisos": [
    "tem_anexo",
@@ -387,12 +386,7 @@
    "totalDeAnexos": 2,
    "lacunas": [],
    "naoLocalizados": [],
-   "rotulosDivergentes": [
-    {
-     "rotulo": "Art. 26.",
-     "naOrigem": "Art2"
-    }
-   ]
+   "rotulosDivergentes": []
   }
  }
 }

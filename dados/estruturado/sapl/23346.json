@@ -2,8 +2,8 @@
  "idSapl": 23346,
  "rotulo": "Lei Complementar municipal nº 133, de 31 de dezembro de 1985",
  "sha256Origem": "e79925e69507f9aa58dc88aa3f7af4534d5e2d459c025a923904e6354c40e5aa",
- "estruturadoEm": "2026-11-28T06:29:46.995Z",
- "versaoEstruturador": 32,
+ "estruturadoEm": "2026-11-30T09:33:32.738Z",
+ "versaoEstruturador": 33,
  "cabecalho": {
   "tipoAto": "LEI COMPLEMENTAR",
   "numero": "133",
@@ -3919,41 +3919,48 @@
    "pai": "art-187",
    "tipo": "inciso",
    "rotulo": "XV –",
-   "texto": "praticar usura; XVllI -   aceitar representação de Estado estrangeiro;"
+   "texto": "praticar usura;"
   },
   {
    "id": "art-187/inc-XVI",
    "pai": "art-187",
    "tipo": "inciso",
    "rotulo": "XVI –",
-   "texto": "coagir ou aliciar subordinados com objetivos político-partidários;"
+   "texto": "aceitar representação de Estado estrangeiro;"
   },
   {
    "id": "art-187/inc-XVII",
    "pai": "art-187",
    "tipo": "inciso",
    "rotulo": "XVII –",
-   "texto": "constituir-se procurador de partes ou servir de intermediârio perante qualquer órgão municipal, exceto quando se tratar de parente até o segundo grau ou cônjuge;"
+   "texto": "coagir ou aliciar subordinados com objetivos político-partidários;"
   },
   {
    "id": "art-187/inc-XVIII",
    "pai": "art-187",
    "tipo": "inciso",
    "rotulo": "XVIII –",
-   "texto": "receber propinas, comissões, presentes e vantagens de qualquer espécie, em razão de suas atribuições;"
+   "texto": "constituir-se procurador de partes ou servir de intermediârio perante qualquer órgão municipal, exceto quando se tratar de parente até o segundo grau ou cônjuge;"
   },
   {
    "id": "art-187/inc-XIX",
    "pai": "art-187",
    "tipo": "inciso",
    "rotulo": "XIX –",
-   "texto": "valer-se da condição de funcionário para desempenhar ati. vidades estranhas às suas funções ou para lograr, direta ou indiretamente, qualquer proveito;"
+   "texto": "receber propinas, comissões, presentes e vantagens de qualquer espécie, em razão de suas atribuições;"
   },
   {
    "id": "art-187/inc-XX",
    "pai": "art-187",
    "tipo": "inciso",
    "rotulo": "XX –",
+   "texto": "valer-se da condição de funcionário para desempenhar ati. vidades estranhas às suas funções ou para lograr, direta ou indiretamente, qualquer proveito;"
+  },
+  {
+   "id": "art-187/inc-XXI",
+   "pai": "art-187",
+   "tipo": "inciso",
+   "rotulo": "XXI –",
    "texto": "cometer a pessoas estranhas à repartição, fora dos casos previstos em lei, o desempenho de encargos que competir a si ou a seus subordinados. ~ Ir;> - Não está compreendido na proibição dos itens XIV, XV e XVI deste artigo, a participação de funcionário na presidência de associações, na direção ou gerência de cooperativas e entidades de classe, ou como sócio."
   },
   {
@@ -5382,7 +5389,6 @@
   "situacao": "revisar",
   "motivos": [
    "fecho_com_texto_demais",
-   "rotulo_embutido_no_texto",
    "trecho_nao_localizado_na_origem",
    "rotulo_nao_confere_com_a_origem"
   ],
@@ -5391,7 +5397,7 @@
   ],
   "metricas": {
    "artigos": 265,
-   "dispositivos": 761,
+   "dispositivos": 762,
    "cobertura": 0.966,
    "blocosDeAlteracao": 0,
    "lacunas": [],
