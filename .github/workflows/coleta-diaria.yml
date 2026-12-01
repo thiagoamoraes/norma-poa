@@ -12,7 +12,9 @@ name: Coleta diária
 
 on:
   schedule:
-    - cron: '17 4 * * *'   # 01:17 em Porto Alegre, fora do expediente
+    - cron: '5 1 * * *'    # 22:05 em Porto Alegre: 1ª execução (reserva dos gatilhos da sessão)
+    - cron: '40 6 * * *'   # 03:40 em Porto Alegre: 2ª execução, só textos (reserva)
+    - cron: '17 4 * * *'   # 01:17 em Porto Alegre, reserva antiga (fora do expediente)
   workflow_dispatch:
     inputs:
       minutos:
@@ -40,13 +42,16 @@ jobs:
   # Guarda de horário (ingestao/guarda-horario.sh): o agendamento do GitHub chega
   # a atrasar horas; uma execução AGENDADA que acorda fora da madrugada de
   # Brasília (00:00–07:00 = 03:00–10:00 UTC) não coleta, nem se o disparo externo
-  # já rodou. Disparo manual/externo é livre. Job pulado aparece cinza, sem e-mail.
+  # já rodou. Exceções (rodada 64): as agendas nativas das 22:05 e 03:40 de Brasília
+  # são a reserva dos gatilhos da sessão e só coletam se nenhum disparo ocorreu nos
+  # últimos 90 min. Disparo manual/externo é livre. Job pulado aparece cinza, sem e-mail.
   guarda:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
       pular: ${{ steps.g.outputs.pular }}
       parar: ${{ steps.g.outputs.parar }}
+      etapas: ${{ steps.g.outputs.etapas }}
     steps:
       - uses: actions/checkout@v4
       - id: g
@@ -57,11 +62,17 @@ jobs:
           desde=$(date -u -d '6 hours ago' +%Y-%m-%dT%H:%M:%SZ)
           EXECUCOES_HOJE=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/coleta-diaria.yml/runs?event=workflow_dispatch&created=>=${desde}&per_page=50" --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID} and .conclusion != \"cancelled\")] | length") || EXECUCOES_HOJE=0
           export EXECUCOES_HOJE
+          desde90=$(date -u -d '90 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+          RECENTES_90MIN=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/coleta-diaria.yml/runs?event=workflow_dispatch&created=>=${desde90}&per_page=50" --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID} and .conclusion != \"cancelled\")] | length") || RECENTES_90MIN=0
+          export RECENTES_90MIN
           r=$(bash ingestao/guarda-horario.sh)
           echo "guarda: $r"
           case "$r" in
             pular*) echo "pular=true" >> "$GITHUB_OUTPUT" ;;
-            *) echo "pular=false" >> "$GITHUB_OUTPUT"; echo "parar=${r#seguir}" | tr -d ' ' | sed 's/^parar=/parar=/' >> "$GITHUB_OUTPUT" ;;
+            *) set -- $r
+               echo "pular=false" >> "$GITHUB_OUTPUT"
+               echo "parar=${2:-}" >> "$GITHUB_OUTPUT"
+               echo "etapas=${3:-}" >> "$GITHUB_OUTPUT" ;;
           esac
 
   coleta:
@@ -71,7 +82,7 @@ jobs:
     timeout-minutes: 350
     env:
       MINUTOS: ${{ inputs.minutos || vars.MINUTOS_POR_NOITE }}
-      ETAPAS: ${{ inputs.etapas || 'novidades dopa catalogo vinculos textos' }}
+      ETAPAS: ${{ inputs.etapas || needs.guarda.outputs.etapas || 'novidades dopa catalogo vinculos textos' }}
       MAX_ARQUIVOS: ${{ inputs.max_arquivos }}
       PARAR_EM_UTC: ${{ inputs.parar_em_utc || needs.guarda.outputs.parar }}
       GH_TOKEN: ${{ github.token }}
