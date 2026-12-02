@@ -1,0 +1,53 @@
+{
+ "idSapl": 36751,
+ "rotulo": "Lei municipal nº 10.898, de 25 de maio de 2010",
+ "sha256Origem": "7dc4d904f53ab4d2aaa228b7a8fff56e8c14a5a145d05ea9906c8f86f151220b",
+ "estruturadoEm": "2026-12-02T06:29:23.242Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10898",
+  "ano": "2010",
+  "data": "2010-05-25",
+  "epigrafe": "LEI Nº 10.898, DE 25 DE MAIO DE 2010.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Concede o título de Cidadão de Porto Alegre aosenhor Clemer Melo da Silva.",
+ "preambulo": "O PREFEITO MUNICIPAL DEPORTO ALEGRE Faço saberque a Câmara Municipal aprovou e eu, no uso das atribuições que me conferedo artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido o título de Cidadão de PortoAlegre ao senhor Clemer Melo da Silva, nos termos da Lei nº 9.659, de 22 de dezembro de2004."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de suapublicação. PREFEITURA MUNICIPAL DEPORTO ALEGRE, de 25 de maio.de 2010 José Fortunati, Prefeito. Registre-se epublique-se. Newton Baggio, SecretárioMunicipal de Gestão e Acompanhamento Estratégico."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.935,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

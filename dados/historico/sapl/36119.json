@@ -1,0 +1,185 @@
+{
+ "geradoEm": "2026-12-02T06:29:31.131Z",
+ "idSapl": 36119,
+ "rotulo": "Lei municipal nº 10.676, de 11 de maio de 2009",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10676/2009@2009-05-11",
+   "data": "2009-05-11",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10676/2009@2020-03-03",
+   "data": "2020-03-03",
+   "fonte": {
+    "idSapl": 42450,
+    "rotulo": "Lei municipal nº 12.681, de 03 de março de 2020"
+   },
+   "comandosAplicados": 2
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam criados osseguintes Cargos em Comissão, que passam a integrar a letra “c” do Anexo ILei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores: QuantidadeDenominaçãoBásicaCódigo 01Coordenador-Geral– CC1.1.2.8 01AssessorTécnico – CC2.1.2.7 02AssessorEspecialista – CC2.1.2.6 02Responsávelpor Atividades II – CC1.1.2.4",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "OsCargos em Comissão de que trata este artigo serão lotados mediante decreto, na estruturaorganizacional da Secretaria Municipal de Gestão e Acompanhamento Estratégico –SMGAE.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "OsCargos em Comissão de que trata este artigo serão utilizados para a operação das atividades necessárias ao planejamento,operação, controle e avaliação do Programa Integrado Socioambiental– PISA.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 12.681/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A definição das competênciasregimentais dos cargos em comissão, além de outras questões julgadas importantes, parao correto funcionamento do Programa Integrado Socioambiental – PISA, serão regulamentadas por decreto, a ser publicado em até 30 (trinta)data de publicação desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica autorizado o ExecutivoMunicipal a utilizar, para o correto funcionamento do PISA, os servidoresdas Secretarias,das Autarquias e da Fundação do Município de Porto Alegre, bem como de outras esferasde governo, preferencialmente aqueles com experiência comprovada, interesse ou formaçãona gestão de projetos estratégicos públicos, mediante processo de cedência.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O disposto no art. 1º desta Leitem seu prazo de vigência vinculado diretamente ao período de duração do contrato quedá sustentação financeira à operação do PISA, entre o Executivo Municipale o BancoInteramericano de Desenvolvimento – BID –, ficando revogados automática eintegralmente após o término da contratação, considerando eventuais aditamentos deprazo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 12.681/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de suapublicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 42450,
+    "rotulo": "Lei municipal nº 12.681, de 03 de março de 2020"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.309, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6309\",\"ano\":\"1988\",\"chave\":\"l 6309/1988\"}, versão: l 10676/2009) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.404, de 27 de dezembro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11404\",\"ano\":\"2012\",\"chave\":\"l 11404/2012\"}, versão: l 10676/2009) | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-21",
+    "art-1/inc-XIX",
+    "art-1/par-2",
+    "art-5",
+    "art-18/par-3/inc-III",
+    "art-21/par-1",
+    "art-21/par-2"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1/par-2",
+   "desde": "2020-03-03"
+  },
+  {
+   "id": "art-5",
+   "desde": "2020-03-03"
+  }
+ ]
+}

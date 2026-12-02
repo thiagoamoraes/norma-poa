@@ -1,0 +1,101 @@
+{
+ "geradoEm": "2026-12-02T06:29:31.289Z",
+ "idSapl": 36603,
+ "rotulo": "Lei municipal nº 10.833, de 11 de fevereiro de 2010",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10833/2010@2010-02-11",
+   "data": "2010-02-11",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10833/2010@2023-12-11",
+   "data": "2023-12-11",
+   "fonte": {
+    "idSapl": 47757,
+    "rotulo": "Lei municipal nº 13.768, de 11 de dezembro de 2023"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica determinada ainstalação, nas áreas públicas destinadas ao lazer ou à recreação no Município dePorto Alegre, de, no mínimo, 1 (um) equipamento para lazer e recreação infantiladaptado a crianças com deficiência física ou mental.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Excetuam-se ao disposto no “caput” desteartigo as áreas de lazer ou recreação já existentes, que ficarão sujeitasàdeterminação de que trata esta Lei quando da sua reforma ou da sua revitalização.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Nas áreas destinadas ao lazer ou à recreação (playgrounds) das praças e dos parques no Município de Porto Alegre que não possuam os equipamentos de que trata o caput deste artigo, a instalação será realizada de forma gradativa, quando ocorrer a substituição dos equipamentos já existentes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.768/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As despesas decorrentes da implantaçãodosequipamentos de que trata esta Lei correrão à conta de recursos financeiros aprovados emleis orçamentárias posteriores à data de publicação desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de suapublicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

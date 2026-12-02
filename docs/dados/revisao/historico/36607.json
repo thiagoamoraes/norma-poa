@@ -1,0 +1,757 @@
+{
+ "geradoEm": "2026-12-02T06:29:31.296Z",
+ "idSapl": 36607,
+ "rotulo": "Lei municipal nº 10.837, de 11 de fevereiro de 2010",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10837/2010@2010-02-11",
+   "data": "2010-02-11",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10837/2010@2025-05-27",
+   "data": "2025-05-27",
+   "fonte": {
+    "idSapl": 50149,
+    "rotulo": "Lei municipal nº 14.239, de 27 de maio de 2025"
+   },
+   "comandosAplicados": 29
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "remoção de veículos abandonados em logradouros públicos do Município de Porto Alegrefica regida por esta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "os fins desta Lei, considera-se abandonado o veículo que:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Para os fins desta Lei, considera-se veículo em situação de abandono aquele que:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "se encontrar estacionado em logradouropúblico por prazo superior a 30 (trinta) dias; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "estiver estacionado em via pública ou estacionamento público do Município de Porto Alegre, em local permitido, por prazo superior a 15 (quinze) dias; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "estiver em visível mau estadoconservação, com a carroceria apresentando evidentes sinais de colisão ouferrugem, oufor objeto de vandalismo ou depreciação voluntária.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "apresentar visível mau estado de conservação, caracterizado por 1 (um) ou mais dos seguintes aspectos:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II/ali-a",
+   "pai": "art-2/inc-II",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "inapto à utilização;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II/ali-b",
+   "pai": "art-2/inc-II",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "vandalizado;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II/ali-c",
+   "pai": "art-2/inc-II",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "queimado;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II/ali-d",
+   "pai": "art-2/inc-II",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "em nítido mau estado, em decorrência do tempo ou de ação voluntária;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II/ali-e",
+   "pai": "art-2/inc-II",
+   "tipo": "alinea",
+   "rotulo": "e)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "carroceria com sinais evidentes de severa colisão ou de ferrugem significativa;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II/ali-f",
+   "pai": "art-2/inc-II",
+   "tipo": "alinea",
+   "rotulo": "f)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "ao menos 2 (dois) pneus murchos ou com ausência de rodas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II/ali-g",
+   "pai": "art-2/inc-II",
+   "tipo": "alinea",
+   "rotulo": "g)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "sem placas ou identificação; ou",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II/ali-h",
+   "pai": "art-2/inc-II",
+   "tipo": "alinea",
+   "rotulo": "h)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "depositado em partes fracionadas, como carroceria ou chassi.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O tempo de abandonodo veículo será contado a partir de denúncia feita por qualquer cidadão.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O tempo de abandono do veículo será contado a partir da comunicação do estado de abandono, que poderá ser formulada:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico/inc-I",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "por denúncia de qualquer cidadão;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico/inc-II",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "por comunicação voluntária do proprietário ou possuidor do veículo; ou",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico/inc-III",
+   "pai": "art-2/par-unico",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "por constatação dos agentes da administração pública.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Nos casos em que ficarcaracterizado o abandono, o veículo será identificado, e o proprietário seránotificado pelo órgão municipal competente, para que retire o veículo do logradouropúblico no prazo de 10 (dez) dias, sob pena de remoção.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Constatada a situação de abandono do veículo, e sendo possível a identificação de seu proprietário, procederá a Empresa Pública de Transporte e Circulação (EPTC) à sua notificação, concedendo-lhe o prazo de 10 (dez) dias para a retirada voluntária do veículo da via pública ou do estacionamento público, sob pena de remoção compulsória.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Casoo veículo não possua placas de identificação para a devida notificação, aremoçãoserá imediata.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Na hipótese de não ser possível a identificação do veículo, a remoção compulsória dar-se-á imediatamente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Oveículo removido será levado pelo órgão municipal competente para o depósito públicodo Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O veículo removido compulsoriamente será encaminhado para depósito ou outro local assim determinado pela EPTC, no qual permanecerá pelo prazo de 60 (sessenta) dias, às expensas de seu proprietário ou responsável.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-3",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Na hipótese de o veículo apresentar gravame judicial, a EPTC comunicará o juízo competente, dando-lhe ciência sobre o local em que se encontra e sobre o início da adoção dos procedimentos previstos nesta Lei, nos termos do art. 328 da Lei Federal nº 9.503, de 23 de setembro de 1997 – Código de Trânsito Brasileiro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "O disposto no § 1º deste artigo aplica-se, ainda, nas hipóteses de:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4/inc-I",
+   "pai": "art-3/par-4",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "abandono de reboques artesanais sem placas ou com numeração de chassi ilegível, de carrinhos de propulsão humana ou de carroças em situação de abandono; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4/inc-II",
+   "pai": "art-3/par-4",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "abandono de frações de veículos, tais como chassi, carroceria, baús ou quaisquer outros componentes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º-A",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "O proprietário de veículo que se enquadre nas hipóteses do art. 2º desta Lei fica autorizado a efetuar sua entrega voluntária à EPTC para fins de descarte mediante assinatura de termo de doação ou equivalente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-A/par-unico",
+   "pai": "art-3-A",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Formalizada a entrega voluntária e a doação, nos termos do caput deste artigo, a EPTC procederá à remoção do veículo, sem necessidade do cumprimento do prazo previsto no caput do art. 3º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-B",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º-B",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Na hipótese do proprietário ou responsável não providenciar a retirada do veículo do pátio ou depósito no prazo e na forma estabelecidos nesta Lei, será efetuada a baixa do seu registro, ficando a EPTC autorizada a adotar as seguintes providências, a seu critério e conforme o estado do bem:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-B/inc-I",
+   "pai": "art-3-B",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "leilão público ou modalidade equivalente, preferencialmente; ou",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-B/inc-II",
+   "pai": "art-3-B",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "encaminhamento para reciclagem ou inclusão em programa municipal de descarte de material daquela espécie, tratando-se de sucata.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-B/par-unico",
+   "pai": "art-3-B",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "VETADO.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "VETADO.",
+     "situacao": "vetado",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os valores recolhidos com base em leilão públicoou modalidade equivalente serão destinados aos cofres públicos do Município de PortoAlegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 14.239/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de suapublicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": [
+  {
+   "id": "art-2",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/inc-I",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/inc-II",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/par-unico",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3/par-1",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3/par-2",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-4/par-unico",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/inc-II/ali-a",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/inc-II/ali-b",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/inc-II/ali-c",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/inc-II/ali-d",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/inc-II/ali-e",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/inc-II/ali-f",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/inc-II/ali-g",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/inc-II/ali-h",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/par-unico/inc-I",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/par-unico/inc-II",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-2/par-unico/inc-III",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3/par-3",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3/par-4",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3/par-4/inc-I",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3/par-4/inc-II",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3-A",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3-A/par-unico",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3-B",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3-B/inc-I",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3-B/inc-II",
+   "desde": "2025-05-27"
+  },
+  {
+   "id": "art-3-B/par-unico",
+   "desde": "2025-05-27"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 50149,
+   "rotulo": "Lei municipal nº 14.239, de 27 de maio de 2025",
+   "data": "2025-05-27"
+  }
+ ]
+}

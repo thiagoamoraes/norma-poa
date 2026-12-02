@@ -1,8 +1,8 @@
 # Conferência DOPA × catálogo
 
-Gerado em 2026-11-30T01:07:40.176Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
+Gerado em 2026-12-02T01:13:06.146Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
 
-Edições lidas: 43 · normas no catálogo: 13 · ausentes: 4 · atos que só o DOPA traz: 2
+Edições lidas: 52 · normas no catálogo: 17 · ausentes: 0 · atos que só o DOPA traz: 3
 
 ## Publicadas há mais de 7 dias e ausentes do catálogo
 
@@ -10,17 +10,13 @@ Nenhuma.
 
 ## Publicadas há pouco e ainda não catalogadas
 
-| Norma | Publicada em | Republicação | Link |
-|---|---|---|---|
-| LEI Nº 14.701, DE 26 DE NOVEMBRO DE 2026. | 2026-11-27 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6243_ce_637960_1.pdf |
-| LEI Nº 14.702, DE 26 DE NOVEMBRO DE 2026. | 2026-11-27 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6243_ce_637965_1.pdf |
-| LEI Nº 14.703, DE 25 DE NOVEMBRO DE 2026. | 2026-11-27 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6243_ce_637967_1.pdf |
-| LEI COMPLEMENTAR Nº 1.082, DE 26 DE NOVEMBRO DE 2026. | 2026-11-27 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6243_ce_637947_1.pdf |
+Nenhuma.
 
 ## Atos que só o DOPA traz (fora do catálogo do SAPL)
 
 | Norma | Publicada em | Republicação | Link |
 |---|---|---|---|
+| Ordem de Serviço nº 21-2026 | 2026-12-01 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6251_cl_638398_1.pdf |
 | Ordem de Serviço nº 20-2026 | 2026-11-24 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6240_cl_637003_1.pdf |
 | RESOLUÇÃO DE MESA Nº 675, DE 21 DE OUTUBRO DE 2026. | 2026-11-18 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6237_cl_636411_1.pdf |
 

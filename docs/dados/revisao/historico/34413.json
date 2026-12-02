@@ -1,0 +1,535 @@
+{
+ "geradoEm": "2026-12-02T06:29:30.990Z",
+ "idSapl": 34413,
+ "rotulo": "Lei Complementar municipal nº 555, de 13 de julho de 2006",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "lc 555/2006@2006-07-13",
+   "data": "2006-07-13",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "lc 555/2006@2007-07-02",
+   "data": "2007-07-02",
+   "fonte": {
+    "idSapl": 34994,
+    "rotulo": "Lei Complementar municipal nº 574, de 02 de julho de 2007"
+   },
+   "comandosAplicados": 9
+  },
+  {
+   "indice": 2,
+   "id": "lc 555/2006@2015-02-09",
+   "data": "2015-02-09",
+   "fonte": {
+    "idSapl": 39901,
+    "rotulo": "Lei Complementar municipal nº 759, de 09 de fevereiro de 2015"
+   },
+   "comandosAplicados": 13
+  },
+  {
+   "indice": 3,
+   "id": "lc 555/2006@2023-03-17",
+   "data": "2023-03-17",
+   "fonte": {
+    "idSapl": 45690,
+    "rotulo": "Lei Complementar municipal nº 969, de 17 de março de 2023"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica proibido, no Município de Porto Alegre, ocigarros, cachimbos, cigarrilhas, charutos ou qualquer outro produto fumígeno, derivadoou não do tabaco, em recintos coletivos e em recintos de trabalho coletivo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "..................................................... .............................. ....................................... ............................................................",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Fica proibido, no Município de Porto Alegre, o uso de cigarros, cachimbos, cigarrilhas, charutos ou qualquer outro produto fumígeno, derivado ou não do tabaco, inclusive os dispositivos eletrônicos para fumar, em recintos coletivos e em recintos de trabalho coletivo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 969/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os responsáveis pelos recintos citados no “caput” deste artigoresponderão pelo cumprimento desta Lei Complementar.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Os responsáveis pelos recintos citados no “caput” deste artigo ficam obrigados a afixar, em locais bem visíveis desses recintos, cartazes com dimensões mínimas de 21cm (vinte e um centímetros) por 30cm (trinta centímetros), informando a proibição estabelecida nesta Lei Complementar, sob pena das sanções previstas no art. 3º desta Lei Complementar.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 574/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O disposto no “caput” deste artigo não se aplica às áreasdestinadas exclusivamente a esse fim, desde que devidamente isoladas e comconveniente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O disposto no “caput” deste artigo não se aplica às áreas destina das ao atendimento de fumantes, desde que devidamente isoladas e com areja mento conveniente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 574/2007"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Ex cetuam-se ao disposto no caput deste artigo:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2/inc-I",
+   "pai": "art-1/par-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "locais de cultos religiosos para cujos rituais haja o uso de produto fumígeno, derivado ou não do tabaco;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2/inc-II",
+   "pai": "art-1/par-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "locais reservados para a experimentação de produtos fumígenos, derivados ou não do tabaco, em estabelecimentos destinados especificamente à sua comercialização, desde que essa condição esteja anunciada, de forma clara, em sua entrada;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2/inc-III",
+   "pai": "art-1/par-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "estúdios e locais de filmagem ou gravação de produções audiovisuais, em caso de o uso de produto fumígeno ser necessário à produção da obra;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2/inc-IV",
+   "pai": "art-1/par-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "locais destinados à pesquisa e ao desenvolvimento de produtos fumígenos, derivados ou não do tabaco; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2/inc-V",
+   "pai": "art-1/par-2",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "instituições de tratamento de saúde que tenham pacientes autorizados a fumar pelos médicos que os assistam.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-3",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Nos locais referidos nos incisos do § 2º deste artigo, deverão ser adotadas condições de isolamento, ventilação e exaustão do ar e medidas de proteção ao trabalhador em relação à ex posição ao fumo, nos termos de normas editadas pelos Ministérios da Saúde e do Trabalho e Emprego.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para os efeitos desta Lei Complementar, serãoadotadas asseguintes definições:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "................................................. ..................................",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "recinto coletivo: local fechado e destinado a permanente utilizaçãosimultânea por várias pessoas, tais como casas de espetáculos, bares, restaurantes eestabelecimentos similares, estando excluídos do conceito os locais abertos ou ao arlivre, ainda que cercados ou de qualquer forma delimitados em seus contornos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "recinto coletivo: local público ou privado, acessível ao público em geral ou de uso coletivo, total ou parcialmente fechado em qualquer de seus lados por parede, divisória, teto, toldo ou telhado, de forma permanente ou provisória; e .................................................. ......................................",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "recinto de trabalho coletivo: área fechada, em qualquer local de trabalho,destinada à utilização simultânea por várias pessoas que nela exerçam, deformapermanente, suas atividades.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Aos infratores desta Lei, serão aplicadas as seguintessanções, em ordem progressiva, por reincidência:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Serão aplicadas as seguintes sanções no caso de infração ao disposto nesta Lei Complementar:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 574/2007"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": ".............................................................................. ..... ................................................................................................. .",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "multa de 200 UFMs (duzentas Unidades Financeiras Municipais);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "aos usuários de produtos fumígenos, advertência verbal, para que cessem o ato;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 574/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "suspensão do Alvará de Localização e do exercício das atividades por 30(trinta) dias, cumuladas com multa de 200 UFMs (duzentas Unidades Financeiras Municipais);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "aos responsáveis pelos recintos de que trata esta Lei Complementar que:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 574/2007"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "............................................................................. ............. .............................................................................................. ....",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II/ali-a",
+   "pai": "art-3/inc-II",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "não afixarem os cartazes estabelecidos no § 1º do art. 1º desta Lei Complementar: Financeiras Municipais);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 574/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II/ali-a/item-1",
+   "pai": "art-3/inc-II/ali-a",
+   "tipo": "item",
+   "rotulo": "1.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "advertência por escrito; ou",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 574/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II/ali-a/item-2",
+   "pai": "art-3/inc-II/ali-a",
+   "tipo": "item",
+   "rotulo": "2.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "no caso de reincidência, multa de 50 (cinqüenta) UFMs (Unidades",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 574/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II/ali-b",
+   "pai": "art-3/inc-II",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "não aplicarem o disposto no inc. I deste artigo, multa de 50 (cinqüenta) UFMs.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 574/2007"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "não impedirem o uso de produtos fumígenos, multa de 50 (cinquenta) UFMs.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 759/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "cancelamento definitivo do Alvará de Localização e Funcionamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei Complementar entra em vigor na data de suapublicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 34994,
+    "rotulo": "Lei Complementar municipal nº 574, de 02 de julho de 2007"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | operação \"indeterminado\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-32/par-1",
+    "art-32/par-2",
+    "art-32/par-3",
+    "art-32/par-4"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 39901,
+    "rotulo": "Lei Complementar municipal nº 759, de 09 de fevereiro de 2015"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

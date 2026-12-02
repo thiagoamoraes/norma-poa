@@ -1,0 +1,101 @@
+{
+ "geradoEm": "2026-12-02T06:29:31.297Z",
+ "idSapl": 36608,
+ "rotulo": "Lei municipal nº 10.838, de 11 de fevereiro de 2010",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10838/2010@2010-02-11",
+   "data": "2010-02-11",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10838/2010@2011-11-10",
+   "data": "2011-11-10",
+   "fonte": {
+    "idSapl": 37750,
+    "rotulo": "Lei municipal nº 11.153, de 10 de novembro de 2011"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica determinada a execução do Hino Nacional edo Hino Rio-Grandense nos jogos esportivos federados de caráter nacional ou internacionalrealizados no Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica determinada a execução do Hino Nacional em todos os jogos esportivos de caráter internacional e nos jogos da Seleção Brasileira, e fica facultada a execução do Hino Rio-Grandense em todos os jogos esportivos de caráter local, nacional ou internacional.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.153/2011"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A execução dosHinos ocorrerá antes do início dos jogos e poderá ser realizada ao vivo ousom mecânico.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As federações esportivas ou entidades queestiverem sediando os jogos serão responsáveis pela execução dos Hinos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de suapublicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

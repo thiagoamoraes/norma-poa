@@ -1,0 +1,94 @@
+{
+ "idSapl": 36200,
+ "rotulo": "Lei municipal nº 10.706, de 01 de julho de 2009",
+ "sha256Origem": "4795cdcf1bbd8f0f8393419dcd35e05fda8b609a0316cc2d508431a0698e1ea5",
+ "estruturadoEm": "2026-12-02T06:29:23.640Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10706",
+  "ano": "2009",
+  "data": "2009-07-01",
+  "epigrafe": "LEI Nº 10.706, DE 1º DE JULHO DE 2009.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Olívio Bernardes Machado, RuaPaulo Giovanni Neumann da Silva, Rua Manoel Pedro de Souza, Rua Elsa VianaRua Cecília Castro de Oliveira os logradouros não cadastrados conhecidos,respectivamente, como Rua Um – Vila São Pedro –, Rua J – Vila São Pedro–, Rua I – Vila São Pedro –, Rua D – Vila São Pedro – e Rua K– Vila São Pedro –, localizados no Bairro Partenon.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovoue eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 1ºde julho de 2009.\nJosé Fogaça,\nPrefeito.\nMárcio Bins Ely,\nSecretário do Planejamento Municipal.\nRegistre-se epublique-se.\nClóvisMagalhães,\nSecretárioMunicipal de Gestão e\nAcompanhamentoEstratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam denominados os seguintes logradouros nãocadastrados localizados no Bairro Partenon, nos termos da Lei Complementarde maio de 1994, e alterações posteriores:"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "Rua OlívioBernardes Machado, o logradouro conhecido como Rua Um – Vila São Pedro –; IIstyle=\"font-size:12.0pt;letter-spacing:1.0pt\">– Rua Paulo Giovanni Neumanno logradouro conhecido como Rua J – Vila São Pedro –;"
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "Rua Manoel Pedro de Souza, ologradouro conhecido como Rua I – Vila São Pedro –;"
+  },
+  {
+   "id": "art-1/inc-III",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "Rua Elsa Viana de Oliveira, ologradouro conhecido como Rua D – Vila São Pedro –; e"
+  },
+  {
+   "id": "art-1/inc-IV",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "Rua Cecília Castro de Oliveira, ologradouro conhecido como Rua K – Vila São Pedro."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "EstaLei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 6,
+   "cobertura": 0.962,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "II –",
+     "naOrigem": "III"
+    },
+    {
+     "rotulo": "III –",
+     "naOrigem": "IV"
+    },
+    {
+     "rotulo": "IV –",
+     "naOrigem": "V"
+    }
+   ]
+  }
+ }
+}

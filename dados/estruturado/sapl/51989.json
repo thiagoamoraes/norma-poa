@@ -1,0 +1,71 @@
+{
+ "idSapl": 51989,
+ "rotulo": "Lei municipal nº 14.702, de 26 de novembro de 2026",
+ "sha256Origem": "5575051358851f770ba9f2e551b3616f0809d01670e9281a7551e3891b6ff5be",
+ "estruturadoEm": "2026-12-02T06:29:23.237Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "14702",
+  "ano": "2026",
+  "data": "2026-11-26",
+  "epigrafe": "PLL Nº 198/26",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "cabecalhoTexto": "LEI Nº 14.702, DE 26 DE NOVEMBRO DE 2026.",
+ "ementa": "Inclui o evento Corrida Milhas da Virada no Anexo II da Lei nº 10.903, de 31 de maio de 2010 – Calendário de Eventos de Porto Alegre e Calendário Mensal de Atividades de Porto Alegre –, no dia 31 de dezembro.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 26 de novembro de 2026.\nSebastião Melo,\nPrefeito de Porto Alegre.\nRegistre-se e publique-se.\nJhonny Prado,\nProcurador-Geral do Município.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluído o evento Corrida Milhas da Virada no Anexo II da Lei nº 10.903, de 31 de maio de 2010, no dia 31 de dezembro."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\nDEZEMBRO\nPERÍODO            EVENTO             DESCRIÇÃO E LOCAL DO EVENTO\nDia 31    CORRIDA MILHAS DA VIRADA A Corrida Milhas da Virada consolidou-se\ncomo um evento de relevante impacto\nesportivo, social e institucional para Porto\nAlegre, encerrando o ano com uma\ncelebração que integra esporte, lazer,\nentretenimento e ocupação qualificada do\nespaço urbano.\nLocal: Pontal Shopping"
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_preservado_nao_interpretado"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.979,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 10,
+     "caracteres": 373,
+     "graficoOuTitulo": false
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

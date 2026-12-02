@@ -1,15 +1,15 @@
 # Estruturação — relatório
 
-Gerado em 2026-11-30T09:33:52.005Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
+Gerado em 2026-12-02T06:29:23.736Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
 
 Uma norma só é **aceita** quando passa em todas as conferências: cabeçalho igual ao do catálogo (número, data, tipo), artigos numerados sem salto, rótulos iguais aos do texto de origem, nenhum texto fora da árvore, fecho presente. O resto vai para **revisar**, com o motivo.
 
-Textos baixados: 4752 · com texto extraído e estruturados: 4679
+Textos baixados: 4998 · com texto extraído e estruturados: 4984
 
 | Situação | Normas | % |
 |---|---|---|
-| aceita | 4166 | 89% |
-| revisar | 513 | 11% |
+| aceita | 4388 | 88% |
+| revisar | 596 | 12% |
 
 ## Por época (corte: sanção da LC 611, 03/02/2009)
 
@@ -17,8 +17,8 @@ Antes do corte a técnica legislativa era outra: falhas de compilação são esp
 
 | Época | Aceitas | A revisar | Taxa de aceitação |
 |---|---|---|---|
-| recente | 3964 | 217 | 94.8% |
-| antiga | 202 | 296 | 40.6% |
+| recente | 4185 | 293 | 93.5% |
+| antiga | 203 | 303 | 40.1% |
 
 ## Revisão humana
 
@@ -26,12 +26,12 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Situação | Recentes | Antigas | Total |
 |---|---|---|---|
-| aceita motor | 3964 | 202 | 4166 |
+| aceita motor | 4185 | 203 | 4388 |
 | aceita humano | 0 | 0 | 0 |
 | corrigida | 0 | 0 | 0 |
 | defeito de fonte | 0 | 0 | 0 |
 | encaminhada | 0 | 0 | 0 |
-| pendente | 217 | 296 | 513 |
+| pendente | 293 | 303 | 596 |
 | desatualizada | 0 | 0 | 0 |
 
 
@@ -40,18 +40,18 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Motivo | Normas |
 |---|---|
-| `rotulo_nao_confere_com_a_origem` | 71 |
-| `data_diverge_do_catalogo` | 46 |
-| `cabecalho_nao_reconhecido` | 34 |
-| `sem_fecho` | 32 |
+| `rotulo_nao_confere_com_a_origem` | 83 |
+| `fecho_com_texto_demais` | 68 |
+| `data_diverge_do_catalogo` | 47 |
+| `cabecalho_nao_reconhecido` | 36 |
+| `sem_fecho` | 36 |
 | `promulgacao_parcial` | 21 |
 | `tabela_no_corpo` | 17 |
-| `sem_artigos` | 15 |
-| `bloco_sem_fechamento_de_aspas` | 14 |
+| `sem_artigos` | 16 |
+| `bloco_sem_fechamento_de_aspas` | 15 |
 | `endereco_repetido` | 10 |
-| `fecho_com_texto_demais` | 9 |
+| `bloco_de_alteracao_sem_dono` | 9 |
 | `numero_diverge_do_catalogo` | 9 |
-| `bloco_de_alteracao_sem_dono` | 8 |
 | `trecho_nao_localizado_na_origem` | 8 |
 | `rotulo_embutido_no_texto` | 8 |
 | `texto_fora_da_arvore` | 6 |
@@ -64,20 +64,20 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Motivo | Normas | % do total |
 |---|---|---|
-| `rotulo_nao_confere_com_a_origem` | 267 | 5.7% |
-| `cabecalho_nao_reconhecido` | 246 | 5.3% |
-| `sem_fecho` | 163 | 3.5% |
-| `trecho_nao_localizado_na_origem` | 61 | 1.3% |
-| `bloco_de_alteracao_sem_dono` | 53 | 1.1% |
-| `tabela_no_corpo` | 51 | 1.1% |
-| `texto_fora_da_arvore` | 51 | 1.1% |
-| `fecho_com_texto_demais` | 49 | 1% |
-| `data_diverge_do_catalogo` | 49 | 1% |
-| `sem_artigos` | 45 | 1% |
+| `rotulo_nao_confere_com_a_origem` | 279 | 5.6% |
+| `cabecalho_nao_reconhecido` | 252 | 5.1% |
+| `sem_fecho` | 171 | 3.4% |
+| `fecho_com_texto_demais` | 111 | 2.2% |
+| `trecho_nao_localizado_na_origem` | 61 | 1.2% |
+| `bloco_de_alteracao_sem_dono` | 54 | 1.1% |
+| `tabela_no_corpo` | 51 | 1% |
+| `texto_fora_da_arvore` | 51 | 1% |
+| `sem_artigos` | 50 | 1% |
+| `data_diverge_do_catalogo` | 50 | 1% |
 | `promulgacao_parcial` | 34 | 0.7% |
-| `bloco_sem_fechamento_de_aspas` | 31 | 0.7% |
+| `bloco_sem_fechamento_de_aspas` | 32 | 0.6% |
 | `rotulo_embutido_no_texto` | 15 | 0.3% |
-| `endereco_repetido` | 12 | 0.3% |
+| `endereco_repetido` | 12 | 0.2% |
 | `alteracao_sem_aspas_nao_delimitada` | 9 | 0.2% |
 | `numero_diverge_do_catalogo` | 9 | 0.2% |
 | `tipo_sem_suporte` | 8 | 0.2% |
@@ -147,13 +147,13 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 
 | Aviso | Normas | % do total |
 |---|---|---|
-| `tem_anexo` | 947 | 20.2% |
-| `anexo_preservado_nao_interpretado` | 518 | 11.1% |
-| `anexo_grafico_nao_lido` | 437 | 9.3% |
-| `cabecalho_fora_do_padrao` | 248 | 5.3% |
-| `texto_de_ocr` | 80 | 1.7% |
-| `revogacao_nao_interpretada` | 69 | 1.5% |
-| `paragrafo_numerado_sem_irmao` | 27 | 0.6% |
+| `tem_anexo` | 949 | 19% |
+| `anexo_preservado_nao_interpretado` | 519 | 10.4% |
+| `anexo_grafico_nao_lido` | 438 | 8.8% |
+| `cabecalho_fora_do_padrao` | 252 | 5.1% |
+| `texto_de_ocr` | 81 | 1.6% |
+| `revogacao_nao_interpretada` | 70 | 1.4% |
+| `paragrafo_numerado_sem_irmao` | 27 | 0.5% |
 | `dispositivo_muito_longo` | 21 | 0.4% |
 | `possivel_dispositivo_embutido` | 16 | 0.3% |
 
@@ -355,31 +355,107 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - Lei municipal nº 11.149, de 03 de novembro de 2011 (`37731`): endereco_repetido
 - Lei municipal nº 11.145, de 26 de outubro de 2011 (`37717`): data_diverge_do_catalogo
 - Lei municipal nº 11.135, de 03 de outubro de 2011 (`37649`): tabela_no_corpo
+- Lei municipal nº 11.133, de 22 de setembro de 2011 (`37618`): fecho_com_texto_demais
+- Lei municipal nº 11.112, de 17 de agosto de 2011 (`37484`): fecho_com_texto_demais
 - Lei municipal nº 11.110, de 11 de agosto de 2011 (`37469`): rotulo_nao_confere_com_a_origem
 - Lei municipal nº 11.108, de 09 de agosto de 2011 (`37465`): sem_artigos, sem_fecho
 - Lei municipal nº 11.101, de 25 de julho de 2011 (`37432`): tabela_no_corpo
 - Lei municipal nº 11.091, de 22 de junho de 2011 (`37376`): data_diverge_do_catalogo
+- Lei municipal nº 11.087, de 21 de junho de 2011 (`37371`): fecho_com_texto_demais
+- Lei municipal nº 11.086, de 21 de junho de 2011 (`37370`): fecho_com_texto_demais
+- Lei municipal nº 11.085, de 21 de junho de 2011 (`37369`): fecho_com_texto_demais
+- Lei municipal nº 11.077, de 30 de maio de 2011 (`37334`): fecho_com_texto_demais
+- Lei municipal nº 11.076, de 30 de maio de 2011 (`37333`): fecho_com_texto_demais
 - Lei municipal nº 11.116, de 28 de maio de 2011 (`37332`): data_diverge_do_catalogo
 - Lei municipal nº 11.073, de 16 de maio de 2011 (`37309`): tabela_no_corpo
+- Lei municipal nº 11.071, de 16 de maio de 2011 (`37307`): fecho_com_texto_demais
+- Lei municipal nº 11.064, de 13 de abril de 2011 (`37256`): fecho_com_texto_demais
 - Lei municipal nº 11.062, de 06 de abril de 2011 (`37250`): rotulo_nao_confere_com_a_origem
 - Lei municipal nº 11.058, de 11 de março de 2011 (`37211`): cabecalho_nao_reconhecido, sem_fecho
+- Lei municipal nº 11.055, de 28 de janeiro de 2011 (`37160`): fecho_com_texto_demais
+- Lei municipal nº 11.054, de 28 de janeiro de 2011 (`37159`): fecho_com_texto_demais
+- Lei municipal nº 11.053, de 26 de janeiro de 2011 (`37154`): fecho_com_texto_demais
+- Lei municipal nº 11.051, de 26 de janeiro de 2011 (`37152`): fecho_com_texto_demais
 - Lei municipal nº 11.047, de 26 de janeiro de 2011 (`37148`): rotulo_embutido_no_texto
 - Lei municipal nº 11.025, de 30 de dezembro de 2010 (`37095`): cabecalho_nao_reconhecido, sem_artigos, sem_fecho
 - Lei municipal nº 11.024, de 28 de dezembro de 2010 (`37089`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 11.021, de 22 de dezembro de 2010 (`37078`): fecho_com_texto_demais
+- Lei municipal nº 11.017, de 17 de dezembro de 2010 (`37069`): fecho_com_texto_demais
+- Lei municipal nº 11.016, de 17 de dezembro de 2010 (`37068`): fecho_com_texto_demais
+- Lei municipal nº 11.015, de 17 de dezembro de 2010 (`37067`): fecho_com_texto_demais
 - Lei municipal nº 11.005, de 13 de dezembro de 2010 (`37055`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.995, de 07 de dezembro de 2010 (`37031`): fecho_com_texto_demais, rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.994, de 07 de dezembro de 2010 (`37030`): fecho_com_texto_demais
+- Lei municipal nº 10.993, de 07 de dezembro de 2010 (`37029`): fecho_com_texto_demais
+- Lei municipal nº 10.992, de 07 de dezembro de 2010 (`37028`): fecho_com_texto_demais
+- Lei municipal nº 10.991, de 07 de dezembro de 2010 (`37027`): fecho_com_texto_demais
+- Lei municipal nº 10.990, de 07 de dezembro de 2010 (`37026`): fecho_com_texto_demais
 - Lei municipal nº 10.986, de 06 de dezembro de 2010 (`37021`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.971, de 01 de novembro de 2010 (`36975`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.950, de 30 de agosto de 2010 (`36898`): fecho_com_texto_demais
+- Lei municipal nº 10.949, de 30 de agosto de 2010 (`36897`): fecho_com_texto_demais
+- Lei municipal nº 10.948, de 30 de agosto de 2010 (`36896`): fecho_com_texto_demais
+- Lei municipal nº 10.947, de 30 de agosto de 2010 (`36895`): fecho_com_texto_demais
+- Lei municipal nº 10.946, de 30 de agosto de 2010 (`36894`): fecho_com_texto_demais
+- Lei municipal nº 10.945, de 30 de agosto de 2010 (`36893`): fecho_com_texto_demais
 - Lei municipal nº 10.939, de 02 de agosto de 2010 (`36854`): bloco_sem_fechamento_de_aspas
 - Lei municipal nº 10.936, de 27 de julho de 2010 (`36847`): fecho_com_texto_demais
+- Lei municipal nº 10.935, de 27 de julho de 2010 (`36846`): fecho_com_texto_demais
+- Lei municipal nº 10.934, de 27 de julho de 2010 (`36845`): fecho_com_texto_demais
 - Lei municipal nº 10.933, de 14 de julho de 2010 (`36823`): fecho_com_texto_demais
+- Lei municipal nº 10.932, de 14 de julho de 2010 (`36822`): fecho_com_texto_demais
 - Lei municipal nº 10.931, de 14 de julho de 2010 (`36821`): rotulo_embutido_no_texto, rotulo_nao_confere_com_a_origem
 - Lei municipal nº 10.930, de 14 de julho de 2010 (`36820`): rotulo_embutido_no_texto
+- Lei municipal nº 10.925, de 24 de junho de 2010 (`36801`): fecho_com_texto_demais
+- Lei municipal nº 10.924, de 24 de junho de 2010 (`36800`): fecho_com_texto_demais
+- Lei municipal nº 10.923, de 24 de junho de 2010 (`36799`): fecho_com_texto_demais
+- Lei municipal nº 10.922, de 24 de junho de 2010 (`36798`): fecho_com_texto_demais
+- Lei municipal nº 10.921, de 24 de junho de 2010 (`36797`): fecho_com_texto_demais
 - Lei municipal nº 10.920, de 24 de junho de 2010 (`36796`): sem_fecho
+- Lei municipal nº 10.916, de 15 de junho de 2010 (`36786`): fecho_com_texto_demais
+- Lei municipal nº 10.915, de 15 de junho de 2010 (`36785`): fecho_com_texto_demais
+- Lei municipal nº 10.914, de 15 de junho de 2010 (`36784`): fecho_com_texto_demais
+- Lei municipal nº 10.913, de 15 de junho de 2010 (`36783`): fecho_com_texto_demais
+- Lei municipal nº 10.912, de 09 de junho de 2010 (`36778`): fecho_com_texto_demais, bloco_de_alteracao_sem_dono
+- Lei municipal nº 10.911, de 09 de junho de 2010 (`36777`): fecho_com_texto_demais
+- Lei municipal nº 10.905, de 31 de maio de 2010 (`36765`): fecho_com_texto_demais
 - Lei municipal nº 10.904, de 31 de maio de 2010 (`36764`): fecho_com_texto_demais
 - Lei municipal nº 10.903, de 31 de maio de 2010 (`36763`): endereco_repetido
+- Lei municipal nº 10.898, de 25 de maio de 2010 (`36751`): sem_fecho
+- Lei municipal nº 10.897, de 25 de maio de 2010 (`36750`): sem_fecho
+- Lei municipal nº 10.896, de 24 de maio de 2010 (`36749`): sem_fecho
+- Lei municipal nº 10.895, de 24 de maio de 2010 (`36748`): fecho_com_texto_demais
+- Lei municipal nº 10.894, de 24 de maio de 2010 (`36747`): fecho_com_texto_demais
+- Lei municipal nº 10.889, de 18 de maio de 2010 (`36736`): fecho_com_texto_demais
+- Lei municipal nº 10.877, de 15 de abril de 2010 (`36701`): fecho_com_texto_demais
+- Lei municipal nº 10.861, de 22 de março de 2010 (`36670`): fecho_com_texto_demais
+- Lei municipal nº 10.821, de 19 de janeiro de 2010 (`36573`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.810, de 08 de janeiro de 2010 (`36542`): cabecalho_nao_reconhecido, rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.802, de 29 de dezembro de 2009 (`36525`): cabecalho_nao_reconhecido, sem_artigos, sem_fecho
+- Lei municipal nº 10.793, de 18 de dezembro de 2009 (`36505`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.777, de 26 de novembro de 2009 (`36469`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.758, de 16 de outubro de 2009 (`36401`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.757, de 14 de outubro de 2009 (`36393`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.738, de 30 de julho de 2009 (`36283`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.734, de 28 de julho de 2009 (`36276`): fecho_com_texto_demais
+- Lei municipal nº 10.728, de 15 de julho de 2009 (`36254`): fecho_com_texto_demais
+- Lei municipal nº 10.725, de 13 de julho de 2009 (`36238`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.703, de 03 de julho de 2009 (`36214`): data_diverge_do_catalogo
+- Lei municipal nº 10.706, de 01 de julho de 2009 (`36200`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.689, de 10 de junho de 2009 (`36164`): rotulo_nao_confere_com_a_origem
+- Lei municipal nº 10.687, de 29 de maio de 2009 (`36150`): bloco_sem_fechamento_de_aspas
+- Lei municipal nº 10.654, de 02 de março de 2009 (`36035`): fecho_com_texto_demais
+- Lei municipal nº 10.653, de 02 de março de 2009 (`36034`): fecho_com_texto_demais
+- Lei municipal nº 10.652, de 02 de março de 2009 (`36033`): fecho_com_texto_demais
+- Lei municipal nº 10.651, de 02 de março de 2009 (`36032`): fecho_com_texto_demais
+- Lei municipal nº 10.650, de 02 de março de 2009 (`36031`): fecho_com_texto_demais
+- Lei municipal nº 10.649, de 02 de março de 2009 (`36030`): fecho_com_texto_demais
+- Lei municipal nº 10.648, de 02 de março de 2009 (`36029`): fecho_com_texto_demais
+- Lei municipal nº 10.647, de 02 de março de 2009 (`36028`): fecho_com_texto_demais
 
 ## Fila de revisão — antigas (antes da LC 611; revisão humana esperada)
 
-
+Mostrando 300 de 303.
 
 - Lei Orgânica nº 1, de 03 de abril de 1990 (`25277`): cabecalho_nao_reconhecido, tipo_sem_suporte, sem_fecho, rotulo_nao_confere_com_a_origem
 - Lei Orgânica nº 1, de 15 de dezembro de 1970 (`16471`): cabecalho_nao_reconhecido, tipo_sem_suporte, fecho_com_texto_demais, trecho_nao_localizado_na_origem, rotulo_nao_confere_com_a_origem, bloco_de_alteracao_sem_dono
@@ -407,9 +483,12 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - Emenda à Lei Orgânica nº 2, de 31 de março de 1992 (`26405`): rotulo_nao_confere_com_a_origem, bloco_de_alteracao_sem_dono
 - Emenda à Lei Orgânica nº 13, de 25 de novembro de 1977 (`19330`): cabecalho_nao_reconhecido, sem_fecho
 - Emenda à Lei Orgânica nº 11, de 15 de dezembro de 1970 (`16472`): cabecalho_nao_reconhecido, sem_fecho, texto_fora_da_arvore, trecho_nao_localizado_na_origem, rotulo_nao_confere_com_a_origem
+- Lei Complementar municipal nº 609, de 08 de janeiro de 2009 (`35948`): fecho_com_texto_demais
+- Lei Complementar municipal nº 608, de 08 de janeiro de 2009 (`35947`): fecho_com_texto_demais
 - Lei Complementar municipal nº 606, de 29 de dezembro de 2008 (`35933`): alteracao_sem_aspas_nao_delimitada
 - Lei Complementar municipal nº 604, de 29 de dezembro de 2008 (`35931`): data_diverge_do_catalogo
 - Lei Complementar municipal nº 584, de 27 de dezembro de 2007 (`35288`): rotulo_nao_confere_com_a_origem
+- Lei Complementar municipal nº 582, de 17 de dezembro de 2007 (`35266`): fecho_com_texto_demais
 - Lei Complementar municipal nº 577, de 16 de outubro de 2007 (`35123`): rotulo_embutido_no_texto
 - Lei Complementar municipal nº 544, de 26 de janeiro de 2006 (`34142`): data_diverge_do_catalogo
 - Lei Complementar municipal nº 540, de 29 de dezembro de 2005 (`34079`): bloco_sem_fechamento_de_aspas
@@ -482,6 +561,7 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - Lei Complementar municipal nº 349, de 13 de junho de 1995 (`28092`): rotulo_nao_confere_com_a_origem
 - Lei Complementar municipal nº 347, de 30 de maio de 1995 (`28080`): cabecalho_nao_reconhecido, sem_fecho, rotulo_nao_confere_com_a_origem
 - Lei Complementar municipal nº 346, de 17 de abril de 1995 (`28047`): cabecalho_nao_reconhecido, rotulo_nao_confere_com_a_origem
+- Lei Complementar municipal nº 345, de 17 de abril de 1995 (`28046`): cabecalho_nao_reconhecido, sem_artigos, sem_fecho
 - Lei Complementar municipal nº 344, de 20 de março de 1995 (`28021`): cabecalho_nao_reconhecido, sem_fecho, rotulo_nao_confere_com_a_origem
 - Lei Complementar municipal nº 342, de 09 de março de 1995 (`28014`): cabecalho_nao_reconhecido, rotulo_nao_confere_com_a_origem
 - Lei Complementar municipal nº 340, de 12 de janeiro de 1995 (`27973`): cabecalho_nao_reconhecido, sem_fecho, tabela_no_corpo, rotulo_nao_confere_com_a_origem
@@ -495,8 +575,10 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - Lei Complementar municipal nº 328, de 27 de julho de 1994 (`27707`): cabecalho_nao_reconhecido, fecho_com_texto_demais, rotulo_nao_confere_com_a_origem, bloco_de_alteracao_sem_dono
 - Lei Complementar municipal nº 326, de 11 de julho de 1994 (`27684`): cabecalho_nao_reconhecido, sem_fecho, bloco_sem_fechamento_de_aspas
 - Lei Complementar municipal nº 325, de 07 de julho de 1994 (`27682`): cabecalho_nao_reconhecido, fecho_com_texto_demais, rotulo_nao_confere_com_a_origem
+- Lei Complementar municipal nº 324, de 25 de maio de 1994 (`27605`): cabecalho_nao_reconhecido, sem_artigos, sem_fecho
 - Lei Complementar municipal nº 323, de 25 de maio de 1994 (`27604`): cabecalho_nao_reconhecido, sem_fecho, rotulo_nao_confere_com_a_origem
 - Lei Complementar municipal nº 320, de 02 de maio de 1994 (`27569`): cabecalho_nao_reconhecido, rotulo_nao_confere_com_a_origem
+- Lei Complementar municipal nº 318, de 28 de março de 1994 (`27533`): cabecalho_nao_reconhecido, sem_artigos, sem_fecho
 - Lei Complementar municipal nº 317, de 22 de março de 1994 (`27526`): rotulo_nao_confere_com_a_origem
 - Lei Complementar municipal nº 316, de 20 de janeiro de 1994 (`27475`): cabecalho_nao_reconhecido, fecho_com_texto_demais, tabela_no_corpo, rotulo_embutido_no_texto, texto_fora_da_arvore, trecho_nao_localizado_na_origem, rotulo_nao_confere_com_a_origem, bloco_de_alteracao_sem_dono
 - Lei Complementar municipal nº 315, de 06 de janeiro de 1994 (`27459`): fecho_com_texto_demais, rotulo_nao_confere_com_a_origem
@@ -675,5 +757,3 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - Lei Complementar municipal nº 24, de 16 de julho de 1976 (`18490`): cabecalho_nao_reconhecido, sem_artigos, sem_fecho
 - Lei Complementar municipal nº 23, de 09 de julho de 1976 (`18469`): cabecalho_nao_reconhecido, sem_artigos, sem_fecho
 - Lei Complementar municipal nº 17, de 02 de dezembro de 1975 (`18218`): cabecalho_nao_reconhecido, sem_artigos, sem_fecho
-- Lei Complementar municipal nº 12, de 07 de janeiro de 1975 (`17878`): rotulo_nao_confere_com_a_origem
-- Lei Complementar municipal nº 10, de 22 de março de 1974 (`17547`): cabecalho_nao_reconhecido, sem_artigos, sem_fecho

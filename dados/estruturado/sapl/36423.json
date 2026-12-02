@@ -1,0 +1,65 @@
+{
+ "idSapl": 36423,
+ "rotulo": "Lei municipal nº 10.767, de 29 de outubro de 2009",
+ "sha256Origem": "a2b3c748f7dfda7b4622cf86e223fb4ae218472c2936de703c9d91ed0ac82040",
+ "estruturadoEm": "2026-12-02T06:29:23.495Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10767",
+  "ano": "2009",
+  "data": "2009-10-29",
+  "epigrafe": "LEI Nº 10.767, DE 29 DE OUTUBRO DE 2009.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Proíbe a criação, a manutenção ealimentação de pombos domésticos em vias, praças, prédios e locais de acesso públicona zona urbana do Município de Porto Alegre e estabelece penalidades paraseudescumprimento.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTOALEGRE Façosaber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere oinciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29de outubro de 2009.\nJosé Fogaça,\nPrefeito.\nCarlos Garcia,\nSecretário Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica proibida a criação, a manutenção ealimentação de pombos domésticos (Columba Livia) em vias, praças, prédios elocais de acesso público na zona urbana do Município de Porto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O descumprimento ao disposto nesta Leiacarretaráao infrator:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "advertência; e IIna reincidência."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de suapublicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.947,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

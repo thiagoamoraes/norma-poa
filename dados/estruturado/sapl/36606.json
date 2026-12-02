@@ -1,0 +1,136 @@
+{
+ "idSapl": 36606,
+ "rotulo": "Lei municipal nº 10.836, de 11 de fevereiro de 2010",
+ "sha256Origem": "ee14cdf82890fe2295b79c106d2c297c643839350426f4099ec5c7ba12a94fba",
+ "estruturadoEm": "2026-12-02T06:29:23.384Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10836",
+  "ano": "2010",
+  "data": "2010-02-11",
+  "epigrafe": "LEI Nº 10.836, DE 11 DE FEVEREIRO DE 2010.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Permite ao Oficial de Justiça lotado na comarcado Município de Porto Alegre, quando estiver cumprindo mandado judicial, livreestacionamento e parada de seu veículo particular e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTOALEGRE Faço saber que aMunicipal aprovou e eu, no uso das atribuições que me confere o inciso IIdo artigo 94da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 11 de fevereiro de 2010.\nJosé Fogaça,\nPrefeito.\nLuiz Afonso dosSantos Senna,\nSecretárioMunicipal dos Transportes.\nRegistre-se epublique-se.\nClóvisMagalhães,\nSecretárioMunicipal de Gestão e\nAcompanhamentoEstratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica permitido ao Oficial de Justiça lotado nacomarca do Município de Porto Alegre, quando estiver cumprindo mandado judicial, livreestacionamento e parada de seu veículo particular, conforme a Lei Federalnº 9.503, de23 de setembro de 1997 – Código de Trânsito Brasileiro (CTB) –, e alteraçõesposteriores."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "VETADO.",
+   "vetado": true
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "A permanência do veículo no local doestacionamento será permitida pelo tempo máximo de 60 (sessenta) minutos,podendo serprorrogado 1 (uma) vez, pelo mesmo período, se necessário ao cumprimento do mandadojudicial."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Para beneficiar-se do disposto nesta Lei, oOficial de Justiça deverá:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "estar cumprindo mandadojudicial nolocal;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "cadastrar o veículo junto aoórgão competente do Executivo Municipal;"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "identificar o veículopor meiode uma placa afixada no painel dianteiro, contendo:"
+  },
+  {
+   "id": "art-2/inc-III/ali-a",
+   "pai": "art-2/inc-III",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "texto": "a inscrição “Estado do Rio Grandedo Sul – Poder Judiciário – Oficial de Justiça em serviço”; e"
+  },
+  {
+   "id": "art-2/inc-III/ali-b",
+   "pai": "art-2/inc-III",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "texto": "o número de matrícula doOficial deJustiça;"
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "manter sinalização deemergência do veículo acionada durante o tempo em que durar o cumprimentodo mandadojudicial."
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Sempre que solicitado, o Oficial de Justiçadeverá apresentar ao agente de trânsito mandado judicial que comprove o referido no inc.I do “caput” deste artigo."
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Para fins do disposto no inc. II do “caput”deste artigo, o Oficial de Justiça poderá cadastrar somente 1 (um) veículode troca desse, ficará responsável pela atualização do respectivo cadastro."
+  },
+  {
+   "id": "art-2/par-3",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "texto": "Os custos para confecção e afixação daplacareferida no inc. III do “caput” deste artigo serão de responsabilidade doOficial de Justiça interessado."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 14,
+   "cobertura": 0.966,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

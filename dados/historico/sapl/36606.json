@@ -1,0 +1,407 @@
+{
+ "geradoEm": "2026-12-02T06:29:31.293Z",
+ "idSapl": 36606,
+ "rotulo": "Lei municipal nº 10.836, de 11 de fevereiro de 2010",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10836/2010@2010-02-11",
+   "data": "2010-02-11",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10836/2010@2014-12-08",
+   "data": "2014-12-08",
+   "fonte": {
+    "idSapl": 39761,
+    "rotulo": "Lei municipal nº 11.735, de 08 de dezembro de 2014"
+   },
+   "comandosAplicados": 10
+  },
+  {
+   "indice": 2,
+   "id": "l 10836/2010@2022-08-05",
+   "data": "2022-08-05",
+   "fonte": {
+    "idSapl": 44144,
+    "rotulo": "Lei municipal nº 13.213, de 05 de agosto de 2022"
+   },
+   "comandosAplicados": 5
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica permitido ao Oficial de Justiça lotado nacomarca do Município de Porto Alegre, quando estiver cumprindo mandado judicial, livreestacionamento e parada de seu veículo particular, conforme a Lei Federalnº 9.503, de23 de setembro de 1997 – Código de Trânsito Brasileiro (CTB) –, e alteraçõesposteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Fica permitido ao oficial de justiça lotado na comarca do Município de Porto Alegre, no cumprimento de mandato judicial, bem como ao oficial do Ministério Público no cumprimento de diligências profissionais, livre estacionamento e parada de seu veículo particular, conforme a Lei Federal nº 9.503, de 23 de setembro de 1997 – Código de Trânsito Brasileiro (CTB) –, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.213/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "VETADO.",
+     "situacao": "vetado",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A permanência do veículo no local doestacionamento será permitida pelo tempo máximo de 60 (sessenta) minutos,podendo serprorrogado 1 (uma) vez, pelo mesmo período, se necessário ao cumprimento do mandadojudicial.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "A permanência do veículo no local do estacionamento será permitida pelo tempo máximo de 60 (sessenta) minutos, podendo ser prorrogado 1 (uma) vez, pelo mesmo período, se necessário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.735/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para beneficiar-se do disposto nesta Lei, oOficial de Justiça deverá:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "São condições para beneficiar-se do disposto nesta Lei:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.735/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "estar cumprindo mandadojudicial nolocal;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "estar cumprindo mandado judicial no local, se oficial de justiça, ou diligência do Ministério Público, se secretário de diligências do Ministério Público;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.735/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "cadastrar o veículo junto aoórgão competente do Executivo Municipal;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "identificar o veículopor meiode uma placa afixada no painel dianteiro, contendo:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-III/ali-a",
+   "pai": "art-2/inc-III",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a inscrição “Estado do Rio Grandedo Sul – Poder Judiciário – Oficial de Justiça em serviço”; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "a inscrição ‘Estado do Rio Grande do Sul – Poder Judiciário – oficial de justiça em serviço’ ou ‘Estado do Rio Grande do Sul – Ministério Público – secretário de diligências em serviço’; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.735/2014"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "a inscrição ‘Estado do Rio Grande do Sul – Poder Judiciário – oficial de justiça em serviço’ ou ‘Estado do Rio Grande do Sul – Ministério Público – oficial do Ministério Público em serviço’; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.213/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-III/ali-b",
+   "pai": "art-2/inc-III",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "o número de matrícula doOficial deJustiça;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "o número da matrícula do oficial de justiça ou do secretário de diligências;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.735/2014"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "o número da matrícula do oficial de justiça ou do oficial do Ministério Público.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.213/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "manter sinalização deemergência do veículo acionada durante o tempo em que durar o cumprimentodo mandadojudicial.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "manter sinalização de emergência do veículo acionada durante o tempo em que durar o cumprimento do mandado judicial ou da diligência.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.735/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Sempre que solicitado, o Oficial de Justiçadeverá apresentar ao agente de trânsito mandado judicial que comprove o referido no inc.I do “caput” deste artigo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Sempre que solicitado, o oficial de justiça ou o secretário de diligências deverão apresentar ao agente de trânsito mandado judicial ou ordem de serviço do Ministério Público, que comprove o referido no inc. I do caput deste artigo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.735/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para fins do disposto no inc. II do “caput”deste artigo, o Oficial de Justiça poderá cadastrar somente 1 (um) veículode troca desse, ficará responsável pela atualização do respectivo cadastro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Para fins do disposto no inc. II do caput deste artigo, o oficial de justiça e o secretário de diligências poderão cadastrar somente 1 (um) veículo e, em caso de troca desse, ficarão responsáveis pela atualização do respectivo cadastro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.735/2014"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Para os fins do disposto no inc. II do caput deste artigo, o oficial de justiça e o oficial do Ministério Público poderão cadastrar somente 1 (um) veículo e, em caso de troca desse, ficarão responsáveis pela atualização do respectivo cadastro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.213/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-3",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os custos para confecção e afixação daplacareferida no inc. III do “caput” deste artigo serão de responsabilidade doOficial de Justiça interessado.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Os custos para confecção e afixação da placa referida no inc. III do caput deste artigo serão de responsabilidade do oficial de justiça ou do secretário de diligências interessados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.735/2014"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Os custos para confecção e afixação da placa referida no inc. III do caput deste artigo serão de responsabilidade do oficial de justiça ou do oficial do Ministério Público interessados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.213/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 39761,
+    "rotulo": "Lei municipal nº 11.735, de 08 de dezembro de 2014"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 44144,
+    "rotulo": "Lei municipal nº 13.213, de 05 de agosto de 2022"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

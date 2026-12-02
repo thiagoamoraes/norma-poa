@@ -1,0 +1,2335 @@
+{
+ "geradoEm": "2026-12-02T06:29:31.214Z",
+ "idSapl": 36254,
+ "rotulo": "Lei municipal nº 10.728, de 15 de julho de 2009",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10728/2009@2009-07-15",
+   "data": "2009-07-15",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10728/2009@2012-05-09",
+   "data": "2012-05-09",
+   "fonte": {
+    "idSapl": 38218,
+    "rotulo": "Lei municipal nº 11.270, de 09 de maio de 2012"
+   },
+   "comandosAplicados": 11
+  },
+  {
+   "indice": 2,
+   "id": "l 10728/2009@2017-09-19",
+   "data": "2017-09-19",
+   "fonte": {
+    "idSapl": 41359,
+    "rotulo": "Lei municipal nº 12.305, de 19 de setembro de 2017"
+   },
+   "comandosAplicados": 2
+  },
+  {
+   "indice": 3,
+   "id": "l 10728/2009@2021-03-03",
+   "data": "2021-03-03",
+   "fonte": {
+    "idSapl": 43064,
+    "rotulo": "Lei municipal nº 12.808, de 03 de março de 2021"
+   },
+   "comandosAplicados": 9
+  },
+  {
+   "indice": 4,
+   "id": "l 10728/2009@2021-12-23",
+   "data": "2021-12-23",
+   "fonte": {
+    "idSapl": 43566,
+    "rotulo": "Lei municipal nº 12.940, de 23 de dezembro de 2021"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 5,
+   "id": "l 10728/2009@2022-10-11",
+   "data": "2022-10-11",
+   "fonte": {
+    "idSapl": 44441,
+    "rotulo": "Lei municipal nº 13.268, de 11 de outubro de 2022"
+   },
+   "comandosAplicados": 5
+  },
+  {
+   "indice": 6,
+   "id": "l 10728/2009@2023-11-09",
+   "data": "2023-11-09",
+   "fonte": {
+    "idSapl": 47604,
+    "rotulo": "Lei municipal nº 13.714, de 09 de novembro de 2023"
+   },
+   "comandosAplicados": 9
+  },
+  {
+   "indice": 7,
+   "id": "l 10728/2009@2024-04-12",
+   "data": "2024-04-12",
+   "fonte": {
+    "idSapl": 48297,
+    "rotulo": "Lei municipal nº 13.899, de 12 de abril de 2024"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 8,
+   "id": "l 10728/2009@2024-12-02",
+   "data": "2024-12-02",
+   "fonte": {
+    "idSapl": 49511,
+    "rotulo": "Lei municipal nº 14.118, de 02 de dezembro de 2024"
+   },
+   "comandosAplicados": 8
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituído o Portal TransparênciaPortoAlegre, endereço eletrônico à disposição na Internet.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O acesso aoPortal Transparência Porto Alegre dar-se-á por meio de “link” inserido napágina inicial da Prefeitura Municipal de Porto Alegre, na Internet.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Portal Transparência Porto Alegre terá porfinalidade a divulgação das seguintes informações detalhadas acerca dos órgãos daAdministração Direta e Indireta do Executivo Municipal:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O Portal Transparência Porto Alegre tem por finalidade divulgar as seguintes informações detalhadas acerca dos órgãos da Administração Direta e das entidades da Administração Indireta do Executivo Municipal:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.270/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "receita;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "execução orçamentária e financeira;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "despesas de custeio;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "licitações;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-V",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "convênios ou instrumentos congêneres;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-VI",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "diárias e passagens;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-VII",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "quadro funcional; https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_10728_20090715_1.html                      1/22 14/10/2022 15:58                                                                    SIREL",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-VIII",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "folha de pagamento; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-IX",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IX –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "contratação de pessoal e de serviços.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-X",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "X –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "relatórios finais produzidos pela Divisão de Auditoria-Geral da Controladoria-Geral do Município.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.305/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Previamente à sua divulgação no Portal Transparência Porto Alegre, os relatórios produzidos pela Divisão de Auditoria-Geral da Controladoria-Geral do Município deverão ser submetidos à Procuradoria-Geral do Município e ao órgão ou à secretaria municipal a que correspondem, para que, no prazo de 90 (noventa) dias, sejam sanados possíveis erros formais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.305/2017"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 12.940/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-XI",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "XI –",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "nome completo, currículo e contato dos membros, regimento interno, atas e pautas e calendário de reuniões dos seguintes colegiados:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.268/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-XI/ali-a",
+   "pai": "art-2/inc-XI",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "Conselhos de Administração, Conselhos Fiscais, Comitês de Indicação e Comitês de Auditoria Estatutários das empresas estatais, nos termos da Lei Federal nº 13.303, de 30 de junho de 2016;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.268/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-XI/ali-b",
+   "pai": "art-2/inc-XI",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "Conselhos Deliberativos das autarquias municipais; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.268/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-XI/ali-c",
+   "pai": "art-2/inc-XI",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "Conselhos Municipais regulados pela Lei Complementar nº 661, de 7 de dezembro de 2010.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.268/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "O currículo dos membros dos colegiados referidos nas als. a, b e c do inc. XI do caput deste artigo deverá ser disponibilizado em formato padronizado, conforme regulamento a ser editado pelo Executivo Municipal, e conter, no mínimo, informações sobre o seu grau de instrução, sua formação acadêmica e seu histórico profissional nos setores público e privado.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.268/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-3",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 8,
+     "texto": "A divulgação prevista no inc. II do caput deste artigo, quando o recurso for objeto de emenda parlamentar, especificará os seguintes dados:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.118/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-3/inc-I",
+   "pai": "art-2/par-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 8,
+     "texto": "nome do autor da emenda;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.118/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-3/inc-II",
+   "pai": "art-2/par-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 8,
+     "texto": "valor total destinado pela emenda;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.118/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-3/inc-III",
+   "pai": "art-2/par-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 8,
+     "texto": "nome, razão social e número de inscrição no Cadastro Nacional de Pessoas Jurídicas da entidade beneficiada atualizados, em caso de emenda impositiva;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.118/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-3/inc-IV",
+   "pai": "art-2/par-3",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 8,
+     "texto": "data de pagamento à entidade beneficiada ou de realização da obra;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.118/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-3/inc-V",
+   "pai": "art-2/par-3",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 8,
+     "texto": "valor pago à entidade beneficiada ou custo final da execução da obra;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.118/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-3/inc-VI",
+   "pai": "art-2/par-3",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 8,
+     "texto": "plano de trabalho da entidade beneficiada; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.118/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-3/inc-VII",
+   "pai": "art-2/par-3",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 8,
+     "texto": "andamento do processo de pagamento, atualizado a cada 90 (noventa) dias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.118/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º-A",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "Deverá ser disponibilizado no Portal Transparência Porto Alegre, de forma visual e didática, o cronograma de execução das obras e dos serviços de zeladoria, que conterá as seguintes informações sobre os serviços a serem executados:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.714/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-I",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "o endereço da prestação do serviço;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.714/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-II",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "a duração da execução, com indicação de dia, mês e ano;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.714/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-III",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "o valor dos repasses realizados para a execução dos serviços; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.714/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-IV",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "o cronograma específico de eventual alteração dos serviços programados, com, no mínimo, 7 (sete) dias de antecedência da data da alteração.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.714/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/par-unico",
+   "pai": "art-2-A",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "As informações referidas neste artigo deverão ser:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.714/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/par-unico/inc-I",
+   "pai": "art-2-A/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "prestadas de forma objetiva e concisa;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.714/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/par-unico/inc-II",
+   "pai": "art-2-A/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "atualizadas mensalmente; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.714/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/par-unico/inc-III",
+   "pai": "art-2-A/par-unico",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "direcionadas por meio de um link em destaque na página principal do site da Prefeitura Municipal de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.714/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-B",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º-B",
+   "estados": [
+    {
+     "desde": 7,
+     "texto": "Deverá ser disponibilizada no Portal Transparência Porto Alegre a lista informativa da ordem de espera para as vagas escolares da Educação Infantil dos estabelecimentos da Rede Municipal de Ensino, inclusive para as creches conveniadas, nos termos da Lei nº 12.593, de 10 de setembro de 2019.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.899/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Toda a receita do Executivo Municipal deverá serdivulgada e atualizada mensalmente, no Portal Transparência Porto Alegre,detalhando suanatureza.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A receitaproveniente de transferências governamentais deverá ser tipificada por programas econvênios.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A execução orçamentária e financeira doExecutivo Municipal deverá ser divulgada e atualizada mensalmente, no PortalTransparência Porto Alegre, discriminando:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "despesa por códigos dos Programas Orçamentários;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-II",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "descrição da natureza das despesas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-III",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "orçamento atualizado, levando em consideraçãoos recursos consignados na Lei Orçamentária Anual e em seus créditos adicionais;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-IV",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "valor liquidado no ano considerado, paraexercícios encerrados, e valor pago até o mês considerado, para o exercício corrente;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-V",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "percentual de recursos liquidados comparados aosautorizados; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-VI",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "percentual de recursos pagos comparadosaosautorizados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As despesas de custeio do Executivo Municipaldeverão ser divulgadas e atualizadas mensalmente, no Portal TransparênciaPorto Alegre,discriminando:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-I",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "órgão;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "órgão ou entidade;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.270/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-II",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "objeto da despesa; https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_10728_20090715_1.html   2/22 14/10/2022 15:58                                                                    SIREL",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-III",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "quantidade; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-IV",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "valor correspondente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As seguintes informações sobre as licitaçõesrealizadas pelo Executivo Municipal deverão ser divulgadas e atualizadas semanalmente, noPortal Transparência Porto Alegre:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/inc-I",
+   "pai": "art-6",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "órgão;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "órgão ou entidade;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.270/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/inc-II",
+   "pai": "art-6",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "número da licitação e do processo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/inc-III",
+   "pai": "art-6",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "modalidade;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/inc-IV",
+   "pai": "art-6",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "objeto;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/inc-V",
+   "pai": "art-6",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "número de itens licitados;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/inc-VI",
+   "pai": "art-6",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "data, hora e local da abertura das propostas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/inc-VII",
+   "pai": "art-6",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "situação do processo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/inc-VIII",
+   "pai": "art-6",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "data, hora e local do julgamento das propostas; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/inc-IX",
+   "pai": "art-6",
+   "tipo": "inciso",
+   "rotulo": "IX –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "após o julgamento, discriminação do nomevalores da proposta vencedora, bem como de suas concorrentes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-1",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Asinformações deverão permanecer no Portal Transparência Porto Alegre pelo prazo mínimode 4 (quatro) anos após o encerramento da respectiva licitação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-2",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Juntoàs informações, deverá existir “link” para a solicitação, por meioeletrônico, da íntegra dos documentos relativos ao processo de licitação. https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_10728_20090715_1.html   3/22 14/10/2022 15:58                                                                    SIREL",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º-A",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Fica determinada a divulgação, no Portal Transparência Porto Alegre, das informações relativas às compras e às contratações realizadas pela Administração Direta e Indireta por meio de dispensa de licitação, sem prejuízo do disposto no art. 6º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.808/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-A/par-1",
+   "pai": "art-6-A",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "A divulgação de que trata o caput deste artigo será atualizada semanalmente e deverá conter as seguintes informações:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.808/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-A/par-1/inc-I",
+   "pai": "art-6-A/par-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "órgão público ou autarquia responsável pela contratação;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.808/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-A/par-1/inc-II",
+   "pai": "art-6-A/par-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "objeto do contrato;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.808/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-A/par-1/inc-III",
+   "pai": "art-6-A/par-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "nome, razão social e Cadastro Nacional de Pessoa Jurídica (CNPJ) da pessoa jurídica contratada;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.808/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-A/par-1/inc-IV",
+   "pai": "art-6-A/par-1",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "motivo da dispensa de licitação, inclusive com a base legal;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.808/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-A/par-1/inc-V",
+   "pai": "art-6-A/par-1",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "valor unitário; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.808/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-A/par-1/inc-VI",
+   "pai": "art-6-A/par-1",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "valor total do contrato.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.808/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-A/par-2",
+   "pai": "art-6-A",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "As informações de que trata este artigo serão disponibilizadas em ícone específico na página inicial do Portal Transparência Porto Alegre, com informações objetivas e concisas, de fácil acesso e visualização pela população.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.808/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As seguintes informações sobre os convênios ouinstrumentos congêneres que envolvam a transferência de recursos do Executivo Municipaldeverão ser divulgadas e atualizadas mensalmente, no Portal TransparênciaPorto Alegre:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-I",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "natureza;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-II",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "justificativa;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-III",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "órgão responsável pela sua gestão;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "órgão ou entidade responsável pela sua gestão;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.270/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-IV",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "nome do conveniado;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-V",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "número do convênio e do processo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-VI",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "valor do repasse;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-VII",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "valor da contrapartida, se houver;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-VIII",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "valor total do convênio ou instrumentocongênere; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-IX",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "IX –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "período de vigência.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-1",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Asinformações deverão permanecer no Portal Transparência Porto Alegre pelo prazo mínimode 4 (quatro) anos após o encerramento da vigência do convênio ou do instrumentocongênere pactuado.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-2",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "OExecutivo Municipal divulgará, mensalmente, a lista dos conveniados inadimplentes com ostermos do convênio ou instrumento congênere pactuado.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As seguintes informações sobre as diárias e aspassagens pagas a servidores públicos em viagens em razão do trabalho ou aeventuais em viagens no interesse do Executivo Municipal serão divulgadase atualizadasmensalmente, no Portal Transparência Porto Alegre:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/inc-I",
+   "pai": "art-8",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "órgão; https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_10728_20090715_1.html   4/22 14/10/2022 15:58                                                                    SIREL",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "órgão ou entidade;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.270/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/inc-II",
+   "pai": "art-8",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "nome do servidor;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/inc-III",
+   "pai": "art-8",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "cargo ou função;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/inc-IV",
+   "pai": "art-8",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "origem e destino de todos os trechos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/inc-V",
+   "pai": "art-8",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "período;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/inc-VI",
+   "pai": "art-8",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "justificativa; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/inc-VII",
+   "pai": "art-8",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "valores pagos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As seguintes informações sobre o quadrofuncional do Executivo Municipal, por órgão da Administração Direta e Indireta,identificando cargos providos e vagos, deverão ser divulgadas e atualizadassemestralmente, por meio de relatório, no Portal Transparência Porto Alegre:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "As seguintes informações sobre o quadro funcional do Executivo Municipal, por órgão da Administração Direta ou por entidade da Administração Indireta, identificando cargos providos e vagos, deverão ser divulgadas e atualizadas semestralmente, por meio de relatório, no Portal Transparência Porto Alegre:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.270/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-I",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "número total de funcionários:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-I/ali-a",
+   "pai": "art-9/inc-I",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "lotados;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-I/ali-b",
+   "pai": "art-9/inc-I",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "estatutários;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-I/ali-c",
+   "pai": "art-9/inc-I",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "celetistas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-I/ali-d",
+   "pai": "art-9/inc-I",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "cedidos, discriminando o órgão de destino;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-I/ali-e",
+   "pai": "art-9/inc-I",
+   "tipo": "alinea",
+   "rotulo": "e)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "com cargos em comissão; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-I/ali-f",
+   "pai": "art-9/inc-I",
+   "tipo": "alinea",
+   "rotulo": "f)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "com funções gratificadas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-II",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "número de estagiários lotados. https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_10728_20090715_1.html   5/22 14/10/2022 15:58                                                                    SIREL",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Arelação nominal dos detentores de cargos em comissão, de funções gratificadas e dosestagiários, por órgão do Executivo Municipal, deverá ser divulgada e atualizadamensalmente, no Portal Transparência Porto Alegre, discriminando:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "A relação nominal dos detentores de cargos em comissão, de funções gratificadas e dos estagiários, por órgão da Administração Direta e por entidade da Administração Indireta do Executivo Municipal, deverá ser divulgada e atualizada mensalmente, no Portal Transparência Porto Alegre, discriminando:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.270/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/inc-I",
+   "pai": "art-10",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "cargo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/inc-II",
+   "pai": "art-10",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "lotação; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/inc-III",
+   "pai": "art-10",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "padrão de remuneração.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10-A",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Será disponibilizada, no Portal Transparência Porto Alegre, a relação de todos os servidores municipais pertencentes aos órgãos da Administração Direta, bem como de todos os servidores municipais pertencentes às entidades da Administração Indireta mantidas ou controladas pelo Município de Porto Alegre, cedidos para outros órgãos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.270/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ovalor total da folha de pagamento, bem como o percentual de comprometimento da receita,com servidores ativos, inativos e cedidos por outros Poderes, especificando os valores porórgão do Executivo Municipal, deverá ser divulgado e atualizado mensalmente, no PortalTransparência Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O valor total da folha de pagamento, bem como o percentual de comprometimento da receita, com servidores ativos, inativos e cedidos por outros Poderes, especificando os valores por órgão da Administração Direta e por entidade da Administração Indireta do Executivo Municipal, deverá ser divulgado e atualizado mensalmente, no Portal Transparência Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.270/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Asseguintes informações sobre as contratações de pessoal e de serviços terceirizados eem caráter emergencial realizadas pelo Executivo Municipal deverão ser divulgadas eatualizadas mensalmente, no Portal Transparência Porto Alegre:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12/inc-I",
+   "pai": "art-12",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "natureza;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12/inc-II",
+   "pai": "art-12",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "justificativa;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12/inc-III",
+   "pai": "art-12",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "órgão responsável pela gestão;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "órgão ou entidade responsável pela gestão;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.270/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12/inc-IV",
+   "pai": "art-12",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "número do processo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12/inc-V",
+   "pai": "art-12",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "quantidade;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12/inc-VI",
+   "pai": "art-12",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "prazo de vigência do contrato;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12/inc-VII",
+   "pai": "art-12",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "remuneração individual; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12/inc-VIII",
+   "pai": "art-12",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "valor total de pagamento. https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_10728_20090715_1.html   6/22 14/10/2022 15:58                                                                    SIREL",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "OExecutivo Municipal poderá criar comissão ou grupo de trabalho formados por servidoresefetivos de diferentes órgãos da Administração Direta e Indireta, destinados ao estudoe à implementação do Portal Transparência Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O Executivo Municipal poderá criar comissão ou grupo de trabalho formado por servidores efetivos de diferentes órgãos da Administração Direta e entidades da Administração Indireta, destinado ao estudo e à implementação do Portal Transparência Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.270/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 14.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "OExecutivo Municipal terá o prazo de 180 (cento e oitenta) dias após a publicação destaLei para seu atendimento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-15",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 15.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "EstaLei entra em vigor na data da sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-16",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 16.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficamrevogadas as Leis nos:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-16/inc-I",
+   "pai": "art-16",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "8.480, de 27 de abril de 2000; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-16/inc-II",
+   "pai": "art-16",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "8.836, de 18 de dezembro de 2001.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 48297,
+    "rotulo": "Lei municipal nº 13.899, de 12 de abril de 2024"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.858, de 25 de junho de 2015\",\"tipoAto\":\"LEI\",\"numero\":\"11858\",\"ano\":\"2015\",\"chave\":\"l 11858/2015\"}, versão: l 10728/2009) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 12.593, de 10 de setembro de 2019\",\"tipoAto\":\"LEI\",\"numero\":\"12593\",\"ano\":\"2019\",\"chave\":\"l 12593/2019\"}, versão: l 10728/2009) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 12.593, de 10 de setembro de 2019\",\"tipoAto\":\"LEI\",\"numero\":\"12593\",\"ano\":\"2019\",\"chave\":\"l 12593/2019\"}, versão: l 10728/2009)",
+   "enderecos": [
+    "art-2-A",
+    "art-2",
+    "art-2/par-unico"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-2",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-I",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-II",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-III",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-IV",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-V",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-VI",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-VII",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-VIII",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-IX",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-X",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/par-unico",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-XI",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-XI/ali-a",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-XI/ali-b",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/inc-XI/ali-c",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/par-2",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2-A",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2-A/inc-I",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2-A/inc-II",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2-A/inc-III",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2-A/inc-IV",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2-A/par-unico",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2-A/par-unico/inc-I",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2-A/par-unico/inc-II",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2-A/par-unico/inc-III",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/par-3",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/par-3/inc-I",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/par-3/inc-II",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/par-3/inc-III",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/par-3/inc-IV",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/par-3/inc-V",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/par-3/inc-VI",
+   "desde": "2024-04-12"
+  },
+  {
+   "id": "art-2/par-3/inc-VII",
+   "desde": "2024-04-12"
+  }
+ ]
+}
