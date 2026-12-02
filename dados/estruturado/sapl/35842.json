@@ -1,0 +1,83 @@
+{
+ "idSapl": 35842,
+ "rotulo": "Lei municipal nº 10.576, de 10 de novembro de 2008",
+ "sha256Origem": "20eaac2ac664a40b5ffa8ac4b0bb23eceaa1c3a79e31dcde329e375255de87e5",
+ "estruturadoEm": "2026-12-02T09:19:25.368Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10576",
+  "ano": "2008",
+  "data": "2008-11-10",
+  "epigrafe": "LEI Nº 10.576, de 10 de novembro de 2008.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Institui o Monumento Batalhão Suez, emhomenagem aos integrantes do 5º, do 13º e do 20º Contingentes do BatalhãoSuez.",
+ "preambulo": null,
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de novembro de 2008.\nEliseu Santos,\nPrefeito, em exercício.\nMiguel Wedy,\nSecretário Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.\nAnexo à Lei nº 10.576\nPIRÂMIDE DE QUATRO LADOS:\nFRENTE: Foto do Canal de Suez e imagem simbolizando o soldado brasileiro.\nLATERAIS: Brasão de Armas do Exército Brasileiro e, em cada face, um triângulo com arelação dos nomes dos componentes de um dos três Contingentes.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o Monumento Batalhão Suez em homenagem aosintegrantes do 5º, do 13º e do 20º Contingentes do Batalhão Suez, formadossoldados gaúchos."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "O Monumento Batalhão Suez terá a forma de pirâmide, será construído emconcreto, fixado ao solo com o mesmo material, conforme croqui em anexo, eparte central da Praça Batalhão Suez, no Bairro Praia de Belas."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Uma das faces do Monumento Batalhão Suez conterá uma foto do Canaluma imagem simbolizando o soldado brasileiro, e cada uma das demais facesconterá oBrasão de Armas do Exército Brasileiro e, dentro do desenho de um triângulo, arelação de nomes dos soldados de um dos três Contingentes relacionados no“caput” deste artigo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os recursos para a construção e para a manutenção doMonumento de que trata esta Lei serão angariados pela Associação Brasileira deIntegrantes do Batalhão Suez do Estado do Rio Grande do Sul, por meio de parcerias."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 5,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    }
+   ]
+  }
+ }
+}

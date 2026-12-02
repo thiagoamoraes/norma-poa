@@ -1,0 +1,88 @@
+{
+ "idSapl": 35738,
+ "rotulo": "Lei municipal nº 10.534, de 11 de setembro de 2008",
+ "sha256Origem": "3150c0b7c66bd042ccc15e13ac1d5b09eeabc22c246542066e56437ce6136ca1",
+ "estruturadoEm": "2026-12-02T09:19:25.553Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10534",
+  "ano": "2008",
+  "data": "2008-09-11",
+  "epigrafe": "LEI Nº 10.534, DE 11 DE SETEMBRO DE 2008.",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "veto_derrubado",
+   "baseLegal": null
+  }
+ },
+ "ementa": "Institui o dia 14 de novembro deDia Municipal da Prevenção e do Controle do Diabetes Mellitus, que passa aCalendário Oficial de Eventos do Município de Porto Alegre.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o § 7º do art. 77 da LeiOrgânica do Município de Porto Alegre, que a Câmara Municipal manteve o Projeto vetadopelo Prefeito Municipal e eu promulgo o dispositivo da Lei nº 10.534, de 11 de setembrode 2008, como segue: ...",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 4 DE NOVEMBRO DE 2008.\nVer. Sebastião Melo,\nPresidente.\nRegistre-se e publique-se:\nVer. Ervino Besson,\n1º Secretário.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Na data referida no “caput” do art. 1º desta Lei,deverão ser promovidas, dentre outras, as seguintes atividades visando à divulgação eà orientação da comunidade sobre a necessidade de prevenir e controlar o DiabetesMellitus:"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "caminhada pela prevenção e pelo controle do Diabetes Mellitus;"
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "testes de glicemia;"
+  },
+  {
+   "id": "art-1/inc-III",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "campanhas;"
+  },
+  {
+   "id": "art-1/inc-IV",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "palestras; e"
+  },
+  {
+   "id": "art-1/inc-V",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "texto": "debates. ..."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "promulgacao_parcial",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 6,
+   "cobertura": 0.949,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    }
+   ]
+  }
+ }
+}
