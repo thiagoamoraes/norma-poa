@@ -1,0 +1,79 @@
+{
+ "geradoEm": "2026-12-03T06:28:47.228Z",
+ "idSapl": 35019,
+ "rotulo": "Lei municipal nº 10.229, de 02 de agosto de 2007",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10229/2007@2007-08-02",
+   "data": "2007-08-02",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10229/2007@2010-01-28",
+   "data": "2010-01-28",
+   "fonte": {
+    "idSapl": 36585,
+    "rotulo": "Lei municipal nº 10.825, de 28 de janeiro de 2010"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica denominado Beco das Gérberas o logradouronão-cadastrado, conhecido como Travessa A – Rua Prof. Clemente Pinto –,localizado no bairro Teresópolis, nos termos da Lei Complementar nº 320, de 2 de maio de1994, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica denominado Travessa das Gérberas ologradouro não cadastrado conhecido como Travessa A – Rua Prof. Clemente Pinto–, localizado no Bairro Teresópolis, nos termos da Lei Complementar nº 320, de 2 demaio de 1994, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.825/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 36585,
+    "rotulo": "Lei municipal nº 10.825, de 28 de janeiro de 2010"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

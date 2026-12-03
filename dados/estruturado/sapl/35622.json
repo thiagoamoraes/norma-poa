@@ -1,0 +1,84 @@
+{
+ "idSapl": 35622,
+ "rotulo": "Lei municipal nº 10.481, de 02 de julho de 2008",
+ "sha256Origem": "1820fd5a18a683383cd881ad518151d2167268a543e08e793b688a2a0074ce74",
+ "estruturadoEm": "2026-12-03T06:28:40.842Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10481",
+  "ano": "2008",
+  "data": "2008-07-02",
+  "epigrafe": "LEI Nº 10.481, de 2 de julho de 2008.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera o “caput” e acrescenta §3°no art. 65 da Lei nº 6.310, de 28 de dezembro de 1988, e alterações posteriores,dispondo sobre a gratificação de incentivo à produtividade ao servidor queatividades de lançamento de tributo, arrecadação, execução e controle da receita, dadespesa, de empenho e preparo de pagamento.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 2 de julho de 2008.\nJosé Fogaça,\nPrefeito.\nSônia Vaz Pinto,\nSecretária Municipal de Administração.\nRegistre-se e publique-se.\nVirgílio Costa,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico, em exercício.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "No art. 65 da Lei nº 6.310, de 28 de dezembrode 1988, ealterações posteriores, fica alterado o “caput”, e acrescentado § 3º,conforme segue:",
+   "blocoDeAlteracao": "“Art. 65. Pelo exercício de atividades de lançamento de tributo, arrecadação,execução e controle da receita, despesa, empenho e de preparo de pagamento, o servidorterá direito a uma gratificação de incentivo à arrecadação, em valor variável entreos correspondentes às funções gratificadas de níveis 2 (dois) a 6 (seis),enquanto semantiver nessa situação, nas condições e critérios a serem estabelecidos porInstrução Normativa.\n...\n§ 3° As atividades e os graus variáveis da gratificação serão ordenadospor meio de Instrução Normativa editada pelo Diretor-Geral da Autarquia, observados osseguintes critérios:\nI – o grau de comprometimento das unidades organizacionais em que os servidorestenham exercício, para as atividades descritas no “caput” deste artigo;\nII – as atividades desenvolvidas pelos servidores; e\nIII – a freqüência e habitualidade no desempenho das atividades.” (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A vantagem de que trata esta Lei será incorporada aosproventos de aposentadoria do funcionário, nos termos do inc. I do art. 40Complementar nº 478, de 26 de setembro de 2002, e alterações posteriores."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Na hipótese de percepção de valores relativos a funçõesgratificadas de diversos níveis, o funcionário fará jus à incorporação daquela demaior nível, desde que percebida por, no mínimo, 1 (um) ano."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As despesas decorrentes da aplicação desta Leiconta de dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação, surtindoseus efeitos pecuniários a contar da designação formal por meio de Portaria."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.969,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art5º"
+    }
+   ]
+  }
+ }
+}

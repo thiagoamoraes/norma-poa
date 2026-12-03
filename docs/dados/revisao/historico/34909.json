@@ -1,0 +1,128 @@
+{
+ "geradoEm": "2026-12-03T06:28:49.909Z",
+ "idSapl": 34909,
+ "rotulo": "Lei municipal nº 10.185, de 15 de maio de 2007",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10185/2007@2007-05-15",
+   "data": "2007-05-15",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10185/2007@2007-12-27",
+   "data": "2007-12-27",
+   "fonte": {
+    "idSapl": 35284,
+    "rotulo": "Lei municipal nº 10.336, de 27 de dezembro de 2007"
+   },
+   "comandosAplicados": 2
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica alterada a ementa da Lei nº 9.952, de 4 de abril de2006, conforme segue: “Autoriza o Poder Executivo a contratar operação de crédito até o limite de R$133.205.658,57 (cento e trinta e três milhões, duzentos e cinco mil, seiscentos ecinqüenta e oito reais e cinqüenta e sete centavos) com a Caixa EconômicaFederal e dáoutras providências.” (NR)",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica autorizado o Poder Executivo a contratar com a Caixa EconômicaFederal operação de crédito até o limite de R$ 182.953.171,38 (cento e oitenta e doismilhões, novecentos e cinqüenta e três mil, cento e setenta e um reais e trinta e oitocentavos), com recursos de terceiros, dentro do Programa de Aceleração doCrescimento– PAC –, do Governo Federal, que será implementado pelo Departamento Municipalde Água e Esgotos – DMAE.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.336/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "A contrapartida do Município será de R$ 56.740.841,19(cinqüentae seis milhões, setecentos e quarenta mil, oitocentos e quarenta e um reais e dezenovecentavos).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.336/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica alterado o art. 1º da Lei nº 9.952, de 2006, conformesegue: “Art. 1º Fica autorizado o Poder Executivo a contratar com a Caixa EconômicaFederal operação de crédito até o limite de R$ 133.205.658,57 (cento e trinta e trêsmilhões, duzentos e cinco mil, seiscentos e cinqüenta e oito reais e cinqüenta e setecentavos), com recursos de terceiros, para a modalidade esgotamento sanitário do ProgramaSaneamento para Todos, que será implementado pelo Departamento Municipal de Água eEsgotos – DMAE.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A contrapartida do Município será de R$ 54.122.551,04(cinqüentae quatro milhões, cento e vinte e dois mil, quinhentos e cinqüenta e um reais e quatrocentavos).” (NR)",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 35284,
+    "rotulo": "Lei municipal nº 10.336, de 27 de dezembro de 2007"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

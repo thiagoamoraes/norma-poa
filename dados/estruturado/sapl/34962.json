@@ -1,0 +1,78 @@
+{
+ "idSapl": 34962,
+ "rotulo": "Lei municipal nº 10.206, de 20 de junho de 2007",
+ "sha256Origem": "1599547eb8e8a7bf2f22d9d3f088d6442c73dcb3a7af7e307f10ef73137f1a55",
+ "estruturadoEm": "2026-12-03T06:28:41.535Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10206",
+  "ano": "2007",
+  "data": "2007-06-20",
+  "epigrafe": "LEI Nº 10.206, de 20 de junho de 2007.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera a Lei nº 7.084, de 11 dejunho de 1992,alterada pela Lei nº 8.874, de 8 de janeiro do 2002, alterando condição exigida para acontratação da execução de obras, elaboração de projetos, prestação de serviços efornecimentos em geral ao Município de Porto Alegre, e revoga a Lei nº 8.874, de 8 dejaneiro de 2002.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 20 de junho de 2007.\nEliseu Santos,\nPrefeito, em exercício.\nCristiano Tatsch,\nSecretário Municipal da Fazenda.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Na Lei nº 7.084, de 11 de junho de 1992, alterada pela Leinº 8.874, de 8 de janeiro de 2002, fica incluído o Anexo Declaração, anexoe fica alterado o inc. IV do art. 1º, passando a vigorar com a seguinte redação:",
+   "blocoDeAlteracao": "“Art. 1º ...\n...\nIV – declaração de que cumpre o disposto no inc. XXXIII do art. 7º daConstituição Federal, firmada pelo licitante nos termos do modelo anexo aesta Lei.\n...” (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica revogada a Lei nº 8.874, de 8 de janeirode 2002."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO\nDECLARAÇÃO\nRef.: ............................... (identificação da licitação ou contratação)\n.........................................., inscrição no CNPJ nº.........................., por intermédio de seu representante legal, o(a) Sr.(a)...................................., portador(a) da Carteira de Identidade nº............................. e do CPF nº ............................., DECLARA, parafins de cumprimento ao disposto no inc. XXXIII do art. 7º da ConstituiçãoFederal, quenão emprega menor de 18 (dezoito) anos em trabalho noturno, perigoso ou insalubre e nãoemprega menor de 16 (dezesseis) anos, bem como que comunicará à AdministraçãoMunicipal qualquer fato ou evento superveniente que altere a atual situação.\n*Ressalva: (...) emprega menor, a partir de 14 (quatorze) anos, na condição deaprendiz.\n.........................., ..... de ....................... de 20......\n................................................\nAssinatura e carimbo da empresa\n* Em caso afirmativo, assinalar a ressalva acima."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_preservado_nao_interpretado"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.972,
+   "blocosDeAlteracao": 1,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 8,
+     "caracteres": 1013,
+     "graficoOuTitulo": false
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

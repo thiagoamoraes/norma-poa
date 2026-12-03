@@ -1,0 +1,394 @@
+{
+ "geradoEm": "2026-12-03T06:28:47.290Z",
+ "idSapl": 35620,
+ "rotulo": "Lei municipal nº 10.479, de 02 de julho de 2008",
+ "baseConferida": true,
+ "anexosNoOriginal": [
+  {
+   "rotulo": "ANEXO",
+   "grafico": false
+  }
+ ],
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10479/2008@2008-07-02",
+   "data": "2008-07-02",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10479/2008@2023-09-29",
+   "data": "2023-09-29",
+   "fonte": {
+    "idSapl": 47274,
+    "rotulo": "Lei municipal nº 13.641, de 29 de setembro de 2023"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica atribuída Gratificação Mensal por Exercício deAtividades Perigosas, no percentual de 30% (trinta por cento), calculado sobre ovencimento básico do respectivo cargo, aos Agentes de Fiscalização lotadosSecretaria Municipal da Produção, Indústria e Comércio – SMIC – quedesempenhem atividades externas e em condições de risco à vida.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica atribuída Gratificação Mensal por Exercício de Atividades Perigosas, no percentual de 30% (trinta por cento), calculado sobre o vencimento básico do respectivo cargo, aos Agentes de Fiscalização lotados na Secretaria Municipal de Desenvolvimento Econômico e Turismo e na Secretaria Municipal de Transparência e Controladoria que desempenhem atividades externas e em condições de risco à vida.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.641/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Caracterizam atividades externas e em condições de risco àvida aquelas que, no combate ao crime organizado, são desempenhadas pelosAgentes deFiscalização por meio de:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "vistorias:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-a",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "das atividades de ambulantes;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-b",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "do comércio e depósito de gás liquefeito de petróleo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I/ali-c",
+   "pai": "art-2/inc-I",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "da venda de fogos de artifício e produtos químicos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "apreensão de mercadorias ilegais, com a remoção, o transporte e oarmazenamento respectivos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "controle de desmanches de veículos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "controle de ferros-velhos, depósitos de fios e sucatas em geral;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-V",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "combate à prostituição infantil; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-VI",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "combate ao consumo de bebida alcoólica por menores em casas noturnas epostos de combustíveis.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A comprovação de que o Agente de Fiscalizaçãodesempenhaatividades externas e em condições de risco à vida será mensal, mediante preenchimentodo Atestado de Efetividade no Exercício de Atividades Perigosas, conformemodelo anexo aesta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Atestado de Efetividade no Exercício de Atividades Perigosas e oFrequência do Agente de Fiscalização serão mensalmente expedidos pela respectivachefia da Seção de Fiscalização à Equipe de Registro e Desenvolvimento – ERD– da SMIC.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "À ERD cabem:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2/inc-I",
+   "pai": "art-3/par-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "elaborar os Mapas de Freqüência;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2/inc-II",
+   "pai": "art-3/par-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "atestar os Mapas de Frequência; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2/inc-III",
+   "pai": "art-3/par-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "comandar o pagamento da Gratificação por Exercício de AtividadesPerigosas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As despesas decorrentes da aplicação desta Leiconta das dotações orçamentárias próprias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica o Executivo Municipal autorizado a abrircréditossuplementares necessários para a cobertura das despesas decorrentes da aplicação destaLei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 47274,
+    "rotulo": "Lei municipal nº 13.641, de 29 de setembro de 2023"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 10479/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 10479/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 10479/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 10479/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 10479/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 10479/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 10479/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 10479/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 10479/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.400, de 27 de dezembro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11400\",\"ano\":\"2012\",\"chave\":\"l 11400/2012\"}, versão: l 10479/2008) | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-4",
+    "art-6/par-2",
+    "art-7/par-unico",
+    "art-10/inc-IV",
+    "art-10/inc-IX",
+    "art-10/par-7",
+    "art-10/par-8",
+    "art-10/par-9",
+    "art-4-A/inc-VIII/ali-g",
+    "art-14/inc-III",
+    "art-10/inc-XIII",
+    "art-10/inc-XIV",
+    "art-10/inc-XV",
+    "art-10/inc-XVI",
+    "art-4-A/inc-II/ali-e"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-4",
+   "desde": "2023-09-29"
+  }
+ ]
+}

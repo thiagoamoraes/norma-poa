@@ -1,0 +1,66 @@
+{
+ "idSapl": 35626,
+ "rotulo": "Lei municipal nº 10.483, de 03 de julho de 2008",
+ "sha256Origem": "1ff33ae8967c3779bfaf5b689892dd829ce9880b296c7bea079ee74e54d3c7bf",
+ "estruturadoEm": "2026-12-03T06:28:40.832Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10483",
+  "ano": "2008",
+  "data": "2008-07-03",
+  "epigrafe": "LEI N° 10.483, de 3 de julho de 2008.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera o art. 1º da Lei nº 8.689, de 28 dedezembro de 2000, e alterações posteriores, incluindo o posto de confiançaDiretor-Geral do Hospital de Pronto Socorro (HPS), da Secretaria Municipal(SMS), no rol daqueles a quem se atribui verba de representação, e revogao inc. IXdesse artigo, excluindo desse rol o posto de Coordenador-Geral do Gabinete(GTUR), do Gabinete do Prefeito.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 3 de julho de 2008.\nJosé Fogaça,\nPrefeito.\nSônia Vaz Pinto,\nSecretária Municipal de Administração.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluído o inc. XVI no art. 1º da Lei nº8.689, de 28de dezembro de 2000, e alterações posteriores, que passa a vigorar com a seguinteredação:",
+   "blocoDeAlteracao": "“Art. 1º ...\n...\nXVI – Diretor-Geral do Hospital de Pronto Socorro (HPS), da SecretariaMunicipalde Saúde (SMS);\n...” (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As despesas decorrentes da aplicação desta Leiconta de dotação orçamentária própria."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Fica revogado o inc. IX do art. 1º da Lei nº 8.689, de2000, e alterações posteriores."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.955,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

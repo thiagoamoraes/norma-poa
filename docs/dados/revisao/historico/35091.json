@@ -1,0 +1,630 @@
+{
+ "geradoEm": "2026-12-03T06:28:47.234Z",
+ "idSapl": 35091,
+ "rotulo": "Lei municipal nº 10.260, de 28 de setembro de 2007",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10260/2007@2007-09-28",
+   "data": "2007-09-28",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10260/2007@2010-01-21",
+   "data": "2010-01-21",
+   "fonte": {
+    "idSapl": 36575,
+    "rotulo": "Lei municipal nº 10.823, de 21 de janeiro de 2010"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 2,
+   "id": "l 10260/2007@2014-11-20",
+   "data": "2014-11-20",
+   "fonte": {
+    "idSapl": 39732,
+    "rotulo": "Lei municipal nº 11.719, de 20 de novembro de 2014"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 3,
+   "id": "l 10260/2007@2014-12-19",
+   "data": "2014-12-19",
+   "fonte": {
+    "idSapl": 39795,
+    "rotulo": "Lei municipal nº 11.747, de 19 de dezembro de 2014"
+   },
+   "comandosAplicados": 4
+  },
+  {
+   "indice": 4,
+   "id": "l 10260/2007@2023-09-21",
+   "data": "2023-09-21",
+   "fonte": {
+    "idSapl": 47235,
+    "rotulo": "Lei Complementar municipal nº 985, de 21 de setembro de 2023"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica regido por esta Lei o estacionamento temporário deveículos, mediante pagamento, em vias e logradouros públicos de uso comum.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica autorizado o Município de Porto Alegre aexplorardireta ou indiretamente os locais públicos destinados a estacionamento temporário deveículos, doravante denominado estacionamento temporário remunerado.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A arrecadação da exploração de que trata o “caput”deste artigo será recolhida ao Erário Municipal, constituindo receita do Município dePorto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Executivo Municipal fixará a retribuição pecuniáriadevida pelo usuário dos locais destinados a estacionamento temporário remunerado.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Executivo Municipal poderá, para fins de definição de valores cobrados,medir o tempo de uso dos locais destinados a estacionamento temporário remunerado em horaou fração.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O condutor deficiente físico portador do Selo Universal de CarrosAdaptados, deuso exclusivo de paraplégicos, fica excluído da retribuição pecuniária deque trata o“caput” deste artigo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-3",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Fica assegurado ao usuário do estacionamento temporário remunerado odireito de receber, em 2 (duas) vias, o comprovante da retribuição pecuniária devida.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.823/2010"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.747/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica facultada ao Executivo Municipal a liberação depagamento e/ou controle do estacionamento temporário aos sábados, domingosno horário compreendido entre dezenove horas e sete horas, de segunda a sexta-feira.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os projetos para demarcação de estacionamentotemporárioremunerado, acompanhados da indicação de sua localização, da estimativa dado custo inicial e de manutenção, serão submetidos previamente à aprovaçãoLegislativo Municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.719/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Município de Porto Alegre poderá, sob a forma deconvênio, contratar com entidades interessadas a exploração, o controle eafiscalização do estacionamento temporário remunerado em área determinada.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-unico",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Município de Porto Alegre poderá destinar fração dearrecadação a entidades com as quais venha a contratar a exploração, o controle e afiscalização do estacionamento temporário remunerado.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º-A",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Fica o responsável pela exploração de estacionamento temporário remunerado, Município de Porto Alegre ou entidade contratada, obrigado a fornecer ao usuário, sempre em 2 (duas) vias, recibo da retribuição pecuniária devida.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.747/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-A/par-unico",
+   "pai": "art-6-A",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "O recibo referido no caput deste artigo deverá conter espaço para anotação do número da placa e de demais dados do veículo estacionado, bem como do endereço em que se localiza o estacionamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.747/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Da arrecadação auferida em virtude do estacionamentotemporário remunerado, 20% (vinte por cento), no mínimo, serão aplicados em promoçõeseducativas de trânsito.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 985/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Poderão ser liberados, a critério da Secretaria Municipaldos Transportes (SMT), de segunda a sexta-feira, das dezenove às sete horas, e aossábados, domingos e feriados, os locais onde o estacionamento é proibido.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Na regulamentação desta Lei, serão estabelecidos peloExecutivo Municipal os requisitos necessários para a implantação e o funcionamento doestacionamento público de que trata esta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Regulamentação desta Lei disporá sobre os requisitos necessários para a implantação e o funcionamento do estacionamento público de que trata esta Lei, bem como sobre as sanções em caso de seu descumprimento.”",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.747/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam revogadas as Leis nos:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-I",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "6.002, de 2 de dezembro de 1987;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-II",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "6.806, de 21 de janeiro de 1991;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-III",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "7.775, de 27 março de 1996;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-IV",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "7.919, de 16 de dezembro de 1996;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-V",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "8.895, de 24 de abril de 2002;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-VI",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "8.897, de 30 de abril de 2002; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-VII",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "9.418, de 6 de abril de 2004.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 47235,
+    "rotulo": "Lei Complementar municipal nº 985, de 21 de setembro de 2023"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 447, de 10 de maio de 2000\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"447\",\"ano\":\"2000\",\"chave\":\"lc 447/2000\"}, versão: l 10260/2007) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 10260/2007) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 10260/2007) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 10260/2007) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 10260/2007) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.328, de 4 de outubro de 1993\",\"tipoAto\":\"LEI\",\"numero\":\"7328\",\"ano\":\"1993\",\"chave\":\"l 7328/1993\"}, versão: l 10260/2007) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.328, de 4 de outubro de 1993\",\"tipoAto\":\"LEI\",\"numero\":\"7328\",\"ano\":\"1993\",\"chave\":\"l 7328/1993\"}, versão: l 10260/2007) | operação \"revoke_lei\" não gera alteração na árvore desta lei | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-3",
+    "art-9",
+    "art-9/inc-I",
+    "art-9/inc-VI",
+    "art-9/inc-VII",
+    "art-3/inc-I",
+    "art-1",
+    "art-2",
+    "art-4",
+    "art-5",
+    "art-6",
+    "art-7",
+    "art-8",
+    "art-10-A",
+    "art-14",
+    "art-15",
+    "art-17",
+    "art-18",
+    "art-19",
+    "art-19-A",
+    "art-16/inc-II",
+    "art-10",
+    "art-11",
+    "art-12",
+    "art-13",
+    "art-13-A",
+    "art-7/inc-X",
+    "art-9/inc-II",
+    "art-3/inc-II"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-2",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-2/par-unico",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-3",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-3/par-1",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-3/par-2",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-4",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-5",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-6",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-6/par-unico",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-7",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-8",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-9",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-10",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-11",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-11/inc-I",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-11/inc-II",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-11/inc-III",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-11/inc-IV",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-11/inc-V",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-11/inc-VI",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-11/inc-VII",
+   "desde": "2023-09-21"
+  },
+  {
+   "id": "art-3/par-3",
+   "desde": "2023-09-21"
+  }
+ ]
+}

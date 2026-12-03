@@ -1,0 +1,290 @@
+{
+ "geradoEm": "2026-12-03T06:28:47.269Z",
+ "idSapl": 35335,
+ "rotulo": "Lei municipal nº 10.365, de 23 de janeiro de 2008",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10365/2008@2008-01-23",
+   "data": "2008-01-23",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10365/2008@2015-02-09",
+   "data": "2015-02-09",
+   "fonte": {
+    "idSapl": 39896,
+    "rotulo": "Lei municipal nº 11.789, de 09 de fevereiro de 2015"
+   },
+   "comandosAplicados": 7
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica assegurado aos idosos reserva de pelo menos 5% (cinco por cento) das vagas em estacionamentos públicos e privados no Município, as quais deverão ser posicionadas de forma a garantir a melhor comodidade ao idoso.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": ".......................................... .........................................",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.789/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "As vagas de estacionamento reservadas para os idosos deverão ser identificadas com sinalização vertical, padrão R-6b, conforme o disposto na Resolução nº 303, de 18 de dezembro de 2008, do Conselho Nacional de Trânsito (Contran), contendo os seguintes dizeres: Vaga de uso exclusivo por idosos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.789/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Consideram-se idosos os cidadãos ou as cidadãs– Estatuto do Idoso.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º-A",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "O descumprimento ao disposto nesta Lei sujeitará o infrator às seguintes sanções:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.789/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-I",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "notificação para regularização em 30 (trinta) dias;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.789/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-II",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "multa de 100 (cem) Unidades Financeiras Municipais (UFMs), em caso de primeira reincidência;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.789/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-III",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "interdição do estabelecimento até a regularização da situação, com base no disposto nesta Lei, em caso de segunda reincidência; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.789/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-IV",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "cassação do Alvará de Localização e Funcionamento, em caso de terceira reincidência.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.789/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Executivo Municipal regulamentará esta Lei a",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A regulamentação conterá, no mínimo:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico/inc-I",
+   "pai": "art-3/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "o órgão responsável pela execução e fiscalização desta Lei; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico/inc-II",
+   "pai": "art-3/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a forma de publicação do teor desta Lei nos locais referidos no art. 1º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 39896,
+    "rotulo": "Lei municipal nº 11.789, de 09 de fevereiro de 2015"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.768, de 18 de janeiro de 1996\",\"tipoAto\":\"LEI\",\"numero\":\"7768\",\"ano\":\"1996\",\"chave\":\"l 7768/1996\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.768, de 18 de janeiro de 1996\",\"tipoAto\":\"LEI\",\"numero\":\"7768\",\"ano\":\"1996\",\"chave\":\"l 7768/1996\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.768, de 18 de janeiro de 1996\",\"tipoAto\":\"LEI\",\"numero\":\"7768\",\"ano\":\"1996\",\"chave\":\"l 7768/1996\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.768, de 1996\",\"tipoAto\":\"LEI\",\"numero\":\"7768\",\"ano\":\"1996\",\"chave\":\"l 7768/1996\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.768, de 1996\",\"tipoAto\":\"LEI\",\"numero\":\"7768\",\"ano\":\"1996\",\"chave\":\"l 7768/1996\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.768, de 1996\",\"tipoAto\":\"LEI\",\"numero\":\"7768\",\"ano\":\"1996\",\"chave\":\"l 7768/1996\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.768, de 1996\",\"tipoAto\":\"LEI\",\"numero\":\"7768\",\"ano\":\"1996\",\"chave\":\"l 7768/1996\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.768, de 1996\",\"tipoAto\":\"LEI\",\"numero\":\"7768\",\"ano\":\"1996\",\"chave\":\"l 7768/1996\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.584, de 21 de fevereiro de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11584\",\"ano\":\"2014\",\"chave\":\"l 11584/2014\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.584, de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11584\",\"ano\":\"2014\",\"chave\":\"l 11584/2014\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.584, de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11584\",\"ano\":\"2014\",\"chave\":\"l 11584/2014\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.584, de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11584\",\"ano\":\"2014\",\"chave\":\"l 11584/2014\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.584, de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11584\",\"ano\":\"2014\",\"chave\":\"l 11584/2014\"}, versão: l 10365/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.584, de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11584\",\"ano\":\"2014\",\"chave\":\"l 11584/2014\"}, versão: l 10365/2008) | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-1",
+    "art-1/par-2",
+    "art-1/par-3",
+    "art-1-A",
+    "art-1-A/inc-I",
+    "art-1-A/inc-II",
+    "art-1-A/inc-III",
+    "art-1-A/inc-IV",
+    "art-1/par-4",
+    "art-2",
+    "art-2/inc-I",
+    "art-2/inc-II",
+    "art-2/inc-III",
+    "art-2/inc-IV",
+    "art-2/par-unico"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1",
+   "desde": "2015-02-09"
+  },
+  {
+   "id": "art-2",
+   "desde": "2015-02-09"
+  },
+  {
+   "id": "art-1/par-unico",
+   "desde": "2015-02-09"
+  }
+ ]
+}

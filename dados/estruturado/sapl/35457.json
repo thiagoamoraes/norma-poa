@@ -1,0 +1,86 @@
+{
+ "idSapl": 35457,
+ "rotulo": "Lei municipal nº 10.397, de 02 de abril de 2008",
+ "sha256Origem": "2b65a168af459772491f498beee7a5244a2e632c1bae27b2f07c821fa3cb05f5",
+ "estruturadoEm": "2026-12-03T06:28:41.059Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10397",
+  "ano": "2008",
+  "data": "2008-04-02",
+  "epigrafe": "LEI Nº 10.397, de 2 de abril de 2008.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Obriga, nas fachadas externas noe nas divisórias internas das agências e nos postos de serviço bancários no mesmopiso, no Município de Porto Alegre, a instalação de vidros laminados resistentes aimpactos e a disparos de armas de fogo e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 2 de abril de 2008.\nJosé Fogaça,\nPrefeito.\nRegistre-se e publique-se.\nIzabel Matte,\nSecretária Municipal de Gestão e\nAcompanhamento Estratégico, em exercício.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica obrigatória, nas fachadas externas no nível térreo enas divisórias internas das agências e nos postos de serviço bancários nomesmo piso,no Município de Porto Alegre, a instalação de vidros laminados resistentesa disparos de armas de fogo."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Os vidros a que se refere o “caput” deste artigo deverãopossuir:"
+  },
+  {
+   "id": "art-1/par-unico/inc-I",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "composição por lâminas de cristais interligados, sob calor e pressão, pormeio de polivinil butiral (PVB);"
+  },
+  {
+   "id": "art-1/par-unico/inc-II",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "película “anti-spall” para a retenção de estilhaços; e"
+  },
+  {
+   "id": "art-1/par-unico/inc-III",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "nível de proteção III, de acordo com a NIJ STD 0108.01, normainternacional para blindagem, do “National Institute of Justice”."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os estabelecimentos bancários terão o prazo deoitenta) dias, a contar da publicação desta Lei, para o atendimento às suasdisposições."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 7,
+   "cobertura": 0.947,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

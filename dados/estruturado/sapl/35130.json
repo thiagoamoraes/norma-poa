@@ -1,0 +1,60 @@
+{
+ "idSapl": 35130,
+ "rotulo": "Lei municipal nº 10.276, de 19 de outubro de 2007",
+ "sha256Origem": "afcbf7b6884982ac2d0524dd80653e8e7da3af13f0931e040273d3a19fc79679",
+ "estruturadoEm": "2026-12-03T06:28:41.414Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10276",
+  "ano": "2007",
+  "data": "2007-10-19",
+  "epigrafe": "LEI Nº 10.276, de 19 de outubro de 2007.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera a ementa e o art. 1º da Lei nº 9.922,de 6 de janeiro de 2006, que institui, no Município de Porto Alegre, no período de 08 a14 de setembro de cada ano, a Semana Cidade Limpa, alterando o período derealização doEvento e estabelecendo seu objetivo.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 19 de outubro de 2007.\nJosé Fogaça,\nPrefeito.\nRegistre-se e publique-se.\nVirgílio Costa,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico, em exercício.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterada a ementa da Lei nº 9.922, de 6 de janeiro de2006, conforme segue:",
+   "blocoDeAlteracao": "“Institui, no Município de Porto Alegre, a Semana Cidade Limpa, a ser realizadaanualmente, no período de 16 a 22 de maio, e dá outras providências.” (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica alterado o art. 1º da Lei nº 9.922, de 2006, conformesegue:",
+   "blocoDeAlteracao": "“Art. 1º Fica instituída, no Município de Porto Alegre, a Semana Cidadea ser realizada anualmente, no período de 16 a 22 de maio.\n§ 1º O Evento tem como objetivo conscientizar a sociedade sobre a suaresponsabilidade em manter a Cidade limpa.\n§ 2º As escolas, as empresas, as associações de bairro, as organizaçõesgovernamentais e não-governamentais, os grupos, as entidades organizadas eem geral serão incentivados a participar do Evento e a promover a educaçãopreservação da Cidade, mantendo-a limpa e saudável.” (NR)"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.963,
+   "blocosDeAlteracao": 2,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

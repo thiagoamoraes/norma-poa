@@ -1,0 +1,697 @@
+{
+ "geradoEm": "2026-12-03T06:28:47.284Z",
+ "idSapl": 35511,
+ "rotulo": "Lei municipal nº 10.428, de 06 de maio de 2008",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10428/2008@2008-05-06",
+   "data": "2008-05-06",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10428/2008@2010-08-02",
+   "data": "2010-08-02",
+   "fonte": {
+    "idSapl": 36854,
+    "rotulo": "Lei municipal nº 10.939, de 02 de agosto de 2010"
+   },
+   "comandosAplicados": 5
+  },
+  {
+   "indice": 2,
+   "id": "l 10428/2008@2016-09-28",
+   "data": "2016-09-28",
+   "fonte": {
+    "idSapl": 40857,
+    "rotulo": "Lei municipal nº 12.129, de 28 de setembro de 2016"
+   },
+   "comandosAplicados": 8
+  },
+  {
+   "indice": 3,
+   "id": "l 10428/2008@2024-09-17",
+   "data": "2024-09-17",
+   "fonte": {
+    "idSapl": 49227,
+    "rotulo": "Lei municipal nº 14.066, de 17 de setembro de 2024"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituído, no Município de Porto Alegre,Acampamento Farroupilha, a ser realizado anualmente, destinado a promovereventosartísticos e culturais alusivos à tradição rio-grandense, especialmente àmanutenção dos ideais da Revolução Farroupilha.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Fica instituído, no Município de Porto Alegre, o Acampamento Farroupilha Nico Fagundes, a ser realizado anualmente, para a promoção de eventos artísticos e culturais alusivos à tradição rio-grandense, especialmente a manutenção dos ideais da Revolução Farroupilha.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.129/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Acampamento Farroupilha será organizado pelaEspecial constituída na forma do art. 2º da Lei nº 7.855, de 25 de setembro de 1996, ealterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "O Acampamento Farroupilha Nico Fagundes será organizado pela Comissão Especial constituída na forma do art. 2º da Lei nº 7.855, de 25 de setembro de 1996, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.129/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Comissão Especial a que se refere o “caput” deste artigo deveráiniciar os trabalhos até o final do mês de março.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A permanência do Acampamento Farroupilha deverá compreender o período de 25de agosto a 20 de setembro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "A permanência do Acampamento Farroupilha Nico Fagundes deverá compreender o período de 25 de agosto a 20 de setembro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.129/2016"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "A permanência do Acampamento Farroupilha deverá compreender o período de 25 de agosto a 20 de setembro, o qual poderá ser estendido até o domingo imediatamente subsequente, exceto quando o feriado estadual de 20 de setembro ocorrer em sábado, domingo ou segunda-feira.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.066/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-3",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O desmonte dos galpões deverá ser feito nos 10 (dez) dias subseqüentes aoencerramento do Acampamento Farroupilha, sob pena de, em caso de não-atendimento desseprazo, não ser admitida a inscrição do infrator no Acampamento, no ano subseqüente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "O desmonte dos galpões do Acampamento Farroupilha Nico Fagundes deverá ser feito nos 10 (dez) dias subsequentes ao seu encerramento, sob pena de, em caso de não atendimento desse prazo, não ser admitida a inscrição do infrator nesse evento, no ano subsequente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.129/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A organização do Acampamento Farroupilha deverá editar,anualmente, seu regulamento, observando:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "A organização do Acampamento Farroupilha Nico Fagundes deverá editar, anualmente, seu regulamento, observando:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.129/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a vedação à comercialização de produtos ou serviços que não representemas tradições rio-grandenses;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a vedação de reprodução de músicas que não representem as tradiçõesrio-grandenses;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a destinação de área de estacionamento com fácil acesso para autoridadese acampados;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-IV",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a divulgação de todos os projetos que serão executados pelos acampados,devendo conter hora, dia e local de sua realização;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-V",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a competência exclusiva da comissão organizadora para o remanejo dos lotes;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-VI",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a preservação permanente do meio ambiente e do ecossistema;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-VII",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a obrigatoriedade da afixação do alvará de autorização do lote emde fácil visualização;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-VIII",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a vedação à utilização de equipamentos amplificadores de som ouqualquer equipamento que prejudique os demais acampados:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-VIII/ali-a",
+   "pai": "art-3/inc-VIII",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "das 0h às 10h, de segundas a sextas-feiras; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-VIII/ali-b",
+   "pai": "art-3/inc-VIII",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "das 2h às 8h, nos sábados, nos domingos e no dia 20 de setembro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O comércio de produtos e serviços que não representem as tradiçõespoderá ser autorizado até o limite de 20% (vinte por cento) do total de licenças aserem concedidas pelo Município para a comercialização de produtos e serviços, desdeque identificada sua origem cultural.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Excetua-se das restrições à comercialização de produtos e serviçostratam o inc. I e o § 1º deste artigo a venda de bebidas em geral.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º-A",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Dosrecursos arrecadados por meio de doações ou outras formas de apoio financeiro deempresas ou de entidades não governamentais relacionados ao Acampamento Farroupilha, aComissão Especial e o Comitê Gestor deverão prestar contas à sociedade, por meio doDiário Oficial de Porto Alegre – DOPA – e do Portal Transparência PortoAlegre, discriminando sua origem e seu destino, até 30 (trinta) dias apósa realizaçãodesse Evento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.939/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-A/par-1",
+   "pai": "art-3-A",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "VETADO.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.939/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-A/par-2",
+   "pai": "art-3-A",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "VETADO.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.939/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As entidades interessadas em participar do AcampamentoFarroupilha deverão apresentar projeto cultural a ser implementado no período de suarealização.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "As entidades interessadas em participar do Acampamento Farroupilha Nico Fagundes deverão apresentar projeto cultural a ser implementado no período de sua realização.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.129/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os 03 (três) melhores projetos culturais serão premiados em cadauma das seguintes categorias:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico/inc-I",
+   "pai": "art-4/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Categoria CTG, para os centros de tradições gaúchas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico/inc-II",
+   "pai": "art-4/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Categoria DTG, para os departamentos de tradições gaúchas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico/inc-III",
+   "pai": "art-4/par-unico",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Categoria PQT, para os piquetes; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico/inc-IV",
+   "pai": "art-4/par-unico",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Categoria Empresa, para os CTGs, DTGs e piquetes de empresas públicas eprivadas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º-A",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Ficacriado Comitê Gestor para o acompanhamento e a fiscalização do recebimentoutilização dos recursos relacionados ao Acampamento Farroupilha oriundos do OrçamentoMunicipal, de arrecadações, de doações ou outras formas de apoio financeiro deempresas e de entidades não governamentais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.939/2010"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Fica criado Comitê Gestor para o acompanhamento e a fiscalização do recebimento e da utilização dos recursos relacionados ao Acampamento Farroupilha Nico Fagundes, oriundos do Orçamento Municipal, de arrecadações, de doações ou outras formas de apoio financeiro de empresas e de entidades não governamentais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.129/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4-A/par-unico",
+   "pai": "art-4-A",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "OComitê Gestor será tripartite, constituído pelo Governo Municipal, por entidadesligadas à cultura gaúcha e por representantes da comunidade.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.939/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica vedado qualquer tipo de cobrança para o ingresso noParque Maurício Sirotsky Sobrinho durante o Acampamento Farroupilha.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Fica vedado qualquer tipo de cobrança para o ingresso no Parque Maurício Sirotsky Sobrinho durante o Acampamento Farroupilha Nico Fagundes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.129/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 40857,
+    "rotulo": "Lei municipal nº 12.129, de 28 de setembro de 2016"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.855, de 25 de setembro de 1996\",\"tipoAto\":\"LEI\",\"numero\":\"7855\",\"ano\":\"1996\",\"chave\":\"l 7855/1996\"}, versão: l 10428/2008) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.855, de 1996\",\"tipoAto\":\"LEI\",\"numero\":\"7855\",\"ano\":\"1996\",\"chave\":\"l 7855/1996\"}, versão: l 10428/2008) | operação \"indeterminado\" não gera alteração na árvore desta lei | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.028, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10028\",\"ano\":\"2006\",\"chave\":\"l 10028/2006\"}, versão: l 10428/2008) | operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-3-A",
+    "art-5/inc-II",
+    "art-2"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 40992,
+    "rotulo": "Lei municipal nº 12.182, de 27 de dezembro de 2016"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-2",
+   "desde": "2016-09-28"
+  },
+  {
+   "id": "art-2/par-1",
+   "desde": "2016-09-28"
+  },
+  {
+   "id": "art-2/par-2",
+   "desde": "2016-09-28"
+  },
+  {
+   "id": "art-2/par-3",
+   "desde": "2016-09-28"
+  },
+  {
+   "id": "art-3-A",
+   "desde": "2010-08-02"
+  },
+  {
+   "id": "art-3-A/par-1",
+   "desde": "2010-08-02"
+  },
+  {
+   "id": "art-3-A/par-2",
+   "desde": "2010-08-02"
+  },
+  {
+   "id": "art-4-A",
+   "desde": "2010-08-02"
+  },
+  {
+   "id": "art-4-A/par-unico",
+   "desde": "2010-08-02"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 36854,
+   "rotulo": "Lei municipal nº 10.939, de 02 de agosto de 2010",
+   "data": "2010-08-02"
+  }
+ ]
+}

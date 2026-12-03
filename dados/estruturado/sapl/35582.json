@@ -1,0 +1,54 @@
+{
+ "idSapl": 35582,
+ "rotulo": "Lei municipal nº 10.465, de 18 de junho de 2008",
+ "sha256Origem": "b89ed412b610c83ef4027bdcbf459ab0057b0e3c90a9f08cefa836b9343722d0",
+ "estruturadoEm": "2026-12-03T06:28:40.879Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10465",
+  "ano": "2008",
+  "data": "2008-06-18",
+  "epigrafe": "LEI Nº 10.465, de 18 de junho de 2008.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Inclui parágrafo único no art. 1º da Lei nº5.090, de 8 de janeiro de 1982, alterada pela Lei Complementar nº 364, de28 de dezembrode 1995, que dispõe sobre a utilização e exploração de publicidade em veículos dealuguel providos de taxímetro, incumbindo aos sindicatos, às associações ecooperativas representantes da categoria dos taxistas a expedição da autorização depublicidade.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluído parágrafo único no art. 1º da Lei nº5.090, de 8 de janeiro de 1982, alterada pela Lei Complementar nº 364, de28 de dezembrode 1995, com a seguinte redação:",
+   "blocoDeAlteracao": "“Art. 1º ...\nParágrafo único. Cabe ao sindicato, à associação ou à cooperativa da categoriados taxistas a expedição da autorização de publicidade.” (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação. PREFEITURA MINICIPAL DE PORTO ALEGRE, 18 de junho de 2008. José Fogaça, Prefeito. Luiz Afonso dos Santos Senna, Secretário Municipal dos Transportes. Registre-se e publique-se. Clóvis Magalhães, Secretário Municipal de Gestão e Acompanhamento Estratégico."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

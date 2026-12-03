@@ -1,0 +1,72 @@
+{
+ "idSapl": 35294,
+ "rotulo": "Lei municipal nº 10.340, de 04 de janeiro de 2008",
+ "sha256Origem": "bf6bde952388b68625eb365e24c6bfe5d03062795a71d8e95c02203900bd8b3e",
+ "estruturadoEm": "2026-12-03T06:28:41.281Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10340",
+  "ano": "2008",
+  "data": "2008-01-04",
+  "epigrafe": "LEI Nº 10.340, de 4 de janeiro de 2008.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui monumento em homenagem à memória do Trovador e Compositor Gildo de Freitas e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 4 de janeiro de 2008.\nJosé Fogaça,\nPrefeito.\nBeto Moesch,\nSecretário Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído monumento em homenagem à memória do Trovador e Compositor Gildo de Freitas."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O monumento objeto desta Lei será construído em local a ser definido pelo órgão competente do Executivo Municipal, preferencialmente no Parque Maurício Sirotsky Sobrinho."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Para a construção do monumento, o Executivo Municipalense."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O monumento objeto desta Lei conterá uma placa."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data da sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.922,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}
