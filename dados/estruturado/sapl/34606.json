@@ -1,0 +1,54 @@
+{
+ "idSapl": 34606,
+ "rotulo": "Lei municipal nº 10.093, de 27 de novembro de 2006",
+ "sha256Origem": "645161d539c82bd9b4baf16e682a07fb4d3858ba4c1ee34f1f42d0e4ea5db500",
+ "estruturadoEm": "2026-12-03T09:19:26.340Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10093",
+  "ano": "2006",
+  "data": "2006-11-27",
+  "epigrafe": "LEI Nº 10.093, 27 de novembro de 2006.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Concede o título honorífico de Cidadã dePorto Alegre à Senhora Maria Edi de Moraes Gonzaga (Diza Gonzaga).",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 27 de novembro de 2006.\nJosé Fogaça,\nPrefeito.\nRegistre-se e publique-se.\nVirgílio Costa,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico, em exercício.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Nos termos da Lei nº 9.659, de 22 de dezembrode 2004, ficaconcedido o título honorífico de Cidadã de Porto Alegre à Senhora Maria Edi de MoraesGonzaga (Diza Gonzaga)."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.931,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

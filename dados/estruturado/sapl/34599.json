@@ -1,0 +1,65 @@
+{
+ "idSapl": 34599,
+ "rotulo": "Lei municipal nº 10.090, de 20 de novembro de 2006",
+ "sha256Origem": "9e938c38bb8cc8e37403670471cdf1734c776cbce1725378c9c4c8f33b1cdd3a",
+ "estruturadoEm": "2026-12-03T09:19:26.344Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10090",
+  "ano": "2006",
+  "data": "2006-11-20",
+  "epigrafe": "LEI Nº 10.090, de 20 de novembro de 2006.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui o Monumento ao Gaiteiro, que seráerigido no Parque Maurício Sirotsky Sobrinho, em homenagem aos gaiteiros gaúchos.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 20 de novembro de 2006.\nJosé Fogaça,\nPrefeito.\nBeto Moesch,\nSecretário Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o Monumento ao Gaiteiro em homenagem aosgaiteiros gaúchos."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O Monumento de que trata o “caput” deste artigo seráerigido no Parque Maurício Sirotsky Sobrinho, local onde se realizam as festividades daSemana Farroupilha, marco das tradições da nossa cultura."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Cabe ao Poder Executivo angariar recursos junto à iniciativaprivada para a construção do referido Monumento."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.927,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

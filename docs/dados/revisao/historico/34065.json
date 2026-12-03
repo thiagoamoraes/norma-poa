@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-11-27T17:01:44.444Z",
+ "geradoEm": "2026-12-03T09:19:37.458Z",
  "idSapl": 34065,
  "rotulo": "Lei Complementar municipal nº 534, de 28 de dezembro de 2005",
  "baseConferida": false,
@@ -15,13 +15,23 @@
    "id": "lc 534/2005@2006-12-20",
    "data": "2006-12-20",
    "fonte": {
-    "idSapl": 34672,
-    "rotulo": "Lei Complementar municipal nº 557, de 20 de dezembro de 2006"
+    "idSapl": 34666,
+    "rotulo": "Lei municipal nº 10.120, de 20 de dezembro de 2006"
    },
-   "comandosAplicados": 10
+   "comandosAplicados": 9
   },
   {
    "indice": 2,
+   "id": "lc 534/2005@2006-12-20",
+   "data": "2006-12-20",
+   "fonte": {
+    "idSapl": 34672,
+    "rotulo": "Lei Complementar municipal nº 557, de 20 de dezembro de 2006"
+   },
+   "comandosAplicados": 14
+  },
+  {
+   "indice": 3,
    "id": "lc 534/2005@2007-08-16",
    "data": "2007-08-16",
    "fonte": {
@@ -31,7 +41,7 @@
    "comandosAplicados": 1
   },
   {
-   "indice": 3,
+   "indice": 4,
    "id": "lc 534/2005@2008-12-29",
    "data": "2008-12-29",
    "fonte": {
@@ -41,7 +51,7 @@
    "comandosAplicados": 2
   },
   {
-   "indice": 4,
+   "indice": 5,
    "id": "lc 534/2005@2015-07-08",
    "data": "2015-07-08",
    "fonte": {
@@ -51,7 +61,7 @@
    "comandosAplicados": 1
   },
   {
-   "indice": 5,
+   "indice": 6,
    "id": "lc 534/2005@2022-07-08",
    "data": "2022-07-08",
    "fonte": {
@@ -61,7 +71,7 @@
    "comandosAplicados": 15
   },
   {
-   "indice": 6,
+   "indice": 7,
    "id": "lc 534/2005@2022-12-27",
    "data": "2022-12-27",
    "fonte": {
@@ -88,6 +98,15 @@
     },
     {
      "desde": 1,
+     "texto": "Fica criado einstitucionalizado o Tribunal Administrativo de Recursos Recursos Tributários doMunicípio de Porto Alegre – TART –, vinculado, para efeitos administrativos einstitucionais, à Secretaria Municipal da Fazenda – SMF. “Art. 2º ...",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.120/2006"
+     }
+    },
+    {
+     "desde": 2,
      "texto": "Fica criado e institucionalizado o Tribunal Administrativo de Re cursos Tributários do Município de Porto Alegre – TART –, vinculado, para efeitos administrativos e institucionais, à Secretaria Municipal da Fazenda – SMF. “Art. 2º ...",
      "situacao": "vigente",
      "origem": {
@@ -120,6 +139,15 @@
     },
     {
      "desde": 1,
+     "texto": "As FunçõesGratificadas criadas por esta Lei serão lotadas por Decreto, na SMF, em unidadede trabalho específica para dar sustentação administrativa ao TART.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.120/2006"
+     }
+    },
+    {
+     "desde": 2,
      "texto": "As Funções Gratificadas criadas por esta Lei serão lotadas por Decreto, na SMF, em unidade de trabalho específica para dar sustentação administrativa ao TART.",
      "situacao": "vigente",
      "origem": {
@@ -137,10 +165,19 @@
    "estados": [
     {
      "desde": 1,
-     "texto": "Das decisões do TART cabe pedido de esclarecimento ou suprimento de omissão, quando:",
+     "texto": "Das decisões do TART cabe pedidode esclarecimento ou suprimento de omissão, quando:",
      "situacao": "vigente",
      "origem": {
       "operacao": "insert_node",
+      "lei": "Lei nº 10.120/2006"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Poderão as partes, por meio de requerimento ao Coordenador de Câmara ou ao Presidente do Tribunal, apresentar novos esclarecimentos ou juntar documentos, no seu interesse, até a manifestação do Defensor da Fazenda. “Art. 25. Ficam criadas uma Função Gratificada de Secretário de Tribunal (2.1.1.6) e uma de Secretário de Tribunal Adjunto (2.1.1.5), que passam a integrar a letra c do Anexo I da Lei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
       "lei": "Lei Complementar nº 557/2006"
      }
     }
@@ -154,10 +191,19 @@
    "estados": [
     {
      "desde": 1,
-     "texto": "houver, na resolução, obscuridade ou contradição;",
+     "texto": "houver, na resolução, obscuridadeou contradição;",
      "situacao": "vigente",
      "origem": {
       "operacao": "insert_node",
+      "lei": "Lei nº 10.120/2006"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "houver, na resolução, obscuridade ou contradição;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
       "lei": "Lei Complementar nº 557/2006"
      }
     }
@@ -171,10 +217,19 @@
    "estados": [
     {
      "desde": 1,
-     "texto": "for omitido ponto sobre o qual devia pronunciar-se a Câmara ou o Plenário.",
+     "texto": "for omitido ponto sobre o qualdevia pronunciar-se a Câmara ou o Plenário.",
      "situacao": "vigente",
      "origem": {
       "operacao": "insert_node",
+      "lei": "Lei nº 10.120/2006"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "for omitido ponto sobre o qual devia pronunciar-se a Câmara ou o Plenário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
       "lei": "Lei Complementar nº 557/2006"
      }
     }
@@ -188,10 +243,19 @@
    "estados": [
     {
      "desde": 1,
-     "texto": "Os pedidos referidos no parágrafo anterior serão apresentados no prazo de 10 (dez) dias, contados da data da notificação da resolução, em petição dirigida ao Presidente do TART ou ao Coordenador de Câmara, com a indicação do ponto obscuro, contraditório ou omisso.",
+     "texto": "Os pedidos referidos no parágrafoanterior serão apresentados no prazo de 10 (dez) dias, contados da data danotificação da resolução, em petição dirigida ao Presidente do TART ou aoCoordenador de Câmara, com a indicação do ponto obscuro, contraditório ouomisso.",
      "situacao": "vigente",
      "origem": {
       "operacao": "insert_node",
+      "lei": "Lei nº 10.120/2006"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Compete ao Secretário de Tribunal secretariar as sessões do Plenário do Tribunal e da 1ª Câmara.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
       "lei": "Lei Complementar nº 557/2006"
      }
     }
@@ -205,10 +269,19 @@
    "estados": [
     {
      "desde": 1,
-     "texto": "Compete ao Presidente do TART ou ao Coordenador de Câmara, conforme o caso, o juízo de admissibilidade dos pedidos referidos no § 1º deste artigo.",
+     "texto": "Compete ao Presidente do TART ouao Coordenador de Câmara, conforme o caso, o juízo de admissibilidade dospedidos referidos no § 1º deste artigo.",
      "situacao": "vigente",
      "origem": {
       "operacao": "insert_node",
+      "lei": "Lei nº 10.120/2006"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Compete ao Secretário de Tribunal Adjunto secretariar as sessões da 2ª Câmara do Tribunal. “Art. 12. ...",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
       "lei": "Lei Complementar nº 557/2006"
      }
     }
@@ -222,10 +295,19 @@
    "estados": [
     {
      "desde": 1,
-     "texto": "o recurso especial interposto por contribuinte, quando a decisão da Câmara, de forma não-unânime, reformar a decisão recorrida e o recurso interposto pelo Prefeito Municipal, na hipótese prevista no art. 67-A da Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores. “Art. 17. ...",
+     "texto": "o recurso especial interposto porcontribuinte, quando a decisão da Câmara, de forma não-unânime, reformar adecisão recorrida e o recurso interposto pelo Prefeito Municipal, na hipóteseprevista no art. 67-A da Lei Complementar nº 7, de 7 de dezembro de 1973,ealterações posteriores. “Art. 17. ...",
      "situacao": "vigente",
      "origem": {
       "operacao": "insert_node",
+      "lei": "Lei nº 10.120/2006"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "o recurso especial interposto por contribuinte, quando a decisão da Câmara, de forma não-unânime, reformar a decisão recorrida e o recurso interposto pelo Prefeito Municipal, na hipótese prevista no art. 67-A da Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores. “Art. 17. ...",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
       "lei": "Lei Complementar nº 557/2006"
      }
     }
@@ -239,10 +321,19 @@
    "estados": [
     {
      "desde": 1,
-     "texto": "Os recursos referidos no § 1º deste artigo interrompem o prazo para a interposição de outros recursos por qualquer das partes e suspendem a exigibilidade do crédito em litígio. “Art. 11. As atividades administrativas necessárias ao desenvolvimento dos trabalhos do TART competem à sua Secretaria, dirigida pelo Secretário de Tribunal e, na ausência deste, pelo Secretário de Tribunal Adjunto.",
+     "texto": "Os recursos referidos no § 1ºdeste artigo interrompem o prazo para a interposição de outros recursos porqualquer das partes e suspendem a exigibilidade do crédito em litígio. “Art. 11. As atividades administrativasnecessárias ao desenvolvimento dos trabalhos do TART competem à sua Secretaria,dirigida pelo Secretário de Tribunal e, na ausência deste, pelo SecretárioTribunal Adjunto.",
      "situacao": "vigente",
      "origem": {
       "operacao": "insert_node",
+      "lei": "Lei nº 10.120/2006"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Os recursos referidos no § 1º deste artigo interrompem o prazo para a interposição de outros recursos por qualquer das partes e suspendem a exigibilidade do crédito em litígio. “Art. 11. As atividades administrativas necessárias ao desenvolvimento dos trabalhos do TART competem à sua Secretaria, dirigida pelo Secretário de Tribunal e, na ausência deste, pelo Secretário de Tribunal Adjunto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
       "lei": "Lei Complementar nº 557/2006"
      }
     }
@@ -271,7 +362,7 @@
    "rotulo": "§ 1º",
    "estados": [
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "Das decisões monocráticas ou resoluções dos colegiados do TART cabe pedido de esclarecimento ou suprimento de omissão quando:",
      "situacao": "vigente",
      "origem": {
@@ -288,7 +379,7 @@
    "rotulo": "I –",
    "estados": [
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "houver obscuridade ou contradição;",
      "situacao": "vigente",
      "origem": {
@@ -305,7 +396,7 @@
    "rotulo": "II –",
    "estados": [
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "for omitido ponto sobre o qual deveria pronunciar-se a decisão ou a resolução.",
      "situacao": "vigente",
      "origem": {
@@ -322,7 +413,7 @@
    "rotulo": "§ 2º",
    "estados": [
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "Os pedidos referidos no § 1º deste artigo serão apresentados no prazo de 10 (dez) dias, contados da data da notificação da decisão monocrática ou da resolução do colegiado, em petição dirigida ao Presidente do TART ou ao Coordenador de Câmara, com a indicação do ponto obscuro, contraditório ou omisso.",
      "situacao": "vigente",
      "origem": {
@@ -339,7 +430,7 @@
    "rotulo": "§ 5º",
    "estados": [
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "O Presidente do TART ou o Coordenador de Câmara não conhecerá de recurso ou pedido de esclarecimento ou suprimento de omissão por falta de cabimento, falta de legitimidade, por existência de fato impeditivo ou extintivo do direito de recorrer e por intempestividade.",
      "situacao": "vigente",
      "origem": {
@@ -356,7 +447,7 @@
    "rotulo": "§ 6º",
    "estados": [
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "A resolução que decidir pela devolução à primeira instância para nova decisão em sede de reclamação manterá suspensa a exigibilidade do crédito até o vencimento do prazo para interposição de recurso da nova decisão prolatada pela Receita Municipal.",
      "situacao": "vigente",
      "origem": {
@@ -457,7 +548,7 @@
      }
     },
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "Defensoria da Fazenda;",
      "situacao": "vigente",
      "origem": {
@@ -466,7 +557,7 @@
      }
     },
     {
-     "desde": 6,
+     "desde": 7,
      "texto": "Defensoria da Receita Municipal;",
      "situacao": "vigente",
      "origem": {
@@ -611,7 +702,7 @@
    "rotulo": "§ 6º",
    "estados": [
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "A partir de 2022, o início e o término dos mandatos de todos os membros do Tribunal serão concomitantes, iniciando e findando na mesma data.",
      "situacao": "vigente",
      "origem": {
@@ -628,7 +719,7 @@
    "rotulo": "§ 7º",
    "estados": [
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "Para atendimento do disposto no § 6º deste artigo, a regra de transição referente ao prazo de duração dos mandatos dos membros do Tribunal será definida em decreto.",
      "situacao": "vigente",
      "origem": {
@@ -732,7 +823,7 @@
    "rotulo": "§ 5º",
    "estados": [
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "Em início de novo mandato e não tendo sido reconduzidos o Presidente e o Vice-Presidente na condição de conselheiros, a Presidência do TART será exercida prioritariamente pelo Coordenador mais antigo no Tribunal, ou, supletivamente, pelo Conselheiro mais idoso representante do Erário Municipal, até a nomeação do titular definitivo pelo Prefeito”",
      "situacao": "vigente",
      "origem": {
@@ -868,7 +959,7 @@
    "rotulo": "§ 3º",
    "estados": [
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "O Coordenador e o Coordenador Substituto serão escolhidos na primeira sessão, após expirado o prazo do mandato anterior, e terão mandato de 2 (dois) anos, condicionado à manutenção do mandato como Conselheiro.",
      "situacao": "vigente",
      "origem": {
@@ -893,7 +984,7 @@
      }
     },
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "Junto a cada uma das Câmaras, atuará um Defensor da Fazenda e respectivo suplente, designados pelo Secretário Municipal da Fazenda dentre servidores da carreira de Auditor-Fiscal da Receita Municipal, cabendo a estes a atuação junto ao Plenário do Tribunal nos processos originários de sua respectiva Câmara.",
      "situacao": "vigente",
      "origem": {
@@ -902,7 +993,7 @@
      }
     },
     {
-     "desde": 6,
+     "desde": 7,
      "texto": "Nas sessões de julgamento, representando a Defensoria da Receita Municipal, atuará um Auditor-Fiscal da Receita Municipal, cabendo a este, na função de Defensor, a atuação junto ao Plenário do Tribunal.",
      "situacao": "vigente",
      "origem": {
@@ -1019,7 +1110,7 @@
      }
     },
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "Os Defensores da Fazenda são diretamente subordinados ao Presidente do TART, garantindo-se a sua independência técnica.",
      "situacao": "vigente",
      "origem": {
@@ -1036,7 +1127,7 @@
    "rotulo": "§ 1º",
    "estados": [
     {
-     "desde": 6,
+     "desde": 7,
      "texto": "O Auditor-Fiscal da Receita Municipal que atuará na sessão de julgamento será designado pelo Diretor da Divisão de Tributação e Contencioso, recaindo essa designação, preferencialmente, naquele que emitiu o parecer de primeira instância.",
      "situacao": "vigente",
      "origem": {
@@ -1053,7 +1144,7 @@
    "rotulo": "§ 2º",
    "estados": [
     {
-     "desde": 6,
+     "desde": 7,
      "texto": "Na hipótese de sessões de julgamento com processos distintos, contendo pareceres de primeira instância lavrados por mais de um Auditor-Fiscal da Receita Municipal, cada processo poderá ser defendido pelo respectivo parecerista, preferencialmente.",
      "situacao": "vigente",
      "origem": {
@@ -1078,7 +1169,7 @@
      }
     },
     {
-     "desde": 6,
+     "desde": 7,
      "texto": "À Defensoria da Receita Municipal, objetivando a preservação dos interesses do Erário Municipal, incumbe:",
      "situacao": "vigente",
      "origem": {
@@ -1183,7 +1274,7 @@
      }
     },
     {
-     "desde": 6,
+     "desde": 7,
      "texto": "A Defensoria da Receita Municipal poderá requisitar a qualquer repartição municipal as informações que julgar necessárias ao esclarecimento de processo de que tenha vista, as quais lhe serão fornecidas com a maior brevidade.",
      "situacao": "vigente",
      "origem": {
@@ -1390,7 +1481,7 @@
    "rotulo": "I –",
    "estados": [
     {
-     "desde": 6,
+     "desde": 7,
      "texto": "os conflitos de entendimento sobre legislação tributária entre as Câmaras, podendo ser suscitado por qualquer Conselheiro, Coordenador de Câmara ou pela Defensoria da Receita Municipal; e",
      "situacao": "vigente",
      "origem": {
@@ -1809,7 +1900,7 @@
      }
     },
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "As notificações ou as comunicações do Tribunal poderão ser realizadas nas modalidades previstas no caput do art. 59 da Lei Complementar nº 7, de 1973, e serão consideradas efetuadas nos marcos temporais previstos no § 1º daquele artigo.",
      "situacao": "vigente",
      "origem": {
@@ -1866,7 +1957,7 @@
      }
     },
     {
-     "desde": 6,
+     "desde": 7,
      "texto": "Recebido, protocolizado, autuado e com a manifestação da Defensoria da Receita Municipal, nos casos previstos nesta Lei Complementar, o processo será distribuído à Câmara competente ou encaminhado ao Plenário do Tribunal, conforme o caso.",
      "situacao": "vigente",
      "origem": {
@@ -1883,7 +1974,7 @@
    "rotulo": "§ 1º",
    "estados": [
     {
-     "desde": 6,
+     "desde": 7,
      "texto": "Poderão as partes, por meio de requerimento ao Coordenador de Câmara ou ao Presidente do Tribunal, apresentar novos esclarecimentos ou juntar documentos, no seu interesse, até a manifestação da Defensoria da Receita Municipal.",
      "situacao": "vigente",
      "origem": {
@@ -2035,7 +2126,7 @@
    "rotulo": "Art. 20",
    "estados": [
     {
-     "desde": 3,
+     "desde": 4,
      "texto": "O desempenho das funções de Conselheiro do TART e Defen sor da Fazenda será considerado de relevância para o Município de Porto Alegre, recebendo as pessoas investidas nessas funções, apenas a título de representa ção, uma gratificação proporcional ao comparecimento às sessões do Tribunal.",
      "situacao": "vigente",
      "origem": {
@@ -2052,7 +2143,7 @@
    "rotulo": "§ 2º",
    "estados": [
     {
-     "desde": 3,
+     "desde": 4,
      "texto": "Fica limitado o direito ao recebimento da gratificação ao máximo de 12 (doze) sessões por mês, sejam elas das Câmaras ou do Plenário.",
      "situacao": "vigente",
      "origem": {
@@ -2069,7 +2160,7 @@
    "rotulo": "§ 4º",
    "estados": [
     {
-     "desde": 4,
+     "desde": 5,
      "texto": "Ao vice-presidente do TART será devida a gratificação prevista no caput deste artigo, acrescida de 50% (cinquenta por cento) em relação à forma prescrita no § 1º deste artigo.",
      "situacao": "vigente",
      "origem": {
@@ -2086,7 +2177,7 @@
    "rotulo": "§ 3º",
    "estados": [
     {
-     "desde": 5,
+     "desde": 6,
      "texto": "Ao Presidente do TART será devida a gratificação prevista no caput deste artigo, acrescida de 100% (cem por cento) em relação à forma de apuração prescrita no § 1º deste artigo.",
      "situacao": "vigente",
      "origem": {
@@ -2111,7 +2202,7 @@
      }
     },
     {
-     "desde": 1,
+     "desde": 2,
      "texto": "(Revogado)",
      "situacao": "revogado",
      "origem": {
@@ -2168,7 +2259,7 @@
      }
     },
     {
-     "desde": 2,
+     "desde": 3,
      "texto": "(Revogado)",
      "situacao": "revogado",
      "origem": {
@@ -2198,18 +2289,31 @@
  "naoAplicadas": [
   {
    "alteradora": {
+    "idSapl": 34666,
+    "rotulo": "Lei municipal nº 10.120, de 20 de dezembro de 2006"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "endereço-pai \"art. 67-a\" não encontrado — não é possível inserir \"§ 7º do art. 67-a\" | endereço-pai \"art. 67-a\" não encontrado — não é possível inserir \"§ 1º do art. 67-a\" | endereço-pai \"art. 67-a\" não encontrado — não é possível inserir \"§ 2º do art. 67-a\" | endereço \"§ 1º do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"§ 2º do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"§ 3º do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"§ 1º do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text)",
+   "enderecos": [
+    "art-67-A/par-7",
+    "art-67-A/par-1",
+    "art-67-A/par-2",
+    "art-1/par-1",
+    "art-1/par-2",
+    "art-1/par-3"
+   ]
+  },
+  {
+   "alteradora": {
     "idSapl": 34672,
     "rotulo": "Lei Complementar municipal nº 557, de 20 de dezembro de 2006"
    },
    "motivo": "aplicada_em_parte",
-   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 7, de 7 de dezembro de 1973\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"7\",\"ano\":\"1973\",\"chave\":\"lc 7/1973\"}, versão: lc 534/2005) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 7, de 7 de dezembro de 1973\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"7\",\"ano\":\"1973\",\"chave\":\"lc 7/1973\"}, versão: lc 534/2005) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 7, de 7 de dezembro de 1973\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"7\",\"ano\":\"1973\",\"chave\":\"lc 7/1973\"}, versão: lc 534/2005) | endereço \"§ 1º do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"§ 2º do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"§ 3º do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text) | endereço \"§ 1º do art. 1º\" já existe — insert_node não pode sobrescrever (use replace_text)",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 7, de 7 de dezembro de 1973\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"7\",\"ano\":\"1973\",\"chave\":\"lc 7/1973\"}, versão: lc 534/2005) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 7, de 7 de dezembro de 1973\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"7\",\"ano\":\"1973\",\"chave\":\"lc 7/1973\"}, versão: lc 534/2005) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 7, de 7 de dezembro de 1973\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"7\",\"ano\":\"1973\",\"chave\":\"lc 7/1973\"}, versão: lc 534/2005)",
    "enderecos": [
     "art-67/par-7",
     "art-67/par-1",
-    "art-67/par-2",
-    "art-1/par-1",
-    "art-1/par-2",
-    "art-1/par-3"
+    "art-67/par-2"
    ]
   },
   {
@@ -2393,15 +2497,6 @@
     "art-3-A/par-8",
     "art-71/inc-XIV"
    ]
-  },
-  {
-   "alteradora": {
-    "idSapl": 34666,
-    "rotulo": "Lei municipal nº 10.120, de 20 de dezembro de 2006"
-   },
-   "motivo": "texto_indisponivel",
-   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
-   "enderecos": []
   }
  ],
  "aConferir": [

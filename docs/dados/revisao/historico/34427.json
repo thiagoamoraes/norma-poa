@@ -1,0 +1,148 @@
+{
+ "geradoEm": "2026-12-03T09:19:37.509Z",
+ "idSapl": 34427,
+ "rotulo": "Lei municipal nº 10.028, de 20 de julho de 2006",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10028/2006@2006-07-20",
+   "data": "2006-07-20",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10028/2006@2016-09-28",
+   "data": "2016-09-28",
+   "fonte": {
+    "idSapl": 40857,
+    "rotulo": "Lei municipal nº 12.129, de 28 de setembro de 2016"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituída, no Município de Porto Alegre,simbólica de Patrono ou Patrona da Semana Farroupilha.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Patrono ou a Patrona da Semana Farroupilha será o chefehonorário ou a chefa honorária do Acampamento Farroupilha.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica determinada ao patrono ou à patrona da Semana Farroupilha a chefia honorária do Acampamento Farroupilha Nico Fagundes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.129/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A regulamentação da escolha do Patrono ou da Patrona daSemana Farroupilha dar-se-á após ouvida a Comissão instituída pela Lei nº7.855, de25 de setembro de 1996, alterada pela Lei nº 8.984, de 17 de setembro de 2002.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 40857,
+    "rotulo": "Lei municipal nº 12.129, de 28 de setembro de 2016"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.855, de 25 de setembro de 1996\",\"tipoAto\":\"LEI\",\"numero\":\"7855\",\"ano\":\"1996\",\"chave\":\"l 7855/1996\"}, versão: l 10028/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.855, de 1996\",\"tipoAto\":\"LEI\",\"numero\":\"7855\",\"ano\":\"1996\",\"chave\":\"l 7855/1996\"}, versão: l 10028/2006) | operação \"indeterminado\" não gera alteração na árvore desta lei | operação \"indeterminado\" não gera alteração na árvore desta lei | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.428, de 2008\",\"tipoAto\":\"LEI\",\"numero\":\"10428\",\"ano\":\"2008\",\"chave\":\"l 10428/2008\"}, versão: l 10028/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.428, de 2008\",\"tipoAto\":\"LEI\",\"numero\":\"10428\",\"ano\":\"2008\",\"chave\":\"l 10428/2008\"}, versão: l 10028/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.428, de 2008\",\"tipoAto\":\"LEI\",\"numero\":\"10428\",\"ano\":\"2008\",\"chave\":\"l 10428/2008\"}, versão: l 10028/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.428, de 2008\",\"tipoAto\":\"LEI\",\"numero\":\"10428\",\"ano\":\"2008\",\"chave\":\"l 10428/2008\"}, versão: l 10028/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.428, de 2008\",\"tipoAto\":\"LEI\",\"numero\":\"10428\",\"ano\":\"2008\",\"chave\":\"l 10428/2008\"}, versão: l 10028/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.428, de 2008\",\"tipoAto\":\"LEI\",\"numero\":\"10428\",\"ano\":\"2008\",\"chave\":\"l 10428/2008\"}, versão: l 10028/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.428, de 2008\",\"tipoAto\":\"LEI\",\"numero\":\"10428\",\"ano\":\"2008\",\"chave\":\"l 10428/2008\"}, versão: l 10028/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.428, de 2008\",\"tipoAto\":\"LEI\",\"numero\":\"10428\",\"ano\":\"2008\",\"chave\":\"l 10428/2008\"}, versão: l 10028/2006)",
+   "enderecos": [
+    "art-3-A",
+    "art-5/inc-II",
+    "art-1",
+    "art-2",
+    "art-2/par-2",
+    "art-2/par-3",
+    "art-3",
+    "art-4",
+    "art-4-A",
+    "art-5"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 40992,
+    "rotulo": "Lei municipal nº 12.182, de 27 de dezembro de 2016"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1",
+   "desde": "2016-09-28"
+  },
+  {
+   "id": "art-2",
+   "desde": "2016-09-28"
+  },
+  {
+   "id": "art-3",
+   "desde": "2016-09-28"
+  },
+  {
+   "id": "art-4",
+   "desde": "2016-09-28"
+  }
+ ]
+}

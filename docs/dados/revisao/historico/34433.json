@@ -1,0 +1,126 @@
+{
+ "geradoEm": "2026-12-03T09:19:37.512Z",
+ "idSapl": 34433,
+ "rotulo": "Lei municipal nº 10.029, de 25 de julho de 2006",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10029/2006@2006-07-25",
+   "data": "2006-07-25",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10029/2006@2010-06-09",
+   "data": "2010-06-09",
+   "fonte": {
+    "idSapl": 36778,
+    "rotulo": "Lei municipal nº 10.912, de 09 de junho de 2010"
+   },
+   "comandosAplicados": 2
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica denominado Esplanada Edgar Klettner o logradouropúblico cadastrado, conhecido como Esplanada 3136, localizado no Bairro Passo da Areia.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Cartógrafo e Desenhista, Autor do Mapa das Ruas de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Ologradouro será identificado por meio de um monumento constituído de um poliedro com 5(cinco) faces laterais em granito, representando cada um dos continentes,encimado por umglobo terrestre e contendo uma placa com seu nome e os seguintes dizeres:Cartógrafo,Desenhista e Autor do ‘Guia das Ruas de Porto Alegre – Mapas e CEP de todoMunicípio’.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.912/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Aconstrução do monumento de que trata o § 1º deste artigo dar-se-á sem ônusMunicípio de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.912/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": [
+  {
+   "id": "art-1/par-1",
+   "desde": "2010-06-09"
+  },
+  {
+   "id": "art-1/par-2",
+   "desde": "2010-06-09"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 36778,
+   "rotulo": "Lei municipal nº 10.912, de 09 de junho de 2010",
+   "data": "2010-06-09"
+  }
+ ]
+}

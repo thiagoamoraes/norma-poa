@@ -1,0 +1,71 @@
+{
+ "idSapl": 34404,
+ "rotulo": "Lei municipal nº 10.021, de 11 de julho de 2006",
+ "sha256Origem": "51f0e6785ac59feb8b605096d0ec0fc94977aa0895614165167d998c7af65558",
+ "estruturadoEm": "2026-12-03T09:19:26.506Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10021",
+  "ano": "2006",
+  "data": "2006-07-11",
+  "epigrafe": "LEI Nº 10.021, de 11 de julho de 2006.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Oficializa, como Evento do Município, asFeiras-Modelo relacionadas em anexo.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 11 de julho de 2006.\nJosé Fogaça,\nPrefeito.\nIdenir Cecchin,\nSecretário Municipal da Produção, Indústria e\nComércio.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam oficializadas, como Evento do Município,Feiras-Modelo relacionadas em anexo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "anexo",
+   "pai": null,
+   "tipo": "anexo",
+   "rotulo": "ANEXO",
+   "texto": "ANEXO À LEI Nº 10.021\nLISTA DE FEIRAS-MODELO\nFEIRABAIRROLOCALDIAHORÁRIO\n1. JARDIM SÃO PEDROJARDIM SÃO PEDROLARGO 1º DE JULHO, EM FRENTEAO ZIVI HÉRCULESQUA15h30min às 20h30min\n2. CAMAQUÃCAMAQUÃJOÃO PITA PINHEIRO, ENTREPEREIRA NETO E MÁRIO TOTTAQUA15h30min às 20h30min\n3. TERMINAL ALAMEDAPARTENONTERMINAL ALAMEDA, TENENTEALPOIM, ESQ. LUIZ MOSCHETTIQUA15h30min às 20h30min\n4. VILA TRONCOVILA TRONCOR. MOAB CALDAS(ANTIGA AV.TRONCO), EM FRENTE AO Nº 1358QUA15h30min às 20h30min\n5. PARQUE DOS MAYASPARQUE DOS MAYASAV. BERNARDINOSILVEIRA AMORIM,ESQ. R. DOS MAYASQUI15h30min às 20h30min\n6. JARDIM ITUJARDIMITÚ- -SABARÁR. PROFª. PAULABISCAIA E GASPAR DE LEMOSQUI15h30min às 20h30min\n7. MORRO SANTANAMORRO SANTANAR. AMADEO FAGUNDES O. DEFREITAS, ESQ. PROTÁSIO ALVESQUI15h30min às 20h30min\n8. BOM JESUSBOM JESUSRUA SÃO FELIPE,MURTINHO E BOM JESUSQUI15h30min às 20h30min\n9. HUMAITÁHUMAITÁR. PROF. JOÃO DE SOUZARIBEIRO, ENTRE ENGº FELÍCIO LEMIESZEK E BONIFÁCIO NUNESQUI15h30min às 20h30min\n10. SARANDISARANDIAV. 21 DE ABRIL, JUNTO ÀPRAÇA LAMPADOSASEX15h30min às 20h30min\n11. JARDIM LEOPOLDINAJARDIM LEOPOLDINAR. JUSCELINO KUBITSCHEK, JUNTOÀ PRAÇA MÉXICOSEX15h30min às 20h30min\n12. VILA BATISTA XAVIERMARIA DA CONCEIÇÃOR. PEDRO VELHO,DO RIO E CARLOS LAERTESEX15h30min às 20h30min\n13. JARDIM BOTÂNICOJARDIM BOTÂNICOR. ITABORAÍSEX15h30min às 20h30min\n14. JARDIM DO SALSOJARDIM DO SALSOR. ABÍLIO AZAMBUJA, ESQ. SÃOBENEDITOSÁB7h30min às 12h30min\n15. VILA NOVAVILA NOVAR. ATÍLIO SUPERTI, ESQ.RODRIGUES DA FONSECASÁB7h30min às 12h30min\n16. JARDIM CARVALHOJARDIM CARVALHOAV. ANTÔNIO DECARVALHO, ENTREEDUARDO SECO E FRANCISCO LORENZSÁB7h30min às 12h30min\n17. RESTINGARESTINGAAV. NILO WULFF,DA SILVEIRASÁB15h30min às 20h30min\n18. SÃO JOSÉSÃO JOSÉR. BORBOREMA, ENTRE COSTA LUIZE JOÃO BOTELHOSÁB15h30min às 20h30min\n19. PARQUE SANTA FÉPARQUE SANTA FÉAV. EDU LAS CASAS, ENTRE TELINOCHAGAS TELES E OLINDA BARCELOSSÁB15h30min às 20h30min\n20. SANTA ROSASANTA ROSAR. BERNARDINO DE O. PAIM, JUNTOÀ PRAÇA VILMAR BERTELLIDOM7h30min às 12h30min\n21. VILA JARDIMVILA JARDIMRUAS SALVADOR PINHEIRO E BARÃODE BAGÉDOM7h30min às 12h30min\n22. GRANDE CRUZEIROGRANDE CRUZEIROR. FRANCISCO M.PRÓXIMO À R. PROF. MANOEL LOBATODOM7h30min às 12h30min",
+   "titulo": "À LEI Nº 10.021"
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "tem_anexo",
+   "anexo_preservado_nao_interpretado"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.984,
+   "blocosDeAlteracao": 0,
+   "anexos": [
+    {
+     "cabecalho": "ANEXO",
+     "linhas": 24,
+     "caracteres": 2155,
+     "graficoOuTitulo": false
+    }
+   ],
+   "totalDeAnexos": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

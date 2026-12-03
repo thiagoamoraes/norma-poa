@@ -1,10 +1,10 @@
 {
- "geradoEm": "2026-12-03T06:28:59.092Z",
+ "geradoEm": "2026-12-03T09:19:58.246Z",
  "estado": "em_carga",
  "alertas": [],
  "proximas": [
-  "790 norma(s) aguardam revisão da leitura automática (motivo mais frequente: `fecho_com_texto_demais`, 289): ROTEIRO.md, tarefa 1.",
-  "278 histórico(s) incompleto(s) e 0 com erro: ROTEIRO.md, tarefa 4.",
+  "794 norma(s) aguardam revisão da leitura automática (motivo mais frequente: `fecho_com_texto_demais`, 289): ROTEIRO.md, tarefa 1.",
+  "281 histórico(s) incompleto(s) e 0 com erro: ROTEIRO.md, tarefa 4.",
   "1 arquivo(s) tiveram o download adiado por falha da fonte (`falha_temporaria` em `dados/textos/sapl/_indice.jsonl`); são tentados de novo sozinhos. Só é preciso agir se o número crescer noite após noite.",
   "9 arquivo(s) baixado(s) sem extração de texto (formato não suportado ou falha): conferir `dados/textos/sapl/_indice.jsonl`. Lei em .doc/.odt sem link do SIREL fica só em aviso (decisão 70); anexo gráfico com link do SIREL é refeito pelo HTML (decisão 69)."
  ],
@@ -22,7 +22,7 @@
   {
    "nome": "Fila de textos vazia",
    "ok": false,
-   "detalhe": "2922 arquivo(s) a baixar"
+   "detalhe": "2760 arquivo(s) a baixar"
   },
   {
    "nome": "Últimas 3 execuções sem erro",
@@ -36,8 +36,8 @@
   }
  ],
  "ritmo": {
-  "baixados7": 2641,
-  "mediaDia": 440,
-  "previsaoDias": 7
+  "baixados7": 2802,
+  "mediaDia": 467,
+  "previsaoDias": 6
  }
 }

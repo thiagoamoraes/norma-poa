@@ -1,0 +1,1655 @@
+{
+ "geradoEm": "2026-12-03T09:19:37.542Z",
+ "idSapl": 34591,
+ "rotulo": "Lei municipal nº 10.087, de 16 de novembro de 2006",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 10087/2006@2006-11-16",
+   "data": "2006-11-16",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 10087/2006@2010-09-13",
+   "data": "2010-09-13",
+   "fonte": {
+    "idSapl": 36910,
+    "rotulo": "Lei municipal nº 10.955, de 13 de setembro de 2010"
+   },
+   "comandosAplicados": 9
+  },
+  {
+   "indice": 2,
+   "id": "l 10087/2006@2012-12-27",
+   "data": "2012-12-27",
+   "fonte": {
+    "idSapl": 38702,
+    "rotulo": "Lei municipal nº 11.401, de 27 de dezembro de 2012"
+   },
+   "comandosAplicados": 14
+  },
+  {
+   "indice": 3,
+   "id": "l 10087/2006@2020-03-27",
+   "data": "2020-03-27",
+   "fonte": {
+    "idSapl": 42517,
+    "rotulo": "Lei municipal nº 12.702, de 27 de março de 2020"
+   },
+   "comandosAplicados": 24
+  },
+  {
+   "indice": 4,
+   "id": "l 10087/2006@2023-05-02",
+   "data": "2023-05-02",
+   "fonte": {
+    "idSapl": 46034,
+    "rotulo": "Lei municipal nº 13.454, de 02 de maio de 2023"
+   },
+   "comandosAplicados": 15
+  },
+  {
+   "indice": 5,
+   "id": "l 10087/2006@2024-07-04",
+   "data": "2024-07-04",
+   "fonte": {
+    "idSapl": 48834,
+    "rotulo": "Lei Complementar municipal nº 1.016, de 04 de julho de 2024"
+   },
+   "comandosAplicados": 5
+  },
+  {
+   "indice": 6,
+   "id": "l 10087/2006@2025-01-21",
+   "data": "2025-01-21",
+   "fonte": {
+    "idSapl": 49707,
+    "rotulo": "Lei Complementar municipal nº 1.033, de 21 de janeiro de 2025"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criada, no âmbito da Secretaria Municipal– SMF – e do Gabinete de Programação Orçamentária – GPO –, aGratificação de Resultado Fazendário e de Programação Orçamentária – GRFPO–, devida aos servidores em efetivo exercício na Secretaria e no Gabinete.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Fica criada a Gratificação de Resultado Fazendário e de Programação Orçamentária (GRFPO), devida aos servidores em efetivo exercício na Secretaria Municipal da Fazenda (SMF), no Escritório-Geral de Programação Orçamentária (EGPO), da Secretaria Municipal de Planejamento Estratégico e Orçamento (SMPEO), ou na Procuradoria-Geral do Município (PGM).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.401/2012"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Fica criada a Gratificação de Resultado Fazendário e de Programação Orçamentária (GRFPO), devida aos servidores que estejam em efetivo exercício nos órgãos abaixo listados:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Secretaria Municipal da Fazenda (SMF);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "SMPG, exclusivamente nas seguintes unidades de trabalho:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "Secretaria Municipal de Administração e Patrimônio (SMAP), exclusivamente nas seguintes unidades de trabalho:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-a",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Diretoria-Geral de Planejamento e Orçamento (DGPO), excetuando-se a Coordenação de Monitoramento de Resultados (CMR) e o Escritório de Planejamento Estratégico e Gestão de Projetos (EPEGP);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "Diretoria de Gestão do Patrimônio (DGPAT), excetuando-se a Unidade de Frota (UF);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-b",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Diretoria-Geral de Ativos e Locações (DGAL), excetuando-se a Coordenação de Frota (CF); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "Secretaria Executiva de Despesa de Pessoal (SEDPES); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-c",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Secretaria Executiva do Comitê Gestor de Despesa de Pessoal (SECEXP);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "Diretoria de Licitações e Contratos (DLC);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-III",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Procuradoria-Geral do Município (PGM); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-IV",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Controladoria-Geral do Município, da Secretaria Municipal de Transparência e Controladoria (SMTC).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-V",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "Secretaria Municipal de Planejamento e Assuntos Estratégicos (SMPAE), exclusivamente na Diretoria de Planejamento Orçamentário (DPO).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º-A",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "Será devida a GRFPO aos servidores da Administração Direta e Indireta, detentores de cargo de provimento efetivo, aos ocupantes de cargo em comissão e aos adidos designados por ato do Executivo Municipal a integrarem o Escritório de Reconstrução e Adaptação Climática de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.016/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1-A/par-1",
+   "pai": "art-1-A",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "A designação prevista no caput deste artigo não importará em relotação, não sendo aplicável à concessão da GRFPO o disposto no art. 12-A desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.016/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1-A/par-2",
+   "pai": "art-1-A",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "Para fins dos cálculos dos arts. 3º e 11 desta Lei, aos servidores adidos de outras esferas no exercício de função gratificada especial (FGE) será observado o padrão remuneratório do cargo equivalente da FGE.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.016/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1-A/par-3",
+   "pai": "art-1-A",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "Para fins dos cálculos dos arts. 3º e 11 desta Lei, aos servidores da Administração Indireta será observado o padrão remuneratório do Plano de Cargos específico de seu cargo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.016/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1-A/par-4",
+   "pai": "art-1-A",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "A percepção da GRFPO pelos servidores referidos no caput deste artigo deverá observar o teto remuneratório do subsídio mensal do Prefeito Municipal de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.016/2024"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "A percepção da GRFPO pelos servidores referidos no caput deste artigo deverá observar, como teto remuneratório, o subsídio mensal dos Secretários Municipais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 1.033/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O valor da GRFPO será calculado em razão do percentual dealcance das metas anuais de resultado da SMF e do GPO, cujos critérios deaferiçãoserão estabelecidos por decreto do Prefeito Municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "O valor da GRFPO será calculado em razão do percentual de alcance das metas anuais de resultado dos órgãos elencados no art. 1º desta Lei, cujos critérios de aferição serão estabelecidos por decreto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As metas de resultado poderão ser avaliadas por indicadores de desempenho naexecução das rotinas da SMF e do GPO e na arrecadação fazendária, considerados emconjunto ou separadamente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "As metas de resultado poderão ser avaliadas por indicadores de desempenho na ex ecução das rotinas da SMF, do EGPO e da PGM, bem como na arrecadação fazendária, considerados em conjunto ou separadamente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.401/2012"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "As metas de resultado poderão ser avaliadas por indicadores de desempenho na execução das rotinas dos órgãos elencados no art. 1º desta Lei, bem como na arrecadação fazendária, considerados em conjunto ou separadamente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O percentual de alcance das metas de resultado será apurado a cadaquadrimestre, nos meses de abril, agosto e dezembro de cada exercício financeiro, e aapuração será cumulativa, abrangendo o período compreendido entre janeiroe orespectivo mês de apuração.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O valor da GRFPO será calculado de acordo como cargoocupado pelo servidor, proporcionalmente ao percentual de alcance das metas de que trata oart. 2º desta Lei, tendo como limite máximo mensal o valor equivalente aosíndices aplicados sobre o vencimento básico inicial dos servidores de Nível Superior:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Cargos de Nível Superior: 1,75;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Cargos de Nível Médio: 0,875; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Cargos de Nível Fundamental: 0,40.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O servidor que não estiver em regime especialde trabalho detempo integral ou de dedicação exclusiva, regidos pelo art. 37, inc. I, als.“a” e “b”, da Lei Complementar nº 133, de 31 de dezembro 1985, ealterações posteriores, perceberá apenas 3/4 (três quartos) do valor da GRFPOcorrespondente ao seu cargo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A GRFPO será incorporada aos proventos de aposentadoria doservidor que atenda conjuntamente às seguintes condições:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-I",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "estar em efetivo exercício de suas funções na SMF ou no GPO, pelosúltimos10 (dez) anos, por ocasião da aposentadoria;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "estar em efetivo exercício de suas funções na SMF, no EGPO ou na PGM, nos últimos 10 (dez) anos, por ocasião da aposentadoria; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.401/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-II",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "ter percebido a gratificação mencionada no “caput” deste artigopelo período mínimo de 02 (dois) anos e estar percebendo-a por ocasião daaposentadoria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-unico",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Para fins de incorporação da GRFPO, será considerado o período de efetivo exercício no extinto GPO, do GP.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.401/2012"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Para fins de incorporação da GRFPO, será considerado o período de efetivo exercício no extinto Gabinete de Programação Orçamentária (GPO), do Gabinete do Prefeito (GP), e no extinto Escritório-Geral de Programação Orçamentária (EGPO), da extinta Secretaria Municipal de Planejamento Estratégico e Orçamento (SMPEO).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.702/2020"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "Para fins de incorporação da GRFPO, será considerado o período de efetivo exercício no extinto Gabinete de Programação Orçamentária (GPO), do Gabinete do Prefeito (GP), no extinto Escritório-Geral de Programação Orçamentária (EGPO), da extinta Secretaria Municipal de Planejamento Estratégico e Orçamento (SMPEO), e na extinta Secretaria Municipal de Planejamento e Gestão (SMPG).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-unico/inc-I",
+   "pai": "art-5/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "estar em efetivo exercício de suas funções em alguma das unidades de trabalho elencadas no art. 1º desta Lei, nos últimos 10 (dez) anos, por ocasião da aposentadoria;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A GRFPO constitui-se em parcela autônoma, nãopodendoservir de base de cálculo para gratificações por regime especial de trabalho,adicionais de tempo de serviço ou qualquer outra vantagem pecuniária, à exceção dagratificação natalina e do terço constitucional de férias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Aplica-se à GRFPO o disposto no art. 73 da Lei28 de dezembro de 1988, e alterações posteriores, considerando-se, para efeitos depagamento, a integralidade do valor percebido pelo servidor, caso estivesse em efetivoexercício.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O pagamento da GRFPO será mensal, exceto o complemento deque trata o § 1º do art. 10.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A GRFPO fica estendida ao servidor aposentadoanteriormenteà vigência desta Lei, desde que tenha estado no efetivo exercício de suasfunções, naSMF ou no GPO, pelos últimos 10 (dez) anos de atividade, por ocasião da aposentadoria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "A GRFPO fica estendida ao servidor aposentado anteriormente à vigência desta Lei, desde que tenha estado no efetivo exercício de suas funções na SMF, no EGPO ou na PGM, nos últimos 10 (dez) anos de atividade anteriores à aposentadoria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.401/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O dispêndio global anual com a GRFPO, incluindo servidoresativos e inativos, não poderá ultrapassar 1/5 (um quinto) do menor de um dos seguintesvalores:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/inc-I",
+   "pai": "art-10",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "da meta de incremento de arrecadação fixada para o exercício nos termos doart. 2º desta Lei;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/inc-II",
+   "pai": "art-10",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "do incremento anual efetivo de arrecadação computável para efeitosalcance da meta fixada nos termos do art. 2º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/par-1",
+   "pai": "art-10",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O eventual excedente do incremento anual efetivo de arrecadação emà meta fixada para o exercício será utilizado como parâmetro para o pagamento, atítulo de complemento da GRFPO, no exercício subseqüente, na forma a ser definida emdecreto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Oeventual excedente do incremento anual efetivo de arrecadação, em relaçãoà metafixada para o exercício, será utilizado como parâmetro para pagamento, noexercícioseguinte, a título de complemento da GRFPO no valor correspondente a 5% (cinco porcento), calculado sobre o excedente apurado no exercício.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.955/2010"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/par-2",
+   "pai": "art-10",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O valor pago, a título de complemento da GRFPO de que trata o parágrafoanterior, não será computado no cálculo do limite de que trata o “caput”deste artigo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O valorde que trata o § 1º deste artigo, a ser pago a cada servidor, será proporcional aototal recebido a título de GRFPO e do adicional previsto no art. 11 destaLei noexercício em que se apurou o excedente de arrecadação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.955/2010"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/par-3",
+   "pai": "art-10",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Paraefeitos remuneratórios, o valor efetivamente recebido pelo servidor a título de GRFPO edo adicional de que trata o art. 11 desta Lei será dividido em parcelas depelo número de meses no ano a que fizer jus à gratificação, considerando-as àsrespectivas competências, observado o disposto no art. 6º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.955/2010"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/par-4",
+   "pai": "art-10",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Ocomplemento da GRFPO não será computado no limite previsto no caputbem como não estará sujeito ao limite máximo mensal previsto no art. 3º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.955/2010"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/par-5",
+   "pai": "art-10",
+   "tipo": "paragrafo",
+   "rotulo": "§ 5º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Tambémfará jus ao complemento da GRFPO o ocupante de cargo em comissão de nívelmédio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.955/2010"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/par-6",
+   "pai": "art-10",
+   "tipo": "paragrafo",
+   "rotulo": "§ 6º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "O valor aser pago a título de complemento da GRFPO terá um limite máximo anual pornível decargo, correspondendo ao valor equivalente aos seguintes índices, aplicados sobre ovencimento básico inicial dos servidores de nível superior e independentemente dodisposto no art. 3º desta Lei:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.955/2010"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/par-6/inc-I",
+   "pai": "art-10/par-6",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "cargos de nível superior: 8,7000;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.955/2010"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/par-6/inc-II",
+   "pai": "art-10/par-6",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "cargos de nível médio: 4,3500; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.955/2010"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/par-6/inc-III",
+   "pai": "art-10/par-6",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "cargos de nível fundamental: 1,9886.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.955/2010"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O servidor, no desempenho de Função Gratificada ou Cargo emComissão na SMF ou no GPO, terá o valor mensal da GRFPO apurado na forma dos arts. 2º,3º e 4º desta Lei, acrescido dos seguintes índices, de acordo com o padrão Padrão daFG/CC Índice 20,2 30,3 40,4 50,5 60,8 71,0 81,2",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "O servidor, no desempenho de função gratificada ou cargo em comissão na SMF, no EGPO ou na PGM, terá o valor mensal da GRFPO apurado na forma dos arts. 2º, 3º e 4º desta Lei, acrescido de:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.401/2012"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "O servidor, no desempenho de função gratificada (FG) ou cargo em comissão (CC) nos órgãos elencados no art. 1º desta Lei terá o valor mensal da GRFPO apurado na forma dos arts. 2º, 3º e 4º desta Lei, acrescido de:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/par-1",
+   "pai": "art-11",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Não se aplica ao disposto neste artigo a incorporação prevista noart. 129 daLei Complementar nº 133, de 1985, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/par-2",
+   "pai": "art-11",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O valor de que trata este artigo não integrará os proventos de aposentadoriado servidor.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-I",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "0,2 (zero vírgula duas) vez o valor dessa gratificação, se no desempenho de função gratificada ou cargo em comissão padrão 2;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.401/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-II",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "0,3 (zero vírgula três) vez o valor dessa gratificação, se no desempenho de função gratificada ou cargo em comissão padrão 3;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.401/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-III",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "0,4 (zero vírgula quatro) vez o valor dessa gratificação, se no desempenho de função gratificada ou cargo em comissão padrão 4;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.401/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-IV",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "0,5 (zero vírgula cinco) vez o valor dessa gratificação, se no desempenho de função gratificada ou cargo em comissão padrão 5;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.401/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-V",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "0,8 (zero vírgula oito) vez o valor dessa gratificação, se no desempenho de função gratificada ou cargo em comissão padrão 6;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.401/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-VI",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "1,0 (uma vírgula zero) vez o valor dessa gratificação, se no desempenho de função gratificada ou cargo em comissão padrão 7; ou",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.401/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11/inc-VII",
+   "pai": "art-11",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "1,2 (uma vírgula duas) vez o valor dessa gratificação, se no desempenho de função gratificada ou cargo em comissão padrão 8.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.401/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O parágrafo único do art. 47 da Lei nº 6.309,alterações posteriores, passa a vigorar com a seguinte redação: “Art. 47 ... ...",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12/par-unico",
+   "pai": "art-12",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A gratificação de que trata este artigo é incompatívelpercepção de qualquer outra gratificação específica da área fazendária, àexceção da Gratificação de Resultado Fazendário e de Programação Orçamentária– GRFPO –, e não integra a base para o cálculo da gratificação por regimeespecial de trabalho ou de adicionais por tempo de serviço.” (NR)",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12-A",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "A percepção da gratificação instituída por esta Lei não é acumulável, em atividade ou na aposentadoria, com as parcelas remuneratórias previstas:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12-A/inc-I",
+   "pai": "art-12-A",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "na Lei Complementar nº 798, de 10 de junho de 2016, e alterações posteriores;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12-A/inc-II",
+   "pai": "art-12-A",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "na Lei nº 11.140, de 14 de outubro de 2011, e alterações posteriores;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12-A/inc-III",
+   "pai": "art-12-A",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "na Lei nº 11.180, de 28 de dezembro de 2011, alterada pela Lei nº 11.755, de 30 de dezembro de 2014;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12-A/inc-IV",
+   "pai": "art-12-A",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "na Lei nº 11.192, de 5 de janeiro de 2012, e alterações posteriores;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12-A/inc-V",
+   "pai": "art-12-A",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "na Lei nº 11.242, de 4 de abril de 2012;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12-A/inc-VI",
+   "pai": "art-12-A",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "na Lei nº 11.245, de 4 de abril de 2012, e alterações posteriores;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12-A/inc-VII",
+   "pai": "art-12-A",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "na Lei nº 11.248, de 4 de abril de 2012;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12-A/inc-VIII",
+   "pai": "art-12-A",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "na Lei nº 11.400, de 27 de dezembro de 2012, e alterações posteriores;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12-A/inc-IX",
+   "pai": "art-12-A",
+   "tipo": "inciso",
+   "rotulo": "IX –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "na Lei nº 11.405, de 27 de dezembro de 2012; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12-A/inc-X",
+   "pai": "art-12-A",
+   "tipo": "inciso",
+   "rotulo": "X –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "na Lei nº 11.964, de 30 de novembro de 2015, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.702/2020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica estendida aos detentores de cargos da classe de ExatorMunicipal a gratificação de que trata o art. 47, inc. I, da Lei nº 6.309,de 1988, ealterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 14.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica estendida aos detentores de cargos da classe de ExatorMunicipal que estejam em efetivo exercício na SMF a gratificação de que trata o art.47, inc. II, da Lei nº 6.309, de 1988, e alterações posteriores, conformetabela depontos, a ser regulamentada por decreto, até o limite mensal de 10.000 (dez mil) pontos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-15",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 15.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Aplica-se aos detentores de cargos da classede ExatorMunicipal que estejam em efetivo exercício na SMF o disposto no art. 47, parágrafoúnico, da Lei nº 6.309, de 1988, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.454/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-16",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 16.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica alterado o “caput” do art. 2º da Lei nº7.690, de 31 de outubro de 1995, e alterações posteriores, conforme segue: “Art. 2º Excluem-se da vantagem instituída por esta Lei os detentores de cargosde Procurador, Agente Fiscal da Receita Municipal e Exator Municipal.” (NR)",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-17",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 17.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As despesas decorrentes desta Lei correrão por conta dasdotações orçamentárias próprias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-18",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 18.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica o Executivo Municipal autorizado a abrirsuplementares necessários para a cobertura das despesas geradas por esta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-19",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 19.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação,retroagindo seus efeitos, para fins de cálculo e pagamento da GRFPO, bem como para acontagem do prazo de que trata o art. 5º, inc. II, a 1º de janeiro de 2006.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 38702,
+    "rotulo": "Lei municipal nº 11.401, de 27 de dezembro de 2012"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei | operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 42517,
+    "rotulo": "Lei municipal nº 12.702, de 27 de março de 2020"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 4 de abril de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.242, de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11242\",\"ano\":\"2012\",\"chave\":\"l 11242/2012\"}, versão: l 10087/2006) | operação \"indeterminado\" não gera alteração na árvore desta lei | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.964, de 30 de novembro de 2015\",\"tipoAto\":\"LEI\",\"numero\":\"11964\",\"ano\":\"2015\",\"chave\":\"l 11964/2015\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.400, de 27 de dezembro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11400\",\"ano\":\"2012\",\"chave\":\"l 11400/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.400, de 27 de dezembro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11400\",\"ano\":\"2012\",\"chave\":\"l 11400/2012\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.400, de 27 de dezembro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11400\",\"ano\":\"2012\",\"chave\":\"l 11400/2012\"}, versão: l 10087/2006)",
+   "enderecos": [
+    "art-1/par-unico",
+    "art-1/par-unico/inc-I",
+    "art-1/par-unico/inc-II",
+    "art-1/par-unico/inc-III",
+    "art-1/par-unico/inc-IV",
+    "art-1/par-unico/inc-V",
+    "art-1/par-unico/inc-VI",
+    "art-1/par-unico/inc-VII",
+    "art-1/par-unico/inc-VIII",
+    "art-1/par-unico/inc-IX",
+    "art-1/par-unico/inc-X",
+    "art-9",
+    "art-3",
+    "art-14/inc-I",
+    "art-14/inc-II",
+    "art-14/inc-III"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 46034,
+    "rotulo": "Lei municipal nº 13.454, de 02 de maio de 2023"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-48"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 49707,
+    "rotulo": "Lei Complementar municipal nº 1.033, de 21 de janeiro de 2025"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 798, de 10 de junho de 2016\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"798\",\"ano\":\"2016\",\"chave\":\"lc 798/2016\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 798, de 10 de junho de 2016\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"798\",\"ano\":\"2016\",\"chave\":\"lc 798/2016\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 798, de 10 de junho de 2016\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"798\",\"ano\":\"2016\",\"chave\":\"lc 798/2016\"}, versão: l 10087/2006) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 798, de 10 de junho de 2016\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"798\",\"ano\":\"2016\",\"chave\":\"lc 798/2016\"}, versão: l 10087/2006)",
+   "enderecos": [
+    "art-5/inc-I",
+    "art-5/inc-II",
+    "art-5/inc-III",
+    "art-5/inc-IV"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-3",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-3/inc-I",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-3/inc-II",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-3/inc-III",
+   "desde": "2020-03-27"
+  },
+  {
+   "id": "art-5/inc-I",
+   "desde": "2025-01-21"
+  },
+  {
+   "id": "art-5/inc-II",
+   "desde": "2025-01-21"
+  },
+  {
+   "id": "art-9",
+   "desde": "2020-03-27"
+  }
+ ],
+ "descartadas": [
+  {
+   "alteradora": {
+    "idSapl": 50792,
+    "rotulo": "Lei Complementar municipal nº 1.061, de 22 de dezembro de 2025"
+   },
+   "motivo": "a ementa cita esta lei, mas os comandos de alteração são de outra"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "idSapl": 34440,
+ "rotulo": "Lei municipal nº 10.031, de 02 de agosto de 2006",
+ "sha256Origem": "03bb4687a781ebbbc02b55d196a0a6c4e74001b87004eb334ed23d51b3cff210",
+ "estruturadoEm": "2026-12-03T09:19:26.491Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "10031",
+  "ano": "2006",
+  "data": "2006-08-02",
+  "epigrafe": "LEI Nº 10.031, de 2 de agosto de 2006.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui a Semana de Conscientização deUtilização da Faixa de Segurança, que se realizará anualmente, na 1ª semana demarço, e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 2 de agosto de 2006.\nJosé Fogaça,\nPrefeito.\nLuiz Afonso dos Santos Senna,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituída a Semana de Conscientização deUtilização da Faixa de Segurança, que se realizará anualmente, na 1ª semana demarço."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Durante a Semana de Conscientização de Utilização daFaixa de Segurança, serão desenvolvidas as seguintes ações:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "educação para o trânsito, dirigida ao motorista;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "campanha de orientação ao pedestre, por meio da abordagem e da informaçãosobre as normas para a utilização da faixa de segurança;"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "conscientização da população sobre a obrigatoriedade da observância àsnormas de trânsito, especialmente quando da travessia de vias urbanas."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "A conscientização dos motoristas e pedestres poderá serdesenvolvida por meio de abordagem e orientação pessoal ou distribuição denas principais vias da Cidade."
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Poderão participar dessa campanha os órgãos de comunicação daCapital, mediante adesão voluntária, divulgando informações de forma gratuita namídia, além dos órgãos não-governamentais que atuam na área."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 8,
+   "cobertura": 0.949,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}
