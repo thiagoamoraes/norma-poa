@@ -1,0 +1,58 @@
+{
+ "idSapl": 33905,
+ "rotulo": "Lei municipal nº 9.833, de 23 de setembro de 2005",
+ "sha256Origem": "7154df97cad6b97d6f74ead00c9b674cb6877276166656222711587a2f2e90f9",
+ "estruturadoEm": "2026-12-04T06:29:07.078Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9833",
+  "ano": "2005",
+  "data": "2005-09-23",
+  "epigrafe": "LEI N° 9.833, de 23 de setembro de 2005.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua da Represa um logradouronão-cadastrado, localizado no Bairro Coronel Aparício Borges.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 23 de setembro de 2005.\nJosé Fogaça,\nPrefeito.\nIsaac Ainhorn,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua da Represa o logradouro não-cadastrado,conhecido como Rua da Represa – Chácara dos Bombeiros –, localizado no BairroCoronel Aparício Borges, nos termos da Lei Complementar nº 320, de 2 de maio de 1994, ealterações posteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Antiga Fonte de Abastecimento da Região."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.932,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

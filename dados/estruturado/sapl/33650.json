@@ -1,0 +1,63 @@
+{
+ "idSapl": 33650,
+ "rotulo": "Lei municipal nº 9.707, de 30 de dezembro de 2004",
+ "sha256Origem": "b2a35e6d9c27b96bbd850cce96797e822fdf5c644dbb80625b91ab9309ed07c1",
+ "estruturadoEm": "2026-12-04T06:29:07.224Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9707",
+  "ano": "2004",
+  "data": "2004-12-30",
+  "epigrafe": "LEI N.º 9.707, de 30 de dezembro de 2004.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Praça Professora ZildaWilhelm Coelhoum logradouro público cadastrado, localizado no Bairro Vila Conceição.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Praça Professora Zilda Wilhelmlogradouro público cadastrado, conhecido como Praça 5073 – LoteamentoConceição –, localizado no Bairro Vila Conceição."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Primeira Professora Municipal de Porto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação. PREFEITURA MUNICPAL DE PORTO ALEGRE, 30 de dezembro de 2004. João Verle, Prefeito. Carlos Eduardo Vieira, Secretário do Planejamento Municipal. Registre-se e publique-se. Jorge Branco, Secretário do Governo Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.924,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

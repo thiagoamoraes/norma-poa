@@ -1,0 +1,520 @@
+{
+ "geradoEm": "2026-12-04T06:29:16.529Z",
+ "idSapl": 34324,
+ "rotulo": "Lei municipal nº 9.989, de 05 de junho de 2006",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9989/2006@2006-06-05",
+   "data": "2006-06-05",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9989/2006@2012-01-30",
+   "data": "2012-01-30",
+   "fonte": {
+    "idSapl": 38008,
+    "rotulo": "Lei municipal nº 11.211, de 30 de janeiro de 2012"
+   },
+   "comandosAplicados": 3
+  },
+  {
+   "indice": 2,
+   "id": "l 9989/2006@2015-10-01",
+   "data": "2015-10-01",
+   "fonte": {
+    "idSapl": 40252,
+    "rotulo": "Lei municipal nº 11.927, de 01 de outubro de 2015"
+   },
+   "comandosAplicados": 12
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica assegurado aos estudantes matriculados emestabelecimentos de ensino regular, públicos ou privados, devidamente autorizados, e aosjovens com até 15 (quinze) anos o pagamento de meia-entrada do valor efetivamente cobradopara o ingresso em atividades culturais e esportivas, tais como espetáculoscinematográficos, teatrais, musicais, circenses, jogos esportivos e similares noMunicípio de Porto Alegre, na conformidade desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Fica assegurado o pagamento de meia-entrada do valor efetivamente cobrado para o ingresso em atividades culturais e esportivas, tais como espetáculos cinematográficos, teatrais, musicais e circenses e jogos esportivos e similares, realizadas no Município de Porto Alegre, aos:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Excetua-se do disposto neste artigo:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-I",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "os espetáculos cinematográficos que ocorrerem aos sábados e domingos, dias emque será concedido desconto de 10% (dez por cento) sobre o valor efetivamente cobrado;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-II",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "os espetáculos teatrais, musicais e de dança em que estejam programadas, nomáximo, 02 (duas) apresentações do mesmo espetáculo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-III",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "os espetáculos teatrais, musicais e de dança que ocorrerem às sextas-feiras,aos sábados ou aos domingos, dias em que será concedido desconto de 10% (dez por cento)sobre o valor efetivamente cobrado;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-IV",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "os ingressos comercializados nos espetáculos futebolísticos para acadeiras e arquibancadas superiores, bem como metade daqueles disponibilizados, em cadaevento, para as arquibancadas inferiores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Ex cetuam-se ao disposto no caput deste artigo:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.211/2012"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-V",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "os espetáculos teatrais, musicais e de dança cujo preço dos ingressos seja igual ou superior a R$ 100,00 (cem reais), casos em que será concedido desconto de 20% (vinte por cento) sobre o efetivamente cobrado, independentemente do número de apresentações.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.211/2012"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "O valor referido no inc. V do § 1º deste artigo será corrigido anualmente pelo índice da Unidade Financeira Municipal (UFM).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.211/2012"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "estudantes regularmente matriculados em estabelecimentos de ensino regular, públicos ou privados, ou em cursos pré-vestibulares, devidamente autorizados a funcionar na forma da legislação vigente;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "jovens com até 15 (quinze) anos; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-III",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "jovens entre 16 (dezesseis) e 29 (vinte e nove) anos pertencentes a famílias de baixa renda.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-3",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "O benefício previsto no caput deste artigo não se aplica ao valor dos serviços adicionais eventualmente oferecidos em camarotes, áreas e cadeiras especiais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-4",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Para o fim do disposto neste artigo, consideram-se pertencentes a famílias de baixa renda os jovens inscritos no Cadastro Único para Programas Sociais – CadÚnico –, do Governo Federal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei não será aplicável na hipótese dos ingressosserem oferecidos com descontos em percentual igual ou superior a 50% (cinqüenta porcento) de seu valor normal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Na hipótese de serem oferecidos descontos em percentual inferior a50% (cinqüenta por cento), aplica-se o benefício desta Lei em complementação dodesconto oferecido até totalizar 50% (cinqüenta por cento) do seu valor normal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Serão beneficiados por esta Lei:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Para usufruir do pagamento de meia-entrada, o beneficiário deverá apresentar:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "os estudantes matriculados em estabelecimentos públicos ou particulares de ensinofundamental, médio, superior, de pós-graduação “lato sensu” e “strictosensu”, de cursos técnicos, pré-vestibulares e de ensino de jovens e adultos,devidamente autorizados a funcionar na forma da legislação vigente, que portarem aCarteira de Identificação Estudantil - CIE;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "a Carteira de Identificação Estudantil – CIE –, no caso do inc. I do caput do art. 1º desta Lei;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "os jovens com até 15 (quinze) anos, que portarem sua Carteira de Identidade.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "a carteira de identidade, no caso do inc. II do caput do art. 1º desta Lei; ou",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os documentos referidos neste artigo deverão ser apresentados noato da compra do ingresso e no momento do acesso do beneficiário aos locais onde serealizem as atividades descritas no art. 1º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "a carteira de identidade e o comprovante de inscrição no CadÚnico, do Governo Federal, no caso do inc. III do caput do art. 1º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.927/2015"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para fins desta Lei, as Carteiras de IdentificaçãoEstudantil (CIEs) serão aquelas emitidas pela União Nacional de EstudantesBrasileira de Estudantes Secundaristas (UBES), União Estadual de Estudantes (UEE), UniãoGaúcha de Estudantes (UGES) e União Municipal de Estudantes Secundaristasde PortoAlegre (UMESPA), podendo ser distribuídas por suas entidades filiadas, tais como osdiretórios centrais de estudantes, os diretórios acadêmicos, os centros acadêmicos, asassociações de pós-graduados (APGs) e os grêmios estudantis.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A CIE terá validade anual em todo o Município de Portoperdendo esta condição apenas quando da expedição de nova Carteira, no anoseguinte.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Caberá ao Executivo Municipal, por meio de seus órgãoscompetentes, a fiscalização do cumprimento desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 40252,
+    "rotulo": "Lei municipal nº 11.927, de 01 de outubro de 2015"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

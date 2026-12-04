@@ -1,0 +1,72 @@
+{
+ "idSapl": 33998,
+ "rotulo": "Lei municipal nº 9.871, de 30 de novembro de 2005",
+ "sha256Origem": "5733d41565ab1842f0c8fe5a3fed5b21f69852d1727380660b9133d51405bc71",
+ "estruturadoEm": "2026-12-04T06:29:07.007Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9871",
+  "ano": "2005",
+  "data": "2005-11-30",
+  "epigrafe": "LEI N° 9.871, de 30 de novembro de 2005.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui o Dia Olímpico Municipal a sercomemorado, anualmente, no dia 23 de junho, que passará a integrar o Calendário deEventos Oficiais de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de novembro de 2005.\nJosé Fogaça,\nPrefeito.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o Dia Olímpico Municipal a seranualmente, no dia 23 de junho."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O evento passará a integrar o Calendário de Eventos Oficiais dePorto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Executivo Municipal e a Câmara Municipal dePorto Alegrerealizarão atividades e promoções alusivas ao evento."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Estas atividades e promoções serão desenvolvidas em colaboraçãocom as entidades desportivas que mantenham, entre suas programações, a formação deatletas."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 5,
+   "cobertura": 0.915,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

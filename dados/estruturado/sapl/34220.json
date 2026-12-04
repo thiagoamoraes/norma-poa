@@ -1,0 +1,65 @@
+{
+ "idSapl": 34220,
+ "rotulo": "Lei municipal nº 9.949, de 30 de março de 2006",
+ "sha256Origem": "c70588ffc1ad5ad760dbfd6a4ba11396668bfc823214497c0040774c1bad85eb",
+ "estruturadoEm": "2026-12-04T06:29:06.860Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9949",
+  "ano": "2006",
+  "data": "2006-03-30",
+  "epigrafe": "LEI Nº 9.949, de 30 de março de 2006.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui monumento em homenagemà cantora ElisRegina.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de março de 2006.\nJosé Fogaça,\nPrefeito.\nSérgius Gonzaga,\nSecretário Municipal da Cultura.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído monumento em homenagem à cantora ElisRegina."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O monumento constará de uma escultura de Elis Regina,em atitudecoloquial, como se estivesse cantando, integrada a um fundo feito em concreto, com o nomeda cantora em alto-relevo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O monumento será erigido em espaço a ser determinado peloExecutivo Municipal."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.922,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

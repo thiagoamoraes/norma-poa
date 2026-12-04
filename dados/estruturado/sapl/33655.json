@@ -1,0 +1,61 @@
+{
+ "idSapl": 33655,
+ "rotulo": "Lei municipal nº 9.712, de 30 de dezembro de 2004",
+ "sha256Origem": "7d03a996b0b31405eb55ee2df87cd9529420b6763399340b1277f5b412943d6d",
+ "estruturadoEm": "2026-12-04T06:29:07.219Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9712",
+  "ano": "2004",
+  "data": "2004-12-30",
+  "epigrafe": "LEI N.º 9.712, de 30 de dezembro de 2004.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Jocelito da Silva Mangia umlogradouro público não-cadastrado, localizado no Bairro Agronomia.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de dezembro de 2004.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJorge Branco,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Denomina Rua Jocelito da Silva Mangia o logradouro públiconão-cadastrado, atualmente conhecido como Rua 3756, Loteamento Dona Georgina, localizadono Bairro Agronomia, nos termos da Lei Complementar nº 320, de 2 de maio de 1994, ealterações posteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: PM Morto no Exercício do Dever."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.928,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

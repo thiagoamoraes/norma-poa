@@ -1,0 +1,58 @@
+{
+ "idSapl": 33770,
+ "rotulo": "Lei municipal nº 9.750, de 15 de junho de 2005",
+ "sha256Origem": "d4894af8ab330fa1168a0cfbcff12ddd8bf5f2573093543037906b317e15aba7",
+ "estruturadoEm": "2026-12-04T06:29:07.167Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9750",
+  "ano": "2005",
+  "data": "2005-06-15",
+  "epigrafe": "LEI Nº 9.750, de 15 de junho de 2005.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Alvaristo Rodriguesnão-cadastrado, conhecido como Rua A 2, localizado na região conhecida como Chácara dosBombeiros.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 15 de junho de 2005.\nEliseu Santos,\nPrefeito, em exercício.\nIsaac Ainhorn,\nSecretário do Planejamento Municipal.\nRegistre-se e Publique-se.\nVirgílio Costa,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico, em exercício.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Alvaristo Rodrigues o logradouronão-cadastrado, conhecido como Rua A 2, localizado na região conhecida como Chácara dosBombeiros, nos termos da Lei Complementar nº 320, de 2 de maio de 1994, ealteraçõesposteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Líder Comunitário."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.936,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

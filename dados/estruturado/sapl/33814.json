@@ -1,0 +1,62 @@
+{
+ "idSapl": 33814,
+ "rotulo": "Lei municipal nº 9.783, de 07 de julho de 2005",
+ "sha256Origem": "8803782a0d5c6ee13ee5d4c190502df926107fac05ce7fcb32c3cb0d8e902552",
+ "estruturadoEm": "2026-12-04T06:29:07.129Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "132",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "cabecalhoTexto": "r LEI Nº 9.785",
+ "ementa": ", de 07 de julho de 2005. O PREFEITO saber q Faço sanciono a Seguinte Lei abaixo do nome,",
+ "preambulo": null,
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE\nPrefeito Municipal : José Fogaça !\nSecretario do Planejamento Municipal: Isaac Ainhorn |\nEsta Planta e Parte integrante da Lei 9.785 |\n! Processo: 001.028937.05.8 Data: 07/07/05 |",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "cação. PREFEI julho de 2005, O, conhecido como Rua"
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "OS Seguintes dizer Denomina Rua logradouro públ calizado no Bair Verdes Campos um ico cadastrado, loro Mário Quintana. MUNICIPAL DE PORTO ALEGRE. ue a Câmara Municipal aprovou e eu Fica denominado Rua Verdes Campos o logra- 2974, Loteamento Rezado no Bairro Mário Quintana. As placas denominativas conterão, es: Flora Original desta Região. Esta Lei entra em vigor na data de sua publi- TURA MUNICIPAL DE PORTO ALEGRE, 07 de s saac Ainhorn, pe Secretário do Planejamento Municipal. Regi tre-se e publique-se. unicipal de Gestão e E | Acompanhamento Estratégico. PUBLICAÇÃO REPUBLICAÇÃO PROCESSO FONTE DATA | FONTE | DATA POPA nana liam aa ar 0 —"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 2,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    }
+   ]
+  }
+ }
+}

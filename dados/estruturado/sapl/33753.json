@@ -1,0 +1,58 @@
+{
+ "idSapl": 33753,
+ "rotulo": "Lei municipal nº 9.742, de 25 de maio de 2005",
+ "sha256Origem": "21f4a92c8b26a5906ac3c03aca823259c7fd40def197723f6132246d969a56fc",
+ "estruturadoEm": "2026-12-04T06:29:07.174Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9742",
+  "ano": "2005",
+  "data": "2005-05-25",
+  "epigrafe": "LEI Nº 9.742, de 25 de maio de 2005.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Praça Leonida Carpi umlogradouropúblico cadastrado, localizado no Bairro Vila Nova.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 25 de maio de 2005.\nJosé Fogaça,\nPrefeito.\nIsaac Ainhorn,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Praça Leonida Carpi o logradouro públicocadastrado, conhecido como Praça 4590, Loteamento Residencial Vale Verde,localizado noBairro Vila Nova."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Imigrante, Músico, Amante deste País."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.928,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

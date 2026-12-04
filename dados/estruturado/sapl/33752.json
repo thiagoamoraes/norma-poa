@@ -1,0 +1,55 @@
+{
+ "idSapl": 33752,
+ "rotulo": "Lei municipal nº 9.741, de 25 de maio de 2005",
+ "sha256Origem": "84c7be7f95459b21cd28deb45d2fcbafd2af71dcc99344e3ed9efa609a08abc2",
+ "estruturadoEm": "2026-12-04T06:29:07.175Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9741",
+  "ano": "2005",
+  "data": "2005-05-25",
+  "epigrafe": "LEI Nº 9.741 de 25 maio de 2005..",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera o art. 2º da Lei nº 1.943, de 5 de maiode 1959, que dá denominação a logradouros públicos, denominando Praça Thomas Gabrielda Silva Neves a atual Praça Tibiriçá.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 25 de maio de 2005.\nJosé Fogaça,\nPrefeito.\nIsaac Ainhorn,\nSecretário do Planejamento Municipal.\nRegistre-se e Publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O art. 2º da Lei nº 1.943, de 5 de maio de 1959, passa avigorar com a seguinte redação:",
+   "blocoDeAlteracao": "“Art. 2º Denomina Praça Thomas Gabriel da Silva Neves o logradourocadastrado, conhecido como Praça Tibiriçá, localizado no Bairro Glória.\nParágrafo único. As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Coroinha da Paróquia.” (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua de publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.957,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

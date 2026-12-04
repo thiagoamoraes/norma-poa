@@ -1,0 +1,58 @@
+{
+ "idSapl": 33849,
+ "rotulo": "Lei municipal nº 9.806, de 25 de julho de 2005",
+ "sha256Origem": "fd4c5d278b3ed5c0a7cd18b64632903dddb98535cee775f0f37319e4e888383e",
+ "estruturadoEm": "2026-12-04T06:29:07.108Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9806",
+  "ano": "2005",
+  "data": "2005-07-25",
+  "epigrafe": "LEI Nº 9.806, de 25 de julho de 2005.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui o Dia da Prevenção à Morte Súbitano Município de Porto Alegre, a ser realizado, anualmente, no dia 14 de agosto.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 25 de julho de 2005.\nJosé Fogaça,\nPrefeito.\nPedro Gus,\nSecretário Municipal da Saúde.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretária Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o Dia da Prevenção à Morte Súbita noMunicípio de Porto Alegre."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O evento de que trata o “caput” deste artigorealizará, anualmente, no dia 14 de agosto, data em que é festejada a fundação daSociedade Brasileira de Cardiologia, fundada em 1943."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.926,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

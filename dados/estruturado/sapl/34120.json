@@ -1,0 +1,58 @@
+{
+ "idSapl": 34120,
+ "rotulo": "Lei municipal nº 9.931, de 13 de janeiro de 2006",
+ "sha256Origem": "7dd6674977704a3e9197973add7c5f3da22cdf85bf2fafcee5f8c79fa288fb48",
+ "estruturadoEm": "2026-12-04T06:29:06.889Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9931",
+  "ano": "2006",
+  "data": "2006-01-13",
+  "epigrafe": "LEI Nº 9.931, de 13 de janeiro de 2006.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Largo Ernesto Ordovás um logradouropúblico cadastrado, localizado no Bairro Rio Branco.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de janeiro de 2006.\nJosé Fogaça,\nPrefeito.\nIsaac Ainhorn,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Largo Ernesto Ordovás o logradouro públicocadastrado, conhecido como Largo 1055, localizado no Bairro Rio Branco."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Comerciante, Esportista e Líder Comunitário."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.923,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

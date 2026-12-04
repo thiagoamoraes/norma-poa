@@ -1,0 +1,129 @@
+{
+ "geradoEm": "2026-12-04T06:29:16.459Z",
+ "idSapl": 34110,
+ "rotulo": "Lei municipal nº 9.922, de 06 de janeiro de 2006",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9922/2006@2006-01-06",
+   "data": "2006-01-06",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9922/2006@2007-10-19",
+   "data": "2007-10-19",
+   "fonte": {
+    "idSapl": 35130,
+    "rotulo": "Lei municipal nº 10.276, de 19 de outubro de 2007"
+   },
+   "comandosAplicados": 3
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituída, no Município de Porto Alegre,de 08 a 14 de setembro de cada ano, a Semana Cidade Limpa.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica instituída, no Município de Porto Alegre, a Semana Cidadea ser realizada anualmente, no período de 16 a 22 de maio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.276/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Durante o evento, escolas, empresas, associações de bairros,organizações governamentais e não-governamentais, grupos, entidades organizadas ecomunidade em geral serão incentivados a se aliarem e promoverem a educação e apreservação do meio em que se vive, tornando-o limpo e saudável.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "O Evento tem como objetivo conscientizar a sociedade sobre a suaresponsabilidade em manter a Cidade limpa.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.276/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "As escolas, as empresas, as associações de bairro, as organizaçõesgovernamentais e não-governamentais, os grupos, as entidades organizadas eem geral serão incentivados a participar do Evento e a promover a educaçãopreservação da Cidade, mantendo-a limpa e saudável.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.276/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 35130,
+    "rotulo": "Lei municipal nº 10.276, de 19 de outubro de 2007"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

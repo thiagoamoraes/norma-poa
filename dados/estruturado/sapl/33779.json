@@ -1,0 +1,58 @@
+{
+ "idSapl": 33779,
+ "rotulo": "Lei municipal nº 9.759, de 15 de junho de 2005",
+ "sha256Origem": "87fed73b142e4cb76f75f77ed90d197b5dc4f1159a4fcbbe7bfec476d07676ab",
+ "estruturadoEm": "2026-12-04T06:29:07.158Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9759",
+  "ano": "2005",
+  "data": "2005-06-15",
+  "epigrafe": "LEI Nº 9.759, de 15 de junho de 2005.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua da Libertação um logradouronão-cadastrado, localizado na região conhecida como Chácara dos Bombeiros.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 15 de junho de 2005.\nEliseu Santos,\nPrefeito, em exercício.\nIsaac Ainhorn,\nSecretário do Planejamento Municipal.\nRegistre-se e Publique-se.\nVirgílio Costa,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico, em exercício.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua da Libertação o logradouronão-cadastrado, conhecido como Rua da Libertação, localizado na região conhecida comoChácara dos Bombeiros, nos termos da Lei Complementar nº 320, de 2 de maioalterações posteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: O Direito do Brigadiano à Moradia."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.936,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

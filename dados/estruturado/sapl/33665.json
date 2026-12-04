@@ -1,0 +1,60 @@
+{
+ "idSapl": 33665,
+ "rotulo": "Lei municipal nº 9.935, de 13 de janeiro de 2005",
+ "sha256Origem": "42d93ac9fa8fcdefd8781d93c10191fe659aa91f23ac954f8cb45c27c615dbe4",
+ "estruturadoEm": "2026-12-04T06:29:07.210Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9935",
+  "ano": "2006",
+  "data": "2006-01-13",
+  "epigrafe": "LEI Nº 9.935, de 13 de janeiro de 2006.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Victor Cramer um logradouropúblico não-cadastrado, localizado no Bairro Mário Quintana.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de janeiro de 2006.\nJosé Fogaça,\nPrefeito.\nIsaac Ainhorn,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Victor Cramer o logradouronão-cadastrado, conhecido como Rua 2037 – Loteamento Timbaúva –, localizado noBairro Mário Quintana, nos termos da Lei Complementar nº 320, de 2 de maioalterações posteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Trabalhador Exemplar e Líder Comunitário."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "data_diverge_do_catalogo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.93,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

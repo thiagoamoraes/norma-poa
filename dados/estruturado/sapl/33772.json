@@ -1,0 +1,61 @@
+{
+ "idSapl": 33772,
+ "rotulo": "Lei municipal nº 9.752, de 15 de junho de 2005",
+ "sha256Origem": "e4408414bc9bfe83a0170c704f76ec6a38d7d717a99085aa2a8e43f803744eb8",
+ "estruturadoEm": "2026-12-04T06:29:07.165Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9752",
+  "ano": "2005",
+  "data": "2005-06-15",
+  "epigrafe": "LEI Nº 9.752, de l5 de junho de 2005",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Sargento João de Castro umlogradouro não-cadastrado, conhecido como Rua D, localizado na região conhecida comoChácara dos Bombeiros.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 15 de junho de 2005.\nEliseu Santos,\nPrefeito, em exercício.\nIsaac Ainhorn,\nSecretário do Planejamento Municipal.\nRegistre-se e Publique-se.\nVirgílio Costa,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico, em exercício.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Sargento João de Castro ologradouronão- -cadastrado, conhecido como Rua D, localizado na região conhecida como Chácara dosBombeiros, nos termos da Lei Complementar nº 320, de 2 de maio de 1994, ealteraçõesposteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Líder na Ocupação da Chácara dos Bombeiros."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.939,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

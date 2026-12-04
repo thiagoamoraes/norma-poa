@@ -1,0 +1,58 @@
+{
+ "idSapl": 33826,
+ "rotulo": "Lei municipal nº 9.788, de 18 de julho de 2005",
+ "sha256Origem": "07af4e06bd3989ac4d111a5a4c7fc97d98246ab2491f903acb825be282d0bd0c",
+ "estruturadoEm": "2026-12-04T06:29:07.123Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9788",
+  "ano": "2005",
+  "data": "2005-07-18",
+  "epigrafe": "LEI N° 9.788, de 18 de julho de 2005.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Inclui a Festa do Ridículo no Calendário deEventos Oficiais de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 18 de julho de 2005.\nJosé Fogaça,\nPrefeito.\nSergius Gonzaga,\nSecretário Municipal da Cultura.\nRegistre-se e Publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluída a Festa do Ridículo no Calendário de EventosOficiais de Porto Alegre."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As festividades acontecerão, anualmente, na primeira quinzena domês de novembro."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.915,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

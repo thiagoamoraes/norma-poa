@@ -1,0 +1,58 @@
+{
+ "idSapl": 33992,
+ "rotulo": "Lei municipal nº 9.869, de 25 de novembro de 2005",
+ "sha256Origem": "c0faa07d761048396a58d25ce6969272262bb3b8f715926d26e385b8d598b46c",
+ "estruturadoEm": "2026-12-04T06:29:07.010Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9869",
+  "ano": "2005",
+  "data": "2005-11-25",
+  "epigrafe": "LEI Nº 9.869, de 25 de novembro de 2005.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Pastor Alberto Bantel um logradouropúblico cadastrado, localizado no Bairro Mário Quintana.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 25 de novembro de 2005.\nJosé Fogaça,\nPrefeito.\nIsaac Ainhorn,\nSecretario do Planejamento Municipal.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretario de Gestão e\nAcompanhamento Estratégico.\nAnexoLei 9869\n- ANEXO I -",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Pastor Alberto Bantel o logradouropúblico cadastrado, conhecido como Rua 2975 – Loteamento ResidencialVerdes Campos–, localizado no Bairro Mário Quintana."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Imigrante, Dedicou a Vida a sua Igreja."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.926,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

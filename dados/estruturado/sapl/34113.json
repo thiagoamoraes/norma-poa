@@ -1,0 +1,79 @@
+{
+ "idSapl": 34113,
+ "rotulo": "Lei municipal nº 9.925, de 09 de janeiro de 2006",
+ "sha256Origem": "0ea03131f7f092407231c51dc16a0276ae7ce75d2bf872482ce71d966589c528",
+ "estruturadoEm": "2026-12-04T06:29:06.895Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9925",
+  "ano": "2006",
+  "data": "2006-01-09",
+  "epigrafe": "LEI Nº 9.925, de 9 de janeiro de 2006.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Autoriza a criação, no MunicípioAlegre, da Central de Informações de Estoque de Hemocomponentes.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 9 de janeiro de 2006.\nJosé Fogaça,\nPrefeito.\nPedro Gus,\nSecretário Municipal de Saúde.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica autorizada a criação, no Município de Porto Alegre,da Central de Informações de Estoque de Hemocomponentes, disponíveis paracedência outroca."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A Central de Informações de Estoque de Hemocomponentesuma central telefônica que informará aos usuários os estoques disponíveise sualocalização."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A Central de Informações de Estoque de Hemocomponentespressupõe a participação dos hemocentros e serviços transfusionais públicos eprivados, localizados no Município de Porto Alegre, devidamente cadastrados."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Os hospitais interessados em participar da Central deInformações de Estoque de Hemocomponentes comprometer-se-ão em informar, diariamente,seus estoques de hemocomponentes disponíveis para cedência ou troca."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "A Central de Informações de Estoque de Hemocomponentesmanterá contato diário com os hemocentros e serviços transfusionais cadastrados e aesses enviará um relatório contendo seus nomes, seus números telefônicos equantidades de hemocomponentes disponíveis para cedência ou troca."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 6,
+   "cobertura": 0.95,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "idSapl": 33813,
+ "rotulo": "Lei municipal nº 9.779, de 07 de julho de 2005",
+ "sha256Origem": "4e6e9d43562baefc2229d8a1ff0d0c2d650fcb107508847c41eaeef34f84b445",
+ "estruturadoEm": "2026-12-04T06:29:07.130Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9779",
+  "ano": "2005",
+  "data": "2005-07-04",
+  "epigrafe": "LEI Nº 9.779, de 04 de julho de 2005",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Concede o título honorífico de Cidadão dePorto Alegre ao Senhor Jean Vardaramatos.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 04 de julho de 2005.\nJosé Fogaça,\nPrefeito.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido o título honorífico de Cidadãode PortoAlegre ao Senhor Jean Vardaramatos, nos termos da Lei nº 9.659, de 22 de dezembro de2004."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "data_diverge_do_catalogo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.929,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

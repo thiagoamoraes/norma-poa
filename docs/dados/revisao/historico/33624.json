@@ -1,0 +1,1508 @@
+{
+ "geradoEm": "2026-12-04T06:29:16.329Z",
+ "idSapl": 33624,
+ "rotulo": "Lei municipal nº 9.693, de 29 de dezembro de 2004",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9693/2004@2004-12-29",
+   "data": "2004-12-29",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9693/2004@2008-12-29",
+   "data": "2008-12-29",
+   "fonte": {
+    "idSapl": 35924,
+    "rotulo": "Lei municipal nº 10.603, de 29 de dezembro de 2008"
+   },
+   "comandosAplicados": 2
+  },
+  {
+   "indice": 2,
+   "id": "l 9693/2004@2009-08-17",
+   "data": "2009-08-17",
+   "fonte": {
+    "idSapl": 36316,
+    "rotulo": "Lei Complementar municipal nº 628, de 17 de agosto de 2009"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 3,
+   "id": "l 9693/2004@2011-01-13",
+   "data": "2011-01-13",
+   "fonte": {
+    "idSapl": 37117,
+    "rotulo": "Lei municipal nº 11.035, de 13 de janeiro de 2011"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 4,
+   "id": "l 9693/2004@2012-12-27",
+   "data": "2012-12-27",
+   "fonte": {
+    "idSapl": 38701,
+    "rotulo": "Lei municipal nº 11.400, de 27 de dezembro de 2012"
+   },
+   "comandosAplicados": 19
+  },
+  {
+   "indice": 5,
+   "id": "l 9693/2004@2017-01-04",
+   "data": "2017-01-04",
+   "fonte": {
+    "idSapl": 41098,
+    "rotulo": "Lei Complementar municipal nº 810, de 04 de janeiro de 2017"
+   },
+   "comandosAplicados": 2
+  },
+  {
+   "indice": 6,
+   "id": "l 9693/2004@2017-08-30",
+   "data": "2017-08-30",
+   "fonte": {
+    "idSapl": 41342,
+    "rotulo": "Lei Complementar municipal nº 817, de 30 de agosto de 2017"
+   },
+   "comandosAplicados": 5
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criada, na Administração Centralizada, aSecretariaMunicipal de Gestão e Acompanhamento Estratégicos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "Fica criada, no âmbito da Administração Centralizada (AC) do Município de Porto Alegre, a Secretaria Municipal de Gestão (SMGes).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Secretaria Municipal de Gestão e AcompanhamentoEstratégicos tem como finalidades, no âmbito do Executivo Municipal:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "São finalidades básicas da SMGes:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "planejamento estratégico;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.035/2011"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "comunicação social;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "promoção da gestão geral de governo, visando à garantia da eficiência dos serviços públicos municipais prestados à comunidade;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "articulação interna.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "coordenação e acompanhamento dos processos de licenciamento urbano;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As finalidades da Secretaria de governo Municipal – SGM –ficam transferidas para a Secretaria Municipal de Gestão e AcompanhamentoEstratégicos– SGAE.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "coordenação e acompanhamento dos processos de regularização fundiária;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-V",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "coordenação e acompanhamento dos processos de implantação do Metrô e de projetos de transporte urbano no Município de Porto Alegre;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-VI",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "coordenação e acompanhamento de projetos estruturantes para o Município de Porto Alegre; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-VII",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "promoção da captação de recursos internos e externos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criado o cargo de Secretário Municipal deAcompanhamento Estratégicos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "Fica criado o cargo de Secretário Municipal de Gestão.”",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 810/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam incluídos no Quadro de Cargos em Comissão e FunçõesGratificadas da Administração Centralizada, criados pelo art. 16, alínea “c”,do Anexo I da Lei nº 6.309, de 28 de dezembro de 1988:QUANTIDADE DENOMINAÇÃO CÓDIGO01 Gestor C 1.1.1.601 Chefe de Equipe 1.1.1.502 Coordenador - CC 1.1.2.702 Chefe de Unidade - CC 1.1.2.603 Assistente -CC 2.1.2.514 Assessor Especialista - CC 2.1.2.604 Gestor B - CC 1.1.2.703 Assistente Técnico 2.1.1.601 Assessor Especialista - CC 2.1.3.604 Gestor C - CC 1.1.2.605 Chefe de Equipe - CC 1.1.2.502 Responsável por Atividades II - CC 1.1.2.401 Assistente - CC 2.1.3.504 Auxiliar Técnico 2.1.1.301 Auxiliar de Gabinete - CC 2.1.2.404 Oficial-de-Gabinete - CC 2.1.2.401 Assessor p/ Assuntos Especiais - CC 2.1.2.801 Supervisor 1.1.2.801 Responsável por Atividades I 1.1.1.301 Coordenador 1.1.1.701 Chefe de Seção 1.1.1.503 Chefe de Equipe 1.1.1.505 Chefe de Grupo 1.1.1.202 Chefe de Núcleo 1.1.1.301 Responsávelp/Apoio Administrativo ao GP 1.1.1.302 Encarregado 1.1.1.201 Coordenador-Geral - CC 1.1.2.8",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A estrutura organizacional da Secretaria Municipal de Gestãoe Acompanhamento Estratégicos será definida no prazo máximo de 60 (sessenta) dias, acontar da publicação desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "A estrutura organizacional da SMGes será definida no prazo máximo de 60 (sessenta) dias, contados da data de publicação desta Lei.”",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Executivo Municipal providenciará a lotaçãodos cargosde provimento efetivo necessários ao funcionamento da Secretaria ora criada,oportunizando o aproveitamento dos servidores da Coordenação de PlanejamentoEstratégico – GAPLAN –, dos Gabinetes de Imprensa, de Relações Públicas, deComunicação Social, todos do Gabinete do Prefeito – GP –, de Supervisão deAssuntos Internos, do Gabinete do Secretário e Assessoria Especial – SGM.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-unico",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os funcionários ocupantes de cargo de provimento efetivo, lotadosnos órgãos acima, serão relotados na Secretaria ora criada.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam extintas a Coordenação de Planejamento Estratégico– GAPLAN –, bem como os seguintes Cargos em Comissão e Funções Gratificadas,criados pelo art. 16, alínea “c”, do Anexo I da Lei nº 6.309, de 1988:QUANTIDADE DENOMINAÇÃO CÓDIGO01 Gestor C 1.1.1.601 Chefe de Equipe 1.1.1.502 Coordenador - CC 1.1.2.702 Chefe de Unidade - CC 1.1.2.603 Assistente -CC 2.1.2.514 Assessor Especialista - CC 2.1.2.604 Gestor B - CC 1.1.2.703 Assistente Técnico 2.1.1.601 Assessor Especialista - CC 2.1.3.604 Gestor C - CC 1.1.2.605 Chefe de Equipe - CC 1.1.2.502 Responsável por Atividades II - CC 1.1.2.401 Assistente - CC 2.1.3.504 Auxiliar Técnico 2.1.1.301 Auxiliar de Gabinete - CC 2.1.2.404 Oficial-de-Gabinete - CC 2.1.2.401 Assessor p/ Assuntos Especiais - CC 2.1.2.801 Supervisor 1.1.2.801 Responsável por Atividades I 1.1.1.301 Coordenador 1.1.1.701 Chefe de Seção 1.1.1.503 Chefe de Equipe 1.1.1.505 Chefe de Grupo 1.1.1.202 Chefe de Núcleo 1.1.1.301 Responsávelp/Apoio Administrativo ao GP 1.1.1.302 Encarregado 1.1.1.201 Coordenador-Geral - CC 1.1.2.8",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criada, na Administração Centralizada, a SecretariaMunicipal de Coordenação Política e Governança Local .",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "Fica criada, no âmbito da AC do Município de Porto Alegre, a Secretaria Municipal de Governança Local (SMGL).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Secretaria Municipal de Coordenação PolíticaGovernança Local tem como finalidades, no âmbito do Executivo Municipal:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "São finalidades básicas da SMGL:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-I",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "articulação e coordenação política interna e externa;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-II",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "governança solidária local;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "a gestão dos processos de governança solidária local;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-III",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Orçamento Participativo e outras formas de gestão participativa;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "a gestão dos processos vinculados ao ciclo anual de operação do Orçamento Participativo e outras formas de democracia participativa local; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-IV",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "articulação com os Conselhos Municipais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "a relação com os Conselhos Municipais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criado o cargo de Secretário Municipal dePolítica e Governança Local.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "Fica criado o cargo de Secretário Municipal de Governança Local.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 810/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica transferida a Coordenação de Defesa Civil daSecretaria do Governo Municipal para o Gabinete do Prefeito.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam incluídos no Quadro de Cargos em Comissão e FunçõesGratificadas da Administração Centralizada, criados pelo art. 16, alínea “c”,do Anexo I da Lei nº 6.309, de 1988:QUANTIDADE DENOMINAÇÃO CÓDIGO02 Chefe de Serviço 1.1.1.602 Responsável por Turno 1.1.1.301 Supervisor - CC 1.1.2.801 Assessor Legislativo - CC 2.1.2.702 Assessor Técnico - CC 2.1.2.702 Assessor Especialista - CC 2.1.2.603 Coordenador - CC 1.1.2.701 Chefe de Junta 1.1.1.608 Chefe de Núcleo 1.1.1.304 Chefe de Setor 1.1.1.301 Gerente de Atividades III-NS 1.1.1.801 Supervisor – CC 1.1.1.805 Assistente 2.1.1.506 Assistente – CC 2.1.2.503 Oficial de Gabinete – CC 2.1.2.404 Auxiliar Técnico 2.1.1.302 Chefe de Equipe 1.1.1.501 Assistente Técnico 2.1.1.601 Gerente de Projetos II 1.1.1.605 Chefe de Unidade – CC 1.1.2.605 Responsável por Atividades II – CC 1.1.2.401 Assistente – CC 2.1.3.503 Chefe de Unidade – CC 1.1.3.601 Responsável por Atividades I 1.1.1.3",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam incluídos no Quadro de Cargos em Comissão daAdministração centralizada, criados pela Lei nº 7.394, de 28 de dezembro de 1993:QUANTIDADE DENOMINAÇÃO CÓDIGO40 Conselho Tutelar 2.1.2.5",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 628/2009"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 14.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A estrutura organizacional da Secretaria Municipal deCoordenação Política e Governança Local será definida no prazo máximo de 60(sessenta) dias, a contar da publicação desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "A estrutura organizacional da SMGL será definida no prazo máximo de 60 (sessenta) dias, contados da data de publicação desta Lei.”",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.400/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-15",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 15.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Executivo Municipal providenciará a lotaçãode provimento efetivo necessários ao funcionamento da Secretaria ora criada,oportunizando o aproveitamento dos servidores lotados no Gabinete do Coordenador-Geral eda Equipe de Apoio Administrativo, ambos do GAPLAN, o aproveitamento dos servidoreslotados na Supervisão de Assuntos Externos, nos Conselhos Tutelares, no Serviço de ApoioOperacional aos Conselhos Tutelares, no Serviço de Atendimento e Informações, todos daSGM, e Gabinete de Relações com a Comunidade e de Coordenação de Defesa Civil, ambosdo GP.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-15/par-unico",
+   "pai": "art-15",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os funcionários ocupantes de cargo de provimento efetivo, lotadosna Coordenação de Planejamento Estratégico – GAPLAN –, serão relotados naSecretaria ora criada.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-16",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 16.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam extintos os Cargos em Comissão e FunçõesGratificadas do Gabinete do Coordenador–Geral, da Equipe de Apoio Administrativo,ambos do GAPLAN, da Supervisão de Assuntos Externos, do Serviço de Apoio Operacional aosConselhos Tutelares, do Serviço de Atendimento e Informações, da Coordenação deDefesa Civil, todos da SGM, e do Gabinete de Relações com a Comunidade, localizado noGabinete do Prefeito, criados pelo art. 16, alínea “c”, do Anexo I da Leinº6.309, de 1988:QUANTIDADE DENOMINAÇÃO CÓDIGO02 Chefe de Serviço 1.1.1.602 Responsável por Turno 1.1.1.301 Supervisor - CC 1.1.2.801 Assessor Legislativo - CC 2.1.2.702 Assessor Técnico - CC 2.1.2.702 Assessor Especialista - CC 2.1.2.603 Coordenador -CC 1.1.2.701 Chefe de Junta 1.1.1.608 Chefe de Núcleo 1.1.1.304 Chefe de Setor 1.1.1.301 Gerente de Atividades III - NS 1.1.1.801 Supervisor – CC 1.1.1.805 Assistente 2.1.1.506 Assistente – CC 2.1.2.503 Oficial de Gabinete – CC 2.1.2.404 Auxiliar Técnico 2.1.1.302 Chefe de Equipe 1.1.1.501 Assistente Técnico 2.1.1.601 Gerente de Projetos II 1.1.1.605 Chefe de Unidade – CC 1.1.2.605 Responsável por Atividades II – CC 1.1.2.401 Assistente – CC 2.1.3.503 Chefe de Unidade – CC 1.1.3.601 Responsável por Atividades I 1.1.1.3",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-17",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 17.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam extintos os Cargos em Comissão do Conselho Tutelar daSGM, criados pela Lei nº 7.394, de 1993, alterando-se o art. 1º, no que couber:QUANTIDADE DENOMINAÇÃO CÓDIGO40 Conselho Tutelar 2.1.2.5",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-18",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 18.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam criados, no Gabinete do Prefeito da AdministraçãoCentralizada, os Gabinetes de Programação Orçamentária, de Captação de Recursos eInvestimentos e de Acessibilidade e Inclusão Social.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica criado, no Gabinete do Prefeito, da Administração Centralizada, o Gabinete de Programação Orçamentária – GPO.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.603/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-19",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 19.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Gabinete de Programação Orçamentária – GPO–tem como finalidade, no âmbito do Executivo Municipal, a elaboração das propostas doPlano Plurianual, das Diretrizes Orçamentárias e dos Orçamentos Anuais daAdministração Centralizada, bem como promover a sua consolidação com as daAdministração Centralizada.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-20",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 20.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Gabinete de Captação de Recursos e Investimentos tem comofinalidade, no âmbito do Executivo Municipal:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 10.603/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-20/inc-I",
+   "pai": "art-20",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "captação de recursos externos às finanças municipais;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 10.603/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-20/inc-II",
+   "pai": "art-20",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "atração de investimentos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 10.603/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-20/inc-III",
+   "pai": "art-20",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "relações internacionais;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 10.603/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-20/inc-IV",
+   "pai": "art-20",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "negociação com agências bilaterais e multilaterais de fomento efinanciamento;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 10.603/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-20/inc-V",
+   "pai": "art-20",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "análise de contratos e convênios internacionais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 10.603/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-21",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 21.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Gabinete de Acessibilidade e Inclusão Social tem comofinalidade, no âmbito do Executivo Municipal:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-21/inc-I",
+   "pai": "art-21",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a promoção de políticas públicas inter-setoriais, com vistas a incentivare criar, no Município, condições à plena acessibilidade ao meio social e aos serviçospúblicos de pessoas com deficiência ou com dificuldade de mobilidade, visando à suainclusão social e econômica.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-22",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 22.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam incluídos no Quadro de Cargos em Comissão e FunçõesGratificadas da Administração Centralizada, criados pelo art. 16, alínea “c”,do Anexo I da Lei nº 6.309, de 1988:QUANTIDADE DENOMINAÇÃO CÓDIGO03 Coordenador – CC 1.1.2.701 Chefe de Unidade 1.1.1.603 Assessor Técnico – CC 2.1.2.702 Assistente Técnico 2.1.1.601 Assessor Especialista – CC 2.1.2.601 Oficial de Gabinete – CC 2.1.2.401 Chefe de Unidade 1.1.1.601 Assistente – CC 2.1.2.501 Chefe de Núcleo 1.1.1.301 Chefe de Equipe 1.1.2.5",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-23",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 23.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A estrutura organizacional dos Gabinetes, oradefinida no prazo máximo de 60 (sessenta) dias, a contar da publicação desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-24",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 24.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Executivo Municipal providenciará a lotaçãoou arelotação dos cargos de provimento efetivo, necessários ao funcionamento dos Gabinetesora criados, oportunizando o aproveitamento dos servidores da Coordenaçãode Orçamentodo GAPLAN no Gabinete de Programação Orçamentária do GP e os servidores daGabinete de Captação de Recursos e Investimentos do GP.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-25",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 25.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam extintos os Cargos em Comissão e FunçõesGratificadas da Coordenação de Orçamento do GAPLAN, da SECAR e da Equipe de Políticasdos Portadores de Deficiência da Coordenação de Política de Direitos Humanos daSecretaria Municipal de Direitos Humanos e Segurança Urbana – SMDHSU–, criadospelo art. 16, alínea “c”, do Anexo I da Lei nº 6.309, de 1988:QUANTIDADE DENOMINAÇÃO CÓDIGO03 Coordenador – CC 1.1.2.701 Chefe de Unidade 1.1.1.603 Assessor Técnico – CC 2.1.2.702 Assistente Técnico 2.1.1.601 Assessor Especialista – CC 2.1.2.601 Oficial de Gabinete – CC 2.1.2.401 Chefe de Unidade 1.1.1.601 Assistente – CC 2.1.2.501 Chefe de Núcleo 1.1.1.301 Chefe de Equipe 1.1.2.5",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-26",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 26.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam extintos os cargos de Secretário da Secretaria doGoverno Municipal e da Secretaria Extraordinária de Captação de Recursos eInternacional.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-27",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 27.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam extintas, no Executivo Municipal, a Secretaria doGoverno Municipal, a Secretaria Extraordinária de Captação de Recursos e CooperaçãoInternacional, o Gabinete de Planejamento, o Gabinete de Imprensa, o Gabinete deRelações Públicas, o Gabinete de Comunicação Social, o Gabinete de Relações com aComunidade, todos do Gabinete do Prefeito, e a Equipe de Política dos Portadores deDeficiência da Secretaria Municipal de Direitos Humanos e Segurança Urbana.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-28",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 28.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica alterado o Decreto nº 11.351, de 3 de novembro de 1995,e seu respectivo anexo, no que couber, sendo mantido o pagamento da Gratificaçãoprevista no art. 70 da Lei nº 6.309, de 1988, sem prejuízo aos servidoresemdecorrência desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-29",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 29.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica o Executivo Municipal autorizado a abriradicionais necessários à instalação e funcionamento das Secretarias e Gabinetescriados por esta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-30",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 30.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As despesas decorrentes desta Lei correrão àconta doOrçamento vigente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-31",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 31.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor em primeiro de janeiro de 2005.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 36316,
+    "rotulo": "Lei Complementar municipal nº 628, de 17 de agosto de 2009"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"indeterminado\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 37117,
+    "rotulo": "Lei municipal nº 11.035, de 13 de janeiro de 2011"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 8.689, de 28 de dezembro de 2000\",\"tipoAto\":\"LEI\",\"numero\":\"8689\",\"ano\":\"2000\",\"chave\":\"l 8689/2000\"}, versão: l 9693/2004)",
+   "enderecos": [
+    "art-1/inc-XXI"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 38701,
+    "rotulo": "Lei municipal nº 11.400, de 27 de dezembro de 2012"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 38702,
+    "rotulo": "Lei municipal nº 11.401, de 27 de dezembro de 2012"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 9693/2004) | operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-4",
+    "art-1",
+    "art-2/par-1",
+    "art-5",
+    "art-9",
+    "art-11"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 40144,
+    "rotulo": "Lei municipal nº 11.890, de 24 de julho de 2015"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.400, de 27 de dezembro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11400\",\"ano\":\"2012\",\"chave\":\"l 11400/2012\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.400, de 27 de dezembro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11400\",\"ano\":\"2012\",\"chave\":\"l 11400/2012\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.400, de 27 de dezembro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11400\",\"ano\":\"2012\",\"chave\":\"l 11400/2012\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.400, de 27 de dezembro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11400\",\"ano\":\"2012\",\"chave\":\"l 11400/2012\"}, versão: l 9693/2004)",
+   "enderecos": [
+    "art-14"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 41098,
+    "rotulo": "Lei Complementar municipal nº 810, de 04 de janeiro de 2017"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.056, de 27 de dezembro de 2002\",\"tipoAto\":\"LEI\",\"numero\":\"9056\",\"ano\":\"2002\",\"chave\":\"l 9056/2002\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 1.516, de 2 de dezembro de 1955\",\"tipoAto\":\"LEI\",\"numero\":\"1516\",\"ano\":\"1955\",\"chave\":\"l 1516/1955\"}, versão: l 9693/2004) | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-1-A",
+    "art-2",
+    "art-4",
+    "art-3",
+    "art-6",
+    "art-5"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 41342,
+    "rotulo": "Lei Complementar municipal nº 817, de 30 de agosto de 2017"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9693/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 625, de 3 de julho de 2009\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"625\",\"ano\":\"2009\",\"chave\":\"lc 625/2009\"}, versão: l 9693/2004) | operação \"indeterminado\" não gera alteração na árvore desta lei | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-3/inc-I",
+    "art-3/inc-VIII",
+    "art-4/inc-I",
+    "art-4/inc-II/ali-e",
+    "art-4/inc-III/ali-f",
+    "art-4/inc-III/ali-g",
+    "art-4/inc-IV",
+    "art-4/inc-IV/ali-a",
+    "art-4/inc-IV/ali-b",
+    "art-4/inc-IV/ali-c",
+    "art-4/inc-IV/ali-d",
+    "art-4/inc-V/ali-a",
+    "art-4/inc-V/ali-c",
+    "art-4/inc-VI/ali-e",
+    "art-4/inc-VIII/ali-e",
+    "art-4/inc-IX/ali-d",
+    "art-4/par-4/inc-III/par-4/inc-III",
+    "art-1",
+    "art-2",
+    "art-3",
+    "art-4",
+    "art-6"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-2",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-I",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-II",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-III",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/par-unico",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-3",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-4",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-5",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-6",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-6/par-unico",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-9",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-9/inc-I",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-9/inc-II",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-9/inc-III",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-9/inc-IV",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-10",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-11",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-13",
+   "desde": "2009-08-17"
+  },
+  {
+   "id": "art-14",
+   "desde": "2015-07-24"
+  },
+  {
+   "id": "art-2/inc-IV",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-V",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-VI",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-VII",
+   "desde": "2017-01-04"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 36316,
+   "rotulo": "Lei Complementar municipal nº 628, de 17 de agosto de 2009",
+   "data": "2009-08-17"
+  },
+  {
+   "idSapl": 41098,
+   "rotulo": "Lei Complementar municipal nº 810, de 04 de janeiro de 2017",
+   "data": "2017-01-04"
+  }
+ ]
+}

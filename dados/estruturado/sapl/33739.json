@@ -1,0 +1,75 @@
+{
+ "idSapl": 33739,
+ "rotulo": "Lei municipal nº 9.735, de 11 de maio de 2005",
+ "sha256Origem": "1181cb663b8442abba2de90ef88e7396bf99122d55e30040fd20ad4672a82e4e",
+ "estruturadoEm": "2026-12-04T06:29:07.180Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9735",
+  "ano": "2005",
+  "data": "2005-05-11",
+  "epigrafe": "LEI Nº 9.735, 11 de maio de 2005.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Atribui verba de representação ao cargo quemenciona, extingue cargo em comissão na Administração Centralizada do Município e dáoutras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de maio de 2005.\nEliseu Santos,\nPrefeito, em exercício.\nRegistre-se e publique-se.\nClóvis Magalhães,\nSecretário Municipal de Gestão e\nAcompanhamento Estratégico.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica atribuída verba de representação ao detentor de cargoem comissão de Coordenador-Geral do Gabinete de Turismo do Gabinete do Prefeito, fixadaem R$ 2.611,20 (dois mil, seiscentos e onze reais e vinte centavos)."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Fica vedado o aumento do valor da verba de representação de quetrata este artigo sem que lei o estabeleça."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica extingo 01 (um) cargo em comissão de Assistente –CC (2.1.2.5) – do Gabinete de Turismo do Gabinete do Prefeito, que integra“c” do Anexo I da Lei nº 6.309, de 28 de dezembro de 1988."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As despesas decorrentes da aplicação desta Leiconta de dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.94,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

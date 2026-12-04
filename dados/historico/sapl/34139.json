@@ -1,0 +1,498 @@
+{
+ "geradoEm": "2026-12-04T06:29:16.463Z",
+ "idSapl": 34139,
+ "rotulo": "Lei municipal nº 9.941, de 25 de janeiro de 2006",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9941/2006@2006-01-25",
+   "data": "2006-01-25",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9941/2006@2026-07-02",
+   "data": "2026-07-02",
+   "fonte": {
+    "idSapl": 51455,
+    "rotulo": "Lei municipal nº 14.573, de 02 de julho de 2026"
+   },
+   "comandosAplicados": 7
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os vendedores ambulantes que exercem atividadena modalidade denominada camelôs passam a ser denominados de ComerciantesPopulares,podendo exercer atividade microempresarial ou autônoma devidamente registrada.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam instituídos, no Município de Porto Alegre, os CentrosPopulares de Compras, destinados a Comerciantes Populares, espaço para pessoas físicas ejurídicas que exerçam a atividade de comércio na modalidade anteriormentedenominadacamelôs, definida pelo § 3º do art. 1º da Lei nº 3.187, de 24 de outubro de 1968, ealterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os Comerciantes Populares de que trata esta Lei, cadastradospela Secretaria Municipal da Produção, Indústria e Comércio – SMIC –, queexercem suas atividades no Bairro Centro, cujos limites se encontram definidos pela Leinº 4.685, de 21 de dezembro 1979, passarão a exercê-las exclusivamente nosCentros Populares de Compras, dentro de prazos estabelecidos por regulamento do PoderExecutivo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Os comerciantes populares de que trata esta Lei, cadastrados pela Secretaria Municipal de Desenvolvimento Econômico, Turismo e Eventos (SMDETE), que exercem suas atividades no Bairro Centro, cujos limites se encontram definidos pela Lei nº 12.112, de 22 de agosto 2016, passarão a exercê-las exclusivamente nos referidos Centros Populares de Compras, dentro de prazos estabelecidos por regulamento do Poder Executivo e nas condições de ingresso previstas na legislação sobre o tema.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.573/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-1/inc-I",
+   "pai": "art-2/par-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "empresários individuais;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.573/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-1/inc-II",
+   "pai": "art-2/par-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Microempreendedores Individuais (MEIs);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.573/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-1/inc-III",
+   "pai": "art-2/par-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "outros prestadores de serviço com constituição societária simplificada.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.573/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os demais Comerciantes Populares abrangidos por esta Leitambém serão transferidos para os Centros Populares de Compras, com base em planejamentoa ser estabelecido em regulamento do Poder Executivo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-3",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Na hipótese de vacância de estandes ou módulos e após esgotadas as possibilidades de ocupação pelos comerciantes populares de que trata este artigo, os Centros Populares de Compras poderão destinar espaços aos profissionais elencados nos incs. I, II e III do caput deste artigo, observadas a legislação específica de cada categoria e as condições estabelecidas em regulamento para ingresso e ocupação no local.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.573/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As atividades nos Centros Populares de Comprasmediante autorização expedida pela SMIC, válida por 01 (um) ano e renovável por iguaise sucessivos períodos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica assegurada aos Comerciantes Populares, devidamenteinstalados nos Centros Populares de Compras, a participação de representante nasdecisões que envolvam aumento de despesa para estes, tais como infra-estrutura,divulgação dos Centros Populares de Compras e propaganda em geral, conformeregulamentação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para fins de aplicação do disposto no “caput”deste artigo, deverão ser atendidas as exigências da SMIC inerentes a estelicenciamento, conforme previsão em regulamento do Poder Executivo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os Centros Populares de Compras funcionarão mediante alocação de espaços caracterizados por estandes ou módulos, a serem definidos emregulamento do Poder Executivo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os Comerciantes Populares já cadastrados na SMIC na data depublicação desta Lei terão preferência na destinação dos espaços.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "A prioridade de ocupação pelos comerciantes populares será assegurada em todas as etapas de destinação de estandes e módulos, em observância ao art. 2º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.573/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica proibido aos Comerciantes Populares dos CentrosPopulares de Compras:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-I",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "comercializar mercadorias oriundas de falsificações, industrializadasilegalmente ou comprovadas de receptação de roubo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-II",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "vender, transferir, ceder, emprestar ou alugar seu estande ou módulo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-unico",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Constatada a prática do disposto nos incisos deste artigo,ocorrerá a perda imediata do alvará.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A constatação da prática do exercício da atividade decomércio ambulante, na modalidade anteriormente denominada camelôs, nas vias elogradouros públicos, em desacordo com o estabelecido nesta Lei, sujeitaráapreensão do(s) equipamento(s) e objeto(s) que constituírem a infração, combinada coma cominação da penalidade de multa de 600 (seiscentas) UFMs (Unidades FinanceirasMunicipais), que dobrará a cada reincidência.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-1",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As mercadorias e equipamentos não reclamados no prazo de 15(quinze) dias serão doados ao órgão de assistência social do Município dePortoAlegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-2",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ao infrator punido com a penalidade definida no“caput” deste artigo, será garantido o direito à ampla defesa, na formadefinida pelos arts. 21 e seguintes da Lei nº 3.187, de 1968, e alterações",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-3",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A verificação da reincidência no descumprimento do disposto no“caput” deste artigo, salvo a cominação da pena de multa referida no mesmodispositivo, ensejará a doação do(s) equipamento(s) e objeto(s) que constituírem ainfração para o órgão de assistência social do Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Aplica-se o disposto nesta Lei às atividades de comércioambulante de portadores de deficiência visual, que se encontram regulamentadas pela Leinº 8.671, de 18 de dezembro de 2000, mediante acordo entre os representantes dosdeficientes visuais e a Prefeitura Municipal de Porto Alegre, assegurado otratamento preferencial de localização e acesso compatível com a sua condição.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os demais ramos de atividade do comércio ambulante que nãoconflitarem com o disposto nesta Lei continuam regidos pela Lei nº 3.187,de 1968, ealterações posteriores, e por legislação específica.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Aplica-se no que couber aos Comerciantes Populares de quetrata esta Lei o previsto nos §§ 4º e 5º do art. 15 da Lei nº 3.187, de 1968, ealterações posteriores, e os dispositivos da Lei Complementar nº 12, de 7de janeiro de1975, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Poder Público Municipal poderá firmar contratos deconcessão com investidores privados ou públicos para a construção e/ou operação dosCentros Populares de Compras.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam revogados o inc. VI e os §§ 5º e 6º doart. 12 daLei nº 3.187, de 1968, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei terá validade a partir da instalaçãoPopulares de Compras.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}
