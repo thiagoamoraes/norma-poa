@@ -1,0 +1,81 @@
+{
+ "idSapl": 33591,
+ "rotulo": "Lei municipal nº 9.668, de 27 de dezembro de 2004",
+ "sha256Origem": "070196530f6bd27630ce7d29f054828a822c052c5f5a5a73c8e44a50177b46bf",
+ "estruturadoEm": "2026-12-04T09:18:46.977Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9668",
+  "ano": "2004",
+  "data": "2004-12-27",
+  "epigrafe": "LEI N° 9.668, de 27 de dezembro de 2004.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Cria o capoeiródromo no Parque Farroupilha.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "o Fica criado o capoeiródromo no Parque Farroupilha."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "o O capoeiródromo consistirá em dois círculos independentes,com 2 (dois) metros de raio cada um, localizados no Parque Farroupilha, noAvenida José Bonifácio, entre as Ruas Santana e Santa Teresinha, conformedemarcaçãono mapa cadastral anexo."
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "o O piso dos círculos deverá constituir-se de cimento ou material similar aoutilizado nas quadras esportivas."
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "o Ao redor de cada um desses círculos, deverá ser prevista mais umaárea de 2(dois) metros para posicionamento dos instrumentistas e do público assistente, conformeilustração anexa."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "o O Executivo Municipal poderá firmar parceriascom pessoasjurídicas ou físicas que tenham interesse em arcar com as despesas de instalação,manutenção e conservação do capoeiródromo."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "o Esta Lei entra em vigor na data de sua publicação. PREFEITURA MUNICPAL DE PORTO ALEGRE, 27 de dezembro de 2004. João Verle, Prefeito. Registre-se e publique-se. Jorge Branco, Secretário do Governo Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.953,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

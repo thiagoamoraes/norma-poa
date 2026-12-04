@@ -1,0 +1,61 @@
+{
+ "idSapl": 33272,
+ "rotulo": "Lei municipal nº 9.506, de 24 de junho de 2004",
+ "sha256Origem": "3e172eb4808a628ac5b770187644102e6dab88073d5f1e83c856d859b897d7cc",
+ "estruturadoEm": "2026-12-04T09:18:47.121Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9506",
+  "ano": "2004",
+  "data": "2004-06-24",
+  "epigrafe": "LEI N. º 9.506, DE 24 DE JUNHO DE 2004.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Unidade de Saúde DoutorBraga a Unidade de Saúde Belém Novo, localizada na Rua Florêncio Farias, 195, no BairroBelém Novo. A PRESIDENTA DA CÂMARA MUNICIPAL DE PORTO ALEGRE",
+ "preambulo": "Faço saber, no uso das atribuições que me obriga o parágrafo 7º, do art. 77, daLei Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 24 DE JUNHO DE 2004.\nMARGARETE MORAES,\nPresidenta.\nRegistre-se e publique-se:\nJOÃO CARLOS NEDEL,\n1ª Secretário.\n/PAC.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Unidade de Saúde Doutor Edsonde Moura Bragaa Unidade de Saúde Belém Novo, localizada na Rua Florêncio Farias, 195, noBelém Novo."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "No prédio da Unidade de Saúde referida no “caput”,deverá ser colocada uma placa homenageando o Doutor Edson de Moura Braga,destacando asua atuação como Médico e Líder Comunitário."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.935,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

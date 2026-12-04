@@ -1,0 +1,54 @@
+{
+ "idSapl": 33513,
+ "rotulo": "Lei municipal nº 9.630, de 01 de dezembro de 2004",
+ "sha256Origem": "86ca2c7145d402f54669ab8c94cf946583fb59776b60bf75981563be059f5477",
+ "estruturadoEm": "2026-12-04T09:18:47.017Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9630",
+  "ano": "2004",
+  "data": "2004-12-01",
+  "epigrafe": "LEI Nº 9.630, 1º de dezembro de 2004.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui o Dia do Procurador e do AssessorJurídico do Município de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei.",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 1º de dezembro de 2004.\nJoão Verle,\nPrefeito.\nRegistre-se e publique-se.\nJorge Branco,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o Dia do Procurador e do Assessor Jurídicodo Município de Porto Alegre, a ser comemorado, anualmente, no dia 4 de junho."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.921,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

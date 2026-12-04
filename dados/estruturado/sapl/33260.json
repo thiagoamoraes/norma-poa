@@ -1,0 +1,61 @@
+{
+ "idSapl": 33260,
+ "rotulo": "Lei municipal nº 9.498, de 18 de junho de 2004",
+ "sha256Origem": "6fcc4692ffad085239921a71a79f65189f3e114a6355e11c07604b887d5406ab",
+ "estruturadoEm": "2026-12-04T09:18:47.125Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9498",
+  "ano": "2004",
+  "data": "2004-06-18",
+  "epigrafe": "LEI N. º 9.498, DE 18 DE JUNHO DE 2004.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Sagitário um logradouro públicocadastrado, localizado no Bairro Rubem Berta. A PRESIDENTA DA CÂMARA MUNICIPAL DE PORTO ALEGRE",
+ "preambulo": "Faço saber, no uso das atribuições que me obriga o parágrafo 7º, do art. 77, daLei Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 18 DE JUNHO DE 2004.\nMARGARETE MORAES,\nPresidenta.\nRegistre-se e publique-se:\nJOÃO CARLOS NEDEL,\n1ª Secretário.\n/PAC.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Sagitário o logradouro públicocadastrado, conhecido como Rua 43, Loteamento Presidente Costa e Silva, localizado noBairro Rubem Berta."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: “Sagittarius”, Constelação Celeste."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.927,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

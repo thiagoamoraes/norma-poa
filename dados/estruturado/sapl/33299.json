@@ -1,0 +1,62 @@
+{
+ "idSapl": 33299,
+ "rotulo": "Lei municipal nº 9.554, de 06 de julho de 2004",
+ "sha256Origem": "b9c883e1e0c4da702f9796622bdd45930aaac9698e97d4c25029ad41e6029f99",
+ "estruturadoEm": "2026-12-04T09:18:47.106Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9554",
+  "ano": "2004",
+  "data": "2004-07-06",
+  "epigrafe": "LEI Nº 9.554, de 06 de julho de 2004.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera o art. 15 da Lei nº 3.187, de 24 deoutubro de 1968, e alterações posteriores, que estabelece normas para a exploração doComércio Ambulante e dá outras providências, excluindo os floristas das disposiçõesdesse artigo e alterando as regras que tratam da transferência da licença.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, de 06 julho de 2004.\nJoão Verle,\nPrefeito.\nEdson Silva,\nSecretário Municipal da Produção, Indústria e\nComércio.\nRegistre-se e publique-se.\nJorge Branco,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O art. 15 da Lei nº 3.187, de 24 de outubro dealterações posteriores, passa a ter a seguinte redação:",
+   "blocoDeAlteracao": "“Art. 15. À medida que se forem extinguindo, por qualquer causa, as atuaispermissões, dentro do perímetro de que trata o § 1º do art. 12 desta Lei,não serãoconcedidos novos licenciamentos, nem serão admitidas transferências a qualquer título,salvo por incapacidade física definitiva ou falecimento do licenciado, assegurado odireito aos herdeiros.\n§ 1º Somente poderão candidatar-se ao processo seletivo pessoas desempregadas hámais de 01 (um) ano, que tenham dependentes e não possuam fonte de renda fixa.\n§ 2º Caso o número de candidatos seja superior às vagas existentes, proceder-se-áa sorteio público primeiramente entre os candidatos residentes em Porto Alegre;remanescendo vagas, proceder-se-á a sorteio universal.\n§ 3º O licenciamento para a área definida no § 1º do art. 12 desta Leiseráconcedido por 01 (um) ano, renovável por iguais e sucessivos períodos atéo limite de05 (cinco) anos.\n§ 4º O disposto neste artigo não se aplica aos camelôs e floristas regularmentecadastrados pela Secretaria Municipal da Produção, Indústria e Comércio (SMIC), que,em caso de morte ou invalidez do titular, poderão transferir a licença.\n§ 5º A transferência de que trata o § 4º deste artigo poderá ser feitaapenas aocônjuge/companheiro ou descendente, desde que estejam comprovadamente atuando naatividade, junto ao titular, há mais de 01 (um) ano.\n§ 6º VETADO"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "bloco_sem_fechamento_de_aspas"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.979,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [],
+   "fronteirasInferidas": [
+    {
+     "tipo": "sem_fechamento_de_aspas",
+     "linhaIni": 6,
+     "linhaFim": 12,
+     "confianca": "baixa"
+    }
+   ]
+  }
+ }
+}

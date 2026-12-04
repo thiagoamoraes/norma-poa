@@ -1,0 +1,89 @@
+{
+ "idSapl": 33578,
+ "rotulo": "Lei municipal nº 9.660, de 22 de dezembro de 2004",
+ "sha256Origem": "1cb50f9bcf06475a3ab48ffba8668d8ffc1706468fd19ce5f8b65129cef9679f",
+ "estruturadoEm": "2026-12-04T09:18:46.989Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9660",
+  "ano": "2004",
+  "data": "2004-12-22",
+  "epigrafe": "LEI Nº 9.660, de 22 de dezembro de 2004.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera as redações do art. 1º,“caput”, do art. 4º, incluindo parágrafos, bem como dá nova redação ao art.5º, todos da Lei nº 9.194, de 8 de agosto de 2003, e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de dezembro de 2004.\nJoão Verle,\nPrefeito.\nRicardo Collar,\nSecretário Municipal da Fazenda.\nRegistre-se e publique-se.\nJorge Branco,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterada a redação do “caput” do art. 1º daLei nº 9.194, de 8 de agosto de 2003, passando a constar como segue:",
+   "blocoDeAlteracao": "“Art. 1º Fica desafetada do uso de bem comum do povo a passagem deabaixo descrita:” (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Altera a redação do art. 4º da Lei nº 9.194, de 2003, einclui parágrafos, como segue:",
+   "blocoDeAlteracao": "“Art. 4º As frações descritas no art. 2º foram avaliadas em novembro de 2000,como segue: a de Luiz Octávio Bueno Dias Vieira em R$ 17.822,93 (dezesseteoitocentos e vinte e dois reais e noventa e três centavos); a de Geraldo Pinto Rodriguesda Fonseca em R$ 12.730,67 (doze mil, setecentos e trinta reais e sessentacentavos) e a de Ediba S/A em R$ 19.989,05 (dezenove mil, novecentos e oitenta e novereais e cinco centavos). Estes valores serão atualizados pelo Índice GeralDisponibilidade Interna – IGP-DI – até a data da lavratura das respectivasescrituras de compra e venda.” (NR)"
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Geraldo Pinto Rodrigues da Fonseca e Ediba S/Aefetuarão opagamento em 24 (vinte e quatro) parcelas com juros de 1% (um por cento) ao mês ereajustadas pelo IGP-DI, de acordo com a Instrução Normativa nº 02/99 da SecretariaMunicipal da Fazenda (SMF)."
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Luiz Octávio Bueno Dias Vieira efetuará o pagamento em 06(seis) parcelas sem juros, reajustadas pelo IGP-DI, de acordo com a Instrução Normativareferida no parágrafo anterior."
+  },
+  {
+   "id": "art-2/par-3",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "texto": "Em todos os casos, a primeira parcela será recolhida aoscofres públicos municipais por ocasião da lavratura da escritura de comprademais vencíveis a cada 30 (trinta) dias."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Dá nova redação ao art. 5º da Lei nº 9.194, decomo segue:",
+   "blocoDeAlteracao": "“Art. 5º Em caso de atraso no pagamento, incidirá multa de 10% (dez por cento) ,além de juros moratórios à razão de 1% (um por cento) ao mês, cabendo ao Município,em tal hipótese, optar por desfazer o contrato.” (NR)"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 7,
+   "cobertura": 0.97,
+   "blocosDeAlteracao": 3,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

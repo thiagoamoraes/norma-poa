@@ -1,14 +1,14 @@
 # Histórico — relatório
 
-Gerado em 2026-12-04T06:29:19.770Z por `ingestao/gerar-historico.mjs`. Não editar à mão.
+Gerado em 2026-12-04T09:18:55.931Z por `ingestao/gerar-historico.mjs`. Não editar à mão.
 
 Vínculos lidos: 26223 · pares (lei, alteradora) propostos pelas ementas: 1693 · leis com alteradoras conhecidas ou candidatas: 1194
 
 | Situação | Leis |
 |---|---|
-| histórico apurado, todas as alteradoras aplicadas | 140 |
-| histórico apurado, mas incompleto (alguma alteradora não aplicada por inteiro) | 292 |
-| ainda sem o texto da lei-base | 762 |
+| histórico apurado, todas as alteradoras aplicadas | 142 |
+| histórico apurado, mas incompleto (alguma alteradora não aplicada por inteiro) | 295 |
+| ainda sem o texto da lei-base | 757 |
 | erro do leitor | 0 |
 
 Leis revogadas por inteiro, segundo os vínculos da fonte: 1560
@@ -17,7 +17,7 @@ Vínculos com norma fora do catálogo do escopo (decretos, por exemplo): 600 · 
 
 ## Aguardando o texto da lei-base
 
-Mostrando 200 de 762.
+Mostrando 200 de 757.
 
 - Lei municipal-Intendência nº 17, de 17 de dezembro de 1895
 - Lei municipal-Intendência nº 69, de 28 de dezembro de 1925

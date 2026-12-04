@@ -1,0 +1,176 @@
+{
+ "geradoEm": "2026-12-04T09:18:53.142Z",
+ "idSapl": 33412,
+ "rotulo": "Lei municipal nº 9.607, de 21 de setembro de 2004",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9607/2004@2004-09-21",
+   "data": "2004-09-21",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9607/2004@2007-07-17",
+   "data": "2007-07-17",
+   "fonte": {
+    "idSapl": 35008,
+    "rotulo": "Lei municipal nº 10.227, de 17 de julho de 2007"
+   },
+   "comandosAplicados": 4
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O subsídio mensal dos Vereadores do Municípiode PortoAlegre para a XIV Legislatura, período de 1º de janeiro de 2005 a 31 de dezembro de2008, fica fixado em valor igual a 75% (setenta e cinco por cento) do subsídio dosDeputados Estaduais do Rio Grande do Sul.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica fixado o subsídio mensal dos Vereadores do Município de PortoAlegre para a XIV Legislatura, conforme segue:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.227/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "para o período de 1º de janeiro de 2005 a 30 de junho de 2007, no valor deR$ 7.155,00 (sete mil, cento e cinqüenta e cinco reais); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.227/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "para o período de 1º de julho de 2007 a 31 de dezembro de 2008, noR$ 8.561,67 (oito mil, quinhentos e sessenta e um reais e sessenta e setecentavos).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.227/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A ajuda de custo mensal da Presidência da Câmara Municipalpara o mesmo período estabelecido no art. 1º fica fixada em 25% (vinte e cinco porcento) do valor do subsídio mensal estabelecido para os Vereadores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As proporções percentuais estabelecidas nos arts. 1º e 2ºserão mantidas durante todo o período da XIV Legislatura.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 10.227/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Vereador perceberá ajuda de custo de valor igual ao dosubsídio mensal, a ser paga no início e no término da sessão legislativa anual,conforme o disposto nos arts. 227-A a 227-D da Resolução nº 1.178, de 16 de julho de1992, e alterações posteriores (Regimento da Câmara Municipal de Porto Alegre),incluídos pela Resolução nº 1.499, de 4 de setembro de 2000.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A despesa decorrente da aplicação desta Lei correrá àconta de dotações orçamentárias específicas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação,produzindo seus efeitos de 1º de janeiro de 2005 a 31 de dezembro de 2008.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

@@ -1,0 +1,200 @@
+{
+ "geradoEm": "2026-12-04T09:18:53.144Z",
+ "idSapl": 33454,
+ "rotulo": "Lei municipal nº 9.621, de 18 de outubro de 2004",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9621/2004@2004-10-18",
+   "data": "2004-10-18",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9621/2004@2024-06-28",
+   "data": "2024-06-28",
+   "fonte": {
+    "idSapl": 48812,
+    "rotulo": "Lei municipal nº 13.966, de 28 de junho de 2024"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam regularizados os serviços de transporteindividual depassageiros por táxi de que trata esta Lei em face da alteração dos limites doMunicípio de Porto Alegre pela Lei Estadual nº 9.641, de 26 de março de 1992.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os serviços objeto desta Lei são os prestadosnos locaisidentificados, caracterizados como pontos de estacionamento fixo, pelos permissionáriosde prefixos referidos abaixo, expedidos pelo Executivo Municipal de Viamão, que passam apertencer ao sistema de transporte individual de passageiros por táxi de Porto Alegre,mediante a emissão de alvará de autorização para o Município de Porto Alegre:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Rua Atanauí da Silva Boeira, 10, Parada 16:040, 102, 108 e 121;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Avenida João de Oliveira Remião, 8.640, Parada 21:prefixos nos 131, 133 e 137; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Avenida João de Oliveira Remião, 8.922, Parada 24:prefixos nos 036, 051, 074 e 081.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os permissionários acima identificados sujeitar-se-ão àsdisposições da legislação vigente do Município de Porto Alegre acerca dosserviçosde transporte individual de passageiros por táxi.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O prazo para adaptação à legislação referida no“caput” será de 180 (cento e oitenta) dias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As permissões reguladas por esta Lei não serãotransferência, exceto por direito hereditário, na forma da lei civil.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.966/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 48812,
+    "rotulo": "Lei municipal nº 13.966, de 28 de junho de 2024"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.582, de 21 de fevereiro de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11582\",\"ano\":\"2014\",\"chave\":\"l 11582/2014\"}, versão: l 9621/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.582, de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11582\",\"ano\":\"2014\",\"chave\":\"l 11582/2014\"}, versão: l 9621/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.582, de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11582\",\"ano\":\"2014\",\"chave\":\"l 11582/2014\"}, versão: l 9621/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.582, de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11582\",\"ano\":\"2014\",\"chave\":\"l 11582/2014\"}, versão: l 9621/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.582, de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11582\",\"ano\":\"2014\",\"chave\":\"l 11582/2014\"}, versão: l 9621/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.582, de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11582\",\"ano\":\"2014\",\"chave\":\"l 11582/2014\"}, versão: l 9621/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.582, de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11582\",\"ano\":\"2014\",\"chave\":\"l 11582/2014\"}, versão: l 9621/2004) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.582, de 2014\",\"tipoAto\":\"LEI\",\"numero\":\"11582\",\"ano\":\"2014\",\"chave\":\"l 11582/2014\"}, versão: l 9621/2004) | operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-10/par-6",
+    "art-15/par-2/inc-II/par-2/inc-II",
+    "art-21/inc-XIII",
+    "art-31-B/inc-I",
+    "art-39",
+    "art-39/par-7",
+    "art-41",
+    "art-49/par-4"
+   ]
+  }
+ ],
+ "aConferir": []
+}
