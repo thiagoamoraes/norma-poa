@@ -1,0 +1,58 @@
+{
+ "idSapl": 32879,
+ "rotulo": "Lei municipal nº 9.299, de 10 de dezembro de 2003",
+ "sha256Origem": "908861800476e985c22d646664324099503ab8f30ac096e2732fa55fadb2a060",
+ "estruturadoEm": "2026-12-05T06:29:11.269Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9299",
+  "ano": "2003",
+  "data": "2003-12-10",
+  "epigrafe": "LEI Nº 9.299, de 10 de dezembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Praça Dona Emilia um logradouropúblico cadastrado, localizado no Bairro Rubem Berta.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de dezembro de 2003.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Praça Dona Emilia o logradourocadastrado, localizado no Bairro Rubem Berta, conhecido como Praça 2026."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Cidadã Emérita de Porto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.916,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

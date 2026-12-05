@@ -1,0 +1,111 @@
+{
+ "geradoEm": "2026-12-05T06:29:20.406Z",
+ "idSapl": 32683,
+ "rotulo": "Lei municipal nº 9.206, de 05 de setembro de 2003",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9206/2003@2003-09-05",
+   "data": "2003-09-05",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9206/2003@2023-01-05",
+   "data": "2023-01-05",
+   "fonte": {
+    "idSapl": 45472,
+    "rotulo": "Lei municipal nº 13.356, de 05 de janeiro de 2023"
+   },
+   "comandosAplicados": 2
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituída homenagem a Zumbi dos Palmares, constituídapor um busto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O busto de que trata o “caput” deste artigo será erguidoZumbi dos Palmares.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "A estátua de que trata o caput deste artigo será erguida no Largo Zumbi dos Palmares.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.356/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Poderá haver colaboração financeira de entidades privadas para implantaçãoda homenagem prevista nesta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 45472,
+    "rotulo": "Lei municipal nº 13.356, de 05 de janeiro de 2023"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

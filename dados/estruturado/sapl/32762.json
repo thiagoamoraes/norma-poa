@@ -1,0 +1,58 @@
+{
+ "idSapl": 32762,
+ "rotulo": "Lei municipal nº 9.247, de 22 de outubro de 2003",
+ "sha256Origem": "d168c51d44be0398290748b3685d7ee9a502d7916d66ade8b9df1c9f0dbdd6b7",
+ "estruturadoEm": "2026-12-05T06:29:11.319Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9247",
+  "ano": "2003",
+  "data": "2003-10-22",
+  "epigrafe": "LEI Nº 9.247, de 22 de outubro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Delmar Kuhn um logradouro públicocadastrado, conhecido como Rua 6223.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de outubro de 2003.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Delmar Kuhn o logradouro públicocadastrado, conhecido como Rua 6223."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Delegado de Polícia Emérito."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.912,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

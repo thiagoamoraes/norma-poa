@@ -1,0 +1,58 @@
+{
+ "idSapl": 32863,
+ "rotulo": "Lei municipal nº 9.286, de 09 de dezembro de 2003",
+ "sha256Origem": "597417b4eff9f6273637248c84bc70c605bbe4c79c2093a338e139bd3ee7f507",
+ "estruturadoEm": "2026-12-05T06:29:11.281Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9286",
+  "ano": "2003",
+  "data": "2003-12-09",
+  "epigrafe": "LEI Nº 9.286, de 09 de dezembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Maria Thereza Fogazzi da Silva umlogradouro não-cadastrado, localizado no Bairro Campo Novo.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 09 de dezembro de 2003.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Maria Thereza Fogazzi da Silva ologradouro não-cadastrado, conhecido como Rua A – Loteamento Santa Marta, localizadono Bairro Campo Novo, nos termos da Lei Complementar nº 320, de 2 de maiode 1994, ealterações posteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Antiga Moradora do Campo Novo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.928,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

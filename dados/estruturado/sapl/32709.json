@@ -1,0 +1,52 @@
+{
+ "idSapl": 32709,
+ "rotulo": "Lei municipal nº 9.222, de 19 de setembro de 2003",
+ "sha256Origem": "ff9e724c02532b41f3c1e2c84ced913dddd5b01e60a544c1c9a8145ccd532f43",
+ "estruturadoEm": "2026-12-05T06:29:11.350Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9222",
+  "ano": "2003",
+  "data": "2003-09-19",
+  "epigrafe": "LEI Nº 9.222, de 19 de setembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Dá nova redação ao art. 2º da Lei nº 8.553,de 12 de julho de 2000, que dispõe sobre a instalação de cercas energizadas destinadasà proteção de perímetros no Município de Porto Alegre e dá outras providências.",
+ "preambulo": null,
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 19 de setembro de 2003.\nJoão Verle,\nPrefeito.\nGuilherme Barbosa,\nSecretário Municipal de Obras e Viação\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O art. 2° da Lei n° 8.553, de 12 de julho de 2000, passa ater a seguinte redação:",
+   "blocoDeAlteracao": "“Art. 2° As empresas e pessoas físicas que se dedicam à instalação de cercasenergizadas devem possuir registro no Conselho Regional de Engenharia, Arquitetura eAgronomia (CREA) e profissional habilitado na condição de responsável técnico”.(NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.943,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

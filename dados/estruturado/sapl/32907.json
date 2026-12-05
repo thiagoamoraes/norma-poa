@@ -1,0 +1,61 @@
+{
+ "idSapl": 32907,
+ "rotulo": "Lei municipal nº 9.319, de 16 de dezembro de 2003",
+ "sha256Origem": "b4712f2b6dc9679e3723cd2a8d7770d98c12f3b89c022fd9b4446c4dadf730b5",
+ "estruturadoEm": "2026-12-05T06:29:11.243Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9319",
+  "ano": "2003",
+  "data": "2003-12-16",
+  "epigrafe": "LEI Nº 9.319, de 16 dezembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui o Dia da Fogueira de São João.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE 16 de dezembro de 2003.\nJoão Verle,\nPrefeito.\nVitor Ortiz,\nSecretário Municipal da Cultura.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o Dia da Fogueira de São João,comemorado, anualmente, no primeiro sábado seguinte ao dia 24 de junho."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Dia da Fogueira de São João fará parte do Calendário deEventos Oficiais de Porto Alegre."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.922,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

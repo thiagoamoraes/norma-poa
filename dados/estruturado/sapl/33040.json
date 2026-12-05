@@ -1,0 +1,58 @@
+{
+ "idSapl": 33040,
+ "rotulo": "Lei municipal nº 9.410, de 19 de janeiro de 2004",
+ "sha256Origem": "3be5a5a6214bc8b30792355884e07e3279a2d15b1a695178abb6c7634c043995",
+ "estruturadoEm": "2026-12-05T06:29:11.148Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9410",
+  "ano": "2004",
+  "data": "2004-01-19",
+  "epigrafe": "LEI Nº 9.410, de 19 de janeiro de 2004.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Institui o Dia Municipal dos Surdos. A PREFEITA MUNICIPAL DE PORTO ALEGRE.",
+ "preambulo": "Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 19 de janeiro de 2004.\nMargarete Moraes,\nPrefeita, em exercício.\nSandra Fagundes,\nSecretária Municipal de Saúde.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o Dia Municipal dos Surdos."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O evento de que trata o “caput” deste artigocomemorado, anualmente, no dia 26 de setembro e passará a integrar o Calendário deEventos Oficiais de Porto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.907,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

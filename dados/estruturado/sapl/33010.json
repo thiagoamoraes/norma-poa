@@ -1,0 +1,58 @@
+{
+ "idSapl": 33010,
+ "rotulo": "Lei municipal nº 9.392, de 12 de janeiro de 2004",
+ "sha256Origem": "f4ca1ff8370937e874262d4b3ac7808e44a8d63f8eef86f0fe51133a09934425",
+ "estruturadoEm": "2026-12-05T06:29:11.166Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9392",
+  "ano": "2004",
+  "data": "2004-01-12",
+  "epigrafe": "LEI Nº 9.392, de 12 de janeiro de 2004.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Rufino Antonio Monteiro oslogradouros públicos cadastrados, conhecidos como Rua 14 e Rua 17, localizados no BairroSarandi.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 12 de janeiro de 2004.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam denominados Rua Rufino Antonio Monteiroos logradourospúblicos cadastrados, localizados no Bairro Sarandi, conhecidos como Rua 14 e Rua 17,Loteamento Presidente Costa e Silva, que passarão a compor, a partir destalogradouro."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Pioneiro Ferroviário."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.93,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

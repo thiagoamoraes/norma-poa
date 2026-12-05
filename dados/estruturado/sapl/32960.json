@@ -1,0 +1,55 @@
+{
+ "idSapl": 32960,
+ "rotulo": "Lei municipal nº 9.352, de 30 de dezembro de 2003",
+ "sha256Origem": "48fec119f97dae2d7cd14906f79907d10073bd6e3defe3a9c268c0f79c7e6f4d",
+ "estruturadoEm": "2026-12-05T06:29:11.204Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9352",
+  "ano": "2003",
+  "data": "2003-12-30",
+  "epigrafe": "LEI 9.352, de 30 de dezembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera a redação da ementa e doart. 1º daLei nº 9.020, de 22 de novembro de 2002, que denomina Carrion Júnior o complexo deviadutos de acesso da BR-602 à nova estação de passageiros do Aeroporto Salgado Filho.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de dezembro de 2003.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A ementa e o art. 1º da Lei nº 9.020, de 22 de2002, passam a vigorar com a seguinte redação:",
+   "blocoDeAlteracao": "“Denomina Trevo Carrion Júnior o complexo de viadutos de acesso daestação de passageiros do Aeroporto Internacional Salgado Filho.\nArt. 1º Fica denominado Trevo Carrion Júnior o complexo de viadutos deacesso daBR-116 à nova estação de passageiros do Aeroporto Internacional Salgado Filho ”.(NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.955,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "idSapl": 32668,
+ "rotulo": "Lei municipal nº 9.197, de 26 de agosto de 2003",
+ "sha256Origem": "912d142a5baa423957c894f3143aa629ce2c72e1e3747e3e0f89d29b9c20e67b",
+ "estruturadoEm": "2026-12-05T06:29:11.400Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9197",
+  "ano": "2003",
+  "data": "2003-08-26",
+  "epigrafe": "LEI Nº 9.197, de 26 agosto de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui o Cartão de Saúde",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 26 de agosto de 2003.\nJoão Verle,\nPrefeito.\nSandra Fagundes,\nSecretária Municipal da Saúde.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído, no Município de Porto Alegre,Saúde, a ser distribuído aos idosos a partir de 65 (sessenta e cinco) anos, que terãoprioridade no atendimento pelo Sistema Único de Saúde (SUS)."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Para fazer jus ao Cartão de Saúde, o interessado deverá residirno Município de Porto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Ao titular do Cartão de Saúde será prestado,imediatamente, o acolhimento em unidades sanitárias, postos de saúde ou hospitaisconveniados com o SUS e, no atendimento ao idoso, o gestor municipal do SUS priorizará oadequado agendamento ou encaminhamento para o serviço de urgência."
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Na hipótese de ser necessário o encaminhamento para especialista,oatendimento deverá ser agendado para ocorrer dentro do prazo máximo de 15(quinze) dias."
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "As eventuais consultas de seguimento pelo clínico ou especialistadeverão seragendadas tão logo termine o atendimento realizado e observadas as condiçõesestabelecidas no caput e no § 1º."
+  },
+  {
+   "id": "art-2/par-3",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "texto": "Uma vez constatada a necessidade de internação hospitalar, que poderá serviabilizada por intermédio da Central de Regulação de Internações Hospitalares doMunicípio, a unidade que estiver prestando o primeiro atendimento deverá localizar umleito adequado, com prioridade para o idoso."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O disposto nesta Lei deverá ser objeto de ampla divulgaçãopor parte dos órgãos municipais competentes, através de folhetos explicativos e damídia disponível no Município."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "O Cartão de Saúde também deverá ser utilizadopelaunidade de saúde para o cadastramento do usuário que vise ao recebimento de medicaçãode uso continuado que lhe venha a ser receitada."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "O Poder Executivo deverá tomar as providênciaspara a implementação do disposto nesta Lei no prazo máximo de 90 (noventa)sua publicação."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 10,
+   "cobertura": 0.958,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

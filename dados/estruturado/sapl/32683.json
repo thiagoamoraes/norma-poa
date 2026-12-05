@@ -1,0 +1,65 @@
+{
+ "idSapl": 32683,
+ "rotulo": "Lei municipal nº 9.206, de 05 de setembro de 2003",
+ "sha256Origem": "3ce53dfeff07e6aff83b4de558abbaf498aea93dd06486f9f6758b06dfe2205c",
+ "estruturadoEm": "2026-12-05T06:29:11.364Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9206",
+  "ano": "2003",
+  "data": "2003-09-05",
+  "epigrafe": "LEI Nº 9.206, de 05 de setembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui homenagem a Zumbi dos Palmares,constituída por um busto",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 05 de setembro de 2003.\nJoão Verle,\nPrefeito.\nVitor Ortiz,\nSecretário Municipal da Cultura.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituída homenagem a Zumbi dos Palmares, constituídapor um busto."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "O busto de que trata o “caput” deste artigo será erguidoZumbi dos Palmares."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Poderá haver colaboração financeira de entidades privadas para implantaçãoda homenagem prevista nesta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 4,
+   "cobertura": 0.929,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

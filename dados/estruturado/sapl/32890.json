@@ -1,0 +1,58 @@
+{
+ "idSapl": 32890,
+ "rotulo": "Lei municipal nº 9.307, de 11 de dezembro de 2003",
+ "sha256Origem": "90a72612428e0897bbf8ac4e170818f2000a01ea6a2c783c8a20e59bbd792945",
+ "estruturadoEm": "2026-12-05T06:29:11.259Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9307",
+  "ano": "2003",
+  "data": "2003-12-11",
+  "epigrafe": "LEI Nº 9.307, de 11 de dezembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Cleto Souza os logradourospúblicos cadastrados, localizados no Bairro Sarandi, conhecidos como Rua 19 e Rua 29.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 11 de dezembro de 2003.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam denominados Rua Cleto Souza os logradouros públicoscadastrados, conhecidos como Rua 19 e Rua 29 – Loteamento PresidenteCosta e Silva,localizados no Bairro Sarandi, que passam a constituir um único logradouro."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Ilustre Morador desta Comunidade."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.928,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

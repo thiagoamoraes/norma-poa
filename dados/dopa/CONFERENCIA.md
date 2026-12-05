@@ -1,8 +1,8 @@
 # Conferência DOPA × catálogo
 
-Gerado em 2026-12-04T01:10:46.293Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
+Gerado em 2026-12-05T01:08:50.465Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
 
-Edições lidas: 58 · normas no catálogo: 19 · ausentes: 1 · atos que só o DOPA traz: 3
+Edições lidas: 61 · normas no catálogo: 20 · ausentes: 1 · atos que só o DOPA traz: 7
 
 ## Publicadas há mais de 7 dias e ausentes do catálogo
 
@@ -12,12 +12,16 @@ Nenhuma.
 
 | Norma | Publicada em | Republicação | Link |
 |---|---|---|---|
-| LEI Nº 14.705, DE 1º DE DEZEMBRO DE 2026. | 2026-12-03 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6253_ce_638597_1.pdf |
+| LEI Nº 14.706, DE 4 DE DEZEMBRO DE 2026. | 2026-12-04 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6269_ce_639287_1.pdf |
 
 ## Atos que só o DOPA traz (fora do catálogo do SAPL)
 
 | Norma | Publicada em | Republicação | Link |
 |---|---|---|---|
+| RESOLUÇÃO Nº 3.039, DE 03 DE DEZEMBRO DE 2026. | 2026-12-04 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6254_cl_638989_1.pdf |
+| RESOLUÇÃO Nº 3.037, DE 30 DE NOVEMBRO DE 2026. | 2026-12-04 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6254_cl_638926_1.pdf |
+| RESOLUÇÃO Nº 3.036, DE 27 DE NOVEMBRO DE 2026 | 2026-12-04 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6254_cl_638921_1.pdf |
+| RESOLUÇÃO Nº 3.035, DE 27 DE NOVEMBRO DE 2026. | 2026-12-04 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6254_cl_638919_1.pdf |
 | Ordem de Serviço nº 21-2026 | 2026-12-01 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6251_cl_638398_1.pdf |
 | Ordem de Serviço nº 20-2026 | 2026-11-24 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6240_cl_637003_1.pdf |
 | RESOLUÇÃO DE MESA Nº 675, DE 21 DE OUTUBRO DE 2026. | 2026-11-18 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6237_cl_636411_1.pdf |
@@ -28,3 +32,5 @@ Nenhuma.
 - Edição 7890 (executivo, 17/11/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6236_ce_636258_2.pdf
 - Edição 7891 (executivo, 18/11/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6237_ce_636056_1.pdf
 - Edição 7894 (executivo, 24/11/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6240_ce_636991_1.pdf
+- Edição 7902 (legislativo, 04/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6254_cl_638924_1.pdf
+- Edição 7902 (executivo, 04/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6254_ce_638804_1.pdf

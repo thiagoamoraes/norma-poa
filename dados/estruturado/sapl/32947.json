@@ -1,0 +1,65 @@
+{
+ "idSapl": 32947,
+ "rotulo": "Lei municipal nº 9.346, de 29 de dezembro de 2003",
+ "sha256Origem": "a5df3e0a9777cd354ef147a74ad0a9b41348e693901188656485f9dd1a353aed",
+ "estruturadoEm": "2026-12-05T06:29:11.210Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9346",
+  "ano": "2003",
+  "data": "2003-12-29",
+  "epigrafe": "LEI Nº 9.346, de 29 de dezembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Moacyr Godoy Ilha um logradouropúblico cadastrado, localizado no Bairro Espírito Santo.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de dezembro de 2003.\nJoão Dib,\nPrefeito, em exercício.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Moacyr Godoy Ilha o logradouro públicocadastrado, conhecido atualmente como Rua 6455 – Loteamento Portal dolocalizado no Bairro Espírito Santo."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Secretário Municipal, Advogado e Deputado Estadual."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revoga-se a Lei nº 9.159, de 3 de julho de 2003."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.922,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

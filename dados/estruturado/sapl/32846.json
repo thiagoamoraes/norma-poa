@@ -1,0 +1,58 @@
+{
+ "idSapl": 32846,
+ "rotulo": "Lei municipal nº 9.279, de 03 de dezembro de 2003",
+ "sha256Origem": "b4bb11cf5629daf9035fb494cbc8574874222847fd5f03a0ba26ddd175534037",
+ "estruturadoEm": "2026-12-05T06:29:11.287Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9279",
+  "ano": "2003",
+  "data": "2003-12-03",
+  "epigrafe": "LEI Nº 9.279, de 03 de dezembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Antonio Bastos os logradourospúblicos cadastrados, conhecidos como Rua 51 e Rua Acesso 34, localizadosno BairroSarandi.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 03 de dezembro de 2003.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam denominados Rua Antonio Bastos os logradouros públicoscadastrados, conhecidos como Rua 51 e Rua Acesso 34 – Loteamento Presidente Costa eSilva, localizados no Bairro Sarandi, que passam a se constituir num único"
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Líder Comunitário."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data da sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.928,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

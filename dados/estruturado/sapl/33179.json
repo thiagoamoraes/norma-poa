@@ -1,0 +1,58 @@
+{
+ "idSapl": 33179,
+ "rotulo": "Lei municipal nº 9.453, de 30 de abril de 2004",
+ "sha256Origem": "f85aeff772396c2a72a182eb1ee1690f602aed2ada01206e2c806681ecf0af2f",
+ "estruturadoEm": "2026-12-05T06:29:11.106Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9453",
+  "ano": "2004",
+  "data": "2004-04-30",
+  "epigrafe": "LEI Nº 9.453, de 30 de abril de 2004.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Ondina Machado um logradouropúblico não-cadastrado, localizado no Bairro Mário Quintana.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de abril de 2004.\nRogério Favreto,\nPrefeito, em exercício.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJorge Branco,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Ondina Machado o logradouro públiconão-cadastrado, conhecido como Rua 2048 – Loteamento Timbaúva –,Bairro Mário Quintana, nos termos da Lei Complementar nº 320, de 2 de maioalterações posteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Antiga Moradora da Vila Dique."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.931,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

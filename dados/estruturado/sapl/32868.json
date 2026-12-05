@@ -1,0 +1,60 @@
+{
+ "idSapl": 32868,
+ "rotulo": "Lei municipal nº 9.291, de 09 de dezembro de 2003",
+ "sha256Origem": "bdf5d96124e47cd4498735b8e1d33c17375cad5f7e356a9ba2366e401cbef88d",
+ "estruturadoEm": "2026-12-05T06:29:11.277Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9291",
+  "ano": "2003",
+  "data": "2003-12-09",
+  "epigrafe": "LEI Nº 9.291, de 09 de dezembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Alberto Zolin Filhologradouro público cadastrado, conhecido como Rua 6238 – Loteamento Moradas daHípica.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara aprovou e eu sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Alberto Zolin Filho (Carlitos) ologradouro público cadastrado, conhecido como Rua 6238 – Loteamento Moradas daHípica."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Craque de Futebol do Sport Club Internacional."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação. PREFEITURA MINICIPAL DE PORTO ALEGRE, 09 de dezembro de 2003. João Verle, Prefeito. Carlos Eduardo Vieira, Secretário do Planejamento Municipal. Registre-se e publique-se. Gerson Almeida, Secretário do Governo Municipal"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.921,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

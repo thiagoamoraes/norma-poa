@@ -1,0 +1,53 @@
+{
+ "idSapl": 32986,
+ "rotulo": "Lei municipal nº 9.375, de 07 de janeiro de 2004",
+ "sha256Origem": "b1ff2c6ab87fe895b6cdd21042aa3747ec7164441822573260f23cf56fee6504",
+ "estruturadoEm": "2026-12-05T06:29:11.182Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9375",
+  "ano": "2004",
+  "data": "2004-01-07",
+  "epigrafe": "LEI Nº 9.375, de 07 de janeiro de 2004.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Padre Clemente Steffen oslogradouros públicos cadastrados, conhecidos como Rua 07, Rua 08, Rua 16 elocalizados no Bairro Sarandi.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 07 de janeiro de 2004.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam denominados Rua Padre Clemente Steffen os logradourospúblicos cadastrados, conhecidos como Rua 07, Rua 08, Rua 16 e Rua 25 – LoteamentoPresidente Costa e Silva –, localizados no Bairro Sarandi, que passarão a compor, apartir desta Lei, um único logradouro. . Parágrafo único. As placas denominativas conterão, abaixo do nome, osdizeres: Sacerdote, Pesquisador e Professor de Botânica."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "possivel_dispositivo_embutido"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.951,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

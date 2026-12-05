@@ -1,0 +1,61 @@
+{
+ "idSapl": 32777,
+ "rotulo": "Lei municipal nº 9.252, de 03 de novembro de 2003",
+ "sha256Origem": "c1a5a2d91a7043b5973b89c7d33d4a0c4bc3b4b55a42d8c7481908166143eb66",
+ "estruturadoEm": "2026-12-05T06:29:11.314Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9252",
+  "ano": "2003",
+  "data": "2003-11-03",
+  "epigrafe": "LEI Nº 9.252, de 03 novembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Declara feriado municipal o dia20 de novembro.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 03 de novembro de 2003.\nJoão Verle,\nPrefeito.\nEliezer Pacheco,\nSecretário Municipal da Administração.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.\n/FMC",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarado feriado, no Município de PortoAlegre, o dia20 de novembro, em homenagem ao Dia da Consciência Negra."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Executivo Municipal, por intermédio dos órgãoscompetentes, realizará, nesse dia, atividades que visem a despertar e a realçar aimportância do negro em nossa história."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.933,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

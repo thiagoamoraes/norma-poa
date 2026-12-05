@@ -1,0 +1,286 @@
+{
+ "geradoEm": "2026-12-05T06:29:20.413Z",
+ "idSapl": 32791,
+ "rotulo": "Lei municipal nº 9.258, de 12 de novembro de 2003",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9258/2003@2003-11-12",
+   "data": "2003-11-12",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9258/2003@2014-10-13",
+   "data": "2014-10-13",
+   "fonte": {
+    "idSapl": 39679,
+    "rotulo": "Lei municipal nº 11.705, de 13 de outubro de 2014"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 2,
+   "id": "l 9258/2003@2022-12-08",
+   "data": "2022-12-08",
+   "fonte": {
+    "idSapl": 45270,
+    "rotulo": "Lei municipal nº 13.331, de 08 de dezembro de 2022"
+   },
+   "comandosAplicados": 4
+  },
+  {
+   "indice": 3,
+   "id": "l 9258/2003@2024-12-30",
+   "data": "2024-12-30",
+   "fonte": {
+    "idSapl": 49653,
+    "rotulo": "Lei municipal nº 14.162, de 30 de dezembro de 2024"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica oficializada como evento cultural, econômico ecomercial do Município de Porto Alegre a Feira de Artesanato do Brique deSábado daAvenida José Bonifácio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O espaço destinado à Feira é o compreendido entre as RuasSanta Teresinha e Vieira de Castro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O espaço destinado à realização da Feira de Artesanato do Brique de Sábado da Avenida José Bonifácio é o compreendido entre a Avenida Osvaldo Aranha e a Rua Viera de Castro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.705/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Feira funcionará das 14 (quatorze) às 19 (dezenove)horas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "A Feira funcionará das 9h (nove horas) às 16h (dezesseis horas).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.331/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Fica vedada a concessão de licença, permissão ou autorização para eventos comerciais a serem realizados no raio de 30m (trinta metros) dos espaços e nos dias em que ocorrer o evento mencionado nesta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.162/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Durante o funcionamento da Feira, os expositores devemutilizar, exclusivamente, o canteiro central da Avenida José Bonifácio, sem prejuízo dofluxo de veículos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Cada artesão titular tem direito a somente um boxe.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A metragem do boxe corresponde a 2m (dois metros) de frente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-3",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As bancas dos expositores serão dispostas em fila única e, a cadaconjunto de05 (cinco) bancas, será deixado um espaço correspondente a 01 (uma) bancapara acirculação de pedestres.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "As bancas dos expositores serão dispostas em fila única, com espaço de 1m (um metro) entre cada uma, para a circulação de pedestres.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.331/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A coordenação e a fiscalização da Feira ficarão a cargodo Executivo Municipal, juntamente com representante(s) dos expositores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Feira reger-se-á por convenção aprovada pelaGeral dos Expositores no prazo de 30 (trinta) dias, a contar da data de publicação destaLei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Executivo Municipal regulamentará esta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 49653,
+    "rotulo": "Lei municipal nº 14.162, de 30 de dezembro de 2024"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.054, de 28 de maio de 1992\",\"tipoAto\":\"LEI\",\"numero\":\"7054\",\"ano\":\"1992\",\"chave\":\"l 7054/1992\"}, versão: l 9258/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.001, de 18 de novembro de 2002\",\"tipoAto\":\"LEI\",\"numero\":\"9001\",\"ano\":\"2002\",\"chave\":\"l 9001/2002\"}, versão: l 9258/2003)",
+   "enderecos": [
+    "art-2/par-4",
+    "art-2/par-2"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-2/par-2",
+   "desde": "2024-12-30"
+  }
+ ]
+}

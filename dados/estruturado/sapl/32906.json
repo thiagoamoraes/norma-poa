@@ -1,0 +1,50 @@
+{
+ "idSapl": 32906,
+ "rotulo": "Lei municipal nº 9.318, de 16 de dezembro de 2003",
+ "sha256Origem": "eeb7f87edd5521108f28bd1b6dc8c232a9bf1102675b6337d14611ed6eba0774",
+ "estruturadoEm": "2026-12-05T06:29:11.243Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9318",
+  "ano": "2003",
+  "data": "2003-12-16",
+  "epigrafe": "LEI Nº 9.318, de 16 de dezembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Estima a Receita e fixa a Despesa do Municípiode Porto Alegre para o exercício financeiro de 2004.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE, no uso de suas atribuições quelhe confere o inc. II do art. 94, da Lei Orgânica do Município determina aart. 4º da Lei supracitada do inc. II a seguir transcrito, face decisão judicial contidanos autos do processo nº 00115283708. Parágrafo único:...” PREFEITURA MUNICIPAL DE PORTO ALEGRE, 16 de dezembro de 2003. João Verle, Prefeito. André Passos Cordeiro, Coordenador-Geral do GAPLAN. Registre-se e publique-se. Jorge Branco, Secretário do Governo Municipal.",
+ "fecho": null,
+ "dispositivos": [],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_artigos",
+   "sem_fecho",
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 0,
+   "dispositivos": 0,
+   "cobertura": 0.097,
+   "blocosDeAlteracao": 1,
+   "lacunas": [
+    {
+     "tamanho": 727,
+     "amostra": "OPREFEITOMUNICIPALDEPORTOALEGREnousodesuasatribuiçõesquelheconfereoincIIdoart94d",
+     "noFim": true
+    }
+   ],
+   "naoLocalizados": [
+    "O PREFEITO MUNICIPAL DE PORTO ALEGRE, no uso de suas atribuições quelhe confere "
+   ],
+   "rotulosDivergentes": []
+  }
+ }
+}

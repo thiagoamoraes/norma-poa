@@ -1,0 +1,58 @@
+{
+ "idSapl": 32961,
+ "rotulo": "Lei municipal nº 9.353, de 30 de dezembro de 2003",
+ "sha256Origem": "8afe4030279ad13352f8458ba6146600f6b4a70185332c9932406bf7c8a7ed8a",
+ "estruturadoEm": "2026-12-05T06:29:11.203Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9353",
+  "ano": "2003",
+  "data": "2003-12-30",
+  "epigrafe": "LEI Nº 9.353, de 30 de dezembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Suprime o endereço do usuário nas carteiras depassagem escolar.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de dezembro de 2003.\nJoão Verle,\nPrefeito.\nTulio Zamin,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica suprimido o endereço do usuário nas carteiras depassagem escolar."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O endereço do beneficiário deverá constar em cadastrogeral a serrealizado pelo órgão municipal competente."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.905,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

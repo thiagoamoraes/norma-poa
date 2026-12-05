@@ -1,0 +1,54 @@
+{
+ "idSapl": 32743,
+ "rotulo": "Lei municipal nº 9.239, de 14 de outubro de 2003",
+ "sha256Origem": "da379d075151acdac15b70398a4e2bfe96648e38f1a4705ae69bf5ed0ed943bc",
+ "estruturadoEm": "2026-12-05T06:29:11.329Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9239",
+  "ano": "2003",
+  "data": "2003-10-14",
+  "epigrafe": "LEI Nº 9.239, 14 de outubro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Revoga a Lei nº 3.150, de 05 dejulho de 1968,que declara de utilidade pública o Coral de Câmara Pró Arte",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 14 de outubro de 2003.\nJoão Verle,\nPrefeito.\nSofia Caveron Nunes,\nSecretária Municipal da Educação.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica expressamente revogada a Lei nº 3.150, de1968, que declara de utilidade pública o Coral de Câmara Pró Arte."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.93,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

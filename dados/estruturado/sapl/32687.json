@@ -1,0 +1,62 @@
+{
+ "idSapl": 32687,
+ "rotulo": "Lei municipal nº 9.207, de 10 de setembro de 2003",
+ "sha256Origem": "3be8ab7b1c86573e07b49b89d6baf411858b7afc8121183cb7a8547f7ce3e157",
+ "estruturadoEm": "2026-12-05T06:29:11.362Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9207",
+  "ano": "2003",
+  "data": "2003-09-10",
+  "epigrafe": "LEI Nº 9.207, de 10 de setembro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Acrescenta parágrafo único ao artigo 21 da Lei7.595, de 17 de janeiro de 1995, que dispõe sobre o processo eleitoral para escolha dosConselheiros Tutelares de Porto Alegr",
+ "preambulo": null,
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de setembro de 2003.\nJoão Verle,\nPrefeito.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica acrescido ao artigo 21 da Lei n º 7595de 17 dejaneiro de 1995 o seguinte parágrafo único:",
+   "blocoDeAlteracao": "“Art. 21...\n“Parágrafo único. Quando o triênio de mandato dos Conselheiros Tutelaresencerrar-se em ano de eleições gerais, a votação para indicação dos novosConselheiros Tutelares será realizada em domingo do mês de maio.”"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "bloco_sem_fechamento_de_aspas"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.936,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [],
+   "fronteirasInferidas": [
+    {
+     "tipo": "sem_fechamento_de_aspas",
+     "linhaIni": 4,
+     "linhaFim": 5,
+     "confianca": "media"
+    }
+   ]
+  }
+ }
+}

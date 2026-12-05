@@ -1,0 +1,100 @@
+{
+ "idSapl": 32991,
+ "rotulo": "Lei municipal nº 9.380, de 07 de janeiro de 2004",
+ "sha256Origem": "239839af48aebdd39f258bebbc67af8f41ab429320e4204f4fc9e513539de818",
+ "estruturadoEm": "2026-12-05T06:29:11.177Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9380",
+  "ano": "2004",
+  "data": "2004-01-07",
+  "epigrafe": "LEI Nº 9.380, de 07 de janeiro de 2004.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Torna obrigatória a instalação de caixas parauso privativo de deficientes, idosos e gestantes no andar térreo dos estabelecimentosbancários que tenham atendimento de caixas exclusivamente em andares superiores, excetoos que possuam elevadores.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 07 de janeiro de 2003.\nJoão Verle,\nPrefeito.\nAdeli Sell,\nSecretário Municipal da Produção, Indústria e\nComércio.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica obrigatória a instalação de caixas para uso privativode deficientes, idosos e gestantes no andar térreo dos estabelecimentos bancários quetenham atendimento de caixas exclusivamente em andares superiores, excetoos que possuamelevadores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Entende-se por idosos os que comprovarem idade igual ou superior a60 (sessenta) anos."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os estabelecimentos bancários que infringiremo dispostonesta Lei ficarão sujeitos às seguintes penalidades:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "advertência e notificação para se adequarem ao disposto nestaLei no prazode 10 (dez) dias úteis;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "multa de 10.000 UFMs (dez mil Unidades Financeiras Municipais) e, no caso dereincidência, o dobro;"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "após a incidência dos itens anteriores, cassação do alvará einterdição do estabelecimento."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Os deficientes, idosos e gestantes poderão representar, junto aoMunicípio, contra o infrator desta Lei, por intermédio de suas entidadesrepresentativas."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Executivo Municipal regulamentará esta Lei."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 9,
+   "cobertura": 0.941,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

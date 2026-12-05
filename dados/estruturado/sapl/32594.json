@@ -1,0 +1,63 @@
+{
+ "idSapl": 32594,
+ "rotulo": "Lei municipal nº 9.164, de 14 de julho de 2003",
+ "sha256Origem": "4879f12a2c086af3cf244be57175c72f2d000f7bfa3192dad112e3bfb2fbcd06",
+ "estruturadoEm": "2026-12-05T06:29:11.442Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9164",
+  "ano": "2003",
+  "data": "2003-07-14",
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "LEI Nº 9.164",
+ "ementa": ", de 14 de julho de 20083. = Altera a redação da ementa e do",
+ "preambulo": null,
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 14 de julho de\n20083.\n/,\ndao Xerle,\nF\nefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.\n=\nPUBLICAÇÃO REPUBLICAÇÃO |\nFONTE DATA [| FONTE | DATA | 1 PROCESSO\nOPA [24-05-0282 2. C76147.02.9-\n(210 x 297mm FI)JA-CMA MOD GM 29\nPREFEITURA MUNICIPAL DE PORTO ALEGRE\n“ o'sp |\nA-CMA| MOD. GM-30",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "texto_fora_da_arvore",
+   "rotulo_nao_confere_com_a_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.461,
+   "blocosDeAlteracao": 1,
+   "lacunas": [
+    {
+     "tamanho": 445,
+     "amostra": "caputdoart1ºdaLeinº6675de21desetembrode1990OPREFEITOMUNICIPALDEPORTOALEGREFaçosa"
+    }
+   ],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "PiresdeCastroNRArt2º"
+    }
+   ]
+  }
+ }
+}

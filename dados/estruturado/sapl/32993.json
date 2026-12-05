@@ -1,0 +1,65 @@
+{
+ "idSapl": 32993,
+ "rotulo": "Lei municipal nº 9.381, de 08 de janeiro de 2004",
+ "sha256Origem": "3331b0ce67ed71156a4cc6e345f72b51d81760d83c54696b198387a35bb87db3",
+ "estruturadoEm": "2026-12-05T06:29:11.175Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9381",
+  "ano": "2004",
+  "data": "2004-01-08",
+  "epigrafe": "LEI Nº 9.381, de 08 de janeiro de 2004.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Estabelece o encaminhamento dosrecém-nascidosde risco, no Município de Porto Alegre, que necessitarem de Triagem Auditiva NeonatalUniversal (TANU) ou “teste da orelhinha”, aos serviços de referência.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 08 de janeiro de 2004.\nJoão Verle,\nPrefeito.\nSandra Fagundes,\nSecretária Municipal da Saúde.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica estabelecido que os recém-nascidos de risco, noMunicípio de Porto Alegre, que necessitarem de Triagem Auditiva Neonatal Universal (TANU)ou “teste da orelhinha”, serão encaminhados aos serviços de referência."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O teste será efetuado, preferencialmente, até as primeiras 72(setenta e duas) horas de vida dos recém-nascidos que nascerem nos locaisde referênciaonde exista a Triagem específica e nos 30 (trinta) primeiros dias de vidadaqueles quenascerem em outros locais de Porto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Executivo Municipal regulamentará esta Lei epor meio dos órgãos competentes, sua implementação a partir da data de suapublicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.945,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

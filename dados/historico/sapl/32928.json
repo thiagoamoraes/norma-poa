@@ -1,0 +1,1113 @@
+{
+ "geradoEm": "2026-12-05T06:29:20.423Z",
+ "idSapl": 32928,
+ "rotulo": "Lei municipal nº 9.329, de 22 de dezembro de 2003",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9329/2003@2003-12-22",
+   "data": "2003-12-22",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9329/2003@2005-12-28",
+   "data": "2005-12-28",
+   "fonte": {
+    "idSapl": 34069,
+    "rotulo": "Lei municipal nº 9.903, de 28 de dezembro de 2005"
+   },
+   "comandosAplicados": 9
+  },
+  {
+   "indice": 2,
+   "id": "l 9329/2003@2009-12-29",
+   "data": "2009-12-29",
+   "fonte": {
+    "idSapl": 36523,
+    "rotulo": "Lei municipal nº 10.800, de 29 de dezembro de 2009"
+   },
+   "comandosAplicados": 2
+  },
+  {
+   "indice": 3,
+   "id": "l 9329/2003@2018-12-27",
+   "data": "2018-12-27",
+   "fonte": {
+    "idSapl": 41909,
+    "rotulo": "Lei Complementar municipal nº 840, de 27 de dezembro de 2018"
+   },
+   "comandosAplicados": 19
+  },
+  {
+   "indice": 4,
+   "id": "l 9329/2003@2022-06-22",
+   "data": "2022-06-22",
+   "fonte": {
+    "idSapl": 44020,
+    "rotulo": "Lei municipal nº 13.159, de 22 de junho de 2022"
+   },
+   "comandosAplicados": 3
+  },
+  {
+   "indice": 5,
+   "id": "l 9329/2003@2024-06-21",
+   "data": "2024-06-21",
+   "fonte": {
+    "idSapl": 48769,
+    "rotulo": "Lei Complementar municipal nº 1.014, de 21 de junho de 2024"
+   },
+   "comandosAplicados": 5
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituída, no Município de Porto Alegre,Contribuição para Custeio do Serviço de Iluminação Pública (CIP), prevista149-A da Constituição Federal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O serviço previsto no “caput” deste artigo compreende oconsumo da iluminação de vias, logradouros e demais bens públicos e a instalação,manutenção, melhoramento e expansão da rede de iluminação pública.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O serviço prestado previsto no ‘caput’ deste artigocompreende o custeio do fornecimento de iluminação pública nas vias, logradouros edemais bens públicos, além de outras atividades correlatas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.903/2005"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "O serviço prestado previsto no caput deste artigo compreende o custeio dos seguintes serviços:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.159/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-I",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "fornecimento de iluminação pública em vias, logradouros e demais bens públicos, além de outras atividades correlatas; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.159/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico/inc-II",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "manutenção e expansão da rede de iluminação existente em vias públicas, logradouros e demais bens públicos, bem como em cooperativas habitacionais cadastradas no Departamento Municipal de Habitação – Demhab –, empreendimentos do Minha Casa Minha Vida da faixa de 0 (zero) a 3 (três) salários-mínimos e condomínios residenciais do Demhab.”",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.159/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "É fato gerador da CIP o consumo de energia elétrica porpessoa natural ou jurídica, mediante ligação regular e privada de energiaelétrica noterritório do Município.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Sujeito passivo da CIP é o consumidor de energia elétricaresidente ou estabelecido no território do Município e que esteja cadastrado junto àconcessionária distribuidora de energia elétrica titular da concessão no território doMunicípio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A base de cálculo da CIP é única e exclusivamente o valormensal do consumo de energia elétrica constante na fatura emitida pela empresaconcessionária distribuidora.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O valor da Contribuição será incluído no montante total da faturamensal de energia elétrica, emitida pela concessionária desse serviço, e obedecerá àclassificação abaixo:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.903/2005"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "A base de cálculo da CIP corresponde ao valor de 1 (um) MWh, calculado conforme a tarifa de energia do subgrupo B4a - Iluminação Pública, de que trata o § 2º do art. 24 da Resolução Normativa nº 414, de 9 de setembro de 2010, da Agência Nacional de Energia Elétrica (Aneel), ou a tarifa que vier a substituí-la, considerada sem tributos e com os eventuais adicionais de bandeiras tarifárias correspondentes ao respectivo período de referência da cobrança da CIP.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "R$ 2,80 (dois reais e oitenta centavos) para consumidores residenciais;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.903/2005"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-II",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "R$ 8,90 (oito reais e noventa centavos) para consumidores não-residenciais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.903/2005"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-1",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1°",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "A determinação da classe de consumidor observará as normasda Agência Nacional de Energia Elétrica – ANEEL – ou do órgão regulador quevier a substituí-la.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.903/2005"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "O valor da CIP devida pelo contribuinte será calculado da seguinte forma:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "A determinação da classe de consumidor observará as normasda Agência Nacional de Energia Elétrica – ANEEL – ou do órgão regulador quevier a substituí-la.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.903/2005"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "O valor da CIP devida pelo contribuinte será calculado da seguinte forma:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "A determinação da classe de consumidor observará as normasda Agência Nacional de Energia Elétrica – ANEEL – ou do órgão regulador quevier a substituí-la.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.903/2005"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "O valor da CIP devida pelo contribuinte será calculado da seguinte forma:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-1/inc-I",
+   "pai": "art-4/par-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "alíquota de 2,33% (dois vírgula trinta e três por cento) ao mês, aplicada sobre o valor de 1 (um) MWh da tarifa descrita no caput deste artigo, para consumidores residenciais; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-1/inc-II",
+   "pai": "art-4/par-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "alíquota de 7,40% (sete vírgula quarenta por cento) ao mês, aplicada sobre o valor de 1 (um) MWh da tarifa descrita no caput deste artigo, para consumidores não residenciais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-2",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2°",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "O valor da Contribuição será reajustado, anualmente, pelomesmo índice utilizado para o reajuste da tarifa de energia elétrica.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.903/2005"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "A determinação da classe de consumidor observará as normas da Aneel ou do órgão regulador que vier a substituí-la.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "O valor da Contribuição será reajustado, anualmente, pelomesmo índice utilizado para o reajuste da tarifa de energia elétrica.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.903/2005"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "A determinação da classe de consumidor observará as normas da Aneel ou do órgão regulador que vier a substituí-la.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "O valor da Contribuição será reajustado, anualmente, pelomesmo índice utilizado para o reajuste da tarifa de energia elétrica.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.903/2005"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "A determinação da classe de consumidor observará as normas da Aneel ou do órgão regulador que vier a substituí-la.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-3",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "O impacto das alterações de valor da base de cálculo da CIP realizadas pela Aneel será automaticamente incorporado na CIP.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A alíquota da Contribuição será de 2,5% (doisvírgulacinco por cento) no primeiro ano (2004), 3,0% (três por cento) no segundoano (2005) e3,5% (três vírgula cinco por cento) a partir do terceiro ano (2006) e incidirá sobre aquantidade de consumo das diversas classes de consumidores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Ficam isentos da contribuição:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.903/2005"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-1",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Estão isentos da contribuição os consumidores da classe residencial comconsumo de até 50 KWh (cinqüenta quilowatts-hora) e da classe rural com consumo de até70 KWh (setenta quilowatts-hora).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-2",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Estão excluídos da base de cálculo da CIP os valores de consumo que superaremos seguintes limites por classe de consumo: a) industrial: 10.000 KWh/mês (dez mil quilowatts-hora/mês); b) comercial: 7.000 KWh/mês (sete mil quilowatts-hora/mês); c) residencial: 3.000 KWh/mês (três mil quilowatts-hora/mês); d) rural: 2.000 KWh/mês (dois mil quilowatts-hora/mês); e) serviço público: 7.000 KWh/mês (sete mil quilowatts-hora/mês); f) poder público: 7.000 KWh/mês (sete mil quilowatts-hora/mês); g) consumo próprio: 7.000 KWh/mês (sete mil quilowatts-hora/mês).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-3",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A determinação da classe de consumidor observará as normas da AgênciaNacional de Energia Elétrica – ANEEL – ou órgão regulador que vier asubstituí-la.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-4",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica isento do pagamento da contribuição prevista nesta Lei o consumo deenergia elétrica destinada ao serviço de iluminação pública.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-I",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Os contribuintes vinculados às unidades classificadas como ‘tarifasocial de baixa renda’ que tenham efetuado cadastramento, conforme estabelecido pelaANEEL;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.903/2005"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-II",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Os contribuintes que, comprovadamente, na forma de regulamento editado peloPoder Executivo, não sejam abrangidos pelo serviço previsto nesta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.903/2005"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A CIP será lançada para pagamento juntamente com a faturamensal de energia elétrica.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "A CIP será cobrada mensalmente, junto com a fatura de energia elétrica emitida pela empresa concessionária de serviço público de distribuição de energia elétrica no Município de Porto Alegre, ou congênere.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-1",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Município conveniará ou contratará com a concessionária de energiaelétrica a forma de cobrança e repasse dos recursos relativos à Contribuição.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-2",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O convênio ou contrato a que se refere o parágrafo anterior deverárepasse imediato do valor arrecadado pela concessionária ao Município, retendo osvalores necessários ao pagamento da energia fornecida para a iluminação pública e osvalores fixados para remuneração dos custos de arrecadação e de débitos com osserviços supracitados que o Município tenha ou venha a ter com a concessionária.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-3",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os valores da CIP não pagos no vencimento serão acrescidos de multa de 2%(dois por cento), juros de mora de 1% (um por cento) ao mês e correção monetária,medida pelo Índice Geral de Preços – Mercado (IGPM) da Fundação Getúlio Vargas(FGV).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-unico",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Os valores da CIP não pagos no vencimento serão acrescidos de juros e multa de mora, nos termos dos arts. 69-A e 69-B da Lei Complementar nº 7, de 7 de dezembro de 1973.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6-A",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Fica atribuída responsabilidade tributária à empresa concessionária de serviço público de distribuição de energia elétrica, que deverá cobrar a CIP na fatura de consumo de energia elétrica e repassar a integralidade do valor arrecadado no prazo de até 5 (cinco) dias úteis, contados da arrecadação do tributo, da seguinte forma:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criado o Fundo Municipal de Iluminação Pública, denatureza contábil, administrado pela Secretaria Municipal da Fazenda.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Ficacriado o Fundo Municipal de Iluminação Pública, de natureza contábil, administradopela Secretaria Municipal de Obras e Viação – SMOV.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.800/2009"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Fica criado o Fundo Municipal de Iluminação Pública (Fumip), de natureza contábil, administrado pela Secretaria Municipal de Serviços Urbanos (SMSUrb) ou outro órgão que, porventura, vier a substituí-la.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-1",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Fundo Municipal de Iluminação Pública, criado por este artigo, constará deUnidade Orçamentária, em separado, no orçamento da Secretaria Municipal da– SMF, no qual será alocado exclusivamente o serviço descrito no parágrafo únicodo art. 1º desta Lei, bem como os recursos arrecadados com a CIP.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "O FundoMunicipal de Iluminação Pública constará de Unidade Orçamentária, em separado, noorçamento da SMOV, no qual será alocado exclusivamente o serviço descritono parágrafoúnico do art. 1º desta Lei, bem como os recursos arrecadados com a CIP.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.800/2009"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "O Fumip constará de Unidade Orçamentária, em separado, no orçamento da SMSUrb, no qual será alocado exclusivamente o serviço descrito no parágrafo único do art. 1º desta Lei, bem como os recursos arrecadados com a CIP nos termos do inc. II do caput do art. 6º-A desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-2",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para o Fundo deverão ser destinados todos os recursos arrecadadoscom a CIPrepassados ao Município, os quais custearão os serviços de iluminação públicaprevistos nesta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Os rendimentos resultantes de aplicações dos recursos do Fumip terão a mesma destinação e vinculação dos recursos originários.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-3",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Os valores constantes do Fumip que constituam excedente da CIP, após o integral cumprimento das obrigações decorrentes de eventual contrato de PPP autorizado e demais despesas relativas à rede de iluminação pública, servirão para financiar ações que tenham por objetivo o custeio de despesas relativas à infraestrutura urbana, especialmente manutenção de calçamento, transformação do sistema elétrico suspenso em fiação subterrânea, retirada de fiação excedente instalada pelo Poder Público Municipal em postes e asseamento dos passeios públicos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Poder Executivo regulamentará a aplicação desta Lei noprazo máximo de 30 (trinta) dias, a contar de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica o Poder Executivo autorizado a firmar comconcessionária de energia elétrica o convênio ou contrato a que se refereo § 1º doart. 6º.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "A desvinculação de receitas de que trata o art. 76-B dos Atos de Disposições Constitucionais Transitórias (ADCT) ficará restrita aos recursos da CIP que ingressarem no Fumip.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 840/2018"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9-B",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º-B",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "Fica autorizado o Executivo Municipal a desvincular o valor dos saldos financeiros existentes e contabilizados em cada fundo público, na competência de abril de 2024, para atendimento às necessidades relacionadas ao Decreto nº 22.647, de 2 de maio de 2024.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.014/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9-B/par-1",
+   "pai": "art-9-B",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "Entende-se por saldo financeiro o valor da disponibilidade financeira, subtraídos os valores dos compromissos constantes no Sistema Integrado de Gestão Fiscal (Sigef), tais quais as despesas pré-empenhadas, empenhadas e restos a pagar.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.014/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9-B/par-2",
+   "pai": "art-9-B",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "Compete à Contadoria-Geral do Município da Secretaria Municipal da Fazenda (CTGM/SMF) apurar o saldo financeiro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.014/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9-B/par-3",
+   "pai": "art-9-B",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "O valor desvinculado da conta bancária específica deverá ser transferido para o Tesouro Municipal (TM), em conta bancária a ser por ele determinada, o qual direcionará os valores ao atendimento das despesas relacionadas à calamidade.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.014/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9-B/par-4",
+   "pai": "art-9-B",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "Ficam excepcionalizados os recursos decorrentes de transferências do Governo Federal ou Estadual ou recebidos de outras pessoas de direito público ou privado com destinação específica prevista em lei, contrato, convênio e afins, salvo se forem aplicados na referida destinação, bem como os recursos oriundos dos Termos de Ajustamento de Conduta (TAC), condenações judiciais e transações penais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.014/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica autorizada a contratação, entre o PoderExecutivo e aconcessionária de energia elétrica, de operação para regularização de débitosoriundos do fornecimento de energia elétrica.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 34069,
+    "rotulo": "Lei municipal nº 9.903, de 28 de dezembro de 2005"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 41909,
+    "rotulo": "Lei Complementar municipal nº 840, de 27 de dezembro de 2018"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "endereço-pai \"art. 6º-a\" não encontrado — não é possível inserir \"inc. i do art. 6º-a\" | endereço-pai \"art. 6º-a\" não encontrado — não é possível inserir \"inc. ii do art. 6º-a\" | endereço-pai \"art. 6º-a\" não encontrado — não é possível inserir \"§ 1º do art. 6º-a\" | endereço-pai \"art. 6º-a\" não encontrado — não é possível inserir \"§ 2º do art. 6º-a\" | endereço-pai \"art. 6º-a\" não encontrado — não é possível inserir \"§ 3º do art. 6º-a\" | endereço-pai \"art. 6º-a\" não encontrado — não é possível inserir \"§ 4º do art. 6º-a\" | endereço-pai \"art. 6º-a\" não encontrado — não é possível inserir \"§ 5º do art. 6º-a\" | endereço-pai \"§ 5º do art. 6º-a\" não encontrado — não é possível inserir \"inc. i do § 5º do art. 6º-a\" | endereço-pai \"§ 5º do art. 6º-a\" não encontrado — não é possível inserir \"inc. ii do § 5º do art. 6º-a\" | endereço-pai \"art. 6º-a\" não encontrado — não é possível inserir \"§ 6º do art. 6º-a\" | endereço-pai \"art. 6º-a\" não encontrado — não é possível inserir \"§ 7º do art. 6º-a\" | endereço-pai \"art. 6º-a\" não encontrado — não é possível inserir \"§ 8º do art. 6º-a\" | endereço-pai \"art. 6º-a\" não encontrado — não é possível inserir \"§ 9º do art. 6º-a\"",
+   "enderecos": [
+    "art-6-A/inc-I",
+    "art-6-A/inc-II",
+    "art-6-A/par-1",
+    "art-6-A/par-2",
+    "art-6-A/par-3",
+    "art-6-A/par-4",
+    "art-6-A/par-5",
+    "art-6-A/par-5/inc-I",
+    "art-6-A/par-5/inc-II",
+    "art-6-A/par-6",
+    "art-6-A/par-7",
+    "art-6-A/par-8",
+    "art-6-A/par-9"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 48769,
+    "rotulo": "Lei Complementar municipal nº 1.014, de 21 de junho de 2024"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 21 de dezembro de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 21 de dezembro de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 21 de dezembro de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 21 de dezembro de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 21 de dezembro de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 25 de novembro de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 25 de novembro de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 25 de novembro de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 25 de novembro de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 25 de novembro de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 9329/2003) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 9329/2003)",
+   "enderecos": [
+    "art-3-D",
+    "art-3-D/par-1",
+    "art-3-D/par-2",
+    "art-3-D/par-3",
+    "art-3-D/par-4",
+    "art-6-D",
+    "art-6-D/par-1",
+    "art-6-D/par-2",
+    "art-6-D/par-3",
+    "art-6-D/par-4",
+    "art-12-B",
+    "art-12-B/par-1",
+    "art-12-B/par-2",
+    "art-12-B/par-3",
+    "art-12-B/par-4",
+    "art-18-D",
+    "art-18-D/par-1",
+    "art-18-D/par-2",
+    "art-18-D/par-3",
+    "art-18-D/par-4"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1/par-unico",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-4",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-5",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-5/par-1",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-5/par-2",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-5/par-3",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-5/par-4",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-4/inc-I",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-4/inc-II",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-4/par-1",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-4/par-2",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-5/inc-I",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-5/inc-II",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-4/par-1/inc-I",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-4/par-1/inc-II",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-4/par-3",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-1/par-unico/inc-I",
+   "desde": "2005-12-28"
+  },
+  {
+   "id": "art-1/par-unico/inc-II",
+   "desde": "2005-12-28"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 34069,
+   "rotulo": "Lei municipal nº 9.903, de 28 de dezembro de 2005",
+   "data": "2005-12-28"
+  }
+ ]
+}
