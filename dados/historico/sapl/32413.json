@@ -1,0 +1,69 @@
+{
+ "geradoEm": "2026-12-05T09:19:42.993Z",
+ "idSapl": 32413,
+ "rotulo": "Lei municipal nº 9.086, de 07 de março de 2003",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9086/2003@2003-03-07",
+   "data": "2003-03-07",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9086/2003@2007-05-23",
+   "data": "2007-05-23",
+   "fonte": {
+    "idSapl": 34925,
+    "rotulo": "Lei municipal nº 10.193, de 23 de maio de 2007"
+   },
+   "comandosAplicados": 8
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica declarada de utilidade pública, nos termos da Lei nº2.926, de 12 de julho de 1966, e alterações posteriores, a Associação dosPais eAmigos da Creche Comunitária Santa Catarina, com sede e foro nesta Capital.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Declara de utilidade pública a Associação Cruzeiras de SãoFrancisco, com sede e foro nesta Capital.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.193/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

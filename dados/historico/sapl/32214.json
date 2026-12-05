@@ -1,0 +1,85 @@
+{
+ "geradoEm": "2026-12-05T09:19:42.928Z",
+ "idSapl": 32214,
+ "rotulo": "Lei municipal nº 9.020, de 22 de novembro de 2002",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9020/2002@2002-11-22",
+   "data": "2002-11-22",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9020/2002@2003-12-30",
+   "data": "2003-12-30",
+   "fonte": {
+    "idSapl": 32960,
+    "rotulo": "Lei municipal nº 9.352, de 30 de dezembro de 2003"
+   },
+   "comandosAplicados": 2
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica denominado Carrion Júnior o complexo formado pelos três viadutos que dão acesso à nova Estação de Passageiros do Aeroporto Salgado Filho, através da BR-602.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica denominado Trevo Carrion Júnior o complexo de viadutos deacesso daBR-116 à nova estação de passageiros do Aeroporto Internacional Salgado Filho",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.352/2003"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os viadutos que integram o complexo são os que dão acesso do Aeroporto ao Centro de Porto Alegre, de Canoas ao Aeroporto e deste a Canoas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

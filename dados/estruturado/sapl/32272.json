@@ -1,0 +1,58 @@
+{
+ "idSapl": 32272,
+ "rotulo": "Lei municipal nº 9.039, de 16 de dezembro de 2002",
+ "sha256Origem": "9949446ed0f82036a66b28c68faa98afd225069d7ba6af2fe5bd1964b16cd063",
+ "estruturadoEm": "2026-12-05T09:19:33.834Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9039",
+  "ano": "2002",
+  "data": "2002-12-16",
+  "epigrafe": "LEI Nº 9.039, de 16 de dezembro de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Praça Maria Francisca Gomes Garcia um logradouro público não-cadastrado, localizado na Vila Safira.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 16 de dezembro de 2002.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e Publique-se.\nHelena Bonumá,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Praça Maria Francisca Gomes Garcia o logradouro público não-cadastrado, localizado na Vila Safira, conhecido atualmente como Praça “C”, nos termos da Lei Complementar nº 320, de2 de maio de 1994, ealteraçõesposteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintes dizeres: Líder Comunitária."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.927,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "idSapl": 32528,
+ "rotulo": "Lei municipal nº 9.132, de 02 de junho de 2003",
+ "sha256Origem": "e2bf0199f81a07ee10ad24563c192daa38a1100cdc7104d6b786010012cb30cb",
+ "estruturadoEm": "2026-12-05T09:19:33.686Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9132",
+  "ano": "2003",
+  "data": "2003-06-02",
+  "epigrafe": "LEI Nº 9.132, de 02 de junho de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Dispõe sobre o atendimento médico emergenciale remoção em eventos com aglomeração humana",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 02 de junho de 2003.\nJoão Verle,\nPrefeito.\nJoaquim Kliemann,\nSecretário Municipal da Saúde.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O evento público ou privado, no Município de Porto Alegre,que reunir, no mesmo ambiente, mais de 1000 (mil) pessoas deverá dispor deatendimento médico e de remoção destinado a atender ocorrências emergenciais de origemclínica ou traumática."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "No plano de atendimento médico e de remoção, deverãoconstar asseguintes informações:"
+  },
+  {
+   "id": "art-1/par-unico/inc-I",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "horário de início e término do evento;"
+  },
+  {
+   "id": "art-1/par-unico/inc-II",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "público estimado;"
+  },
+  {
+   "id": "art-1/par-unico/inc-III",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "previsão de atendimento médico no local ou em sistema de sobreavisocom seusrespectivos profissionais nominados;"
+  },
+  {
+   "id": "art-1/par-unico/inc-IV",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "forma de execução."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O produtor do evento público ou privado é responsável peloatendimento médico e pela remoção, devendo apresentar o plano a que se refere esta Leiao órgão competente do Executivo Municipal com antecedência mínima de 72 (setenta eduas) horas."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Executivo Municipal regulamentará esta Lei no prazo de 30(trinta) dias, a partir da data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 9,
+   "cobertura": 0.941,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "idSapl": 32517,
+ "rotulo": "Lei municipal nº 9.123, de 27 de maio de 2003",
+ "sha256Origem": "1dbb8e86e50afaa090cb8f6a810f1876c77df13dbd7a8e30e35e7f314d04613b",
+ "estruturadoEm": "2026-12-05T09:19:33.697Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9123",
+  "ano": "2003",
+  "data": "2003-05-27",
+  "epigrafe": "LEI Nº 9.123, de 27 de maio de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui a Década Porto-Alegrense pela Culturada Paz",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 27 de maio de 2003.\nJoão Verle,\nPrefeito.\nVitor Ortiz\nSecretário Municipal de Cultura.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituída a Década Porto-Alegrense pelaCultura daPaz, a vigorar de 11 de setembro de 2002 a 11 de setembro de 2012."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Durante a Década Porto-Alegrense pela Culturada Paz,anualmente, juntamente com a Semana da Pátria, será comemorada a Semana da"
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Anualmente, durante a Semana da Paz, a Câmara Municipal de PortoAlegre realizará Seminário pela Cultura da Paz, com a presença de representantes dosPoderes Federal, Estadual e Municipal, da Organização das Nações Unidas (ONU), daOrganização das Nações Unidas para a Educação, Ciência e Cultura (UNESCO)e demaisentidades representativas da sociedade porto-alegrense, com a finalidade de discutirpropostas e ações que venham a contribuir para a promoção de uma cultura da paz."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.945,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

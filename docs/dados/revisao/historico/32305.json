@@ -1,0 +1,1338 @@
+{
+ "geradoEm": "2026-12-05T09:19:42.991Z",
+ "idSapl": 32305,
+ "rotulo": "Lei municipal nº 9.056, de 27 de dezembro de 2002",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9056/2002@2002-12-27",
+   "data": "2002-12-27",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9056/2002@2009-11-20",
+   "data": "2009-11-20",
+   "fonte": {
+    "idSapl": 36465,
+    "rotulo": "Lei municipal nº 10.775, de 20 de novembro de 2009"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 2,
+   "id": "l 9056/2002@2010-12-07",
+   "data": "2010-12-07",
+   "fonte": {
+    "idSapl": 37037,
+    "rotulo": "Lei Complementar municipal nº 656, de 07 de dezembro de 2010"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 3,
+   "id": "l 9056/2002@2012-12-27",
+   "data": "2012-12-27",
+   "fonte": {
+    "idSapl": 38700,
+    "rotulo": "Lei municipal nº 11.399, de 27 de dezembro de 2012"
+   },
+   "comandosAplicados": 19
+  },
+  {
+   "indice": 4,
+   "id": "l 9056/2002@2017-01-04",
+   "data": "2017-01-04",
+   "fonte": {
+    "idSapl": 41098,
+    "rotulo": "Lei Complementar municipal nº 810, de 04 de janeiro de 2017"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 5,
+   "id": "l 9056/2002@2021-01-15",
+   "data": "2021-01-15",
+   "fonte": {
+    "idSapl": 42994,
+    "rotulo": "Lei Complementar municipal nº 897, de 15 de janeiro de 2021"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 6,
+   "id": "l 9056/2002@2026-03-20",
+   "data": "2026-03-20",
+   "fonte": {
+    "idSapl": 51150,
+    "rotulo": "Lei Complementar municipal nº 1.069, de 20 de março de 2026"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criada, na Administração Centralizada doegurança Urbana (SMDHSU).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Fica criada, na Administração Centralizada do Município de Porto Alegre, a Secretaria Municipal de Segurança (SMSeg).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.399/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º-A",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "São finalidades básicas da SMSeg a definição, a articulação e a operação de políticas de segurança pública no âmbito do Município de Porto Alegre, respeitadas as competências de órgãos públicos que atuam no segmento da segurança pública nas esferas estadual e federal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "São finalidades básicas da SMSeg a definição, a articulação e a operação de políticas de segurança pública no âmbito do Município de Porto Alegre, com a integração, o monitoramento e a ação em situações de crise ou em eventos que interfiram na execução de serviços públicos municipais como segurança, mobilidade e transporte, saúde, limpeza urbana, defesa civil, fenômenos climáticos e outros, aumentando a capacidade de intervenção municipal e a respectiva qualificação na prestação de serviços, respeitadas as competências de órgãos públicos que atuam no segmento da segurança pública nas esferas estadual e federal e, ainda, o planejamento, a orientação, a coordenação e o controle das atividades permanentes, destinadas a prevenir ou minimizar as consequências nocivas de eventos desastrosos, dando suporte administrativo-financeiro e operacional ao Sistema Municipal de Defesa Civil do Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 810/2017"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 897/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Secretaria Municipal de Direitos Humanos eSegurança Urbana, vinculada diretamente ao Prefeito Municipal, é o órgão central de coordenação e controle de políticas de Direitos Humanos e Cidadania e tem comofinalidades:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "À SMSeg compete:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "coordenar e controlar as políticas públicas de gênero, do povo negro, da livre orientação sexual, da juventude e das pessoas portadoras de deficiência;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "coordenare controlaras políticas públicas de gênero e da livre orientação sexual;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.775/2009"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "articular-se com os diversos órgãos da Prefeitura Municipal de Porto Alegre - PMPA - com referência da aplicação das políticas de direitos humanos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "desenvolver políticas transversais que garantam os direitos das pessoas com HIV-AIDS, com sofrimento psíquico, idosos, crianças e adolescentes, moradores de rua, população indígena, egressos do sistema prisional,profissionais do sexo epopulações em situação de vulnerabilidade social;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "promoção de oficinas, cursos, seminários e encontros com vistas àformação e capacitação de pessoas para serem agentes promotores e divulgadores de direitos humanos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-V",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "oferecer atendimento, encaminhamento e acompanhamento de denúnciasde violações de direitos humanos, políticas afirmativas de promoção da igualdade e serviços de apoio às vítimas de violências;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-VI",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "desenvolver projetos de resgate de memória dos diversos grupos sociais e sua interseção com as memórias coletivas, projetos de geração de renda, saúde, previdência, educação e outros;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-VII",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "desenvolver rede de controle social de políticas de direitos humanos e resgatar vínculos de solidariedade e auto-orga-nização das sociedades, bem como fiscalização dos meios de comunicação social contra a difusãoe a reprodução de preconceitose discriminações de qualquer espécie;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-VIII",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "planejar, coordenar e controlar as políticas de segurança comunitária e de prevenção à violência;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-IX",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IX –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "promover canais de participação da sociedade tendo por objetivo aconstrução de uma segurança pública de caráter comunitário;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-X",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "X –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "identificar e diagnosticar causas e conseqüências da violência urbana a partir de uma base georeferencial de dados;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "identificar e diagnosticar causas e consequências da violência urbana a partir de bases de dados georreferenciados;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-XI",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "XI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "intermediar com as diversas esferas do Poder Público as demandas comunitárias por segurança, construindo em conjunto com as comunidades regionais os elementos de intervenção dos órgãos de segurança pública do Estado e da União;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "intermediar com as diversas esferas do Poder Público o atendimento de demandas comunitárias por segurança, construindo, em conjunto com as comunidades regionais, os elementos de intervenção dos órgãos de segurança pública do Estado e da União;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-XII",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "XII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "estabelecer um conjunto de ações interdepartamentais, sistêmicase continuadas na área de segurança cidadã;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "articular e estabelecer ações intergovernamentais, sistêmicas e continuadas na área de segurança cidadã no Município de Porto Alegre;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-XIII",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "XIII –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "desenvolver políticas públicas para o aperfeiçoamento e capacitação da atuação da Guarda Municipal;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-XIV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "XIV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "criar a Escola de Formação da Guarda Municipal, com equipe multidisciplinar de técnicos, tais como pedagogos e psicólogos, com vistas à preparação e à profissionalização constantes dos guardas, dentro de um ensinoconsoante as diretrizes traçadas na política municipal de segurança pública;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "manter um programa de capacitação permanente de formação aos integrantes da Guarda Municipal;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-XV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "XV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "incumbir à Guarda Municipal a atuação em áreas específicas da municipalidade tais como parques, praças e escolas do Município, bem como a fiscalização de camelôs e ambulantes e de vigilância no transporte coletivo,Executivo a coordenação dessas atribuições.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "prestar, por intermédio da Guarda Municipal, serviços de segurança em parques, praças, escolas da rede municipal de ensino e em outros próprios municipais;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-XVI",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "XVI –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "acompanhar, por intermédio da Guarda Municipal, as equipes de fiscalização setoriais de órgãos do Executivo Municipal, quando em operação; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-XVII",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "XVII –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "exercer outras atividades, desde que guardem relação técnica com as finalidades básicas da SMSeg, por solicitação formal do prefeito.”",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.399/2012"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 1.069/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Guarda Municipal passa a integrar a Secretaria Municipal de Direitos Humanos e Segurança Urbana.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.399/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criado o cargo de Secretário do Município na Secretaria Municipal de Direitos Humanos e Segurança Urbana.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Fica criado o cargo de Secretário Municipal de Segurança, a ser lotado na SMSeg.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.399/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam criados o Conselho Municipal de Justiçaar as causas e conseqüências da violência urbana e formular a política municipal de segurançapública.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 656/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica extinto um Cargo em Comissão de Gerentede Projetos I (1.2.2.5), constante da Lei nº 6.203, de 3 de outubro de 1988, que estabelece o Plano de Carreira do Departamento Municipal de Água eEsgotos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica extinto um Cargo em Comissão de Assessor88, que estabelece o Plano de Carreira do Departamento Municipal de Habitação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica extinto um Cargo em Comissão de Assessorro de 1988, que estabelece o Plano de Carreira da Administração Centralizada.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam criados os seguintes Cargos em Comissãogos em Comissão e Funções Gratificadas - do Anexo I da Lei nº 6.309, de 1988:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-I",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "01 (um) Cargo em Comissão de Secretário Adjunto (1.1.2.8);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-II",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "03 (três) Cargos em Comissão de Coordenador (1.1.2.7);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-III",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "03 (três) Cargos em Comissão de Assistente (2.1.2.5);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-IV",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "02 (dois) Cargos em Comissão de Oficial de Gabinete (2.1.2.4);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-V",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "04 (quatro) Funções Gratificadas de Assistente (2.1.1.5);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-VI",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "03 (três) Funções Gratificadas de Chefe de Núcleo (1.1.1.3).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica excluído o Cargo em Comissão de Assessor de Direitos Humanos do Gabinete do Prefeito do “caput” do art. 1º da Lei nº 8.689, de 28 de dezembro de 2000, alterada pela Lei nº 8.866, de 27 de dezembro de 2001.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os Cargos em Comissão e Funções Gratificadas ora criados serão lotados por Decreto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam criados, na Administração Centralizada, os seguintes cargos de provimento efetivo, que passam a integrar a letra “a” do Anexo I da Lei nº 6.309, de 1988: AS – GRUPO EXECUTIVO E ASSESSORAMENTOSUPERIOR DENOMINAÇÃODA CLASSEIDENTIFICAÇÃONº DE CARGOS CÓDIGOREFERÊNCIA Assessorpara Assuntos JurídicosES-1.05.NSA, B, C, D3 AssistenteSocialES-1.06.NSA, B, C, D2 PsicólogoES-1.29.NSA, B, C, D2 JornalistaES-1.32.NSA, B, C, D1 AdministradorES-1.01.NSA, B, C, D1 Técnico emContabilidadeTP-1.04.07A, B, C, D1 AssistenteAdministrativoAA-1.04.06A, B, C, D10 SociólogoES-1.30.NSA, B, C, D1",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica o Executivo Municipal autorizado a abrir créditosste fim, bem como créditos adicionais necessários ao funcionamento da Secretaria Municipal de DireitosHumanos e Segurança Urbana.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 14.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 32768,
+    "rotulo": "Lei municipal nº 9.248, de 28 de outubro de 2003"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": [
+    "art-12"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 37037,
+    "rotulo": "Lei Complementar municipal nº 656, de 07 de dezembro de 2010"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 38700,
+    "rotulo": "Lei municipal nº 11.399, de 27 de dezembro de 2012"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 41098,
+    "rotulo": "Lei Complementar municipal nº 810, de 04 de janeiro de 2017"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 1.516, de 2 de dezembro de 1955\",\"tipoAto\":\"LEI\",\"numero\":\"1516\",\"ano\":\"1955\",\"chave\":\"l 1516/1955\"}, versão: l 9056/2002) | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-2",
+    "art-4",
+    "art-3",
+    "art-6",
+    "art-5",
+    "art-10"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 42994,
+    "rotulo": "Lei Complementar municipal nº 897, de 15 de janeiro de 2021"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 817, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"817\",\"ano\":\"2017\",\"chave\":\"lc 817/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 817, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"817\",\"ano\":\"2017\",\"chave\":\"lc 817/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 817, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"817\",\"ano\":\"2017\",\"chave\":\"lc 817/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 817, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"817\",\"ano\":\"2017\",\"chave\":\"lc 817/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 817, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"817\",\"ano\":\"2017\",\"chave\":\"lc 817/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 817, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"817\",\"ano\":\"2017\",\"chave\":\"lc 817/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 817, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"817\",\"ano\":\"2017\",\"chave\":\"lc 817/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 817, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"817\",\"ano\":\"2017\",\"chave\":\"lc 817/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 817, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"817\",\"ano\":\"2017\",\"chave\":\"lc 817/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 817, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"817\",\"ano\":\"2017\",\"chave\":\"lc 817/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 817, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"817\",\"ano\":\"2017\",\"chave\":\"lc 817/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 817, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"817\",\"ano\":\"2017\",\"chave\":\"lc 817/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.308, de 1977\",\"tipoAto\":\"LEI\",\"numero\":\"4308\",\"ano\":\"1977\",\"chave\":\"l 4308/1977\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.308, de 1977\",\"tipoAto\":\"LEI\",\"numero\":\"4308\",\"ano\":\"1977\",\"chave\":\"l 4308/1977\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.308, de 1977\",\"tipoAto\":\"LEI\",\"numero\":\"4308\",\"ano\":\"1977\",\"chave\":\"l 4308/1977\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.203, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6203\",\"ano\":\"1988\",\"chave\":\"l 6203/1988\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.203, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6203\",\"ano\":\"1988\",\"chave\":\"l 6203/1988\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.253, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6253\",\"ano\":\"1988\",\"chave\":\"l 6253/1988\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.253, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6253\",\"ano\":\"1988\",\"chave\":\"l 6253/1988\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.309, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6309\",\"ano\":\"1988\",\"chave\":\"l 6309/1988\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.309, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6309\",\"ano\":\"1988\",\"chave\":\"l 6309/1988\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.310, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6310\",\"ano\":\"1988\",\"chave\":\"l 6310/1988\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.310, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6310\",\"ano\":\"1988\",\"chave\":\"l 6310/1988\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 8.986, de 2002\",\"tipoAto\":\"LEI\",\"numero\":\"8986\",\"ano\":\"2002\",\"chave\":\"l 8986/2002\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 8.986, de 2002\",\"tipoAto\":\"LEI\",\"numero\":\"8986\",\"ano\":\"2002\",\"chave\":\"l 8986/2002\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 12.501, de 24 de janeiro de 2019\",\"tipoAto\":\"LEI\",\"numero\":\"12501\",\"ano\":\"2019\",\"chave\":\"l 12501/2019\"}, versão: l 9056/2002) | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-3/inc-I",
+    "art-3/inc-II",
+    "art-3/inc-III",
+    "art-3/inc-V",
+    "art-3/inc-VI",
+    "art-3/inc-VII",
+    "art-3/inc-IX",
+    "art-3/inc-X",
+    "art-3/inc-XI",
+    "art-3/inc-XII",
+    "art-3/inc-XIII",
+    "art-6/inc-IX",
+    "art-6/inc-X",
+    "art-6/inc-XI",
+    "art-6/inc-XIII",
+    "art-6/inc-XIV",
+    "art-6/inc-XV",
+    "art-6/inc-XVII",
+    "art-6/inc-XVIII",
+    "art-6/inc-XIX",
+    "art-6/inc-XX",
+    "art-6/inc-XXI",
+    "art-6/par-1",
+    "art-4-A",
+    "art-4-A/inc-I",
+    "art-4-A/inc-I/ali-a",
+    "art-4-A/inc-I/ali-b",
+    "art-4-A/inc-I/ali-c",
+    "art-4-A/inc-I/ali-d",
+    "art-4-A/inc-I/ali-e",
+    "art-4-A/inc-II",
+    "art-4-A/inc-II/ali-a",
+    "art-4-A/inc-II/ali-b",
+    "art-4-A/inc-II/ali-c",
+    "art-4-A/inc-II/ali-d",
+    "art-4-A/inc-II/ali-e",
+    "art-4-A/inc-II/ali-f",
+    "art-4-A/inc-II/ali-g",
+    "art-4-A/inc-II/ali-h",
+    "art-4-A/inc-II/ali-i",
+    "art-4-A/inc-III",
+    "art-4-A/inc-III/ali-a",
+    "art-4-A/inc-III/ali-b",
+    "art-4-A/inc-III/ali-c",
+    "art-4-A/inc-III/ali-d",
+    "art-4-A/inc-III/ali-e",
+    "art-4-A/inc-III/ali-f",
+    "art-4-A/inc-III/ali-g",
+    "art-4-A/inc-III/ali-h",
+    "art-4-A/inc-IV",
+    "art-4-A/inc-IV/ali-a",
+    "art-4-A/inc-IV/ali-b",
+    "art-4-A/inc-IV/ali-c",
+    "art-4-A/inc-IV/ali-d",
+    "art-4-A/inc-IV/ali-e",
+    "art-4-A/inc-IV/ali-f",
+    "art-4-A/inc-V",
+    "art-4-A/inc-V/ali-a",
+    "art-4-A/inc-V/ali-b",
+    "art-4-A/inc-VI",
+    "art-4-A/inc-VI/ali-a",
+    "art-4-A/inc-VI/ali-b",
+    "art-4-A/inc-VI/ali-c",
+    "art-4-A/inc-VI/ali-d",
+    "art-4-A/inc-VI/ali-e",
+    "art-4-A/inc-VI/ali-f",
+    "art-4-A/inc-VI/ali-g",
+    "art-4-A/inc-VII",
+    "art-4-A/inc-VIII",
+    "art-4-A/inc-VIII/ali-a",
+    "art-4-A/inc-VIII/ali-b",
+    "art-4-A/inc-VIII/ali-c",
+    "art-4-A/inc-VIII/ali-d",
+    "art-4-A/inc-VIII/ali-e",
+    "art-4-A/inc-IX",
+    "art-4-A/inc-IX/ali-a",
+    "art-4-A/inc-IX/ali-b",
+    "art-4-A/inc-IX/ali-c",
+    "art-4-A/inc-IX/ali-d",
+    "art-4-A/inc-IX/ali-e",
+    "art-4-A/inc-X",
+    "art-4-A/inc-X/ali-a",
+    "art-4-A/inc-X/ali-b",
+    "art-4-A/inc-X/ali-c",
+    "art-4-A/inc-X/ali-d",
+    "art-4-A/inc-X/ali-e",
+    "art-4-A/inc-X/ali-f",
+    "art-4-A/inc-XI",
+    "art-4-A/inc-XI/ali-a",
+    "art-4-A/inc-XI/ali-b",
+    "art-4-A/inc-XI/ali-c",
+    "art-4-A/inc-XI/ali-d",
+    "art-4-A/inc-XI/ali-e",
+    "art-4-A/inc-XI/ali-f",
+    "art-4-A/inc-XI/ali-g",
+    "art-4-A/inc-XII",
+    "art-4-A/inc-XII/ali-a",
+    "art-4-A/inc-XII/ali-b",
+    "art-4-A/inc-XII/ali-c",
+    "art-4-A/inc-XII/ali-d",
+    "art-4-A/inc-XII/ali-e",
+    "art-4-A/inc-XIII",
+    "art-4-A/inc-XIII/ali-a",
+    "art-4-A/inc-XIII/ali-b",
+    "art-4-A/inc-XIII/ali-c",
+    "art-4-A/inc-XIII/ali-d",
+    "art-4-A/inc-XIII/ali-e",
+    "art-4-A/inc-XIII/ali-f",
+    "art-18/par-9",
+    "art-18/par-12",
+    "art-18/par-13",
+    "art-35/par-4",
+    "art-35/par-5",
+    "art-34/par-3",
+    "art-34/par-4",
+    "art-36/par-3",
+    "art-36/par-4",
+    "art-24/par-2",
+    "art-24/par-3",
+    "art-6",
+    "art-4",
+    "art-12",
+    "art-1/inc-I",
+    "art-1/inc-XIV",
+    "art-1/inc-XV",
+    "art-1/inc-XVI",
+    "art-1/inc-XVII",
+    "art-1/inc-XVIII"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 51150,
+    "rotulo": "Lei Complementar municipal nº 1.069, de 20 de março de 2026"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.037, de 2 de fevereiro de 2025\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1037\",\"ano\":\"2025\",\"chave\":\"lc 1037/2025\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.037, de 2 de fevereiro de 2025\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1037\",\"ano\":\"2025\",\"chave\":\"lc 1037/2025\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.037, de 2 de fevereiro de 2025\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1037\",\"ano\":\"2025\",\"chave\":\"lc 1037/2025\"}, versão: l 9056/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.060, de 22 de dezembro de 2025\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1060\",\"ano\":\"2025\",\"chave\":\"lc 1060/2025\"}, versão: l 9056/2002) | operação \"revoke_lei\" não gera alteração na árvore desta lei | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-13/inc-XIX/ali-m",
+    "art-13/inc-XIX/ali-n",
+    "art-13/inc-XIX/ali-o",
+    "art-53",
+    "art-4/inc-V"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-2",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-I",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-II",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-III",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-IV",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-V",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-VI",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-VII",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-VIII",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-IX",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-X",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-XI",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-XII",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-XIII",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-XIV",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-XV",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-3",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-4",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-5",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-6",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-10",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-12",
+   "desde": "2003-10-28"
+  },
+  {
+   "id": "art-1-A",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-XVI",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2/inc-XVII",
+   "desde": "2017-01-04"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 41098,
+   "rotulo": "Lei Complementar municipal nº 810, de 04 de janeiro de 2017",
+   "data": "2017-01-04"
+  }
+ ]
+}

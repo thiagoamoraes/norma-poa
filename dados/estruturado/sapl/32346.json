@@ -1,0 +1,63 @@
+{
+ "idSapl": 32346,
+ "rotulo": "Lei municipal nº 9.080, de 09 de janeiro de 2003",
+ "sha256Origem": "b194b9484fd5b3c1f90003ffaaad4881429597e064150d7d5ed648c493964930",
+ "estruturadoEm": "2026-12-05T09:19:33.754Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9080",
+  "ano": "2003",
+  "data": "2003-01-09",
+  "epigrafe": "LEI Nº 9.080, 09 de janeiro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Modifica a Lei nº 7.969, de 1997, quedisciplina o uso de caçambas estacionárias ou “containers” de entulhos na viapública e dá outras providências",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 09 de janeiro de 2003.\nJoão Verle,\nPrefeito.\nHumberto Kasper,\nSecretário Municipal dos Transportes.\nRegistre-se e Publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica acrescentado o § 2º ao art. 2º da Lei nº7.969, de21 de janeiro de 1997, passando o atual parágrafo único para § 1º, com a seguinteredação:",
+   "blocoDeAlteracao": "“Art. 2º ...\n...\n§ 2º As caçambas estacionárias deverão ser, necessariamente, pintadas em cores fortese fosforescentes, não podendo permanecer em um mesmo local por mais de 30(trinta) diasconsecutivos”."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O art. 4º da Lei nº 7.969, de 1997, passa a vigorar com aseguinte redação:",
+   "blocoDeAlteracao": "“Art. 4º A localização da caçamba estacionária na pista de rolamento da viapública ocorrerá somente quando já houver autorização para estacionamentodeveículos na via”. (NR)"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.956,
+   "blocosDeAlteracao": 2,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "idSapl": 32268,
+ "rotulo": "Lei municipal nº 9.036, de 13 de dezembro de 2002",
+ "sha256Origem": "996d13499b1155513b5adf022a7ae52ee88fdf8b97769b77d9f8acb9b1099fc9",
+ "estruturadoEm": "2026-12-05T09:19:33.841Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9036",
+  "ano": "2002",
+  "data": "2002-12-13",
+  "epigrafe": "LEI Nº 9.036, de dezembro de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui o Dia do Médium no Município de Porto Alegre",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de dezembro de 2002.\nJoão Verle,\nPrefeito.\nPaulo de Tarso Carneiro\nSecretário Municipal da Produção, Indústria\ne Comércio\nRegistre-se e publique-se.\nHelena Bonumá,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "fica instituído o Dia do médium no Município de Porto Alegre, a ser comemorado, anualmente, no dia 30 de junho."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.929,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

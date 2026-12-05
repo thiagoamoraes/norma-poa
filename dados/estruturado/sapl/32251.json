@@ -1,0 +1,58 @@
+{
+ "idSapl": 32251,
+ "rotulo": "Lei municipal nº 9.031, de 05 de dezembro de 2002",
+ "sha256Origem": "d2531837ef8e911f3be25f05d63c81d4e52d4a4fb7f1a13439cf80569ca7032f",
+ "estruturadoEm": "2026-12-05T09:19:33.846Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9031",
+  "ano": "2002",
+  "data": "2002-12-05",
+  "epigrafe": "LEI Nº 9.031, de 05 de dezembro de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Geraldo Tollens Linck um logradouro não-cadastrado, localizado no Loteamento Moradas da Hípica.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 05 de dezembro de 2002.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nHelena Bonumá,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Geraldo Tollens Linck o logradouro não-cadastrado, atualmente conhecido como Rua 6237, localizado no Loteamento Moradas da Hípica, nos termos da Lei Complementar nº 320, de2 de maio de 1994, ealteraçõesposteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintes dizeres: Empresário e Desportista - Criador do Projeto Pescar."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.93,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "idSapl": 32548,
+ "rotulo": "Lei municipal nº 9.145, de 13 de junho de 2003",
+ "sha256Origem": "ac9dc3b26228dfb4ce0cfe062c66a2dab35f20819436e79e84b877c2e9c424e9",
+ "estruturadoEm": "2026-12-05T09:19:33.672Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9145",
+  "ano": "2003",
+  "data": "2003-06-13",
+  "epigrafe": "LEI Nº 9.145, de 13 de junho de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Rubens Freire Hofmeister umlogradouro público não-cadastrado, localizado no Bairro Petrópolis",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de junho de 2003.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Rubens Freire Hofmeister opúblico não-cadastrado, conhecido como Rua 2509 – Loteamento Jardim Bucovina,localizado no Bairro Petrópolis, nos termos da Lei Complementar nº 320, de1994, e alterações posteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Presidente da Federação Gaúcha de Futebol."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.932,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

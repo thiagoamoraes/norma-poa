@@ -1,0 +1,58 @@
+{
+ "idSapl": 32261,
+ "rotulo": "Lei municipal nº 9.034, de 10 de dezembro de 2002",
+ "sha256Origem": "79e0bfce4d808412108f47903f3924f2ab87153babfb8dcddd67793a06b409cc",
+ "estruturadoEm": "2026-12-05T09:19:33.843Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9034",
+  "ano": "2002",
+  "data": "2002-12-10",
+  "epigrafe": "LEI Nº 9.034, de 10 de dezembro de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui o Dia do Imigrante Italiano no Município de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de dezembro de 2002.\nJoão Verle,\nPrefeito.\nPaulo de Tarso Carneiro,\nSecretário Municipal da Produção,\nIndústria e Comércio.\nRegistre-se e publique-se.\nHelena Bonumá,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído, no Município de Porto Alegre, o Dia do Imigrante Italiano, a ser comemorado, anualmente, no dia 1º dejulho."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A Câmara Municipal de Porto Alegre realizará Sessão Solene entre os meses de junho e agosto em comemoração à referida data."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.916,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

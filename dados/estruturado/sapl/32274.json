@@ -1,0 +1,54 @@
+{
+ "idSapl": 32274,
+ "rotulo": "Lei municipal nº 9.041, de 16 de dezembro de 2002",
+ "sha256Origem": "aa6a3c153a7f4d6d53fb1881975af1f68c447ebfe771d0965e6ccabb25aad3c3",
+ "estruturadoEm": "2026-12-05T09:19:33.832Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9041",
+  "ano": "2002",
+  "data": "2002-12-16",
+  "epigrafe": "LEI Nº 9.041, 16 de dezembro de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre a expedição de alvará para o exercício>",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 16 de dezembro de 2002.\nJoão Verle,\nPrefeito.\nPaulo de Tarso Carneiro\nSecretário Municipal da Produção, Indústria e\nComércio\nRegistre-se e Publique-se.\nHelena Bonumá,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A expedição de alvará para o exercício da atividade de Despachante somente será concedida quando atendidos os requisitos da Lei Estadual nº 7.104, de 28 de novembro de 1977, e sua regulamentação."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.934,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

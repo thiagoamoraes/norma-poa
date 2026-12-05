@@ -1,0 +1,75 @@
+{
+ "idSapl": 32273,
+ "rotulo": "Lei municipal nº 9.040, de 16 de dezembro de 2002",
+ "sha256Origem": "9079fe6da0d336cb36c34ca85f9c6e0ba1dc66cfc5048043f2743df267b79c2c",
+ "estruturadoEm": "2026-12-05T09:19:33.833Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9040",
+  "ano": "2002",
+  "data": "2002-12-16",
+  "epigrafe": "LEI Nº 9.040, 16 de dezembro de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Cria duas Funções Gratificadas junto ao Quadro do Magistério Público Municipal e uma junto ao Quadro da AdministraçãoCentralizada.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 16 de dezembro de 2002.\nJoão Verle,\nPrefeito.\nJosé Carlos dos Reis,\nSecretário Municipal da Administração.\nRegistre-se e Publique-se.\nHelena Bonumá,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam criadas uma Função Gratificada de Diretor de Escola (1.1.1.6) e uma de Vice-Diretor de Escola (1.1.1.5), que passam a integrar o item 2 do Anexo II da Lei nº 6.151, de 13 de julho de 1988."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica criada uma Função Gratificada de Secretário de Escola (2.1.1.4), que passa a integrar a letra “c” do Anexo I da Lei nº 6.309, de 28 de dezembro de 1988."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As Funções Gratificadas criadas por esta Leiserão lotadas por Decreto."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "As despesas decorrentes desta Lei correrão àconta de dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação, retroagindo os seus efeitos a 29 de julho de 2002."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.943,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

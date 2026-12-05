@@ -1,0 +1,86 @@
+{
+ "idSapl": 32358,
+ "rotulo": "Lei municipal nº 9.083, de 14 de janeiro de 2003",
+ "sha256Origem": "84e4af167db1e98b114df303031d90f66375ddef69d443435af329cd234686de",
+ "estruturadoEm": "2026-12-05T09:19:33.748Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9083",
+  "ano": "2003",
+  "data": "2003-01-14",
+  "epigrafe": "LEI Nº 9.083, de 14 de janeiro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Dispõe sobre a fixação, no âmbito doMunicípio de Porto Alegre, do horário de funcionamento dos caixas eletrônicos e 24horas",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovoue eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 14 de janeiro de 2003.\nJoão Verle,\nPrefeito.\nAdeli Sell,\nSecretário Municipal da Produção, Indústria e\nComércio.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam as instituições financeiras, no âmbito do Municípiode Porto Alegre, obrigadas a fixar o horário de funcionamento dos caixas eletrônicos e24 horas entre 6 e 22 horas."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Excetuam-se das disposições supra os equipamentos nominados no“caput” que estejam situados no interior de prédios públicos e privados."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Excetuam-se dos efeitos desta Lei todos os caixaseletrônicos guarnecidos por segurança privada."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As instituições financeiras têm o prazo de 30(trinta)dias, a contar da data da publicação desta Lei, para adaptarem-se às suasdisposições."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "O não-cumprimento das disposições desta Lei implicarámulta, suspensão temporária e cassação do alvará de funcionamento."
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O Poder Executivo estabelecerá a regulamentação para aspenalidades referidas no “caput” deste artigo."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 7,
+   "cobertura": 0.929,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

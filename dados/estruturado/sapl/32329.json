@@ -1,0 +1,52 @@
+{
+ "idSapl": 32329,
+ "rotulo": "Lei municipal nº 9.066, de 03 de janeiro de 2003",
+ "sha256Origem": "80060919801f4c3e15e6743d926d18078942d1f4a932e2ecbd3aa64dcecaa330",
+ "estruturadoEm": "2026-12-05T09:19:33.768Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9066",
+  "ano": "2003",
+  "data": "2003-01-03",
+  "epigrafe": "LEI Nº 9.066, de 03 de janeiro de 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Acrescenta § 3º ao art. 1º da Lei nº 8.758,de 29 de agosto de 2001, que institui, no âmbito municipal, o Dia Municipal da Cultura eda Paz, adota a Bandeira da Paz e dá outras providências",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 03 de janeiro de 2003.\nJoão Verle,\nPrefeito.\nMargarete Moraes,\nSecretária Municipal da Cultura.\nRegistre-se e publique-se.\nGerson Almeida,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica acrescentado § 3º ao art. 1º da Lei nº 8.758, de 29de agosto de 2001, com a seguinte redação:",
+   "blocoDeAlteracao": "“Art. 1º ...\n...\n§ 3º O Executivo Municipal constituirá comissão formada por 07 (sete) membros,sendo 03 (três) indicados, respectivamente, pelos Poderes Executivo, Legislativo eJudiciário, 03 (três) ligados à educação, à cultura, ao esporte e lazer e01 (um)representante do povo, para a coordenação dos eventos aludidos no § 1º desteartigo”."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.954,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

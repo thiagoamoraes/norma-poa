@@ -1,0 +1,110 @@
+{
+ "idSapl": 32470,
+ "rotulo": "Lei municipal nº 9.102, de 14 de abril de 2003",
+ "sha256Origem": "9b9724ceb7cb11ae999d2914891026a927ed3af01da595f67d8e6ff18f00f1eb",
+ "estruturadoEm": "2026-12-05T09:19:33.720Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "9102",
+  "ano": "2003",
+  "data": "2003-04-14",
+  "epigrafe": "LEI N. º 9.102, DE 14 DE ABRIL DE 2003.",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui o terceiro turno de assistência emUnidades Sanitárias (US) que atendem ao Sistema Único de Saúde (SUS).",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o parágrafo 7º, do art. 77, daLei Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 14 DE ABRIL DE 2003.\nJOÃO ANTÔNIO DIB,\nPresidente.\nRegistre-se e publique-se:\nMARIA CELESTE,\n1ª Secretária.\nPROC. Nº 2065/01\nPLL Nº 119/01",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o atendimento assistencial, no18 (dezoito) às 22h (vinte e duas horas), terceiro turno em, pelo menos, 12 (doze)Unidades Sanitárias (US) do Município de Porto Alegre que atendem ao Sistema Único deSaúde (SUS)."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Na medida em que a demanda exigir, a Secretaria Municipal de Saúdedeverá estender o disposto no “caput” a outras Unidades Sanitárias."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Essas Unidades Sanitárias deverão oferecer atendimento em,pelo menos, 04 (quatro) serviços médicos básicos, a saber:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "pediatria;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "pré-natal e ginecologia;"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "urologia;"
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "medicina generalista."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O médico ginecologista deverá ter como atividades prioritárias acoleta para exame preventivo contra o câncer de colo uterino e promover aapalpação demamas."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Essas Unidades Sanitárias terão prioridade noencaminhamento de referência aos serviços especializados previamente conveniados oucontratados com o Executivo Municipal, através da Secretaria Municipal deSaúde, sempreque for diagnosticada neoplasia de mama, colo de útero e próstata, bem como gestaçãode alto risco."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 10,
+   "cobertura": 0.94,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

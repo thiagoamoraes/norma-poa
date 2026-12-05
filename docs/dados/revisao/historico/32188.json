@@ -1,0 +1,303 @@
+{
+ "geradoEm": "2026-12-05T09:19:42.926Z",
+ "idSapl": 32188,
+ "rotulo": "Lei municipal nº 9.001, de 18 de novembro de 2002",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9001/2002@2002-11-18",
+   "data": "2002-11-18",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9001/2002@2024-12-30",
+   "data": "2024-12-30",
+   "fonte": {
+    "idSapl": 49653,
+    "rotulo": "Lei municipal nº 14.162, de 30 de dezembro de 2024"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica oficializado como evento cultural, econômico e comercial do Município de Porto Alegre o Brique de Sábado da Avenida José Bonifácio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O espaço destinado ao Brique de Sábado da Avenida José Bonifácio é o compreendido entre a Rua Vieira de Castro e a Avenida João Pessoa.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Brique funciona aos sábados, no horário das 9 (nove)",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Fica vedada a concessão de licença, permissão ou autorização para eventos comerciais a serem realizados no raio de 30m (trinta metros) dos espaços e nos dias em que ocorrer o evento mencionado nesta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.162/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Durante o funcionamento do Brique, os expositores devem utilizar, exclusivamente, o canteiro central da Avenida José Bonifácio, sem prejuízo do fluxo de veículos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Cada expositor titular do Brique tem direito a somente um box.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A metragem do box será determinada pela modalidade de produção aser exposta, como segue:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2/inc-I",
+   "pai": "art-3/par-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "artesanato e gastronomia, até 2m (dois metros) de frente;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2/inc-II",
+   "pai": "art-3/par-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "antigüidades, até 4m (quatro metros) de frente;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2/inc-III",
+   "pai": "art-3/par-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "artes plásticas, até 3m (três metros) de frente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-3",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Deverá ser garantida a reserva de 20% (vinte por cento) das vagas",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A coordenação e fiscalização do Brique estaráitores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Brique reger-se-á por convenção aprovada pela Assembléia Geral dos Expositores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-unico",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A convenção referida no “caput” deste artigo deverá ser aprovada no prazo de 90 (noventa) dias, a contar da data da publicação desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias, a contar da data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 49653,
+    "rotulo": "Lei municipal nº 14.162, de 30 de dezembro de 2024"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.054, de 28 de maio de 1992\",\"tipoAto\":\"LEI\",\"numero\":\"7054\",\"ano\":\"1992\",\"chave\":\"l 7054/1992\"}, versão: l 9001/2002) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.258, de 12 de novembro de 2003\",\"tipoAto\":\"LEI\",\"numero\":\"9258\",\"ano\":\"2003\",\"chave\":\"l 9258/2003\"}, versão: l 9001/2002)",
+   "enderecos": [
+    "art-2/par-4",
+    "art-2/par-2"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-2/par-2",
+   "desde": "2024-12-30"
+  }
+ ]
+}

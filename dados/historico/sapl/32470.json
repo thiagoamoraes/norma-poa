@@ -1,0 +1,533 @@
+{
+ "geradoEm": "2026-12-05T09:19:42.995Z",
+ "idSapl": 32470,
+ "rotulo": "Lei municipal nº 9.102, de 14 de abril de 2003",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 9102/2003@2003-04-14",
+   "data": "2003-04-14",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 9102/2003@2010-01-19",
+   "data": "2010-01-19",
+   "fonte": {
+    "idSapl": 36574,
+    "rotulo": "Lei municipal nº 10.822, de 19 de janeiro de 2010"
+   },
+   "comandosAplicados": 23
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituído o atendimento assistencial, no18 (dezoito) às 22h (vinte e duas horas), terceiro turno em, pelo menos, 12 (doze)Unidades Sanitárias (US) do Município de Porto Alegre que atendem ao Sistema Único deSaúde (SUS).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica instituído, no Município dePorto Alegre, oterceiro turno de atendimento assistencial em, no mínimo:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Na medida em que a demanda exigir, a Secretaria Municipal de Saúdedeverá estender o disposto no “caput” a outras Unidades Sanitárias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "12 (doze)Unidades Básicas de Saúde (UBSs) que atendem ao Sistema Único de Saúde (SUS), noperíodo das 18h (dezoito horas) às 22h (vinte e duas horas); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "1 (um) posto do Programa de Saúde da Família (PSF) em cada uma das seguintesGerências Distritais (GDs), no período das 17h (dezessete horas) às 21h (vinte e umahoras):",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-a",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "GD Centro;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-b",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "GD Leste/Nordeste;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-c",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "GD Noroeste/Humaitá/Navegantes/Ilha;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-d",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "GD Partenon/Lombado Pinheiro;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-e",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "e)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "GD Sul/Centro-Sul;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-f",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "f)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "GD Glória/Cruzeiro/Cristal;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-g",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "g)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "GD Norte/EixoBaltazar; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II/ali-h",
+   "pai": "art-1/inc-II",
+   "tipo": "alinea",
+   "rotulo": "h)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "GD Restinga/ExtremoSul. Parágrafoúnico. Na medida em que a demanda exigir, a SecretariaMunicipal de Saúde (SMS) deverá estender o disposto no “caput” deste artigo aoutras UBSs e a outros postos do PSF.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Essas Unidades Sanitárias deverão oferecer atendimento em,pelo menos, 04 (quatro) serviços médicos básicos, a saber:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Nas UBSsde que trata esta Lei, serão oferecidos, no mínimo, os seguintes serviçosmédicosbásicos:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "pediatria;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "pediatria;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "pré-natal e ginecologia;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "pré-natal eginecologia;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "urologia;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "urologia; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "medicina generalista.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "medicinageneralista.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O médico ginecologista deverá ter como atividades prioritárias acoleta para exame preventivo contra o câncer de colo uterino e promover aapalpação demamas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º-A",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Nos postosdo PSF de que trata esta Lei,serão oferecidos, no mínimo, os seguintes serviços:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-I",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "medicina generalista;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-II",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "enfermagem;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-III",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "vacina; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-IV",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "farmácia.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Essas Unidades Sanitárias terão prioridade noencaminhamento de referência aos serviços especializados previamente conveniados oucontratados com o Executivo Municipal, através da Secretaria Municipal deSaúde, sempreque for diagnosticada neoplasia de mama, colo de útero e próstata, bem como gestaçãode alto risco.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "NasUBSs de que trata esta Lei, haverá prioridade no encaminhamento de referência aosserviços especializados previamente conveniados ou contratados com o Executivo Municipal,por meio da SMS, sempre que for diagnosticada neoplasia de mama, de colo de útero ou depróstata, bem como gestação de alto risco.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º-A",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Para o atendimento ao disposto nestaLei, o Executivo Municipal, por meio da SMS, definirá a contratação dos profissionais ea ordem de implantação das equipes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.822/2010"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 36574,
+    "rotulo": "Lei municipal nº 10.822, de 19 de janeiro de 2010"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}
