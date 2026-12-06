@@ -1,0 +1,61 @@
+{
+ "idSapl": 30574,
+ "rotulo": "Lei municipal nº 8.516, de 09 de junho de 2000",
+ "sha256Origem": "53f5d38bf34ff3946750b90a333b941686a5896f420c297f88463fc341668955",
+ "estruturadoEm": "2026-12-06T09:18:47.131Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8516",
+  "ano": "2000",
+  "data": "2000-06-09",
+  "epigrafe": "LEI Nº 8516",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Márcio L. Veras Vidor umlogradouro público localizado no Bairro Praia de Belas.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 09 de junho de 2000.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Márcio L. Veras Vidor umpúblico localizado no Bairro Praia de Belas, conhecido como Rua 3303."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintesdizeres: Oficial de Justiça assassinado no exercício de suas funções."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.946,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

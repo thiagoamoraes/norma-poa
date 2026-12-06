@@ -1,0 +1,75 @@
+{
+ "idSapl": 30672,
+ "rotulo": "Lei municipal nº 8.561, de 18 de julho de 2000",
+ "sha256Origem": "564fd084557e49b6f025637b2bfa4394e4fd595e26ce2f86a2ca324a3bbdf5c8",
+ "estruturadoEm": "2026-12-06T09:18:47.082Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8561",
+  "ano": "2000",
+  "data": "2000-07-18",
+  "epigrafe": "LEI Nº 8561",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre a arborização e a construçãode canteiros em estacionamentos com mais de 2.000m² (dois mil metros quadrados).",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 18 de julho de 2000.\nRaul Pont,\nPrefeito.\nMarlova Finger,\nSecretária Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam obrigados os proprietários ou concessionários deestacionamentos ao ar livre, existentes ou a serem implantados em Porto Alegre, a promovera arborização e o ajardinamento dos mesmos."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Enquadram-se na especificação contida no “caput” desteartigo os estacionamentos com mais de 2.000m² (dois mil metros quadrados)de área,contínua ou segmentada."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A aprovação dos projetos referentes ao disposto nestaLei, pelo órgão competente do Município, fica condicionada à determinaçãodo númerode árvores por metro quadrado e das espécies liberadas para plantio, as quais nãopoderão ter raízes capazes de deformar o piso e nem queda considerável defolhas,flores e frutos, capazes de tornar o piso escorregadio e de difícil limpeza."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Executivo Municipal determinará as penalidades pelonão-cumprimento desta Lei."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

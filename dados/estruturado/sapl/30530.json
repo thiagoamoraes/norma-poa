@@ -1,0 +1,68 @@
+{
+ "idSapl": 30530,
+ "rotulo": "Lei municipal nº 8.493, de 18 de maio de 2000",
+ "sha256Origem": "0f7135e2a61a979f24e8161eb52505f3d46b79994f4e4ffaf367caa7668e18f4",
+ "estruturadoEm": "2026-12-06T09:18:47.160Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8493",
+  "ano": "2000",
+  "data": "2000-05-18",
+  "epigrafe": "LEI Nº 8493",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Estabelece área de embarque e desembarque livrenoturno de passageiros, no serviço de transporte coletivo por ônibus no Município dePorto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 18 de maio de 2000.\nJoão Motta,\nPrefeito, em exercício.\nMauri Cruz,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Os veículos do transporte coletivo por ônibus poderãoparar, para embarque e desembarque de passageiros, fora dos pontos de parada fixados pelopoder concedente, no período das 22 horas às 5 horas, nas vias secundárias, e, das 24horas às 5 horas, nas principais, nos dias úteis, sábados, domingos e feriados."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A parada de que trata o \"caput\" deste artigo aplica-se àárea delimitada pela terceira Avenida Perimetral (Avenidas Dr. Campos Velho, Nonoai,Teresópolis, Rua Carvalho de Freitas, Avenidas Coronel Aparício Borges, Dr. SalvadorFrança, Carlos Gomes, Augusto Meyer, Ruas D. Pedro II, Souza Reis, Edu Chaves e DonaTeodora), margens do estuário do Guaíba e divisas com os Municípios de Canoas,Cachoeirinha, Alvorada e Viamão, excetuando-se as áreas dos corredores exclusivos paraônibus, respeitadas as normas vigentes de circulação e parada de veículos,legislação de trânsito."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Poderá a Secretaria Municipal dos Transportes acrescentaroutras ruas e avenidas no rol constante do parágrafo único do artigo anterior."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "idSapl": 30512,
+ "rotulo": "Lei municipal nº 8.486, de 03 de maio de 2000",
+ "sha256Origem": "06e38e2f0bc217b314c158267d0397bcb82bc73788badec8bc8c594e911313e2",
+ "estruturadoEm": "2026-12-06T09:18:47.166Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8486",
+  "ano": "2000",
+  "data": "2000-05-03",
+  "epigrafe": "LEI Nº 8486",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Cria e extingue Cargos de Provimento Efetivo noDepartamento Municipal de Limpeza Urbana e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 03 de maio de 2000.\nRaul Pont,\nPrefeito.\nCezar Alvarez,\nSecretário Municipal de Administração.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam criados, no Departamento Municipal deLimpeza Urbana,os seguintes Cargos de Provimento Efetivo, que passam a integrar a letra \"a\" doAnexo II da Lei nº 6253, de 11 de novembro de 1988, adaptada pela Lei nº 6410, de 9 dejunho de 1989: ES - GRUPO EXECUTIVO E ASSESSORAMENTO SUPERIOR DENOMINAÇÃO DAS CLASSES IDENTIFICAÇÃO Nº DE CARGOS EngenheiroCódigoReferência 07 ES.3.09.NSA,B,C,D"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Ficam extintos, no Quadro de Cargos de Provimento Efetivodo Departamento Municipal de Limpeza Urbana, 1 (um) cargo de Arquivista ES.3.03.NS, 1 (um)cargo de Estatístico ES.3.12.NS, 2 (dois) cargos de Exator Municipal ES.3.13.NS, 1 (um)cargo de Nutricionista ES.3.16.NS e 2 (dois) cargos de Técnico em Treinamento e SeleçãoES.3.20.NS."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As despesas decorrentes da aplicação desta Lei correrãoà conta das dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Fica o Executivo Municipal autorizado a abrir créditossuplementares necessários para a cobertura das despesas geradas por esta Lei."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

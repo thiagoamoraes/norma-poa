@@ -1,0 +1,75 @@
+{
+ "idSapl": 30636,
+ "rotulo": "Lei municipal nº 8.542, de 04 de julho de 2000",
+ "sha256Origem": "a9327019b49c251450b1c4c6728d15a7d5410b4876d722fcc906a7138e44a107",
+ "estruturadoEm": "2026-12-06T09:18:47.108Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8542",
+  "ano": "2000",
+  "data": "2000-07-04",
+  "epigrafe": "LEI Nº 8542",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui, na rede municipal de ensino públicode 1º e 2º graus, o estudo referente à dependência química e dá outrasprovidências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 04 de julho de 2000.\nRaul Pont,\nPrefeito.\nJosé Clóvis de Azevedo,\nSecretário Municipal de Educação.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o estudo da dependência química e suasconseqüências neuro-psico-sociológicas (uso de drogas) no currículo escolar de 1º e2º graus, a partir das matérias constantes do núcleo curricular básico elaborado pelaSecretaria de Educação do Município de Porto Alegre, devidamente aprovadasConselho Municipal de Educação."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os setores de supervisão e orientação escolar dasunidades de ensino poderão convidar especialistas no assunto para ministrarconferências, palestras, simpósios e outras atividades pedagógicas, preferencialmentedispondo do apoio dos núcleos, existentes no Município, das entidades denominadas AA -Alcoólicos Anônimos e Nar-Anon - Narcóticos Anônimos, notadamente para a finalidade dedepoimentos e apresentação de iniciativas e experiências realizadas."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As atividades mencionadas no “caput”, alémdeconsideradas de relevante interesse público, poderão valer-se do apoio daSecretariaMunicipal de Saúde (SMS), que poderá alocar recursos e meios ao seu alcance."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Poder Executivo regulamentará esta Lei noprazo de até90 (noventa) dias, a partir da data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.969,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

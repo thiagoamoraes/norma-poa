@@ -1,0 +1,52 @@
+{
+ "idSapl": 30778,
+ "rotulo": "Lei municipal nº 8.600, de 13 de setembro de 2000",
+ "sha256Origem": "13af1cc5d1c1268be96848150ae2fff35a5daf5978905238614785093ca5471d",
+ "estruturadoEm": "2026-12-06T09:18:47.031Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8600",
+  "ano": "2000",
+  "data": "2000-09-13",
+  "epigrafe": "LEI Nº 8.600, de 13 de setembro de 2000.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera o inciso II do art. 1º da Lei nº 6998, de 10viços de transporte coletivoexplorados, concedidos ou permitidos no Município de Porto Alegre, e inciso III da mesma Lei, acrescentado pela Lei nº 7462, de 20 de julho de 1994,",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de setembro de 2000.\nJoão Motta,\nPrefeito em exercício.\nMauri Cruz,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nLúcia Bertini,\nSecretária do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam alterados os incisos II e III do art. 1º",
+   "blocoDeAlteracao": "“Art. 1º ...\n...\nII – aos alunos de estabelecimentos de ensino superior, cursos supletivos de 1º e 2º graus, preparatórios e profissionalizantes, localizados fora\nIII – aos professores e alunos de estabelecimentos de ensino localizados fora dos limites da Capital, residentes em Porto Alegre.”"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.952,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

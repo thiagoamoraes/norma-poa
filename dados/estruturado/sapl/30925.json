@@ -1,0 +1,58 @@
+{
+ "idSapl": 30925,
+ "rotulo": "Lei municipal nº 8.645, de 29 de novembro de 2000",
+ "sha256Origem": "f3680a451c1cf7c1325d8b20b7b8db9a929559f8b76be9c00cb56e52b6395f54",
+ "estruturadoEm": "2026-12-06T09:18:46.977Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8645",
+  "ano": "2000",
+  "data": "2000-11-29",
+  "epigrafe": "LEI Nº 8.645, de 29 de novembro de 2000.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Taiguara um logradouronão-cadastrado localizado no Bairro Cel. Aparício Borges.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de novembro de 2000.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Taiguara o logradouro não-cadastrado,atualmente conhecido como Beco 5 - Travessa Coronel Rego, localizado no Bairro Cel.Aparício Borges, nos termos da Lei Complementar nº 320, de 2 de maio de 1994, ealterações posteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Cancioneiro da Liberdade."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.926,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

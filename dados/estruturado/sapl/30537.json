@@ -1,0 +1,54 @@
+{
+ "idSapl": 30537,
+ "rotulo": "Lei municipal nº 8.498, de 22 de maio de 2000",
+ "sha256Origem": "d501c70513e5df56fe956af3c068d5057a3295d35fa2aae775374cf05fee4046",
+ "estruturadoEm": "2026-12-06T09:18:47.156Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8498",
+  "ano": "2000",
+  "data": "2000-05-22",
+  "epigrafe": "LEI Nº 8498",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Concede o título honorífico de Cidadão dePorto Alegre ao Sr. Edson Baptista Chaves.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de maio de 2000.\nRaul Pont,\nPrefeito.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido ao Senhor Edson Baptista Chaves o títulohonorífico de Cidadão de Porto Alegre, nos termos das Leis nºs 1.534, de 22 de dezembrode 1955, e 1.969, de 23 de julho de 1959."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.96,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

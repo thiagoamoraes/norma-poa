@@ -1,0 +1,82 @@
+{
+ "idSapl": 30613,
+ "rotulo": "Lei municipal nº 8.534, de 26 de junho de 2000",
+ "sha256Origem": "1478b2c16e82c285757ce07578a2937a3105e9799c4e9d5b7302ca7391c6c846",
+ "estruturadoEm": "2026-12-06T09:18:47.117Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8534",
+  "ano": "2000",
+  "data": "2000-06-26",
+  "epigrafe": "LEI Nº 8534",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre a afixação de mapasPorto Alegre nos postos de gasolina.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 26 de junho de 2000.\nRaul Pont,\nPrefeito.\nMilton Pantaleão,\nSecretário Municipal da Produção,\nIndústria e Comércio.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Os postos de gasolina da Cidade de Porto Alegre devemafixar, nas suas dependências, o mapa da região de vizinhança correspondente, parafacilitar a localização dos motoristas e da população em geral."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Os postos de gasolina atingidos por esta Lei são, preferencialmente, aquelesque estão localizados em corredores e avenidas."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "É facultado aos demais postos atender ao disposto no caput desteartigo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O quadro para colocação destes mapas poderáconterpublicidade, desde que a área ocupada por esta seja de 1:10 da informaçãotransmitida."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O descumprimento desta Lei resulta, progressivamente, emadvertência e multa no valor de 1000 (mil) UFIRs (Unidades Fiscais de Referência) aosproprietários de postos de gasolina."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.967,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

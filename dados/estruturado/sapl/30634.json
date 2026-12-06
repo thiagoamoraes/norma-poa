@@ -1,0 +1,75 @@
+{
+ "idSapl": 30634,
+ "rotulo": "Lei municipal nº 8.540, de 04 de julho de 2000",
+ "sha256Origem": "fbbac22d88d874431c1b1ac6639b33229f9cf4d30fb76bf2da55217ada7d176a",
+ "estruturadoEm": "2026-12-06T09:18:47.111Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8540",
+  "ano": "2000",
+  "data": "2000-07-04",
+  "epigrafe": "LEI Nº 8540",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre a identificação doprefixo nostetos dos veículos de transporte coletivo, seletivo e de emergência, comomedida desegurança e apoio às operações policiais e de emergência, que envolvam patrulhasaéreas e outros tipos de ocorrências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 04 de julho de 2000.\nRaul Pont,\nPrefeito.\nMauri Cruz,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam os veículos de transporte coletivo, seletivo e deemergência, operantes no Município de Porto Alegre ou que cumpram rotina regular comprestação de serviços, obrigados a ter seu prefixo identificado na parte superiorexterna do teto."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A identificação do prefixo de que trata o “caput” desteartigo deverá possuir tamanho não-inferior a 1,40m x 0,80m (um metro e quarentacentímetros por oitenta centímetros) e cor contrastante, como medida de segurança e deapoio às operações policiais de emergência, que envolvam patrulhas aéreas."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A Secretaria Municipal dos Transportes (SMT)as frotas e veículos que forem de sua responsabilidade, comunicando aos respectivosórgãos do Estado e da União o descumprimento do disposto nesta Lei, nos limites de suacompetência territorial."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As empresas e particulares têm 270 (duzentosdias, a partir da publicação desta Lei, para a regularização de suas frotas ouveículos."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.967,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

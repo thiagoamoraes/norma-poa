@@ -1,0 +1,75 @@
+{
+ "idSapl": 30536,
+ "rotulo": "Lei municipal nº 8.497, de 22 de maio de 2000",
+ "sha256Origem": "54041e7f450219f5f35750b4aa327f37b7a6f2c163288c471a940092e0e7e326",
+ "estruturadoEm": "2026-12-06T09:18:47.157Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8497",
+  "ano": "2000",
+  "data": "2000-05-22",
+  "epigrafe": "LEI Nº 8497",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Torna obrigatória a afixação deplaca deadvertência aos usuários nas portas dos elevadores de prédios públicos e privados noMunicípio de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de maio de 2000.\nRaul Pont,\nPrefeito.\nMilton Pantaleão,\nSecretário Municipal da Produção,\nIndústria e Comércio.\nMauri Cruz,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica obrigatória a afixação de placa de advertência aosusuários nas portas dos elevadores de prédios públicos e privados no Município dePorto Alegre."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A placa de advertência referida no “caput”deste artigodeverá conter a seguinte mensagem: “Aviso aos usuários: antes de entrar noelevador, verifique se o mesmo encontra-se parado neste andar.”"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O não-cumprimento do disposto nesta Lei cominará multaaos infratores, a ser estabelecida pelo Poder Executivo."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Executivo Municipal regulamentará esta Lei90 (noventa) dias, a partir da data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.956,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

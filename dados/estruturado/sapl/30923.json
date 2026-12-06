@@ -1,0 +1,58 @@
+{
+ "idSapl": 30923,
+ "rotulo": "Lei municipal nº 8.643, de 29 de novembro de 2000",
+ "sha256Origem": "b9a9696f672fae8b3e07534da6a7cf8261a491209cba83078d8273e5acbc930e",
+ "estruturadoEm": "2026-12-06T09:18:46.979Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8643",
+  "ano": "2000",
+  "data": "2000-11-29",
+  "epigrafe": "LEI Nº 8.643, de 29 de novembro de 2000.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Daniela Perez um logradouronão-cadastrado localizado no Bairro Cel. Aparício Borges.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de novembro de 2000.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Daniela Perez o logradouronão-cadastrado, atualmente conhecido como Beco 3 - Travessa Coronel Rego,localizado noBairro Cel. Aparício Borges, nos termos da Lei Complementar nº 320, de 2 de maio de1994, e alterações posteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Atriz assassinada em dezembro de 1992."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.928,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

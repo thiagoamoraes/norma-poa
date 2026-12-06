@@ -1,0 +1,54 @@
+{
+ "idSapl": 30632,
+ "rotulo": "Lei municipal nº 8.538, de 04 de julho de 2000",
+ "sha256Origem": "d067f830777607adf4b8bd0929827fb9de443a16d5892b05ccd1d97efcd44b5d",
+ "estruturadoEm": "2026-12-06T09:18:47.114Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8538",
+  "ano": "2000",
+  "data": "2000-07-04",
+  "epigrafe": "LEI Nº 8538",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Declara de utilidade pública a Pastoral deAuxílio Comunitário ao Toxicômano.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 04 de julho de 2000.\nRaul Pont,\nPrefeito.\nJosé Clóvis de Azevedo,\nSecretário Municipal de Educação.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarada de utilidade pública, nos termos da Lei nº2926, de 12 de julho de 1966, a Pastoral de Auxílio Comunitário ao Toxicômano, com sedee foro nesta Capital."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.963,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

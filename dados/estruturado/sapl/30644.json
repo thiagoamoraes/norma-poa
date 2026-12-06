@@ -1,0 +1,61 @@
+{
+ "idSapl": 30644,
+ "rotulo": "Lei municipal nº 8.545, de 06 de julho de 2000",
+ "sha256Origem": "94e541c53a4b22a3d31457c7729eba0693bc237ab2bd5b5db2492480369a729d",
+ "estruturadoEm": "2026-12-06T09:18:47.105Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8545",
+  "ano": "2000",
+  "data": "2000-07-06",
+  "epigrafe": "LEI Nº 8545",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Inclui, no Calendário Oficial dePorto Alegre, a Oktoberfest, realizada pela Sociedade Ginástica Porto Alegre, SOGIPA -1867.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 06 de julho de 2000.\nRaul Pont,\nPrefeito.\nCharles Kiefer,\nSecretário Municipal da Cultura.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluída, no Calendário Oficial de Eventos de PortoAlegre, a Oktoberfest, realizada, anualmente, pela Sociedade Ginástica Porto Alegre,SOGIPA - 1867."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Município, na medida de suas possibilidades, através deseus órgãos pertinentes, colaborará, anualmente, para a realização do evento."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.963,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

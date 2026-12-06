@@ -1,0 +1,96 @@
+{
+ "idSapl": 30666,
+ "rotulo": "Lei municipal nº 8.556, de 14 de julho de 2000",
+ "sha256Origem": "91fdba83039264d6e0954a4a6dd6ef95f1f818593a9d078881630a9544dc1e2a",
+ "estruturadoEm": "2026-12-06T09:18:47.088Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8556",
+  "ano": "2000",
+  "data": "2000-07-14",
+  "epigrafe": "LEI Nº 8556",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Estabelece a supervisão da Secre-tariaMunicipal do Meio Ambiente em campanhas de doação de árvores.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 14 de julho de 2000.\nRaul Pont,\nPrefeito.\nMarlova Finger,\nSecretária Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica estabelecida a supervisão da SecretariaMeio Ambiente (SMAM) na definição do tipo de plantas a serem doadas em campanhas dedoação de mudas de árvores."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As empresas públicas ou particulares que desejaremdistribuir mudas à população deverão solicitar licença espe-cial junto à SMAM, aqual só será fornecida mediante a apresentação de:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "dados de identificação da empresa: razão social, CGC, inscrição municipal,endereço e ramo de atividade;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "Anotação de Responsabilidade Técnica (ART) do técnico que fará a seleção eorientará a distribuição da muda, o qual deverá ser um profissional das áreas debiologia, agronomia ou engenharia florestal;"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "relação das espécies que serão distribuídas, devidamente identificadas porseus nomes botânicos e comuns, bem como quantidade das mudas respectivas;"
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "folhetos explicativos, para serem entregues junto com as mudas, sobre ascaracterísticas das espécies que estão sendo distribuídas."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As empresas autorizadas deverão afixar a licença obtidajunto à SMAM no local em que estiverem distribuindo as mudas."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua pu-blicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 8,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "idSapl": 30743,
+ "rotulo": "Lei municipal nº 8.591, de 30 de agosto de 2000",
+ "sha256Origem": "0ff99e7842e51a3f8f68129ef6af5a8a9298de8829f4a49dd62da1d19c392d54",
+ "estruturadoEm": "2026-12-06T09:18:47.044Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8591",
+  "ano": "2000",
+  "data": "2000-08-30",
+  "epigrafe": "LEI Nº 8591",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Declara de utilidade pública a Creche BalãoMágico.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de agosto de 2000.\nRaul Pont,\nPrefeito.\nJosé Clóvis de Azevedo,\nSecretário Municipal de Educação.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarada de utilidade pública, nos termos da Lei nº2926, de 12 de julho de 1966, a Creche Balão Mágico, com sede e foro nesta"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.959,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

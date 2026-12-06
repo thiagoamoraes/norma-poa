@@ -1,0 +1,67 @@
+{
+ "idSapl": 30906,
+ "rotulo": "Lei municipal nº 8.634, de 17 de novembro de 2000",
+ "sha256Origem": "e168ab6ab16754a334493501eef4a008286d32e1660a2711c2183918d7c7fd93",
+ "estruturadoEm": "2026-12-06T09:18:46.988Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8634",
+  "ano": "2000",
+  "data": "2000-11-14",
+  "epigrafe": "LEI Nº 8.634, de 14 de novembro de 2000.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui o Dia do Reciclador e da Reciclagem deLixo no Município de Porto Alegre e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 14 de novembro de 2000.\nRaul Pont,\nPrefeito.\nCharles Kiefer,\nSecretário Municipal da Cultura.\nDarci Campani,\nDiretor-Geral do DMLU.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o Dia do Reciclador e da Reciclagem de Lixono Município de Porto Alegre, a ser comemorado, anualmente, no dia 22 de novembro."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Executivo Municipal, por intermédio do DepartamentoMunicipal de Limpeza Urbana (DMLU), deve organizar atividades em homenagemrecicladores e de incentivo à reciclagem."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As despesas decorrentes destas atividades integram o orçamento doDMLU."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "data_diverge_do_catalogo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.926,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

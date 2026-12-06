@@ -1,0 +1,69 @@
+{
+ "geradoEm": "2026-12-06T09:18:56.122Z",
+ "idSapl": 30789,
+ "rotulo": "Lei municipal nº 8.605, de 19 de setembro de 2000",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8605/2000@2000-09-19",
+   "data": "2000-09-19",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 8605/2000@2012-02-17",
+   "data": "2012-02-17",
+   "fonte": {
+    "idSapl": 38043,
+    "rotulo": "Lei municipal nº 11.221, de 17 de fevereiro de 2012"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica declarada de utilidade pública, nos termos da Lei nº2.926, de 12 de julho de 1966, e suas posteriores alterações, a SociedadeCivil Filhasde Santa Maria da Providência, com sede e foro nesta Capital.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica declarada de utilidade pública a Associação Filhas de Santa Maria da Providência (Afismap), com sede nesta Capital, nos termos da Lei nº 2.926, de 12 de julho de 1966, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.221/2012"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

@@ -1,0 +1,75 @@
+{
+ "idSapl": 30742,
+ "rotulo": "Lei municipal nº 8.590, de 30 de agosto de 2000",
+ "sha256Origem": "87ae701e648a33532d616642750b37b517327295f75d7d5af5ca6f4b6ed2df4a",
+ "estruturadoEm": "2026-12-06T09:18:47.045Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8590",
+  "ano": "2000",
+  "data": "2000-08-30",
+  "epigrafe": "LEI Nº 8590",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Cria duas Funções Gratificadas junto ao Quadrodo Magistério Público Municipal e uma junto ao Quadro da Administração Centralizada, edá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE,30 de agosto de 2000.\nRaul Pont,\nPrefeito.\nRicardo Collar,\nSecretário Municipal de Administração.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam criadas uma Função Gratificada de Diretor de Escola(1.1.1.6) e uma de Vice-Diretor de Escola (1.1.1.5), que passam a integrarAnexo II da Lei nº 6151/88."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica criada uma Função Gratificada de Secretário deEscola (2.1.1.4) e que passa a integrar a letra \"c\" do Anexo I da Lei nº6309/88."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As Funções Gratificadas criadas por esta Leilotadas por Decreto."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "As despesas decorrentes da aplicação desta Lei correrãoà conta das dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação,retroagindo seus efeitos a partir de 18 de fevereiro de 2000, no que se refere ao dispostonos arts. 1º e 2º."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.963,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

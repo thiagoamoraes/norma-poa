@@ -1,0 +1,121 @@
+{
+ "idSapl": 30868,
+ "rotulo": "Lei municipal nº 8.632, de 27 de outubro de 2000",
+ "sha256Origem": "75fa2dbef4f6454a66956e9ec86e752418c20a75ad44c056818242f590392be8",
+ "estruturadoEm": "2026-12-06T09:18:47.004Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8632",
+  "ano": "2000",
+  "data": "2000-10-27",
+  "epigrafe": "LEI Nº 8.632 , de 27 de outubro de 2000.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Torna obrigatória a apresentaçãocardápios escritos no Sistema Braile em todos os bares, restaurantes, lanchonetes,hotéis, motéis e congêneres.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 27 de outubro de 2000.\nRaul Pont,\nPrefeito\nMilton Pantaleão,\nSecretário Municipal da Produção,\nIndústria e Comércio.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica obrigatória a apresentação de cardápios escritos noSistema Braile em todos os bares, restaurantes, lanchonetes, hotéis, motéis econgêneres."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A obrigação constante no “caput” deste artigo, refere-seapenas aos estabelecimentos que possuam o cardápio normal."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O cardápio impresso no Sistema Braile conteráas mesmasinformações do outro cardápio fornecido pela empresa."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Cada estabelecimento deverá contar com, no mínimo, 02(duas) unidades de cardápios impressos no Sistema Braile."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "O não-cumprimento do disposto nesta Lei implicará asseguintes sanções, a serem aplicadas pelo órgão competente:"
+  },
+  {
+   "id": "art-4/inc-I",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "advertência;"
+  },
+  {
+   "id": "art-4/inc-II",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "multa de 500 UFMs (quinhentas Unidades Financeiras Municipais) ouíndicesuperveniente;"
+  },
+  {
+   "id": "art-4/inc-III",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "multa de 1000 UFMs (mil Unidades Financeiras Municipais) ou índicesuperveniente, em caso de reincidência;"
+  },
+  {
+   "id": "art-4/inc-IV",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "suspensão do Alvará de Localização e Funcionamento;"
+  },
+  {
+   "id": "art-4/inc-V",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "texto": "cancelamento do Alvará de Localização e Funcionamento."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Os estabelecimentos aludidos no art. 1º terãoo prazo de 60(sessenta) dias, a contar da publicação desta Lei, para se adequarem às normas nelacontidas."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 12,
+   "cobertura": 0.942,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

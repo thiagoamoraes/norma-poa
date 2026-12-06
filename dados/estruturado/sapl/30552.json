@@ -1,0 +1,75 @@
+{
+ "idSapl": 30552,
+ "rotulo": "Lei municipal nº 8.510, de 01 de junho de 2000",
+ "sha256Origem": "529bc58f039d1f48ee52b86523774480b7764191530960715943f3f418a2fbe9",
+ "estruturadoEm": "2026-12-06T09:18:47.140Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8510",
+  "ano": "2000",
+  "data": "2000-06-01",
+  "epigrafe": "LEI Nº 8510",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Cria cargos na Fundação de Assistência Social e Cidadania-FASC e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eusanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 01JUNHO DE 2000.\nRaul Pont,\nPrefeito.\nCezar Alvarez,\nSecretário Municipal de Administração.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam criados, na FundaçãoAssistência Social e Cidadania - FASC, os seguintes cargos de provimentoefetivo, que passam a integrar o Anexo I da Lei nº 7414, de 14 de abril de GT - GRUPO TÉCNICO DENOMINAÇÃO DA CLASSEIDENTIFICAÇÃONº DE CARGOS CÓDIGO REFERÊNCIAS Técnico SocialGT 5.05.NSA, B, C, D40 Técnico EducacionalGT 5.03.NSA,B,C, D05"
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Na categoria Técnico Social,GT 5.05.NS, estão compreendidos os cargos de Assistente Social, TerapeutaOcupacional, Enfermeiro e Psicólogo, todos com suas funções definidas pelanº 7414, de 1994."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As despesas decorrentes da aplicaçãodesta Lei correrão à conta das dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica a Fundação de Assistência Sociale Cidadania autorizada a abrir os créditos suplementares necessários paraacobertura das despesas geradas por esta Lei."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na datade suapublicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.959,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

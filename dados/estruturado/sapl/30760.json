@@ -1,0 +1,69 @@
+{
+ "idSapl": 30760,
+ "rotulo": "Lei municipal nº 8.597, de 08 de setembro de 2000",
+ "sha256Origem": "94cdd9749a6189d25c4fca330c0f8512bc700b8b4becd3c7072e106c81c0aa80",
+ "estruturadoEm": "2026-12-06T09:18:47.037Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8597",
+  "ano": "2000",
+  "data": "2000-09-08",
+  "epigrafe": "LEI Nº 8.597",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "veto_derrubado",
+   "baseLegal": "art. 77, § 7º, da Lei Orgânica"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre a distribuição de cartilha deprimeiros socorros aos motoristas de ônibus, táxis, lotações e demais meios detransporte de passageiros no Município de Porto Alegre.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o parágrafo 7º, do art. 77, daLei Orgânica, que a Câmara Municipal manteve e eu promulgo a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 08 de setembro de 2000.\nJOÃO MOTTA,\nPresidente.\nRegistre-se e publique-se:\nNEREU D'AVILA,\n1º Secretário.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Poder Executivo autorizado a buscar parceria comercialpara confecção e distribuição de cartilha de primeiros socorros aos motoristasprofissionais encarregados de transportar passageiros nos ônibus, táxis, lotações edemais meios de transportes no Município de Porto Alegre."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "A confecção e a distribuição de cartilhas não deverão ocasionar ônus paraos cofres públicos."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "As cartilhas deverão conter os telefones e endereços dos órgãos que atendema emergências, em caso de acidentes."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 4,
+   "cobertura": 0.975,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

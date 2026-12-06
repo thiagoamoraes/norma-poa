@@ -1,0 +1,61 @@
+{
+ "idSapl": 30702,
+ "rotulo": "Lei municipal nº 8.578, de 28 de julho de 2000",
+ "sha256Origem": "03cccd2e1e5f2f8b8d25708589bbec3526bac797dc71162dfe6963980d99280f",
+ "estruturadoEm": "2026-12-06T09:18:47.055Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8578",
+  "ano": "2000",
+  "data": "2000-07-28",
+  "epigrafe": "LEI Nº 8578",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Esquina da Família a confluência dasAvenidas João Pessoa e Princesa Isabel no Bairro Azenha.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de julho de 2000.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Esquina da Família o logradouroconstituído pela confluência das Avenidas João Pessoa e Princesa Isabel localizado noBairro Azenha."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As placas denominativas conterão, abaixo donome, osseguintes dizeres: Família: Pai, mãe e filhos. Um modelo simples e distinto repetidoinfinitamente em toda a natureza."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

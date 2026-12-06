@@ -1,0 +1,75 @@
+{
+ "idSapl": 30526,
+ "rotulo": "Lei municipal nº 8.491, de 15 de maio de 2000",
+ "sha256Origem": "cd530035b3aa60a708f9aeb718696b77ef4cf76ef5b23745c502c6d1a07343bc",
+ "estruturadoEm": "2026-12-06T09:18:47.162Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8491",
+  "ano": "2000",
+  "data": "2000-05-15",
+  "epigrafe": "LEI Nº 8491",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui o Dia Municipal de Combate à Fome e àMiséria no Município de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 15 de maio de 2000.\nRaul Pont,\nPrefeito.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o Dia Municipal de Combate àMiséria no Município de Porto Alegre, a ser comemorado, anualmente, no dia"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Serão realizadas campanhas promocionais junto aestabelecimentos comerciais, empresas prestadoras de serviços, escolas, condomínios,clubes e associações sediados no Município de Porto Alegre, a fim de arrecadaralimentos a serem distribuídos a famílias comprovadamente carentes."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Executivo Municipal, através do Órgão competente,coordenará as ações de arrecadação junto aos interessados, bem como a distribuiçãopara as famílias comprovadamente carentes cadastradas."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Aos participantes da campanha serão conferidos diplomas deColaborador da Cidade."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.963,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

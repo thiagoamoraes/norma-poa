@@ -1,0 +1,55 @@
+{
+ "idSapl": 30775,
+ "rotulo": "Lei municipal nº 8.595, de 12 de setembro de 2000",
+ "sha256Origem": "26468513de6f22cd46005e19205069d9c56ffe3833dc3f3eedcbe79779d5a649",
+ "estruturadoEm": "2026-12-06T09:18:47.036Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8595",
+  "ano": "2000",
+  "data": "2000-09-12",
+  "epigrafe": "LEI Nº 8595",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera a redação da alínea “b” doart. 25 da Lei nº 6151, de 13 de julho de 1988.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 05 de setembro de 2000.\nJoão Motta,\nPrefeito em exercício.\nRicardo Collar,\nSecretário Municipal de Administração.\nRegistre-se e publique-se.\nLúcia Bertini,\nSecretária do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A alínea “b” do art. 25 da Lei nº 6151, de 13 dejulho de 1988, passa a vigorar com a seguinte redação:",
+   "blocoDeAlteracao": "“Art. 25 ...\n...\nb) Padrões M3 e M4 - diploma de Licenciatura Curta ou Plena;”"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "idSapl": 30635,
+ "rotulo": "Lei municipal nº 8.541, de 04 de julho de 2000",
+ "sha256Origem": "a42abf6bebce7e030a0bca154b97fc4ff7e8a365a54550b19f58177601d78eb1",
+ "estruturadoEm": "2026-12-06T09:18:47.109Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8541",
+  "ano": "2000",
+  "data": "2000-07-04",
+  "epigrafe": "LEI Nº 8541",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui o Programa de Prevençãonas escolas da rede municipal de ensino de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 04 de julho de 2000.\nRaul Pont,\nPrefeito.\nJosé Clovis de Azevedo,\nSecretário Municipal de Educação.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o Programa de Prevenção à Violêncianas escolas da rede municipal de ensino de Porto Alegre, a ser implantado,prioritariamente, nas regiões que apresentam maior índice de violência noMunicípio."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "São objetivos do Programa :"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "fortalecer as relações comunitárias e disseminar ações de solidariedade ecidadania;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "articular a comunidade da região para, com base em diagnósticos, desenvolverações de promoção e garantia de direitos, especialmente de combate à violência e devalorização da vida;"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "desenvolver estratégias de trabalho por meio de parcerias com instituiçõesgovernamentais e não-governamentais para operacionalizar ações de combateàviolência;"
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "estreitar as relações da escola com a comunidade, reforçando-a como espaço deapoio às ações solidárias ; e"
+  },
+  {
+   "id": "art-2/inc-V",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "texto": "formar comissões regionais de prevenção à violência nas escolas, paracoordenar e definir as ações."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As comissões tratadas no inciso V serão compostas porrepresentantes dos Conselhos Escolares das escolas da região, das instituiçõespúblicas e privadas identificadas com a problemática e do Conselho Tutelar."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Para a implantação do Programa, será instalado um FórumMunicipal de Prevenção à Violência nas Escolas, integrado pelos Conselho Municipal dosDireitos da Criança e do Adolescente, Conselho Municipal de Educação, MinistérioPúblico, Juizado da Infância e da Adolescência, Conselho Tutelar, Ordem dos Advogadosdo Brasil e secretarias municipais afetas aos objetivos tratados no art. 2º."
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O Fórum Municipal referido no art. 3º definirá as regiõesprioritárias para implantação do Programa no Município e a coordenação dasregionais."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 11,
+   "cobertura": 0.963,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

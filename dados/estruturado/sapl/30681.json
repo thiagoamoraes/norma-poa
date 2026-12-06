@@ -1,0 +1,54 @@
+{
+ "idSapl": 30681,
+ "rotulo": "Lei municipal nº 8.566, de 20 de julho de 2000",
+ "sha256Origem": "99642f499aef157b40dcd861993f1e236ee72491c3b26d9a01e4de16fe3d1030",
+ "estruturadoEm": "2026-12-06T09:18:47.066Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8566",
+  "ano": "2000",
+  "data": "2000-07-20",
+  "epigrafe": "LEI Nº 8566",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Concede o título honorífico de Cidadão dePorto Alegre ao Sr. Amauri da Silva Junior.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 20 de julho de 2000.\nRaul Pont,\nPrefeito.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido ao Sr. Amauri da Silva Juniorhonorífico de Cidadão de Porto Alegre, nos termos das Leis nºs 1534, de 22de 1955, e 1969, de 23 de julho de 1959."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.959,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

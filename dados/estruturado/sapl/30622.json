@@ -1,0 +1,55 @@
+{
+ "idSapl": 30622,
+ "rotulo": "Lei municipal nº 8.535, de 29 de junho de 2000",
+ "sha256Origem": "dcefe2e03a3789f78ec96cdfef36539c703b1ea6eb676a1f296d1972f0de70ea",
+ "estruturadoEm": "2026-12-06T09:18:47.116Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8535",
+  "ano": "2000",
+  "data": "2000-06-29",
+  "epigrafe": "LEI Nº 8535",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera a redação do “caput” e doparágrafo único do art. 1º da Lei nº 7518, de 11 de outubro de 1994, que dispõe sobrea construção de abrigos para passageiros de ônibus e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de junho de 2000.\nRaul Pont,\nPrefeito.\nMauri Cruz,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterada a redação do “caput”parágrafo único do art. 1º da Lei nº 7518, de 11 de outubro de 1994, que passa a ter aseguinte redação:",
+   "blocoDeAlteracao": "“Art. 1º - Fica o Executivo Municipal autorizado, sem encargos para os cofresmunicipais, a permitir, mediante concorrência, a construção de abrigos para passageirosde ônibus, com bancos fixos, em locais a serem determinados por ato do Executivo, osquais se incorporarão ao patrimônio municipal.\nParágrafo único - A construção dos abrigos especiais de que trata o‘caput’ deste artigo dar-se-á nas avenidas de longo percurso, emdifícil acesso, ermos e de pouca iluminação, onde não exista passeio e meio-fio e afreqüência horária seja superior a 15 (quinze) minutos”."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.982,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

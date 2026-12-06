@@ -1,0 +1,55 @@
+{
+ "idSapl": 30529,
+ "rotulo": "Lei municipal nº 8.492, de 17 de maio de 2000",
+ "sha256Origem": "ce8258e8dc4a0fbf991f9e11dcb61b571b797fe5b05e0e7e9c337e048c33e3bb",
+ "estruturadoEm": "2026-12-06T09:18:47.161Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8492",
+  "ano": "2000",
+  "data": "2000-05-17",
+  "epigrafe": "LEI Nº 8492",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera o art. 1º da Lei nº 6979,dezembro de 1991, estendendo a denominação Rua Mário Tavares de Souza ao logradouroirregular conhecido como Rua P, na Vila Esmeralda, Bairro Agronomia.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 17 de maio de 2000.\nJoão Motta,\nPrefeito, em exercício.\nNewton Burmeister,\nSecretário do Planejamento Municipal\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterado o art. 1º da Lei nº 6979, de 20 de dezembrode 1991, o qual passa a ter a seguinte redação:",
+   "blocoDeAlteracao": "“Art. 1º - Fica denominado Rua Mário Tavares de Souza o logradouroconhecido como Rua A na Vila Triângulo I e seu prolongamento conhecido como Rua P, naVila Esmeralda, Bairro Agronomia.”"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

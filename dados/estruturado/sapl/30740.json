@@ -1,0 +1,103 @@
+{
+ "idSapl": 30740,
+ "rotulo": "Lei municipal nº 8.589, de 29 de agosto de 2000",
+ "sha256Origem": "c9bc5a95c0838e7a3ddafe4a78ae4ab16147f0503109e9af025de72b1059f3bd",
+ "estruturadoEm": "2026-12-06T09:18:47.046Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8589",
+  "ano": "2000",
+  "data": "2000-08-29",
+  "epigrafe": "LEI Nº 8589",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Fixa os subsídios mensais do Prefeito, doVice-Prefeito e dos Secretários Municipais de Porto Alegre, para a XIII Legislatura,período de 1º de janeiro de 2001 a 31 de dezembro de 2004, e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de agosto de 2000.\nRaul Pont,\nPrefeito.\nRicardo de Almeida Collar,\nSecretário Municipal de Administração.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Os subsídios mensais do Prefeito, do Vice-Prefeito e dosSecretários Municipais de Porto Alegre, para a XIII Legislatura, período de 1º dejaneiro de 2001 a 31 de dezembro de 2004, ficam fixados nos seguintes valores:"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "o subsídio mensal do Prefeito em 1,50 (um inteiro e cinqüentacentésimos)do subsídio mensal do Vereador, correspondendo atualmente a R$ 6.750,00 (seis mil,setecentos e cinqüenta reais);"
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "o subsídio mensal do Vice-Prefeito, em 2/3 (dois terços) do subsídiomensal do Prefeito, correspondendo atualmente a R$ 4.500,00 (quatro mil equinhentosreais);"
+  },
+  {
+   "id": "art-1/inc-III",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "o subsídio mensal dos Secretários Municipais, em importânciasubsídio mensal do Vice-Prefeito, correspondendo atualmente a R$ 4.500,00(quatro mil equinhentos reais)."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O recebimento dos subsídios fixados nos incisos II e III doartigo anterior não pode ser acumulado com aquele decorrente do exercício,substituição, do cargo de Prefeito."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Os subsídios mensais fixados no art. 1º serãoreajustadosquando o forem os dos Vereadores, em decorrência das relações de proporcionalidadeestabelecidas entre os referidos estipêndios pelo mencionado dispositivo."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "A despesa decorrente da aplicação desta Lei correrá àconta de dotações orçamentárias específicas."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação,produzindo efeitos a partir de 1º de janeiro de 2001."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Fica revogado, a contar de 1º de janeiro de 2001, o DecretoLegislativo nº 285, de 30 de setembro de 1996, desta Câmara Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 9,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

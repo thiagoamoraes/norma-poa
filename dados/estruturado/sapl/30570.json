@@ -1,0 +1,54 @@
+{
+ "idSapl": 30570,
+ "rotulo": "Lei municipal nº 8.513, de 08 de junho de 2000",
+ "sha256Origem": "d474eae4a886d0ba36c53e67e92e9f3f56c1edc15b2c89a5fe21226019948004",
+ "estruturadoEm": "2026-12-06T09:18:47.133Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8513",
+  "ano": "2000",
+  "data": "2000-06-08",
+  "epigrafe": "LEI Nº 8513",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Jardim Camaquã um logradouroirregular localizado no Bairro Camaquã.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 08 de junho de 2000.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Jardim Camaquã o logradouro irregular,atualmente conhecido como Beco A – Rua Prof. Dr. João P. Pinheiro Filho, localizadono Bairro Camaquã, nos termos da Lei Complementar nº 320, de 2 de maio de1994, ealterações posteriores."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.968,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

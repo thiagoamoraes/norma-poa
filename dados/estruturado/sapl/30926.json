@@ -1,0 +1,54 @@
+{
+ "idSapl": 30926,
+ "rotulo": "Lei municipal nº 8.646, de 29 de novembro de 2000",
+ "sha256Origem": "62b482637d7672bc076ccdce1677ae8cb9b042c8536260aae76ae4534ea91f52",
+ "estruturadoEm": "2026-12-06T09:18:46.976Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8646",
+  "ano": "2000",
+  "data": "2000-11-29",
+  "epigrafe": "LEI Nº 8.646, 29 de novembro de 2000.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Dr. Antonio Maz-zaferro Neto umlogradouro público não-cadastrado localizado no Loteamento Moradas da Hípica.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de novembro de 2000.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Dr. Antonio Mazzaferro Neto o logradouropúblico não-cadastrado, atualmente conhecido como Rua 6215, localizado noLoteamentoMoradas da Hípica, nos termos da Lei Complementar nº 320, de 2 de maio de1994, ealterações posteriores."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.943,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

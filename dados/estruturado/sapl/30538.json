@@ -1,0 +1,82 @@
+{
+ "idSapl": 30538,
+ "rotulo": "Lei municipal nº 8.499, de 22 de maio de 2000",
+ "sha256Origem": "182a42b431a3955094f5b5199e906e4d5f2c7965a3bd015b41e402af7ab1df9c",
+ "estruturadoEm": "2026-12-06T09:18:47.155Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8499",
+  "ano": "2000",
+  "data": "2000-05-22",
+  "epigrafe": "LEI Nº 8499",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Autoriza a alienação de nesga demunicipal localizado na Rua Freire Alemão, esquina da Rua Tito Lívio Zambecari.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de maio de 2000.\nRaul Pont,\nPrefeito.\nOdir Alberto Pinheiro Tonollier,\nSecretário Municipal da Fazenda.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Município de Porto Alegre autorizadoa alienar oimóvel abaixo descrito a Raul Fernando B. Germano: “Uma área de terra situada na esquina ímpar da Rua Tito Lívio Zambecari com aesquina par da Rua Freire Alemão, com área de 2,48m², localizado no BairroMont’Serrat, no quarteirão formado pelas Ruas Tito Lívio Zambecari, Freire Alemão,Pedro Ivo e Silva Jardim, com as seguintes medidas e confrontações: ao norte, mede 0,18mno alinhamento predial da Rua Tito Lívio Zambecari; ao leste, mede 14,09mfazendo divisacom a Matrícula nº 73021 de propriedade de quem de direito; ao sul, partindo do segmentoanterior e seguindo no sentido leste-oeste, mede 0,09m; ao oeste, mede 14,37m dividido emtrês segmentos a seguir descritos: o primeiro, partindo do segmento anterior e seguindo osentido sul-norte, mede 4,91m; o segundo, partindo do segmento anterior eseguindo osentido leste-oeste, mede 0,27m; o terceiro, partindo do segmento anteriorsentido sul-norte, mede 9,19m, fechando o perímetro.”"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O imóvel descrito no artigo anterior foi avaliado em R$632,48 (seiscentos e trinta e dois reais e quarenta e oito centavos) em 281998."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Para efeito de atualização do valor do imóvel será consideradaa variação mensal do IGP-DI (Índice Geral de Preços - Disponibilidade Interna) daFundação Getúlio Vargas, até a data da celebração da escritura."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O adquirente efetuará o pagamento a vista, por ocasião dalavratura da escritura de compra e venda."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "As despesas decorrentes da alienação serão suportadaspelo adquirente."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 6,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

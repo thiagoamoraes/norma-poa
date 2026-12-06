@@ -1,0 +1,54 @@
+{
+ "idSapl": 30739,
+ "rotulo": "Lei municipal nº 8.587, de 29 de agosto de 2000",
+ "sha256Origem": "b8303b8eee7d395304674efcf1c16c39592f646a997bdec064637ef67cc56490",
+ "estruturadoEm": "2026-12-06T09:18:47.048Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8587",
+  "ano": "2000",
+  "data": "2000-08-29",
+  "epigrafe": "LEI Nº 8587",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Declara de utilidade pública o Aeroclube do RioGrande do Sul.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de agosto de 2000.\nRaul Pont,\nPrefeito.\nJosé Clóvis de Azevedo,\nSecretário Municipal de Educação.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarado de utilidade pública, nos termos da Lei n°2.926, de 12 de julho de 1966, o Aeroclube do Rio Grande do Sul, com sedee foro nestaCapital."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

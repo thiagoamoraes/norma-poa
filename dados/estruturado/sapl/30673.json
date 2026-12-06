@@ -1,0 +1,82 @@
+{
+ "idSapl": 30673,
+ "rotulo": "Lei municipal nº 8.562, de 18 de julho de 2000",
+ "sha256Origem": "108628e26603ee45a4f98a85b07c266ae11a1613ed8adf21fc387165b9b3a789",
+ "estruturadoEm": "2026-12-06T09:18:47.081Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8562",
+  "ano": "2000",
+  "data": "2000-07-18",
+  "epigrafe": "LEI Nº 8562",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Obriga os proprietários de casassalões de baile a identificar, visualmente, de forma individualizada, os funcionáriosque atuem na área de segurança.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 18 de julho de 2000.\nRaul Pont,\nPrefeito.\nMilton Pantaleão,\nSecretário Municipal da Produção,\nIndústria e Comércio.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam obrigados os proprietários de casas noturnas esalões de baile a identificar, visualmente, de forma individualizada, os funcionáriosque atuem na área de segurança."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A identificação deverá ser feita através de crachá fornecidopelo proprietário, de forma padronizada, contendo o nome completo, data denúmero da Carteira de Identidade e local onde o funcionário está prestando"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os trabalhadores na área de segurança deverão apresentarcertidão de folha corrida criminal, que deverá ficar em poder do proprietário noestabelecimento comercial."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O não-cumprimento das disposições desta Leiimplicarámulta de 3.000 (três mil) UFIRs (Unidades Fiscais de Referência) para o proprietário doestabelecimento, e a reincidência dobrará o valor da multa."
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Em caso de nova reincidência, dar-se-á a suspensão dolocalização e funcionamento."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.952,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

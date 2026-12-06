@@ -1,0 +1,54 @@
+{
+ "idSapl": 30577,
+ "rotulo": "Lei municipal nº 8.519, de 09 de junho de 2000",
+ "sha256Origem": "f6ffe134580ee77c187a581970c0522c6771a1497975960794dcb515d469bcab",
+ "estruturadoEm": "2026-12-06T09:18:47.128Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8519",
+  "ano": "2000",
+  "data": "2000-06-09",
+  "epigrafe": "LEI Nº 8519",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Concede o título honorífico de Cidadão dePorto Alegre ao Dr. Gilberto Schwartsmann.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 09 de junho de 2000.\nRaul Pont,\nPrefeito.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido o título honorífico de Cidadão de PortoAlegre ao Dr. Gilberto Schwartsmann, nos termos das Leis n(s 1534, de 22 de dezembro de1955, e 1969, de 23 de julho de 1959."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.96,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

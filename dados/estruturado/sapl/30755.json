@@ -1,0 +1,96 @@
+{
+ "idSapl": 30755,
+ "rotulo": "Lei municipal nº 8.592, de 05 de setembro de 2000",
+ "sha256Origem": "148a308c0bc55791a8b1ef3d137356133ea1a44a4d571af1f9f762012606765b",
+ "estruturadoEm": "2026-12-06T09:18:47.042Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8592",
+  "ano": "2000",
+  "data": "2000-09-05",
+  "epigrafe": "LEI Nº 8592",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Obriga os bares, boates e congêneres, sediadosno Município de Porto Alegre, a imprimirem, em seus convites e cartões deconsumação,o slogan: se beber, não dirija.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 31 de agosto de 2000.\nRaul Pont,\nPrefeito.\nMilton Pantaleão,\nSecretário Municipal da Produção,\nIndústria e Comércio.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam os bares, boates e congêneres, sediadosno Municípiode Porto Alegre, obrigados a imprimir, em seus convites e cartões de consumação, oslogan: se beber, não dirija."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os estabelecimentos mencionados no artigo anterior quedescumprirem esta Lei estarão sujeitos às seguintes penalidades:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "advertência;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "multa de 500 (quinhentas) UFMs (Unidades Financeiras Municipais) ou índicesuperveniente;"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "suspensão do Alvará de Localização e Funcionamento; e"
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "cancelamento do Alvará de Localização e Funcionamento."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Em caso de reincidência, a multa cominada será aplicada em dobro."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 8,
+   "cobertura": 0.952,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

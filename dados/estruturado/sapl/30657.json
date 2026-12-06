@@ -1,0 +1,103 @@
+{
+ "idSapl": 30657,
+ "rotulo": "Lei municipal nº 8.554, de 13 de julho de 2000",
+ "sha256Origem": "eac16fc1c17c6cf4abf17098da2b808bd8b22ec330e87877984faefa38eb37b5",
+ "estruturadoEm": "2026-12-06T09:18:47.090Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8554",
+  "ano": "2000",
+  "data": "2000-07-13",
+  "epigrafe": "LEI Nº 8554",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui a Semana em Defesa da Criança e doAdolescente na Cidade de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de julho de 2000.\nJoão Motta,\nPrefeito em exercício.\nCharles Kiefer,\nSecretário Municipal de Cultura.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituída a Semana em Defesa da Criança e doAdolescente na Cidade de Porto Alegre, que será realizada anualmente, no mês de julho,no período em que se comemora o aniversário do ECA – Estatuto da Criança e doAdolescente."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "O evento de que trata o caput deste artigo passará a integrar oCalendáriode Eventos Oficiais do Município de Porto Alegre."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Durante a Semana em Defesa da Criança e do Adolescente, o ExecutivoMunicipal, através dos órgãos competentes, fica autorizado a promover suadivulgação."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A organização da Semana contará com a participação doConselho Municipal dos Direitos da Criança e do Adolescente, do Fórum Municipal daCriança e do Adolescente, dos Conselhos Tutelares e com a parceria de entidades dasociedade civil que desenvolvem trabalhos voltados à defesa da criança e do adolescente."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A comissão organizadora da Semana poderá ser compostamunícipes que sejam comprometidos com a luta em defesa da criança e do adolescente."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "A Semana em Defesa da Criança e do Adolescente tem porobjetivo divulgar o ECA – Estatuto da Criança e do Adolescente, ser um momento deformação dos agentes que lidam com a questão da criança e do adolescente eda sociedade, bem como promover a reflexão sobre sua implementação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "A semana poderá ser desenvolvida através deseminários,exposições, oficinas e, também, atividades pensadas, coletivamente, que não constamdesta Lei."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "O Poder Executivo regulamentará esta Lei noprazo de 30(trinta) dias, a partir da data de sua publicação."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 9,
+   "cobertura": 0.965,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "idSapl": 30691,
+ "rotulo": "Lei municipal nº 8.572, de 27 de julho de 2000",
+ "sha256Origem": "20094be0e48cfd5d5d2b4b1fa722853bbd09024a7183979cc8858a0081be49dc",
+ "estruturadoEm": "2026-12-06T09:18:47.060Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8572",
+  "ano": "2000",
+  "data": "2000-07-27",
+  "epigrafe": "LEI Nº 8572",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Acrescenta dispositivos à Lei nºjulho de 1994, que estipula sanções a estabelecimentos que praticarem atoscontra crianças e adolescentes no Município de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 27 de julho de 2000.\nRaul Pont,\nPrefeito.\nMilton Pantaleão,\nSecretário Municipal da Produção, Indústria e Comércio.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica acrescido parágrafo único ao art. 2º da7453, de 6 de julho de 1994, com a seguinte redação :",
+   "blocoDeAlteracao": "“Art. 2º - ...\nParágrafo único - A penalização referida no ‘caput’ deste artigoestende-se ao comércio ou uso indevido de substâncias tóxicas que determinemdependência física ou psíquica.”"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

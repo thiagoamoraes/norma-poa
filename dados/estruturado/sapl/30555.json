@@ -1,0 +1,82 @@
+{
+ "idSapl": 30555,
+ "rotulo": "Lei municipal nº 8.505, de 02 de junho de 2000",
+ "sha256Origem": "522f622cf4e8e1848ba9761b5b82cdd33857bc2b42d6621a15295bab901caf9c",
+ "estruturadoEm": "2026-12-06T09:18:47.138Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8505",
+  "ano": "2000",
+  "data": "2000-06-02",
+  "epigrafe": "LEI Nº 8505",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Autoriza o Executivo Municipal ahomenagem a Jayme Caetano Braun.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 02 de junho de 2000.\nRaul Pont,\nPrefeito.\nMarlova Finger,\nSecretária Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado a erigir busto emhomenagem a Jayme Caetano Braun."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "O busto de que trata o “caput” deste artigo será erguido naEstância da Harmonia - Parque Maurício Sirotsky Sobrinho."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Sobre o pedestal do busto, constarão os seguintes dizeres: JaymeCaetano Braun- poeta nativista gaúcho."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O busto será construído com recursos financeiros obtidosatravés de campanhas promovidas por entidades e pessoas vinculadas ao MovimentoTradicionalista Gaúcho."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Executivo Municipal regulamentará esta Lei90 (noventa) dias, a partir da data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}
