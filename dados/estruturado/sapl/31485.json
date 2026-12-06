@@ -1,0 +1,61 @@
+{
+ "idSapl": 31485,
+ "rotulo": "Lei municipal nº 8.788, de 10 de outubro de 2001",
+ "sha256Origem": "157e4054ec9677409da1bf278cfe1c065dbd6558e8baa0858ba9d501b31f8a94",
+ "estruturadoEm": "2026-12-06T06:28:48.545Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8788",
+  "ano": "2001",
+  "data": "2001-10-10",
+  "epigrafe": "LEI Nº 8.788, 10 de outubro de 2001.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Autoriza o Executivo Municipal aem homenagem ao Panathlon Clube de Porto Alegre, no estacionamento do Parque Marinha doBrasil.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de outubro de 2001.\nTarso Genro,\nPrefeito.\nGerson Almeida,\nSecretário Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nJoão Verle,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado a colocar placa emhomenagem ao Panathlon Clube de Porto Alegre, no estacionamento do ParqueMarinha doBrasil."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A placa denominativa conterá os seguintes dizeres: Entidade dePrestação de Serviços em Favor do Esporte e da Educação Física."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.927,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

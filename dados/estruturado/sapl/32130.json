@@ -1,0 +1,58 @@
+{
+ "idSapl": 32130,
+ "rotulo": "Lei municipal nº 8.988, de 11 de outubro de 2002",
+ "sha256Origem": "a7fe2625554c6d1a1b50f6108b95313b39b3815aa94a3b76096c8ca3e91d40d1",
+ "estruturadoEm": "2026-12-06T06:28:48.300Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8988",
+  "ano": "2002",
+  "data": "2002-10-11",
+  "epigrafe": "LEI Nº 8.988, de 11 de outubro de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Waldyr Echart um logradouro cadastrado, localizado no Bairro Restinga.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinteLei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 11 de outubro de 2002.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário Municipal do Planejamento.\nRegistre-se e publique-se.\nHelena Bonumá,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Waldyr Echart o logradouro cadastrado, atualmente conhecido como Rua C - Vila Barro Vermelho, localizado no Bairro Restinga."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintes dizeres: Professor de Educação Física e Esportista."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.92,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

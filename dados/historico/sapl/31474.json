@@ -1,0 +1,85 @@
+{
+ "geradoEm": "2026-12-06T06:28:54.678Z",
+ "idSapl": 31474,
+ "rotulo": "Lei municipal nº 8.780, de 09 de outubro de 2001",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8780/2001@2001-10-09",
+   "data": "2001-10-09",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 8780/2001@2002-10-11",
+   "data": "2002-10-11",
+   "fonte": {
+    "idSapl": 32133,
+    "rotulo": "Lei municipal nº 8.991, de 11 de outubro de 2002"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica denominado Rua Jorge Furtado o logradouronão-cadastrado, localizado na Vila Nova Santa Rosa, Bairro Rubem Berta, atualmenteconhecido como Rua F, nos termos da Lei Complementar nº 320, de 2 de maiode 1994, ealterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica denominado Rua Jorge Furtado o logradouro não-cadastrado, localizado na Vila da Fraternidade, no Bairro Rubem Berta, atualmente conhecido como Rua F, nos termos da Lei Complementar nº 320, de 2 de maio deposteriores",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 8.991/2002"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Professor Emérito e Líder Cristão.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

@@ -1,0 +1,58 @@
+{
+ "idSapl": 31645,
+ "rotulo": "Lei municipal nº 8.829, de 13 de dezembro de 2001",
+ "sha256Origem": "b3de683379e37112942e9f26a62844eaa5c26d74784467e95e5869a4507940d0",
+ "estruturadoEm": "2026-12-06T06:28:48.503Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8829",
+  "ano": "2001",
+  "data": "2001-12-13",
+  "epigrafe": "LEI Nº 8.829, de 13 de dezembro de 2001.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Silvino Oliveira umnão-cadastrado, localizado no Bairro Vila Nova.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de dezembro de 2001.\nJoão Verle,\nPrefeito em exercício.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nEduardo Mancuso,\nSecretário do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Silvino Oliveira o logradouronão-cadastrado, atualmente conhecido como Rua A, localizado na Vila MonteCristo, noBairro Vila Nova, nos termos da Lei Complementar nº 320, de 2 de maio de 1994, ealterações posteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Líder Comunitário."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.927,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

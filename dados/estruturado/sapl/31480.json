@@ -1,0 +1,58 @@
+{
+ "idSapl": 31480,
+ "rotulo": "Lei municipal nº 8.786, de 09 de outubro de 2001",
+ "sha256Origem": "19a5f9c06fe022fdd67c6d230d26bd197000342aa9ab9c080e1deb2c9c20afe3",
+ "estruturadoEm": "2026-12-06T06:28:48.547Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8786",
+  "ano": "2001",
+  "data": "2001-10-09",
+  "epigrafe": "LEI Nº 8.786, de 09 de outubro de 2001",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Maria Lourdes Willms um logradourocadastrado localizado no Loteamento Nova Ipanema.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 09 de outubro de 2001.\nTarso Genro,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJoão Verle,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Maria Lourdes Willms o logradourocadastrado, localizado no Loteamento Nova Ipanema, situado na Estrada Edgar Pires deCastro nº 1025, atualmente conhecido como Rua 6350."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintesdizeres: Líder Comunitária."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.923,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "idSapl": 31898,
+ "rotulo": "Lei municipal nº 8.905, de 22 de maio de 2002",
+ "sha256Origem": "b891e38ad84a41b0a3b57c108ceda94485f17114de47c106ad65409ee864eae8",
+ "estruturadoEm": "2026-12-06T06:28:48.416Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8905",
+  "ano": "2002",
+  "data": "2002-05-22",
+  "epigrafe": "LEI Nº 8.905, de 22 de maio de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Praça Dom Luiz Felipe De Nadal um logradouro público, localizado no Bairro Moinhos de Vento.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de maio de 2002.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nHelena Bonumá,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Praça Dom Luiz Felipe De Nadal o logradouro público, atualmente conhecido como Praça 2307, localizado no Bairro Moinhos de Vento."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintes dizeres: Bispo Católico e Comunicador."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.924,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

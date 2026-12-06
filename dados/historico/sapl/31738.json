@@ -1,0 +1,75 @@
+{
+ "geradoEm": "2026-12-06T06:28:57.530Z",
+ "idSapl": 31738,
+ "rotulo": "Lei municipal nº 8.874, de 08 de janeiro de 2002",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8874/2002@2002-01-08",
+   "data": "2002-01-08",
+   "fonte": null
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Acrescenta inciso IV ao art. 1º da Lei nº 7.084, de 11 de junho de 1992, com a seguinte redação: \"Art. 1º ... ...",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Certidão Negativa de Infração ao disposto no inciso XXXIII do art.expedida pela Delegacia Regional do Trabalho\".",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": [],
+ "descartadas": [
+  {
+   "alteradora": {
+    "idSapl": 34962,
+    "rotulo": "Lei municipal nº 10.206, de 20 de junho de 2007"
+   },
+   "motivo": "a ementa cita esta lei, mas os comandos de alteração são de outra"
+  }
+ ]
+}

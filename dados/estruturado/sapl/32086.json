@@ -1,0 +1,82 @@
+{
+ "idSapl": 32086,
+ "rotulo": "Lei municipal nº 8.978, de 09 de setembro de 2002",
+ "sha256Origem": "43ca63c843974a8aefd85c37237e70a2e71ccbda3f3418a8e5c2d2881d5a870b",
+ "estruturadoEm": "2026-12-06T06:28:48.336Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8978",
+  "ano": "2002",
+  "data": "2002-09-09",
+  "epigrafe": "LEI N.º 8.978, DE 09 DE SETEMBRO DE 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Regulamenta a instalação de controladoreseletrônicos de velocidade no Município de Porto Alegre.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o parágrafo 7º, do art. 77, daLei Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE ALEGRE, 09 DE SETEMBRO DE 2002.\nJOSÉ FORTUNATI,\nPresidente\nRegistre-se e publique-se:\nJOÃO CARLOS NEDEL,\n1º Secretário.\nPROC. N.º 4595/01\nPLL N.º 297/01\nDOPA 12-09-02\n01.027809.02.1",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O controle de velocidade, nos limites permitidos pelo Códigode Trânsito Brasileiro, no Município de Porto Alegre, será feito, quando comequipamentos fixos, somente por meio de controladores eletrônicos do tipo“lombadaeletrônica”, dotados de sistema fotográfico."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "instalação de controladores eletrônicos somente deve ser adotada em locaisonde se constate grande incidência de acidentes comprovada por dados estatísticos, dandoprioridade para aqueles que apresentem maior crescimento nos últimos 3 (três) anos."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "O início da operação e da emissão de multas deve ser precedido decampanhainformativa e educativa, incluindo o envio de notificações educativas nos30 (trinta)dias iniciais da implantação de cada novo equipamento."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A sinalização dos controladores eletrônicos será feita emconformidade com a Resolução n.º 79, de 19 de novembro de 1998, do Conselho Nacional deTrânsito, e com a Deliberação CONTRAN n.º 29, de 19 de dezembro de 2001."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei será regulamentada pelo Executivo Municipal."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

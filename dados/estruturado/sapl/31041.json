@@ -1,0 +1,58 @@
+{
+ "idSapl": 31041,
+ "rotulo": "Lei municipal nº 8.698, de 05 de janeiro de 2001",
+ "sha256Origem": "0c2658ff41fd7ef70d98730a1552221cef08701afcde9cbb275a0b59b9f23cc8",
+ "estruturadoEm": "2026-12-06T06:28:48.612Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8698",
+  "ano": "2001",
+  "data": "2001-01-05",
+  "epigrafe": "LEI Nº 8.698, de 05 de janeiro de 2001.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Autoriza o Executivo Municipal aalusiva à primeira capela erguida em Porto Alegre, em frente à Praça da Alfândega.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 05 de janeiro de 2001.\nTarso Genro,\nPrefeito.\nGerson Almeida,\nSecretário Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nJoão Verle,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado a colocar placa alusivaà primeira capela erguida em Porto Alegre, em frente à Praça da Alfândega."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A placa denominativa conterá o seguinte texto: Neste local, no anode 1769, foi erguida a primeira capela na Cidade de Porto Alegre, dedicadaFrancisco das Chagas."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.925,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

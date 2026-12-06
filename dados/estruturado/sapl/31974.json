@@ -1,0 +1,61 @@
+{
+ "idSapl": 31974,
+ "rotulo": "Lei municipal nº 8.945, de 09 de julho de 2002",
+ "sha256Origem": "b19ad893dcbb6cffa6d22facdf054fa573953fcee2eb3e7282cbe87e55c629eb",
+ "estruturadoEm": "2026-12-06T06:28:48.379Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8945",
+  "ano": "2002",
+  "data": "2002-07-09",
+  "epigrafe": "LEI Nº 8.945, 09 de julho de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Bem-te-vi um logradouro público cadastrado, localizado no Bairro Jardim Carvalho.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 09 de julho de 2002.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário de Planejamento Municipal.\nRegistre-se e publique-se.\nHelena Bonumá,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Bem-te-vi o logradouro público cadastrado, atualmente conhecido como Rua “R”, localizado no Loteamento Heróphilo de Azambuja, no Bairro Jardim Carvalho."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintes dizeres: Ave da Família das Tesouras - Pitangus sulphuratus."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.929,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

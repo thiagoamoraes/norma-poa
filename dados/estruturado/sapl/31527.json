@@ -1,0 +1,58 @@
+{
+ "idSapl": 31527,
+ "rotulo": "Lei municipal nº 8.799, de 26 de outubro de 2001",
+ "sha256Origem": "ccb917019817a618102f8337b084218259505e64b2b8292acf415f6805640749",
+ "estruturadoEm": "2026-12-06T06:28:48.534Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8799",
+  "ano": "2001",
+  "data": "2001-10-26",
+  "epigrafe": "LEI Nº 8.799, de 26 de outubro de 2001.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Almir Azeredo Ramos o Pavilhão deEventos que compõe o Parque Temático da Cultura e Folclore Gaúcho, localizado no ParqueMaurício Sirotsky Sobrinho.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 26 de outubro de 2001.\nTarso Genro,\nPrefeito.\nGerson Almeida,\nSecretário Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nJoão Verle,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Almir Azeredo Ramos o Pavilhãoque compõe o Parque Temático da Cultura e Folclore Gaúcho, localizado no ParqueMaurício Sirotsky Sobrinho."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A placa denominativa conterá, abaixo do nome, os seguintes dizeres:Líder Tradicionalista e Comunitário."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.926,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

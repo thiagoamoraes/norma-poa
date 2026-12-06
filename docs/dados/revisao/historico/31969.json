@@ -1,0 +1,158 @@
+{
+ "geradoEm": "2026-12-06T06:28:54.702Z",
+ "idSapl": 31969,
+ "rotulo": "Lei municipal nº 8.940, de 08 de julho de 2002",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8940/2002@2002-07-08",
+   "data": "2002-07-08",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 8940/2002@2004-05-19",
+   "data": "2004-05-19",
+   "fonte": {
+    "idSapl": 33207,
+    "rotulo": "Lei municipal nº 9.470, de 19 de maio de 2004"
+   },
+   "comandosAplicados": 2
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituída, no Município de Porto Alegre,Municipal da Capoeira, que se realizará, anualmente, no período compreendido entre osdias 18 e 23 de junho.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica instituída, no Município de Porto Alegre, a Semana Municipal daCapoeira, que se realizará, anualmente, no período compreendido entre os dias 1º e 7 deagosto",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.470/2004"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Na Semana Municipal da Capoeira, realizar-se-ãocompetições e apresentações, promovendo-se palestras, debates, cursos e outroseventos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Em todos os eventos, ficam asseguradas a participaçãoe acolaboração de escolas e grupos de Capoeira organizados, pesquisadores, árbitros,professores e práticos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A programação da Semana Municipal da Capoeiraserácoordenada e organizada por uma comissão composta por representantes do Poder ExecutivoMunicipal, podendo integrá-la, na condição de convidadas, a Federação Gaúcha deCapoeira e outras entidades ou personalidades.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Comissão Organizadora será constituída no prazo mínimo de 60(sessenta) dias que antecedem o evento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "A Comissão Organizadora será constituída no prazo mínimo de 90(noventa) dias que antecedem o evento",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.470/2004"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Poder Executivo regulamentará esta Lei no prazo de 90(noventa) dias, a partir da data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

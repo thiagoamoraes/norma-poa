@@ -1,0 +1,58 @@
+{
+ "idSapl": 31628,
+ "rotulo": "Lei municipal nº 8.819, de 10 de dezembro de 2001",
+ "sha256Origem": "73c6131ac0bf9b556ac8d90fff86e51ab3b7e00c2dfb3c9b1a85b18c64355411",
+ "estruturadoEm": "2026-12-06T06:28:48.511Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8819",
+  "ano": "2001",
+  "data": "2001-12-10",
+  "epigrafe": "LEI Nº 8.819, de 10 de dezembro de 2001.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Alberto Ruschel umlogradourocadastrado, localizado no Bairro Cascata.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de dezembro de 2001.\nTarso Genro,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJoão Verle,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Alberto Ruschel o logradouro cadastrado,localizado no Bairro Cascata, conhecido como Rua 4356."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Músico, Ator e Diretor Cinematográfico."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.915,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

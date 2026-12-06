@@ -1,0 +1,95 @@
+{
+ "geradoEm": "2026-12-06T06:28:54.634Z",
+ "idSapl": 30974,
+ "rotulo": "Lei municipal nº 8.663, de 14 de dezembro de 2000",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8663/2000@2000-12-14",
+   "data": "2000-12-14",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 8663/2000@2022-01-10",
+   "data": "2022-01-10",
+   "fonte": {
+    "idSapl": 43626,
+    "rotulo": "Lei municipal nº 12.981, de 10 de janeiro de 2022"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica denominado Rua Professora Maria Spi-nellipúblico localizado no Bairro Cel. Aparício Borges, conhecido como Beco Um– Av.Cel. Aparício Borges.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica denominado Beco de Servidão Professora Maria Spinelli um logradouro público localizado no Bairro Cel. Aparício Borges, conforme Anexo desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.981/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Educadora e Benemérita Comunitária.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 43626,
+    "rotulo": "Lei municipal nº 12.981, de 10 de janeiro de 2022"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

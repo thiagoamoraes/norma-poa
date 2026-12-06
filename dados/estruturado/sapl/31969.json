@@ -1,0 +1,89 @@
+{
+ "idSapl": 31969,
+ "rotulo": "Lei municipal nº 8.940, de 08 de julho de 2002",
+ "sha256Origem": "c23aa87c91a933042c4816a2113f917f834dd3ef0a74099b993be556abc5e9a3",
+ "estruturadoEm": "2026-12-06T06:28:48.383Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8940",
+  "ano": "2002",
+  "data": "2002-07-08",
+  "epigrafe": "LEI N° 8.940. 08 de julho de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui a Semana Municipal da Capoeira e dáoutras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 08 de julho de 2002.\nJoão Verle,\nPrefeito.\nRejane Penna Rodrigues\nSecretária Municipal de Esportes, Recreação\ne Lazer\nRegistre-se e publique-se.\nHelena Bonumá,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituída, no Município de Porto Alegre,Municipal da Capoeira, que se realizará, anualmente, no período compreendido entre osdias 18 e 23 de junho."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Na Semana Municipal da Capoeira, realizar-se-ãocompetições e apresentações, promovendo-se palestras, debates, cursos e outroseventos."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Em todos os eventos, ficam asseguradas a participaçãoe acolaboração de escolas e grupos de Capoeira organizados, pesquisadores, árbitros,professores e práticos."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "A programação da Semana Municipal da Capoeiraserácoordenada e organizada por uma comissão composta por representantes do Poder ExecutivoMunicipal, podendo integrá-la, na condição de convidadas, a Federação Gaúcha deCapoeira e outras entidades ou personalidades."
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A Comissão Organizadora será constituída no prazo mínimo de 60(sessenta) dias que antecedem o evento."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "O Poder Executivo regulamentará esta Lei no prazo de 90(noventa) dias, a partir da data de sua publicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 7,
+   "cobertura": 0.937,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

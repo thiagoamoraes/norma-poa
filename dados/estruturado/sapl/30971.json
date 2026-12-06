@@ -1,0 +1,64 @@
+{
+ "idSapl": 30971,
+ "rotulo": "Lei municipal nº 8.660, de 14 de dezembro de 2000",
+ "sha256Origem": "cf5c7c6470d69f2b6a5aa4b410197428715db5a360fc0fbe910e7d0525e6ceda",
+ "estruturadoEm": "2026-12-06T06:28:48.645Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8620",
+  "ano": "2000",
+  "data": "2000-10-05",
+  "epigrafe": "4",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "cabecalhoTexto": "LEI Nº 8.620",
+ "ementa": ", de 05 de outubro de 2000. Denomina Rua James Bocacio um logradouro público localizado no Loteamento Colinas de São Francisco. OQ PREFEITO MUNICIPAL DE PORTO ALEGRE.",
+ "preambulo": "Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 05 de\noutubro de 2000.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua James Bocacio o logradouro público localizado no Loteamento Colinas de São Francisco, atualmente conhecido como Rua 6371."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, a seguinte expressão: Radialista."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "numero_diverge_do_catalogo",
+   "data_diverge_do_catalogo"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.96,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "idSapl": 31869,
+ "rotulo": "Lei municipal nº 8.897, de 30 de abril de 2002",
+ "sha256Origem": "bbe5ad789e2a8209b431ddbfbcd2f5221aeccd1540d79323d2ff2c961c087ca2",
+ "estruturadoEm": "2026-12-06T06:28:48.422Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8897",
+  "ano": "2002",
+  "data": "2002-04-30",
+  "epigrafe": "LEI N.º 8.897, DE 30 DE ABRIL DE 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre o fornecimento de troco nosestacionamentos rotativos pagos, em vias e logradouros públicos, no Município de PortoAlegre.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o parágrafo 7º, do art. 77, daLei Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 30 DE ABRIL DE 2002.\nJOSÉ FORTUNATI,\nPresidente.\nRegistre-se e publique-se:\nJOÃO CARLOS NEDEL,\n1º Secretário.\n/RVC/\nDOPA: 06-5-02\nProc.1 .070695.01.6",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam as concessionárias do estacionamento rotativo pago, emvias e logradouros públicos do Município de Porto Alegre, obrigadas a fornecer troco, emmoedas suficientes, de forma a possibilitar aos usuários o pagamento da tarifaestabelecida para o período desejado."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "O troco de que trata o “caput” deste artigo deverá ser garantido atéo limite de 20 (vinte) vezes a tarifa mínima vigente."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Em caso de mudança da forma de pagamento da tarifa estabelecida, ficaassegurado o fornecimento do troco nos mesmos limites definidos no parágrafo anterior."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Na falta de troco, o usuário poderá estacionarna área de estacionamento rotativo pelo período desejado, ficando desobrigado dopagamento da tarifa respectiva."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 5,
+   "cobertura": 0.959,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

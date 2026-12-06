@@ -1,0 +1,61 @@
+{
+ "idSapl": 31230,
+ "rotulo": "Lei municipal nº 8.724, de 28 de maio de 2001",
+ "sha256Origem": "c093516d84a66add67d70cd1fae9d0c935ed5776db0213dd7b9dec4122058a5e",
+ "estruturadoEm": "2026-12-06T06:28:48.595Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8724",
+  "ano": "2001",
+  "data": "2001-05-28",
+  "epigrafe": "LEI Nº 8.724 , de 28 maio de 2001.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Praça Roseli Nunes da Silva umlogradouro público cadastrado, localizado no Bairro Lomba do Pinheiro.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de maio de 2001.\nJoão Verle,\nPrefeito em exercício.\nJoão Motta,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nEduardo Mancuso,\nSecretário do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Praça Roseli Nunes da Silva opúblico cadastrado, localizado na Vila Santa Helena, no Bairro Lomba do Pinheiro,atualmente conhecido como Praça 6107."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Líder do Movimento Sem-Terra no RS."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.933,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

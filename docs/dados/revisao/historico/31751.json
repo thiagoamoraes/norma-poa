@@ -1,0 +1,330 @@
+{
+ "geradoEm": "2026-12-06T06:28:54.684Z",
+ "idSapl": 31751,
+ "rotulo": "Lei municipal nº 8.880, de 16 de janeiro de 2002",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8880/2002@2002-01-16",
+   "data": "2002-01-16",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 8880/2002@2004-01-20",
+   "data": "2004-01-20",
+   "fonte": {
+    "idSapl": 33043,
+    "rotulo": "Lei municipal nº 9.412, de 20 de janeiro de 2004"
+   },
+   "comandosAplicados": 9
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A prestação de serviços de venda domiciliar de gás engarrafado, no Município de Porto Alegre, obedecerá ao disposto nesta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Considera-se vendedor domiciliar de gás engarrafado,para os efeitos desta Lei, toda pessoa física ou jurídica que exerça atividade de distribuição domiciliar do referido produto no âmbito e nos limites do Município de PortoAlegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Para efeitos de aplicação do disposto no ‘caput’ desteartigo, considera-se vendedor domiciliar de gás engarrafado toda pessoa jurídicaregularmente estabelecida no Município de Porto Alegre, credenciada juntoà AgênciaNacional de Petróleo (ANP), que exerça a atividade de distribuição domiciliar de GásLiquefeito de Petróleo (GLP), incluídas as empresas engarrafadoras com registro naANP",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.412/2004"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A exploração do serviço de venda domiciliar de gás engarrafado somente poderá ser realizada com autorização prévia do Município.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O serviço de venda domiciliar de gás engarrafado somente poderá ser realizado no horário compreendido entre as 10h (dez",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O serviço de venda domiciliar de gás engarrafado somentepoderá serrealizado no horário compreendido entre as 9 (nove) e 17 (dezessete) horas, desegunda-feira a sábado.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.412/2004"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Excetua-se do disposto no ‘caput’ deste artigo o serviçode venda domiciliar de gás engarrafado dentro dos limites estabelecidos pela Lei nº2.022, de 7 de dezembro de 1959, que definiu os limites do Centro da Capital, onde serápermitida a entrega domiciliar no horário compreendido entre as 7 (sete) ehoras, de segunda-feira a sábado",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.412/2004"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica proibida aos prestadores de serviço de venda domiciliar de gás engarrafado a utilização de buzinas, músicas, jingles ou qualquer outro tipo de anúncio sonoro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os infratores do disposto nesta Lei ficam sujeitos à multa de 25 (vinte e cinco) UFMs (Unidades Financeiras Municipais)",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Os infratores do disposto nesta Lei ficam sujeitos às seguintespenalidades:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.412/2004"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-unico",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Em caso de reincidência, poderá ser imposta multa emdobro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Os botijões de Gás Liquefeito de Petróleo (GLP) objetoapreensão na forma do disposto no inciso IV, quando não reclamados dentrodo prazo de 30(trinta) dias, serão doados ao órgão assistencial do Município, mediante recibocomprobatório, que ficará à disposição do autuado, cancelando-se por esteato a multaaplicada",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.412/2004"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-I",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "multa de 25 (vinte e cinco) até 1.000 (mil) UFMs (Unidades FinanceirasMunicipais);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.412/2004"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-II",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "multa em dobro no caso de reincidência;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.412/2004"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-III",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "cancelamento da autorização por ocasião da terceira autuação;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.412/2004"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-IV",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "apreensão dos botijões, independentemente da cominação das demaispenalidades.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.412/2004"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei será regulamentada pelo Executivo Municipal no prazo de 60 (sessenta) dias, a partir da data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica revogada a Lei nº 7.013, de 18 de marçode 1992.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 33043,
+    "rotulo": "Lei municipal nº 9.412, de 20 de janeiro de 2004"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 35249,
+    "rotulo": "Lei municipal nº 10.321, de 12 de dezembro de 2007"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.412, de 20 de janeiro de 2004\",\"tipoAto\":\"LEI\",\"numero\":\"9412\",\"ano\":\"2004\",\"chave\":\"l 9412/2004\"}, versão: l 8880/2002)",
+   "enderecos": [
+    "art-2-A"
+   ]
+  }
+ ],
+ "aConferir": []
+}

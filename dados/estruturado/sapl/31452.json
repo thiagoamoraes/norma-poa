@@ -1,0 +1,52 @@
+{
+ "idSapl": 31452,
+ "rotulo": "Lei municipal nº 8.768, de 01 de outubro de 2001",
+ "sha256Origem": "0744394374b2c1697d71445f730a54322e2b9a5b4f5feaa44f1277fe732fed22",
+ "estruturadoEm": "2026-12-06T06:28:48.564Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8768",
+  "ano": "2001",
+  "data": "2001-10-01",
+  "epigrafe": "LEI Nº 8.768, de 01 de outubro de 2001.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera o § 2º do art. 12 da Leinº 3.790, de5 de setembro de 1973, que estabelece normas para a exploração de serviçosdá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 01 de outubro de 2001.\nTarso Genro,\nPrefeito.\nLuiz Carlos Bertotto,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nJoão Verle,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Dá nova redação ao § 2º do art. 12 da Lei nº 3.790, de5 de setembro de 1973, que passa a constar como segue:",
+   "blocoDeAlteracao": "“Art. 12 ....\n...\n§ 2º Das multas caberá recurso por escrito ao Secretário Municipal dosTransportesque, em denegando-o, recorrerá de ofício ao Conselho Municipal de Transportes Urbanos(COMTU), cuja Resolução será encaminhada ao Prefeito Municipal em instânciafinal”. (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.949,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

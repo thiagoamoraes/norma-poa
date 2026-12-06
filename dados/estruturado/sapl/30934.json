@@ -1,0 +1,58 @@
+{
+ "idSapl": 30934,
+ "rotulo": "Lei municipal nº 8.652, de 04 de dezembro de 2000",
+ "sha256Origem": "2cc0a403d7ffb803c67cda9e7b9aa6b83a29d7b95118fea315532ffea5387f96",
+ "estruturadoEm": "2026-12-06T06:28:48.651Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8652",
+  "ano": "2000",
+  "data": "2000-12-04",
+  "epigrafe": "LEI Nº 8.652, de 04 de dezembro de 2000.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui, no âmbito do Município, o Dia daFamília.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 04 de dezembro de 2000.\nRaul Pont,\nPrefeito.\nCharles Kiefer,\nSecretário Municipal da Cultura.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído, no âmbito do Município, o DiaFamília, a ser comemorado, anualmente, no dia 8 de dezembro."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A data comemorativa instituída por esta Lei passará aintegrar oCalendário de Eventos Oficiais de Porto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data da sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.906,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "idSapl": 31631,
+ "rotulo": "Lei municipal nº 8.822, de 10 de dezembro de 2001",
+ "sha256Origem": "d2c2ae2fc8c33c8b083889226ef6b5e0cec9553bcabe740411d909819d36a732",
+ "estruturadoEm": "2026-12-06T06:28:48.509Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8822",
+  "ano": "2001",
+  "data": "2001-12-10",
+  "epigrafe": "LEI Nº 8.822, de 10 de dezembro de 2001.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Jerônymo Zelmanovitz um logradouropúblico não-cadastrado, localizado no Bairro São Sebastião.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de dezembro de 2001.\nTarso Genro,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJoão Verle,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Jerônymo Zelmanovitz o logradouropúblico não-cadastrado, localizado no Loteamento Parque Jardim Atlântida,no BairroSão Sebastião, conhecido como Rua 1524, nos termos da Lei Complementar nº320, de 2 demaio de 1994."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Empresário Empreendedor e Humanista."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.928,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

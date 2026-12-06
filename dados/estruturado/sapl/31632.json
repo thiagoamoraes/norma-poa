@@ -1,0 +1,58 @@
+{
+ "idSapl": 31632,
+ "rotulo": "Lei municipal nº 8.823, de 10 de dezembro de 2001",
+ "sha256Origem": "ff36c17cfcc1b794099fc33f03aa48b6250d349f2c13d7872be442f36d436b11",
+ "estruturadoEm": "2026-12-06T06:28:48.508Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8823",
+  "ano": "2001",
+  "data": "2001-12-10",
+  "epigrafe": "LEI Nº 8.823, de 10 de dezembro de 2001.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Giovanni Frizzo umlogradouropúblico cadastrado, localizado no Loteamento Águas Claras.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de dezembro de 2001.\nTarso Genro,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJoão Verle,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Giovanni Frizzo o logradouro públicocadastrado, localizado no Loteamento Águas Claras, atualmente conhecido como Rua 2966."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Homenagem ao Imigrante Italiano, Ancestral dos Empreendedores queesse Residencial."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.924,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

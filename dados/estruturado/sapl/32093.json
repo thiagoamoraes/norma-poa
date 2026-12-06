@@ -1,0 +1,54 @@
+{
+ "idSapl": 32093,
+ "rotulo": "Lei municipal nº 8.980, de 12 de setembro de 2002",
+ "sha256Origem": "439ac832fc905e2b66dcf1527b8d78ff1788408c83fe86bce4d31d0e1162e810",
+ "estruturadoEm": "2026-12-06T06:28:48.334Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8980",
+  "ano": "2002",
+  "data": "2002-09-12",
+  "epigrafe": "LEI Nº 8.980, de 12 setembro de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Concede o título honorífico de Cidadão de Porto Alegre ao Dr. José Sperb Sanseverino.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 12 de setembro de 2002.\nJoão Verle,\nPrefeito.\nRegistre-se e publique-se.\nHelena Bonumá,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido o título honorífico de Cidadão de Porto2 de dezembro de 1955, e 1.969, de 23 de julho de 1959."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.918,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

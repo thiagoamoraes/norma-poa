@@ -1,0 +1,68 @@
+{
+ "idSapl": 31840,
+ "rotulo": "Lei municipal nº 8.890, de 09 de abril de 2002",
+ "sha256Origem": "b2ccd098116aeb0b52acd27aa499c44b610ca5f875bd84e13128abd3265593a0",
+ "estruturadoEm": "2026-12-06T06:28:48.437Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8890",
+  "ano": "2002",
+  "data": "2002-04-09",
+  "epigrafe": "LEI N.º 8.890, DE 09 DE ABRIL DE 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Assegura às pessoas portadoras de deficiência,usuárias de cadeiras de rodas e cegos, o direito de embarque e desembarquepontos de parada dos ônibus.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o parágrafo 7º, do art. 77, daLei Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 09 DE ABRIL DE 2002.\nJOSÉ FORTUNATI,\nPresidente.\nRegistre-se e publique-se:\nPAULO BRUM,\n2º Secretário\nIRVC/\nDOPA: 15-4-02\nProc.1.070698.01.5",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica assegurado às pessoas portadoras de deficiência,usuárias de cadeiras de rodas e cegos, o direito de embarque e desembarquepontos de parada dos ônibus."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Excetuam-se dos locais de paradas as áreas dos corredoresexclusivos para ônibus e o perímetro central da Cidade, respeitadas as normas vigentesde circulação e parada de veículos, contidas na legislação de trânsito."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Cabe ao Executivo Municipal, através do órgãocompetente,estabelecer as normas técnicas necessárias ao cumprimento do disposto no art. 1º destaLei."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.943,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "geradoEm": "2026-12-06T06:28:54.669Z",
+ "idSapl": 31258,
+ "rotulo": "Lei municipal nº 8.732, de 08 de junho de 2001",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8732/2001@2001-06-08",
+   "data": "2001-06-08",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 8732/2001@2007-08-15",
+   "data": "2007-08-15",
+   "fonte": {
+    "idSapl": 35036,
+    "rotulo": "Lei municipal nº 10.238, de 15 de agosto de 2007"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica declarada de utilidade pública, nos termos das Leisnºs 2.926, de 12 de julho de 1966, 8.161, de 18 de maio de 1998, e 8.599,de 12 desetembro de 2000, a Sociedade Beneficente Maria Galbusera, com sede e foro",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica declarado de utilidade pública o Instituto Maria Galbusera, comsede e foro nesta Capital, nos termos da Lei nº 2.926, de 12 de julho de 1966, ealterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.238/2007"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

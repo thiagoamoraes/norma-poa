@@ -1,0 +1,82 @@
+{
+ "idSapl": 31037,
+ "rotulo": "Lei municipal nº 8.694, de 03 de janeiro de 2001",
+ "sha256Origem": "fd3377ebcf4cb5f56c8e3c6091a459c1bb8ba6c489c6b12515768730637b9ced",
+ "estruturadoEm": "2026-12-06T06:28:48.615Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8694",
+  "ano": "2001",
+  "data": "2001-01-03",
+  "epigrafe": "LEI Nº 8.694, de 03 janeiro de 2001.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre incentivo, no âmbito do PoderPúblico Municipal, ao Programa de Arrendamento Residencial com opção de compra,instituído pela Medida Provisória nº 1.944-19, de 21 de setembro de 2000,e dá outrasprovidências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 03 de janeiro de 2001.\nTarso Genro,\nPrefeito.\nJoão Motta,\nSecretário do Planejamento Municipal.\nJosé Eduardo Utzig,\nSecretário Municipal da Fazenda.\nRegistre-se e publique-se.\nJoão Verle,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O Poder Público Municipal está autorizado a incentivar oPrograma de Arrendamento Residencial com opção de compra, instituído pelaMedidaProvisória nº 1.944-19, de 21 de se-tembro de 2000, e suas reedições, e gerido pelaCaixa Econômica Federal."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O incentivo consiste em conceder dispensa do pagamento nasoperações de compra de áreas públicas destinadas à implementação de equipamentoscomunitários, oriundas de desmem-bramento do solo, previstas nos arts. 138Complementar nº 434, de 1º de dezembro de 1999, nas seguintes condições:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "o desmembramento do solo deve ser realizado por intermédio do Programa deArrendamento Residencial com opção de compra, instituído pela Medida Provisória nº1.944-19, de 2000;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "as áreas públicas devem ser identificadas pelo Sistema Municipal de Planejamentocomo passíveis de permuta ou venda pelo Poder Público Municipal."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Poder Executivo Municipal compensará o valorao incentivo previsto nesta Lei com a aquisição de outras áreas para a implementaçãode equipamentos comunitários."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.965,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

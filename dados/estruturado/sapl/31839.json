@@ -1,0 +1,82 @@
+{
+ "idSapl": 31839,
+ "rotulo": "Lei municipal nº 8.889, de 09 de abril de 2002",
+ "sha256Origem": "db3d1b960cea9b576a1f03a8b7262b4d6fb1902f30707b478b6c6d254a878b1c",
+ "estruturadoEm": "2026-12-06T06:28:48.438Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8889",
+  "ano": "2002",
+  "data": "2002-04-09",
+  "epigrafe": "LEI N.º 8.889, DE 09 DE ABRIL DE 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre o impacto socioeconômico causadopelas obras públicas na sua área de execução.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o parágrafo 7º, do art. 77, daLei Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 09 DE ABRIL DE 2002.\nJOSÉ FORTUNATI,\nPresidente.\nRegistre-se e publique-se:\nPAULO BRUM,\n2º Secretário\nDOPA: 15-4-02\nProc. 1.070694.01.0",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O projeto básico de toda obra pública deverá conter umestudo de impacto nas atividades socioeconômicas a serem direta ou indiretamente afetadaspela execução da obra."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O estudo de impacto socioeconômico poderá ser substituído por umadeclaração do responsável pela obra, nos casos em que, notoriamente, a suanão atingir negativamente as atividades socioeconômicas da área de influência."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O estudo de impacto socioeconômico deverá contemplar umexame dos reflexos no nível de emprego, em face da redução das atividadeseconômicasno eixo da obra."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O estudo deverá apresentar alternativas para minimizar osreflexos da obra sobre as atividades socioeconômicas locais, propondo medidascompensatórias, de natureza tributária ou social."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "A abertura de licitação ou execução direta daobradeverá ser precedida de estudo de impacto socioeconômico, nos termos desta"
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 6,
+   "cobertura": 0.947,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

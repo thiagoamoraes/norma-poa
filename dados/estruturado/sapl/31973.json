@@ -1,0 +1,61 @@
+{
+ "idSapl": 31973,
+ "rotulo": "Lei municipal nº 8.944, de 08 de julho de 2002",
+ "sha256Origem": "07f954ac8267fdb3296c0495e1efa837e063d5706d645b05892b9f6863955973",
+ "estruturadoEm": "2026-12-06T06:28:48.380Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8944",
+  "ano": "2002",
+  "data": "2002-07-08",
+  "epigrafe": "LEI N° 8.944, 08 de julho de 2002.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Álvaro Veiga Andrade um logradouropúblico cadastrado, conhecido como Beco Passo das Pedras.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal de Porto Alegre aprovou e eu sancionoLei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 08 de julho de 2002.\nJoão Verle,\nPrefeito.\nCarlos Eduardo Vieira.\nSecretário de Planejamento Municipal.\nRegistre-se e publique-se.\nHelena Bonumá,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Álvaro Veiga Andrade o logradouropúblico cadastrado, atualmente conhecido como Beco Passo das Pedras."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Herói Comunitário."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.925,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

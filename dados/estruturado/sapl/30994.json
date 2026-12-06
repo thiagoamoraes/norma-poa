@@ -1,0 +1,54 @@
+{
+ "idSapl": 30994,
+ "rotulo": "Lei municipal nº 8.676, de 19 de dezembro de 2000",
+ "sha256Origem": "c22b9d1845e871aac41a2ce618b02f0038f13c785ff6878b64600d65d1c3fec6",
+ "estruturadoEm": "2026-12-06T06:28:48.633Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8676",
+  "ano": "2000",
+  "data": "2000-12-19",
+  "epigrafe": "LEI Nº 8.676, de 19 dezembro de 2000.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Concede o título honorífico de Cidadão dePorto Alegre ao Sr. Adão Villaverde.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 19 de dezembro de 2000.\nRaul Pont,\nPrefeito.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido o título honorífico de Cidadãode PortoAlegre ao Sr. Adão Villaverde, nos termos das Leis nºs 1.534, de 22 de dezembro de 1955,e 1.969, de 23 de julho de 1959."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.924,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

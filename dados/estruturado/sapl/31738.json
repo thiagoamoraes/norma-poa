@@ -1,0 +1,52 @@
+{
+ "idSapl": 31738,
+ "rotulo": "Lei municipal nº 8.874, de 08 de janeiro de 2002",
+ "sha256Origem": "eb6416572fda2df351e3c4fd10ad08739325a6249170464796cc2cb74d55737e",
+ "estruturadoEm": "2026-12-06T06:28:48.457Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8874",
+  "ano": "2002",
+  "data": "2002-01-08",
+  "epigrafe": "LEI Nº 8.874, de 08 de janeiro de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Acrescenta inciso IV ao art. 1º da Lei nº 7.084/92,àapresentação de Certidão Negativa de Tributos Municipais, expedida pela Secretaria Municipal da Fazenda, Certificado de Regularização do Fundo de Garantia por Tempo de Serviço, fornecido pela Caixa Econômica Federal e Certidão de Regularidade deSituação, expedida pelo Instituto Nacional de Seguridade Social.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 08 de janeiro de 2002.\nTarso Genro,\nPrefeito.\nJosé Eduardo Utzig,\nSecretário Municipal da Fazenda.\nRegistre-se e publique-se.\nJoão Verle,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Acrescenta inciso IV ao art. 1º da Lei nº 7.084, de 11 de junho de 1992, com a seguinte redação:",
+   "blocoDeAlteracao": "\"Art. 1º ...\n...\nIV - Certidão Negativa de Infração ao disposto no inciso XXXIII do art.expedida pela Delegacia Regional do Trabalho\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.953,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

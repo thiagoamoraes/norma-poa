@@ -1,0 +1,85 @@
+{
+ "geradoEm": "2026-12-06T06:28:54.698Z",
+ "idSapl": 31919,
+ "rotulo": "Lei municipal nº 8.912, de 29 de maio de 2002",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8912/2002@2002-05-29",
+   "data": "2002-05-29",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 8912/2002@2003-11-14",
+   "data": "2003-11-14",
+   "fonte": {
+    "idSapl": 32796,
+    "rotulo": "Lei municipal nº 9.260, de 14 de novembro de 2003"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica denominado Travessa Celso Afonso SoaresPereira o logradouro não-cadastrado, transversal entre as Ruas Santa Claraairro Cel. Aparício Borges,nostermos da Lei Complementar nº 320, de 2 de maio de 1994, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica denominado Travessa Hélio Dias o logradouro não-cadastrado,transversal entre as Ruas Santa Clara e Allan Kardec, conhecido como Travessa CleonGuatimozin, localizado no Bairro Coronel Aparício Borges, nos termos da Lei Complementarnº 320, de 2 de maio de 1994, e alterações posteriores",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.260/2003"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As placas denominativas conterão, abaixo do nome, osseguintes dizeres: Desembargador Ilustre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

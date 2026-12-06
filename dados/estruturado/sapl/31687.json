@@ -1,0 +1,58 @@
+{
+ "idSapl": 31687,
+ "rotulo": "Lei municipal nº 8.849, de 26 de dezembro de 2001",
+ "sha256Origem": "52b379dd8a15ba4eb274458bb3af76c9555c3215f98e9a6fcf61a394b9453a87",
+ "estruturadoEm": "2026-12-06T06:28:48.484Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8849",
+  "ano": "2001",
+  "data": "2001-12-26",
+  "epigrafe": "LEI Nº 8.849, de 26 de dezembro de 2001.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Denomina Rua José Affonso Ely umpúblico cadastrado, localizado no Loteamento Nova Ipanema.",
+ "preambulo": null,
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 26 de dezembro de 2001.\nTarso Genro,\nPrefeito.\nCarlos Eduardo Vieira,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJoão Verle,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua José Affonso Ely o logradouro públicocadastrado, localizado no Loteamento Nova Ipanema, atualmente conhecido como Rua 6351."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintesdizeres: Ex-Provedor da Santa Casa de Misericórdia."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.906,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "idSapl": 31749,
+ "rotulo": "Lei municipal nº 8.878, de 16 de janeiro de 2002",
+ "sha256Origem": "f634b301be427ce8cc9810fbb74030b374e1c5bb563b261d38419659fb69fd12",
+ "estruturadoEm": "2026-12-06T06:28:48.452Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8878",
+  "ano": "2002",
+  "data": "2002-01-16",
+  "epigrafe": "LEI Nº 8.878, de 16 de janeiro de 2002.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Dispõe sobre o cadastro dos compradores de telefoneprovidências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 16 de janeiro de 2002.\nTarso Genro,\nPrefeito.\nCezar Alvarez,\nSecretário Municipal da Produção,\nIndústria e Comércio.\nRegistre-se e publique-se.\nJoão Verle,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam as empresas operadoras do serviço de telefonia celular pré-pago, no Município de Porto Alegre, obrigadas a mantercadastro dos compradores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O cadastro referido no “caput” deste artigo deverá conter:"
+  },
+  {
+   "id": "art-1/par-unico/inc-I",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "o número do telefone habilitado;"
+  },
+  {
+   "id": "art-1/par-unico/inc-II",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "o número serial decimal (ESN) do aparelho; e"
+  },
+  {
+   "id": "art-1/par-unico/inc-III",
+   "pai": "art-1/par-unico",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "o nome, CPF, RG e endereço do comprador."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os estabelecimentos das empresas operadoras eaqueles credenciados e autorizados a comercializar telefones celulares pré-pagos deverão registrar o número do telefone habilitado na cópia da NotaFiscal."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Às empresas infratoras do disposto nesta Leiserão aplicadas as seguintes penalidades:"
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "multa de 20.000 UFIR’s (vinte mil Unidades Fiscais de Referência);e"
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "perda do Alvará de Funcionamento, na reincidência."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "O Poder Executivo Municipal regulamentará esta Lei no prazo de 60 (sessenta) dias, a partir da data de sua publicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 11,
+   "cobertura": 0.933,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}
