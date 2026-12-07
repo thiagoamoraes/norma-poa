@@ -1,0 +1,101 @@
+{
+ "idSapl": 28205,
+ "rotulo": "Lei municipal nº 7.668, de 02 de outubro de 1995",
+ "sha256Origem": "9da7501deaf63b5af7cb36e668fa093de3f7c9b4218fa59c006f03b64ac15fc7",
+ "estruturadoEm": "2026-12-07T06:29:08.972Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE   qo",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "?,L.       CS é.      307l)~- t?6/yr l6B -, Cria função regida pela Consolidação das Leis do Trabalho, pertencente ao Quadro   Celetista  em Extinção,   no Departamento Municipal de Habitação e dá outras providências.",
+ "preambulo": "o PREFEITOMUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal    aprovou                   e eu sanciono   a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica criada a função celetista,   em extinção, de MOTORISTA, a ser regida pela Consolidação das Leis do Trabalho,   que passa   a integrar   o Quadro   Celetista em Extinção, do Departamento Municipal de Habitação."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As atribuições, condições de trabalho e lotação da função criada no artigo 1 º, são os constantes     das especificações  integrantes do Anexo I, que fica fazendo parte desta Lei."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Ao servidor detentor da função celetista criada pelo artigo 1 º, serão observadas as disposições       da Consolidação   das Leis do Trabalho, bem como o Decreto nº 8782/ 86, com as ai terações introduzidas    pelo Decreto   nº  9377/89, quanto à carga horária semanal que será de 30 (trinta) horas podendo a duração normal do trabalho ser acresc ida de 2 (duas) horas diárias."
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A remuneração da hora suplemen- .tar a que se refere este artigo será de 50% (cinqüenta por cento) superior ao valor da hora normal. u.J1, , -                                                               l L PROCESSO ~ ... -'-'... pAG 16~         I"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Q - As despesas decorrentes     da apl icação desta Lei correrão à conta das dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Q - Fica o Executivo Municipal autorizado a abrir crédi tos suplementares  necessários para a cobertura das despesas decorrentes desta Lei."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Q    -     Esta Lei entra em vigor na data de sua publicação,   retroagindo       seus efeitos a 03 de outubro de 1979. Tarso Genro, Prefei to. I I Luiz A~berto Ro~rigues, Secretario Municipal de Administração. ( Raul Pont, Secretário L                                                                       ..J ~                                                               165 DESCRIÇÃO DAS ATRIBUIÇÕES DE FUNÇÃO DO QUADRO CELETISTA EM EXTINÇÃO Função: MOTORISTA Grupo:  ATIVIDADES   COMPLEMENTARES Nivel:  CE 4 a) Descrição   sintética:   conduzir   e zelar pela conservação de veiculos automotores em geral; b) Descrição Analitica: conduzir veiculos automotores destinados ao transporte de passageiros e cargas, recolher o veiculo   à garagem ou local destinado, quando concluida a jornada do dia, comunicando qualquer defeito porventura existen-te; manter os veiculos em perfeitas condições de funcionamento; fazer reparos de emergência;    zelar pela conservação do veiculo que lhe for entregue; promover o abastecimento       de combustivel, água e óleo; verificar      o funcionamento   do sistema elétrico, lâmpadas, faróis, sinaleiras, buzinas e indicadores de direção; providenciar a lubrificação quando indicada; verificar o grau de densidade e nivel da água da bateria, bem como a calibração dos pneus. a) Geral: carga horária semanal de 30 horas; b) Especial:    o exercicio   da função   exige a prestação de serviços à noite, sábados, domingos e feriados, bem como   o uso  de uniforme    fornecido  pelo   DEMHAB; sujeito a plantões, viagens e atendimentos ao público. a) Forma: preferencial ou geral; b) Requisitos: 1) Instrução Formal: 4º série do lº grau; 2) Idade: 18 anos completos; 3) Outros: conforme instruções reguladoras     do rrocesso   seletivo."
+  },
+  {
+   "id": "art-6/inc-I",
+   "pai": "art-6",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": ", ~O~AÇAO:    em serviços   onde   sejam   necessarias   as   atividades Eoprias    da função. í"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 8,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 4,
+    "ate": 126
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

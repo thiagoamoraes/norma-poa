@@ -1,0 +1,54 @@
+{
+ "idSapl": 30171,
+ "rotulo": "Lei municipal nº 8.386, de 12 de novembro de 1999",
+ "sha256Origem": "07df9d5a17e7b810e7b424de972de13b6c341d7dd63e2c5fb25a78e741dfbeec",
+ "estruturadoEm": "2026-12-07T06:29:08.631Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8386",
+  "ano": "1999",
+  "data": "1999-11-12",
+  "epigrafe": "LEI Nº 8386",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dá correto enquadramento dos postestoponímicos no quadro de referência da Lei do Licenciamento Ambiental, nº8267, de 29de dezembro de 1998, retificando-o.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 12 de novembro de 1999.\nRaul Pont,\nPrefeito.\nGerson Almeida,\nSecretário Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterado o quadro de referência da Leinº 8267, de29 de dezembro de 1998, no que diz respeito aos postes toponímicos, passando a serclassificados como atividade de porte mínimo, com grau de poluição baixo,submetendo-seao pagamento de taxa única de licenciamento."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.972,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

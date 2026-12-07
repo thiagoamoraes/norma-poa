@@ -1,0 +1,54 @@
+{
+ "idSapl": 30251,
+ "rotulo": "Lei municipal nº 8.412, de 16 de dezembro de 1999",
+ "sha256Origem": "c5b392768414f27d855ac64d1f77528423dc5e41bd6d762ba59fe26840764007",
+ "estruturadoEm": "2026-12-07T06:29:08.607Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8412",
+  "ano": "1999",
+  "data": "1999-12-16",
+  "epigrafe": "LEI Nº 8412",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Declara de Utilidade Pública a Associação deEducação Católica do Rio Grande do Sul.",
+ "preambulo": null,
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 16 de dezembro de 1999.\nJosé Fortunati,\nPrefeito em exercício.\nJosé Clóveis de Azevedo,\nSecretário Municipal de Educação.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Declara de Utilidade Pública, nos termos daLei nº 2926,de 12 de julho de 1966, a Associação de Educação Católica do Rio Grande dosede e foro nesta Capital."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.958,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

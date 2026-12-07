@@ -1,0 +1,96 @@
+{
+ "idSapl": 30272,
+ "rotulo": "Lei municipal nº 8.419, de 22 de dezembro de 1999",
+ "sha256Origem": "350d31a94e9994a684ce4afb0e9f8c48aad4b4a8dc8f4dfaf353090f7f322ba0",
+ "estruturadoEm": "2026-12-07T06:29:08.581Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8419",
+  "ano": "1999",
+  "data": "1999-12-22",
+  "epigrafe": "LEI Nº 8419",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Autoriza a desafetação do uso especial deimóvel do domínio público municipal e sua alienação a Carmem Pompeu,independentemente de licitação, e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de dezembro de 1999.\nRaul Pont,\nPrefeito.\nOdir Alberto Pinheiro Tonollier,\nSecretário Municipal da Fazenda.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica desafetada do uso especial uma parcelade passagem depedestres, abaixo descrita: “Uma parcela de terreno, localizada no Bairro Nonoai, no Quarteirão formado pelasRuas João Maia, Coelho da Costa, Márcio Dias e Gregório da Fonseca, com 62,80m2, quepossui as seguintes medidas e confrontações: a nordeste, mede 2,00m no alinhamento daRua Márcio Dias; a noroeste, mede 31,40m e divide-se com imóvel de propriedade de CarmemPompeu; a sudoeste, mede 2,00m e divide-se com próprio municipal e a sudeste, mede 31,40me divide-se com próprio municipal.”"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica autorizado o Executivo Municipal, conforme Parecer nº10/97 da CAI/SMF (Comissão de Alienação de Imóveis da Secretaria MunicipalFazenda), a alienar o imóvel acima descrito à lindeira Carmem Pompeu."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O imóvel descrito no artigo anterior foi avaliado em R$5.731,12 (cinco mil, setecentos e trinta e um reais e doze centavos) em 08/07/99."
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Para efeito de atualização do valor do imóvel será consideradaa variação mensal do IGP-DI (Índice Geral de Preços - Disponibilidade Interna) daFundação Getúlio Vargas até a data da celebração da escritura."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "O pagamento será efetuado em seis parcelas iguais,corrigidas pelo IGP - DI da Fundação Getúlio Vargas desde julho de 1999, sendo aprimeira parcela recolhida aos cofres públicos municipais por ocasião da lavratura daescritura de compra e venda, e as demais vencíveis, a cada trinta dias, vinculando-se àcláusula de pacto comissório."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Em caso de atraso no pagamento, incidirá multa de 10% (dezpor cento) ao mês, além dos juros moratórios à razão de 1% (um por cento)ao mês."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "As despesas decorrentes da alienação devem ser suportadaspelo adquirente."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 7,
+   "dispositivos": 8,
+   "cobertura": 0.968,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "idSapl": 29928,
+ "rotulo": "Lei municipal nº 8.319, de 15 de junho de 1999",
+ "sha256Origem": "4332b90628efa643f9196c2e091a14c5fd6efdeb9de2b84ed8237b52c293bf32",
+ "estruturadoEm": "2026-12-07T06:29:08.710Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8319",
+  "ano": "1999",
+  "data": "1999-06-15",
+  "epigrafe": "LEI Nº 8319",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera a Lei Municipal nº 5395,de 05 dejaneiro de 1984, que proíbe ao Município a contratação de força de trabalho, emcaráter permanente, através de pessoas físicas e de empresas intermediárias oulocadoras de mão-de-obra, acrescentando parágrafo ao art. 1º e dando outrasprovidências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de junho de 1999.\nRaul Pont,\nPrefeito.\nCezar Alvarez,\nSecretário Municipal de Administração.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterada a Lei Municipal nº 5395, de 051984, que proíbe ao Município a contratação de força de trabalho, em caráterpermanente, através de pessoas físicas e de empresas intermediárias ou locadoras demão-de-obra, acrescentando parágrafo ao art. 1º, denominado parágrafo único, com aseguinte redação:",
+   "blocoDeAlteracao": "\"Parágrafo único - Excetua-se das disposições deste artigo a contratação deempresas para a execução de serviço de limpeza, higiene e manutenção nos próprios doMunicípio.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.976,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

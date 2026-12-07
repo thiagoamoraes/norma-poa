@@ -1,0 +1,60 @@
+{
+ "idSapl": 27714,
+ "rotulo": "Lei municipal nº 7.469, de 28 de julho de 1994",
+ "sha256Origem": "2f6dc135095dd29c41e460b7fbd11612f74de4cf71dffdd1ca8bee505c836c4c",
+ "estruturadoEm": "2026-12-07T06:29:09.198Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "AV. LOUREIRO    OA SILVA, 255 -   FONE   .28-e0&5                     PROC. Nº 0884/94 RIO GRANDE DO SUL PLL Nº 51/94 13~ Denomina Acesso José Marce1ino Martins um logradouro irregular, localizado no Bairro Jardim Itu-Sabará.",
+ "preambulo": "Faço saber, no uso das atribuições que me obrigam os parágrafos 3º e 7º, do art. 77, da Lei Orgânica, que a Câmara Municipal aprovou             e eu promulgo a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE,            28 de\njulho de 1994.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Acesso José Marce1ino Martins o 10gradouro irregular, atualmente conhecido como Acesso \"6\", localizado no Conjunto Residencia1 Sabará, no Bairro Jardim Itu-Sabará, de acordo com a Lei Complementar nº 320/94."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterao, abaixo do nome, os seguintes dizeres: \"Antigo morador do bairro\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.926,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

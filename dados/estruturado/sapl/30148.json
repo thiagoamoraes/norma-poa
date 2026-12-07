@@ -1,0 +1,61 @@
+{
+ "idSapl": 30148,
+ "rotulo": "Lei municipal nº 8.371, de 09 de novembro de 1999",
+ "sha256Origem": "155b94aa633f7e3f88767b719fa4279f26aaa092385e8a7e0a195e02943055f1",
+ "estruturadoEm": "2026-12-07T06:29:08.640Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8371",
+  "ano": "1999",
+  "data": "1999-11-09",
+  "epigrafe": "LEI Nº 8371",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Carlos Galvão Krebspúblico localizado no Bairro Farrapos.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 09 de novembro de 1999.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Carlos Galvão Krebs o logradouropúblico localizado no Loteamento Castelo Branco, no Bairro Farrapos, atualmente conhecidocomo Rua 689."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintesdizeres: Grande Pesquisador da Cultura Tradicionalista."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.948,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

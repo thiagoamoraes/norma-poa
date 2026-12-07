@@ -1,0 +1,77 @@
+{
+ "idSapl": 29667,
+ "rotulo": "Lei municipal nº 8.246, de 11 de dezembro de 1998",
+ "sha256Origem": "ed570920fce0c920cc5a47e80cd780f70ee67a4afd1d0e690aaf867aecb9f97f",
+ "estruturadoEm": "2026-12-07T06:29:08.811Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8246",
+  "ano": "1998",
+  "data": "1998-12-11",
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "AV. LOUREIRO DA SILVA, 255 — FONE 228-6055 RIO GRANDE DO SUL PROC. Nº 2778/98 P.L.L.Nº 0138/98 LEI Nº 8.246",
+ "ementa": "Denomina Rua Irmão Ângelo Menegat um Togradouro publico localizado no Bairro Protásio Alves.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga O paragrafo 3º, do art. 77 da Lei Organica, que a Camara Municipal de Porto Alegre aprovou e eu promul- go a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 11 de de-\nzembro de 1998.\nLUIZ BRAZ,\n, Presidente.\nRegistre-se e publique-se: ad\nne DOPA: 17-12-98\na (ACI PÁG. : 07\nAut) [ut dei PROCESSO Nº 1.064890.98. 8\nJUAREZ PINHEIRO,\nx A .\n1º Secretario.\n/IL\nMod 9",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Irmão Ângelo Menegat o logradouro publico localizado no Loteamento Vila Safira, no Bairro Protásio Alves, nos termos da Lei Complementar nº 320, de 02 de maio de 1994."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterao, abaixo do nome, os seguintes dizeres: Religioso e Educador Lassalista."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrario."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.936,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "idSapl": 30350,
+ "rotulo": "Lei municipal nº 8.457, de 07 de janeiro de 2000",
+ "sha256Origem": "b04fd3b4fa5533adb3275bde494b2658d6ac778bda454e44c84236d8691ef838",
+ "estruturadoEm": "2026-12-07T06:29:08.506Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8457",
+  "ano": "2000",
+  "data": "2000-01-07",
+  "epigrafe": "LEI Nº 8457",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Determina a numeração das paradas de ônibusdo sistema municipal de transporte coletivo urbano.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 07 de janeiro de 2000.\nRaul Pont,\nPrefeito.\nMauri Cruz,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica determinada a numeração das paradas deônibus dosistema municipal de transporte coletivo urbano, localizadas nas vias arteriais ecoletoras, exceto das paradas localizadas nos corredores de ônibus, observado o dispostonesta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica igualmente determinado que deverá ser afixada placade identificação da parada de ônibus no referido ponto, em local visível,com o seunúmero respectivo, o nome da via pública e o Código de Endereçamento Postal (CEP)."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Poder Executivo Municipal regulamentará esta Lei noprazo de 180 (cento e oitenta) dias, a partir da data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.967,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

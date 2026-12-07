@@ -1,0 +1,61 @@
+{
+ "idSapl": 30193,
+ "rotulo": "Lei municipal nº 8.394, de 25 de novembro de 1999",
+ "sha256Origem": "2829adcf1907b380f7972ed9d72f2f609976962adc6c9fb0c00d6c702caf7fd4",
+ "estruturadoEm": "2026-12-07T06:29:08.624Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8394",
+  "ano": "1999",
+  "data": "1999-11-25",
+  "epigrafe": "LEI Nº 8394",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Esquina da Comunicaçãoa confluênciada Rua Caldas Júnior com a Rua dos Andradas, no centro de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 25 de novembro de 1999.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado \"Esquina da Comunicação\" ologradouro composto pela confluência da Rua Caldas Júnior com a Rua dos Andradaslocalizado no centro de Porto Alegre."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A placa denominativa conterá, abaixo do nome, os seguintesdizeres: “Marco das Comunicações no Rio Grande do Sul\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.95,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

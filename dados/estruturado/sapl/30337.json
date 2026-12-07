@@ -1,0 +1,61 @@
+{
+ "idSapl": 30337,
+ "rotulo": "Lei municipal nº 8.452, de 04 de janeiro de 2000",
+ "sha256Origem": "244d54e7036421ce108faa3afcad349e686e395c3de81f9ae1f841bde49893d6",
+ "estruturadoEm": "2026-12-07T06:29:08.513Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8452",
+  "ano": "2000",
+  "data": "2000-01-04",
+  "epigrafe": "LEI Nº 8452",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Euclides Triches umpúblico localizado no Bairro Jardim Carvalho.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 04 de janeiro de 2000.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Euclides Triches o logradouro públicolocalizado no Loteamento General Bento Gonçalves, no Bairro Jardim Carvalho, conhecidoatualmente como Rua 2721, nos termos da Lei Complementar nº 320, de 02 demaio de 1994."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintesdizeres: “Ex-Governador do Estado\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.951,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "idSapl": 30052,
+ "rotulo": "Lei municipal nº 8.339, de 10 de setembro de 1999",
+ "sha256Origem": "1a518599c7065fa40a77ec88cbb8fb0d70148495b01e23a3d1e5bff03a192672",
+ "estruturadoEm": "2026-12-07T06:29:08.675Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8339",
+  "ano": "1999",
+  "data": "1999-09-10",
+  "epigrafe": "LEI Nº 8339",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Gervazio Braga Pinheiro umlogradouro público localizado na Vila Panorama, Lomba do Pinheiro.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de setembro de 1999.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Gervazio Braga Pinheiroo logradouropúblico localizado na Vila Panorama, Lomba do Pinheiro, atualmente conhecido como RuaTriunfo, nos termos da Lei Complementar nº 320, de 02 de maio de 1994, alterada pelasLeis Complementares nº 384, de 04 de setembro de 1996, e nº 412, de 24 demarço de1998."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintes dizeres: um dos primeiros moradores da rua."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.957,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

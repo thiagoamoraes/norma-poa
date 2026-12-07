@@ -1,0 +1,77 @@
+{
+ "idSapl": 27788,
+ "rotulo": "Lei municipal nº 7.502, de 27 de setembro de 1994",
+ "sha256Origem": "d4387ee5f192410520f9363648035411f0e2dd9ffd75738b0d82ea2c4bf44a8f",
+ "estruturadoEm": "2026-12-07T06:29:09.115Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7502",
+  "ano": "1994",
+  "data": "1994-09-27",
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "V pec UN ÉRA Pee EA BI = 150 LEI Nº 7502 159 Denomina Rua Norberto Jung um lo- ——— gradouro publico, localizado no Bairro Sarandi.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Camara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Norberto Jung o atual logradouro publico conhecido como Rua \"10!\", localizado no Loteamento Parque Residencial Malcon, no Bairro Sarandi."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterao, abaixo do nome, os seguintes dizeres: \"As do automobilismo\","
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário. x PREFEITURA MUNICIPAL DE PORTO ALEGRE, 27 de setembro de 1994. Secretário do Planejamento Municipal. Regi dl Da se, lvarez, cesto ario do veriio Municipal. ve L J /RR PUBLICAÇÃO REPUBLICAÇÃO w | PROCESSO lala | RUBRICA FONTE DATA PAG [FONTE DATA PAG QOE | 28-9-94 P7 W) ACMA MOD GM 28"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.918,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "idSapl": 28124,
+ "rotulo": "Lei municipal nº 7.639, de 11 de julho de 1995",
+ "sha256Origem": "27100cdaf69a3820f646d969ab50c2bb0ee7bbe3c05fd4e7328ea690eaefdf1b",
+ "estruturadoEm": "2026-12-07T06:29:08.987Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "I/POC\".2s6.o/rv",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "P~CT rf~/rY' l1a     \"I Cria Função regida pela Consolidação das Leis do Trabalho, pertencente ao Quadro Celetista em Extinção na Administração Centralizada do Municipio e dá outras providências.",
+ "preambulo": "o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei: Art. lº - Fica criada a função celetista de AUXILIAR TÉCNICO, regida pela Consolidação das Leis do Trabalho, que passa a integrar o Quadro Celetista em Extinção, cujas atribuições e salário encontram-se definidos no Anexo desta Lei.",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O servidor detentor da função criada pela presente Lei reger-se-á pelas normas estabelecidas na Consolidação das Leis do Trabalho."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica o Chefe do Executivo Municipal autorizado a abrir créditos adicionais necessários à cobertura das despesas decorrentes da presente Lei. L                                           ~ I ll~"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação,    retroagindo  seus efei tos a contar de 11 de julho de 1979."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se   as disposições   em contrário. Tarso Genro, Prefeito. Luiz Alberto Rodrigues, Secretário Municipal de Administração. e-se. Raul Pont, Secretário    do L ti5 Função: AUXILIAR TÉCNICO Grupo: Apoio à Administração Nlvel: 07 (sete) a) Descrição Sintética: fazer contatos, por determinação da chefia, com outros órgãos do serviço público ou entidades particulares em assunto de interesse do órgão; auxiliar no trabalho de aperfeiçoamento e implantação de rotina; datilografar pequenos expedientes do órgão. b) Descrição Analitica: receber, informar e encaminhar o público aos órgãos competentes solucionando pequenos problemas; atender chamadas telefônicas prestando informações e anotando recados; registrar as visitas e os telefonemas atendidos, anotando dados pessoais para possibilitar o controle dos atendimentos diários; participar de exposições, seminários e outros eventos, realizando atendimento ao público e autoridades; operar terminais telefônicos; fazer contatos, por determinação da chefia, com outros órgãos do serviço público ou entidades particulares em assunto de interesse do órgão; afixar avisos, editais e outros informes de interesse público; receber e encaminhar sugestões e reclamações das pessoas que atender; auxiliar no trabalho de aperfeiçoamento e implantação de rotina; datilografar expedientes simples do órgão; executar tarefas afins. b) Especial: exerclcio da função poderá exigir a prestação de serviço à noite, sábados, domingos e feriados, sujeito a plantões, trabalho externo, uso de uniforme fornecido pelo Municlpio e atendimento ao público. I I I I L I                                        116 t SALÁRIO BÁSICO DA FUNÇÃO CELETISTA DE AUXILIAR TÉCNICO - EM EXTINÇÃO L"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.985,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art52"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art62"
+    }
+   ]
+  }
+ }
+}

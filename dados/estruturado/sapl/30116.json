@@ -1,0 +1,75 @@
+{
+ "idSapl": 30116,
+ "rotulo": "Lei municipal nº 8.362, de 19 de outubro de 1999",
+ "sha256Origem": "d26b90b4ec950dc7c4fc20848e5dff61b5b0878fe3ee682bcfedf374dee8c4c3",
+ "estruturadoEm": "2026-12-07T06:29:08.653Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8362",
+  "ano": "1999",
+  "data": "1999-10-19",
+  "epigrafe": "LEI Nº 8362",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Autoriza a abertura de créditosespeciais, noExecutivo Municipal, no valor de R$ 1.218.000,00, e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 19 de outubro de 1999.\nRaul Pont,\nPrefeito.\nAndré Passos,\nCoordenador-Geral do GAPLAN.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica autorizada a abertura de créditos especiais naSecretaria Municipal de Saúde, no valor de R$ 1.218.000,00 (um milhão, duzentos edezoito mil reais), destinados à instalação de uma Unidade de Terapia IntensivaPediátrica de Trauma no Hospital de Pronto Socorro, sob a seguinte classificaçãoorçamentária:SECRETARIA MUNICIPAL DE SAÚDE1803.13754281.18105-Instalação de Unidade1804.13754281.18106-Instalação de Unidade"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Servirão de recursos para cobertura dos créditosespeciais autorizados pelo artigo anterior:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "o repasse decorrente do contrato celebrado entre a Prefeitura Municipal de PortoAlegre e a União, através do Ministério da Saúde, representado pelo Bancodo Brasil,no valor de R$ 924.000,00 (novecentos e vinte e quatro mil reais);"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "A redução da dotação orçamentária abaixo discriminada do orçamentoSECRETARIA MUNICIPAL DE SAÚDE1804.18226-Pagamento aos Prestadores Públicos3132.02-Outros Serviços e Encargos-FMS R$ 294.000,00"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 5,
+   "cobertura": 0.977,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

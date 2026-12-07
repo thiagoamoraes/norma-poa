@@ -1,0 +1,69 @@
+{
+ "idSapl": 27382,
+ "rotulo": "Lei municipal nº 7.377, de 06 de dezembro de 1993",
+ "sha256Origem": "8a94f5c10959f292d440ee00eaa344552a3a4b73015da940349d867010724f8a",
+ "estruturadoEm": "2026-12-07T06:29:09.259Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7377",
+  "ano": "1993",
+  "data": "1993-12-06",
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Prec 22 (1/$3 º pre (4/89 o 8 LEI Nº 7377 Denomina Rua Engº? Alberto Henrique Kruse um logradouro publico locali zado no Bairro Farrapos.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Camara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 06 de dezem\nbro de 1993.\nTarso Genro,\nPrefeito.\nEstilac Xavier,\nSecretario Municipal de Obras e Viação.\nReg o e\nRaul Pont,\nsecretario do Governo Municipal.\nL =\n( PUBLICACÃO REPUBLICAÇÃO ul\n- FROCESSO ala | RUBRICA\n/ EFC . FONTE DATA PÁG |FONTE DATA PAG\nq EA DUANCEN NO TA NR |",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Engº? Alberto Herrique Kruse a Rua \"A-P' (0641), localizada no Loteamento Castelo Branco, no Bairro Farrapos."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: \"Dedicado servidor municipal\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicaçao."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrario."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.919,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

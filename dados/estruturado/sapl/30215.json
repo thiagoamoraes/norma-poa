@@ -1,0 +1,62 @@
+{
+ "idSapl": 30215,
+ "rotulo": "Lei municipal nº 8.401, de 02 de dezembro de 1999",
+ "sha256Origem": "4885b1561339b014d45393df280b31ee80d1378dff230687998d114f3ab464dd",
+ "estruturadoEm": "2026-12-07T06:29:08.614Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8401",
+  "ano": "1999",
+  "data": "1999-12-02",
+  "epigrafe": "LEI Nº 8401",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera o art. 7º da Lei nº 7969,janeiro de 1997, que disciplina o uso de caçambas estacionárias ou“containers” de entulhos na via pública e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 02 de dezembro de 1999.\nRaul Pont,\nPrefeito.\nMauri Cruz,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Acrescenta §§ 2º e 3º ao art. 7º da Lei nº 7969, de21 de janeiro de 1997, passando o atual parágrafo único para §1º, com as seguintesredações:",
+   "blocoDeAlteracao": "“Art. 7º - ...\n...\n§2º - Os veículos citados no ‘caput’ deste artigo deverão ternão superior a 10 (dez) anos.\n§3º - Os veículos deverão ser vistoriados pelo órgão do Poder Público Municipal,semestralmente.”"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Executivo Municipal regulamentará esta Lei180 dias, a partir da data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.97,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "idSapl": 29415,
+ "rotulo": "Lei municipal nº 8.172, de 15 de junho de 1998",
+ "sha256Origem": "73a4031a0f8c2e5e37f79b4622dfd078cad372b922a4aab8edb12bc8ae08db77",
+ "estruturadoEm": "2026-12-07T06:29:08.832Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8172",
+  "ano": "1998",
+  "data": "1998-06-15",
+  "epigrafe": "LEI Nº 8172",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Adapta o Plano Classificado de Cargos dos FuncionáriosnoDepartamento Municipal de Água e Esgotos à Lei nº 6309, de 28 de dezembrode1988.",
+ "preambulo": "O PREFEITOMUNICIPAL DE PORTO ALEGRE. Faço saber que aCâmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 15 de junho de 1998.\nJosé Fortunati\nPrefeito emexercício.\nCezar Alvarez,\nSecretárioMunicipal de Administração.\nRegistre-se e publique-se.\nRicardo Zamora,\nSecretário do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Acresce§§ 1º e 2º ao artigo 48 da Lei nº 6203, de 28 de outubro de 1988, que passa avigorar com a seguinte redação:",
+   "blocoDeAlteracao": "\"Art. 48 - ...\n§ 1º - Poderátambém, ser concedida ao funcionário afiançado que, no exercício das atribuiçõesde sua função, deva pagar ou receber em moeda corrente, a gratificação dequebrade caixa, estabelecida no \"caput\", fixada em 30% (trinta por centro) daremuneração.\n§ 2º - Agratificação de que trata este artigo é incompatível com o Regime EspecialTrabalho de Dedicação Exclusiva.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Avantagem de que cuida esta Lei será incorporada aos proventos de aposentadoriado funcionário, nos termos do artigo 180 da Lei Complementar nº 133, de 31dezembro de 1985."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Asdespesas decorrentes da aplicação desta Lei correrão à conta de dotaçãoorçamentária própria."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Leientra em vigor na data de sua publicação, retroagindo seus efeitos a contar de01-01-98."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

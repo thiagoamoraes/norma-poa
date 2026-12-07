@@ -1,0 +1,136 @@
+{
+ "idSapl": 26997,
+ "rotulo": "Lei municipal nº 7.250, de 18 de maio de 1993",
+ "sha256Origem": "c5fe4c89ebaaf23b00f27281458f291c28d42f119eedb130c87fd8265cc3a418",
+ "estruturadoEm": "2026-12-07T06:29:09.308Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "(",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~o         c.     O~3       ~/?J ?L e;- //i//rS 065 -, Cria a Secretaria  Extraordinária de Captaçio de Recursos e dá outras providências.",
+ "preambulo": "o PREFEITO MUNICIPAL   DE PORTO ALEGRE. Faço saber que a Câmara Municipal       aprovou    e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA      MUNICIPAL   DE PORTO ALEGRE,   18   de    maio\nRaul Pont,\nSecretário    do Governo    Municipal.\nI\n-'   ..   I\nI\nI\nL                                                                                  .J\n/KO",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "É criada, na Administraçio   Centralizada do Municipio,    a Secretaria Extraordinária  de captaçio de    Recursos."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A Secretaria   Extraordinária   de    Captação de Recursos     tem como finalidades:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "planejar e coordenar a captaçio de recursos ex ternos às finanças do Municipio, com vistas ao desenvolvimento    e implementaçio de projetos prioritários e cuja execuçio envolva in vestimentos elevados; 11 - planejar os estudos necessários à criaçio     de uma agência municipal de fomento às atividades produtivas e coordenar as ações de institucionalizaçio  e operaçio deste organismo."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "É criado o Cargo de Secretário        Municipal na Secretaria    Extraordinária de Captaçio de Recursos."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "sio criados os seguintes Cargos em Comis sio e Funções Gratificadas, que passam a integrar o Quadro de Car gos em Comissio e Funções Gratificadas da Administraçio Centrali= zada, constante da Lei n2 6309, de 28 de dezembro de 1988: 02                     Coordenador - CC                             1.1.2.7 02                     Assessor Técnico - CC                        2.1.2.7 02                     Assessor Especialista - CC                   2.1.2.6 02                     Assistente Técnico                           2.1.1.6 01                     Oficial de Gabinete - CC                     2.1.2.4 01                     Chefe de Núcleo                              1.1.1.3 L \"\"f2tJ 066 I"
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "As atribuições definidas no inciso 111 do arte 22 da Lei n2 4050, de 12 de dezembro de 1975, passam a fazer parte da Secretaria Extraordinária   de Captação de Recursos, no pe rlodo de vigência desta Lei.                                      -"
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "A estrutura da Secretaria Extraordinária de Captação   de Recursos será definida através de Decreto. ,       Art. 72 - Fica o ~xecut!vo MuniciEal autorizado     a abrir credi tos adicionais necessarios a instalaça.o e funcionamento da Secretaria criada por esta Lei."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "Fica autorizada a Secretaria Extraordiná ria de Captação de Recursos a utilizar funcionários cedidos das Se cretarias Municipais, Autarquias, Empresas do Município e Funda= ção, para o atendimento de sua finalidade."
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "texto": "Esta Lei entra em vigor na data       de    sua"
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "texto": "Revogam-se      as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 9,
+   "dispositivos": 10,
+   "cobertura": 0.974,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 6,
+    "ate": 39
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art42"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art52"
+    },
+    {
+     "rotulo": "Art. 6º",
+     "naOrigem": "Art62"
+    },
+    {
+     "rotulo": "Art. 7º",
+     "naOrigem": "Art82"
+    }
+   ]
+  }
+ }
+}

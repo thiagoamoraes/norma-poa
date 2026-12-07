@@ -1,0 +1,61 @@
+{
+ "idSapl": 29859,
+ "rotulo": "Lei municipal nº 8.293, de 10 de maio de 1999",
+ "sha256Origem": "0643ce264227119386e9fce0f796e9701916c0a3c89fe7788fe442537086deff",
+ "estruturadoEm": "2026-12-07T06:29:08.748Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8293",
+  "ano": "1999",
+  "data": "1999-05-10",
+  "epigrafe": "LEI Nº 8293",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Largo “35” CTG, “OPioneiro”, o espaço vazio compreendido pela bifurcação da Rua Dr. Salvador Françacom a Av. Ipiranga, no Bairro Jardim Botânico.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de maio de 1999.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Largo “35” CTG, “OPioneiro”, o espaço vazio compreendido pela bifurcação da Rua Dr. Salvador Françacom a Av. Ipiranga, no Bairro Jardim Botânico."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

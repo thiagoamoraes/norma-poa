@@ -1,0 +1,137 @@
+{
+ "geradoEm": "2026-12-07T06:29:19.270Z",
+ "idSapl": 30435,
+ "rotulo": "Lei municipal nº 8.470, de 21 de março de 2000",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8470/2000@2000-03-21",
+   "data": "2000-03-21",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 8470/2000@2023-03-24",
+   "data": "2023-03-24",
+   "fonte": {
+    "idSapl": 45777,
+    "rotulo": "Lei municipal nº 13.405, de 24 de março de 2023"
+   },
+   "comandosAplicados": 3
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica estabelecida a obrigatoriedade da indicação de raçae etnia nas fichas cadastrais dos Órgãos da Administração Municipal de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica estabelecida a obrigatoriedade da indicação de raça, de etnia, de identidade de gênero e de orientação sexual nas fichas cadastrais dos órgãos da Administração Municipal. ..........................................................................................................................................................................................”",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.405/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para os efeitos desta Lei, consideram-se fichas cadastrais osregistros efetuados através de meios eletrônicos ou papel.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Toda pesquisa qualitativa e quantitativa realizada porÓrgãos da Administração Direta e Indireta do Município de Porto Alegre deveráincluir em seus questionários a raça e origem étnica dos pesquisados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Toda pesquisa qualitativa e quantitativa realizada por órgãos da Administração Direta e Indireta do Município de Porto Alegre deverá incluir em seus questionários a raça, a origem étnica, a identidade de gênero e a orientação sexual dos pesquisados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.405/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º-A",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Em caso de óbito ou em outras situações em que o usuário estiver impossibilitado de realizar autodeclaração e não possuir documentos oficiais que atestem a sua identidade de gênero, caberá aos familiares ou responsáveis declará-la.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.405/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 45777,
+    "rotulo": "Lei municipal nº 13.405, de 24 de março de 2023"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

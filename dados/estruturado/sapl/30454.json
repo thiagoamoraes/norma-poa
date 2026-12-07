@@ -1,0 +1,68 @@
+{
+ "idSapl": 30454,
+ "rotulo": "Lei municipal nº 8.472, de 31 de março de 2000",
+ "sha256Origem": "1c050714bcdb537aa0c143ce33c5359957e5a69eae97e15a0630c7b0563e3f21",
+ "estruturadoEm": "2026-12-07T06:29:08.474Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8472",
+  "ano": "2000",
+  "data": "2000-03-31",
+  "epigrafe": "LEI Nº 8472",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre a oficialização doevento“Festa do Divino Espírito Santo” no Município de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 31 de março de 2000.\nRaul Pont,\nPrefeito.\nMargarete Costa Moraes,\nSecretária Municipal da Cultura.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica oficializado como evento do Município ado Divino Espírito Santo”, que passará a integrar o Calendário de Eventos Oficiaisdo Município de Porto Alegre."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O evento de que trata o “caput” deste artigo serácomemorado, anualmente, no dia de Pentecostes."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Município, na medida de suas possibilidades, através deseus órgãos competentes, colaborará anualmente para a realização do evento."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.951,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "idSapl": 29957,
+ "rotulo": "Lei municipal nº 8.323, de 07 de julho de 1999",
+ "sha256Origem": "db91ed07f3573fbb93879309751e211c70fc2aab2fc6ef20e2ce5f7764a67108",
+ "estruturadoEm": "2026-12-07T06:29:08.706Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8323",
+  "ano": "1999",
+  "data": "1999-07-07",
+  "epigrafe": "LEI Nº 8323",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera o inc. VI do §2º e acrescenta inc. IVao §3º do art. 48 da Lei nº 8133, de 12 de janeiro de 1998, que dispõe sobre o Sistemade Transporte e Circulação no Município de Porto Alegre, adequando a legislaçãomunicipal à federal, em especial ao Código de Trânsito Brasileiro, e dá outrasprovidências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 07 de julho de 1999.\nRaul Pont,\nPrefeito.\nMauri Cruz,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterado o inc. VI do §2º do art. 48 da8133, de 12 de janeiro de 1998, que passa a vigorar com a seguinte redação:",
+   "blocoDeAlteracao": "\"VI - procurar prover todas as vias, na ausência de obstáculos naturaisintransponíveis, antieconômicos e situações de risco ao pedestre, com faixas desegurança, preferencialmente, em distâncias não superiores a 100m (cem metros);\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica incluído inc. IV ao §3º do art. 48 da Lei nº 8133,de 12 de janeiro de 1998, com a seguinte redação:",
+   "blocoDeAlteracao": "\"IV - travessias com situações de risco ao pedestre.\""
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.975,
+   "blocosDeAlteracao": 2,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

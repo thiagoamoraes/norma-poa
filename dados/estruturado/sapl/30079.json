@@ -1,0 +1,70 @@
+{
+ "idSapl": 30079,
+ "rotulo": "Lei municipal nº 8.346, de 28 de setembro de 1999",
+ "sha256Origem": "e908d4216e3c08a8a37cac3a3bcfbc3c210a8925415f10fe97b62999e2748979",
+ "estruturadoEm": "2026-12-07T06:29:08.669Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8346",
+  "ano": "1999",
+  "data": "1999-09-28",
+  "epigrafe": "LEI Nº 8346",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dá nova redação aos artigos 1º enº 7404, de 06 de janeiro de 1994, que torna obrigatória a instalação de cestinhas delixo nos ônibus de Porto Alegre e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de setembro de 1999.\nJosé Fortunati,\nPrefeito em exercício.\nMauri Cruz,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Dá nova redação ao art. 1º da Lei nº 7404, de 06 dejaneiro de 1994, que passa a vigorar com a seguinte redação:",
+   "blocoDeAlteracao": "\"Art. 1º - Fica obrigatória a instalação nos ônibus e lotações pertencentesao sistema de transporte coletivo do Município, de recipientes fixos paracoleta de lixo,de metal ou material congênere e em tamanho adequado.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Dá nova redação ao art. 2º da Lei nº 7404, de 06 dejaneiro de 1994, que passa a vigorar com a seguinte redação:",
+   "blocoDeAlteracao": "\"Art. 2º - Os recipientes para a coleta de lixo deverão ficar localizados demaneira a facilitar sua utilização pelos usuários, exigindo-se, no caso dos ônibus, nomínimo, um na parte dianteira e outro na parte traseira dos veículos.\n§1º - Nas lotações serão instalados, no mínimo, um recipiente por veículo.\n§2º - Serão fixadas nos recipientes informações educativas sobre coletademais serviços do Departamento Municipal de Limpeza Urbana - DMLU.\""
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se os artigos 1º e 2º da Lei nº 7404, de 06 dejaneiro de 1994."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.977,
+   "blocosDeAlteracao": 2,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

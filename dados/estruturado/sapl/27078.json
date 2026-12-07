@@ -1,0 +1,63 @@
+{
+ "idSapl": 27078,
+ "rotulo": "Lei municipal nº 7.277, de 09 de julho de 1993",
+ "sha256Origem": "8f2194a1eef00a878f21cadeca2f71c2e8c448e8a1ba9c27a6f9e4079fbb8adf",
+ "estruturadoEm": "2026-12-07T06:29:09.300Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Venda de área de terra situada",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "no Loteamento Industrial da Vi Ia Dona Teodora que o   DEMHAB faz ao DMAE.",
+ "preambulo": "o PREFEITO   MUNICIPAL   DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou     e    eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA       MUNICIPAL   DE PORTO ALEGRE, 09   de julho\nTarso ~\nPrefeito.\nJorge Santos Buchabqui,\nSecretário Municipal de Administração.\ne-se.\nRaul Pont,\nSecretário do Governo    Municipal.\nI\n-r.   I\nI\nI\nL                                                                            .J\nIKO",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Departamento Municipal de Habita ção - DEMHAB, autorizado a alienar ao Departamento Municipal        de Águ~ e Esgotos um im6vel de sua propriedade, avaliado em Cr$ 25.771.581,20   (vinte e cinco milh5es, setecentos e setenta e um mil, quinhentos e oitenta e um cruzeiros e vinte centavos),        com as seguintes confrontaç5es e características: \"Uma área de terras localizada na Av. A.J. Renner, a 72,00m (setenta e dois metros) do cruzamento desta Avenida com a Rua Dona Teodora, com a área de 72.807,88m2    (setentae dois mil, oitocentos e sete metros quadrados e oitenta e oito      centímetros quadrados), fração de um todo maior de 139.224,43m2     (cento e tri~ ta e nove mil, duzentos e vinte e quatro metros quadrados e quarenta e três centímetros quadrados), partindo     desse   ponto      a 72,00m (setenta e dois metros) do referido cruzamento, em        linha reta, na direção leste, em 262,00m     (duzentos e sessenta e dois metros) até chegar à divisa com terras de propriedade de Sibisa S/A, onde segue na direção nordeste em 147,90m (cento e quarenta e sete metros e noventa centímetros) sempre pela divisa       com    a Sibisa S/A, fazendo daí deflexão na direção leste,      em reta     de 25,00m    (vinte e cinco metros), até encontrar o vaIo. Nesse ponto segue pelo dito vaIo na direção norte com 196,70m (cento e no venta e seis metros e setenta centimetros), fazendo ai deflexão na direção noroeste, sempre pelo mesmo vaIo em 206,85m (duzentos e seis metros e oitenta e cinco cent{metros), onde faz deflexão .na direção sul, seguindo em linha reta numa extensão de 333,25m (trezentos e trinta e três metros e vinte e cinco     centímetros), confrontando com im6vel de propriedade do Departamento Municipal de Habitação, defletindo dai novamente, na direção oeste, seguin .do em linha reta de 122,00m (cento e vinte e dois metros),         at~ ~ncontrar O alinhamento da Av. A.J. Renner, onde :::tete na.~~~ 108'73/85 DMAE 099 ção sul, seguindo pelo alinhamento dessa Avenida, em linha   reta de 30,OOm    (trinta  metros),   ai   encontrando o ponto de partida, fechando o perimetro\" (matricula nº 14.734, folha 1 verso, livro 2 - Registro Geral do Cartbrio de Registro de Imbveis    da 41 Zona de Porto Alegre)."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se         as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.983,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

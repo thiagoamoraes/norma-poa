@@ -1,0 +1,76 @@
+{
+ "idSapl": 27797,
+ "rotulo": "Lei municipal nº 7.505, de 29 de setembro de 1994",
+ "sha256Origem": "738dfa02285e8e0f3aa4470f4730dde0bb5ec98d932bf662255662770e6716fd",
+ "estruturadoEm": "2026-12-07T06:29:09.110Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7505",
+  "ano": "1994",
+  "data": "1994-09-29",
+  "epigrafe": "er vem",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "> sanciono a segu douro irregula VET IE NORA PREFEITURA MUNICIPAL DE PORTO ALEGRE eee REGE poe y prt LEI Nº 7505 Denomina Acesso COOHIPA um logradouro irregular, localizado no Bairro Jardim Itu-Sabara.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Camara Municipal aprovou e eu inte Lei: '",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de setem\nTarso“Genro,\n- Prefeito.\nNewton Burmeigster,\nSecretario do Planejamento Municipal.\nublique-se.\nverno Municipal.\n+\nMC EPUBLICAÇÃO\npuBLiCAÇÃO REPU há PROCESSO z z RUBRICA\nFONTE DATA PAG IFONTE DATA PÁG ro\n(DOE |30-9-94 47 U)\nACMA MOF GM 29",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Acesso COOHIPA o lograr atualmente conhecido como Acesso Secundario \"13\", localizado no Conjunto Residencial Sabara, no Bairro Jar- dim Itu-Sabara, de acordo com a Lei Complementar nº 320, de 02 de maio de 1994, rãao, abaixo do tiva dos Indust publicação. bro de 1994. dE Cez lvarez Secre ario /SF"
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas contenome, os seguintes dizeres: \"Homenagem a Cooperariarios”,"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrario."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.962,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    }
+   ]
+  }
+ }
+}

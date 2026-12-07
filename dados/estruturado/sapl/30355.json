@@ -1,0 +1,75 @@
+{
+ "idSapl": 30355,
+ "rotulo": "Lei municipal nº 8.460, de 11 de janeiro de 2000",
+ "sha256Origem": "0194de58ca14d2144a755b8d094b5375c79bce45414bfc6c29f02ff806bfa107",
+ "estruturadoEm": "2026-12-07T06:29:08.503Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8460",
+  "ano": "2000",
+  "data": "2000-01-11",
+  "epigrafe": "LEI Nº 8460",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui a Semana de Prevenção àMunicípio de Porto Alegre e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 11 de janeiro de 2000.\nRaul Pont,\nPrefeito.\nLúcio Barcelos,\nSecretário Municipal de Saúde.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituída a Semana de Prevenção à Hepatite noMunicípio de Porto Alegre."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Fica o evento de que trata o \"caput\" deste artigo realizado no mêsde janeiro."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Fica o Poder Executivo autorizado a promover, durante a Semana deà Hepatite, através de seus órgãos competentes, em praça pública ou nos órgãos desaúde, testes gratuitos para detectar a doença."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Poder Executivo regulamentará esta Lei noprazo de 60(sessenta) dias, a partir da data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 5,
+   "cobertura": 0.963,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

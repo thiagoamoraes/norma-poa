@@ -1,0 +1,68 @@
+{
+ "idSapl": 30109,
+ "rotulo": "Lei municipal nº 8.358, de 14 de outubro de 1999",
+ "sha256Origem": "c59eeebc03596931c1c955356672f5033afc0efc6311d1499a742611c7a39822",
+ "estruturadoEm": "2026-12-07T06:29:08.656Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8358",
+  "ano": "1999",
+  "data": "1999-10-14",
+  "epigrafe": "LEI Nº 8358",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Oficializa, como evento do Município de PortoAlegre, a Corrida pela Vida.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 14 de outubro de 1999.\nRaul Pont,\nPrefeito.\nRejane Penna Rodrigues,\nSecretária Municipal de Esportes, Recreação\ne Lazer.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica oficializada como evento do Município de PortoAlegre, a Corrida pela Vida."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O evento aludido no “caput” deste artigo será realizadoanualmente no segundo domingo do mês de novembro."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O percurso e a inscrição dos participantes da Corridapela Vida serão definidos pela organização do evento, devendo o Municípiocontribuircom a liberação das vias públicas necessárias à sua realização."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.949,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

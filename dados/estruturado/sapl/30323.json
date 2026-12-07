@@ -1,0 +1,61 @@
+{
+ "idSapl": 30323,
+ "rotulo": "Lei municipal nº 8.437, de 30 de dezembro de 1999",
+ "sha256Origem": "bdd2d62301f7b3f33a69dbad362d74c2072c6b6bff1e70e83ad28f619175abe4",
+ "estruturadoEm": "2026-12-07T06:29:08.540Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8437",
+  "ano": "1999",
+  "data": "1999-12-30",
+  "epigrafe": "LEI Nº 8437",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Terezinha Turcato um logradouroirregular localizado no Bairro Rubem Berta.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de dezembro de 1999.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Terezinha Turcato o logradouroirregular, atualmente conhecido como Rua \"9\", do Conjunto Residencial PresidenteCosta e Silva, localizado no Bairro Rubem Berta, nos termos da Lei Complementar nº 320,de 02 de maio de 1994, alterada pela Lei Complementar nº 412, de 24 de março de 1998."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintesdizeres: Jornalista e Escritora Católica."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.956,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

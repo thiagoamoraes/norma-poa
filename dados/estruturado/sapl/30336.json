@@ -1,0 +1,82 @@
+{
+ "idSapl": 30336,
+ "rotulo": "Lei municipal nº 8.451, de 03 de janeiro de 2000",
+ "sha256Origem": "3d17c8aa48b0de5bc83025e92dff2e8cf59669472127afedcb64426ae382986b",
+ "estruturadoEm": "2026-12-07T06:29:08.514Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8451",
+  "ano": "2000",
+  "data": "2000-01-03",
+  "epigrafe": "LEI Nº 8451",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre a oficialização daFeira deArtesanato da Alfândega no Município de Porto Alegre e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 03 de janeiro de 2000.\nRaul Pont,\nPrefeito.\nMilton Pantaleão,\nSecretário Municipal da Produção,\nIndústria e Comércio.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica oficializada, no Município de Porto Alegre, a Feirade Artesanato da Alfândega."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O espaço destinado à Feira compreende o passeio entre asRuas Caldas Júnior e General Câmara no eixo da Rua Sete de Setembro."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "A Feira de Artesanato da Alfândega funcionará no horáriodas 09 às 19 horas."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Fica estabelecido que cada artesão terá o direito ao usode um boxe."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "O executivo regulamentará esta Lei no prazode 120 (centoe vinte dias), a partir da data de sua publicação."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 6,
+   "cobertura": 0.953,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "idSapl": 27736,
+ "rotulo": "Lei municipal nº 7.474, de 30 de agosto de 1994",
+ "sha256Origem": "287f4ebf92140c48425868d9679ac311b9e3e1a90b31f2aba4500d47f90c18e9",
+ "estruturadoEm": "2026-12-07T06:29:09.185Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7474",
+  "ano": "1994",
+  "data": "1994-08-30",
+  "epigrafe": "cris mm",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "veto_derrubado",
+   "baseLegal": "art. 77, § 7º, da Lei Orgânica"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "Mod. 9 - CAMARA MUNICIPAL DE PORTO ALEGRE PROC. Nº 0848/94 AV. LOUREIRO DA SILVA, 255 — FONE *28-6055 PLL Nº 040/94 RIO GRANDE DO SUL F, 13 LEI Nº 7474",
+ "ementa": "Denomina Acesso Jose Finkler um logradouro irregular, localizado no Bairro Jardim Itu-Sabara.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o parágrafo 7º, do art. 77, da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo a se guinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 30 de\nagosto de 1994.\n1º Secretario.\nq” Biblioteca da Câmara Munisin:l da P. etlegra",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Acesso Jose Finkler o logradouro | irregular, atualmente conhecido como Acesso \"3\", localizado no Conjunto Residencial Sabara, no Bairro Jardim Itu-Sabara, de acordo com a Lei Complementar nº 320/94."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterao, abaixo do nome, os seguintes dizeres: \"Antigo morador do bairro\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.958,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,461 @@
+{
+ "geradoEm": "2026-12-07T06:29:19.266Z",
+ "idSapl": 30368,
+ "rotulo": "Lei municipal nº 8.463, de 19 de janeiro de 2000",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8463/2000@2000-01-19",
+   "data": "2000-01-19",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 8463/2000@2001-07-10",
+   "data": "2001-07-10",
+   "fonte": {
+    "idSapl": 31308,
+    "rotulo": "Lei municipal nº 8.744, de 10 de julho de 2001"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica vedada a instalação de Estações de Rádio-Base eequipamentos afins de Telefonia Celular, nas seguintes situações:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "em bens públicos, de uso comum do povo e de uso especial;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "em áreas de parques, praças e verdes complementares, creches, estabelecimentosde ensino formal e centros comunitários;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-III",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "em distância horizontal inferior a 30 (trinta) metros de clínicashospitais, contados do eixo da torre ou suporte da antena transmissora à área de acessoou edificação destes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A instalação de ERBs e equipamentos afins nas áreas funcionaisem geral deverão ser precedidas de estudo, caso a caso, através das Secretariascompetentes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-IV",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "em distância horizontal inferior a 500m (quinhentos metros) de ERBinstalada, contados do eixo da torre da mesma",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.744/2001"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica vedada a instalação de Mini-Estações Rádio-Base(Mini-ERBs) e equipamentos afins de Telefonia Celular, nas seguintes situações:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "em áreas de parques, praças e verdes complementares, creches, estabelecimentos deensino formal e centros comunitários;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "no interior das edificações que abrigam hospitais em geral e centros de saúde.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A instalação de Mini-ERBs, micro-células e equipamentos afins embenspúblicos de uso comum do povo e de uso especial deverá ser precedida de estudo, caso acaso.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A instalação de Mini-ERBs, micro-células e equipamentos afins nasfuncionais em geral deverão ser precedidas de estudo, caso a caso, atravésSecretarias competentes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica ao encargo do Município de Porto Alegre, através deDecreto, regulamentar as condições para a instalação dos equipamentos de que trataesta Lei; o limite máximo em densidade de potência; bem como o limite de potênciairradiada total de antenas transmissoras de radiação eletromagnética não-ionizante,seguindo a orientação das normas adotadas pela comunidade européia sobre a",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Nestas freqüências de telefonia celular, a densidademáxima depotência é dada pela relação f/200, onde \"f\" é a freqüência em MHz, e oresultado é dado em Watts por metro quadrado (W/m²).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Estudo de Viabilidade Urbanística (EVU) será apreciadopelo Conselho Municipal do Plano Diretor de Desenvolvimento Urbano (CMPDDU), nos aspectosurbanísticos e paisagísticos, vinculado ao Plano de Instalação e Expansãode todo osistema.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "No pedido de exame do Estudo de Viabilidade Urbanística (EVU), aempresa de telefonia deverá apresentar laudo técnico assinado por físico ou engenheiroda área de radiação não-ionizante, com a devida Anotação de ResponsabilidadeTécnica, contendo as características das instalações e estimativas de densidade depotência nos locais onde possa haver público ou passíveis de ocupação e indicaçãode respectivas distâncias de segurança ao risco de exposição ao público.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As empresas de telefonia, após aprovação doEVU,deverão requerer licenciamento junto à Secretaria Municipal de Obras e Viação (SMOV),anexando compromisso de contratação de seguro contra terceiros e demais documentos aserem definidos pelo Município de Porto Alegre através de Decreto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-unico",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Deverá o interessado comunicar à Secretaria MunicipalViação (SMOV) a conclusão da instalação da ERB ou micro-célula para verificar seestá em conformidade com o licenciado.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O controle das radiações eletromagnéticasnão-ionizantes e a emissão de licença ambiental serão de responsabilidadedaSecretaria Municipal do Meio Ambiente (SMAM), que exigirá medições em periodicidade aser estabelecida pelo Município de Porto Alegre por Decreto, no mínimo, anuais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-1",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A avaliação das radiações deverá conter medições dos níveis dedensidades de potências, com médias calculadas, em qualquer período de 06(seis)minutos, em situação de pleno funcionamento da ERB, ou seja, quando estiver com todos oscanais em operação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-2",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A densidade de potência deverá ser medida com equipamento, calibrado peloINMETRO, que considere as potências em diferentes freqüências.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-3",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Por ocasião da liberação para funcionamento a SMAM exigirá laudoradiométrico teórico elaborado por físico ou engenheiro com atribuições para talatividade com a correspondente Anotação de Responsabilidade Técnica, no qual deveráconstar estimativa dos níveis máximos de densidade de potência em locais onde possahaver público e de acordo com as recomendações adotadas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As antenas poderão ser colocadas em funcionamento somenteapós as devidas licenças ambientais terem sido concedidas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O licenciamento poderá ser cancelado a qualquer tempo secomprovado prejuízo ambiental e/ou sanitário relacionado com o equipamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As ERBs, Mini-ERBs e micro-células, ou equipamentos afins,que estiverem instalados em desconformidade com esta Lei, deverão adequar-se à mesma, noprazo de 180 dias, contados de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As penalidades aplicáveis em decorrência deprocedimentosque estiverem em desacordo com as recomendações ambientais e sanitárias são ascontidas nas Leis Complementares nºs 12, de 07 de janeiro de 1975, 65, de22 de dezembrode 1981, e 284, de 27 de outubro de 1992.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Poder Executivo regulamentará esta Lei noprazo de 90(noventa) dias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

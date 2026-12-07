@@ -1,0 +1,89 @@
+{
+ "idSapl": 28464,
+ "rotulo": "Lei municipal nº 7.783, de 18 de abril de 1996",
+ "sha256Origem": "d7325942ede3b95e929a89182996ed8ae6690b0e2f873845a6f57914c8da3de4",
+ "estruturadoEm": "2026-12-07T06:29:08.893Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7783",
+  "ano": "1996",
+  "data": "1996-04-18",
+  "epigrafe": "LEI N.º 7783, de 18 de abril de 1996.",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Cria a Mostra de Arte da PessoaPortadora deDeficiências e dá outras providências.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o parágrafo 3º, do artigo 77, daLei Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 18 de abril de 1996.\nISAAC AINHORN,\nPresidente.\nRegistre-se e publique-se:\nFERNANDO ZÁCHIA,\n1º Secretário.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica criada a mostra de arte das pessoas portadoras dedeficiências na cidade de Porto Alegre."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "A Mostra de Arte conterá, entre outros “stands”, com: feira de artesanato; venda de artigos doados; apresentações artísticas; exposição e debates sobre a questão das pessoas portadoras de deficiências."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "A Mostra de Arte será realizada semestralmente e se localizará em áreascentrais da cidade que contenham sensível concentração de pessoas."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Executivo Municipal estabelecerá normas ecoordenará aorganização da feira, convidando as entidades que trabalham na linha auxiliar e derepresentação das entidades afins para atuar na Mostra."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Executivo Municipal regulamentará esta lei60 (sessenta) dias, a partir da data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 7,
+   "cobertura": 0.95,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

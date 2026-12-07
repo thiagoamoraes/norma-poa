@@ -1,0 +1,61 @@
+{
+ "idSapl": 30213,
+ "rotulo": "Lei municipal nº 8.399, de 02 de dezembro de 1999",
+ "sha256Origem": "1eaec45792a9f9b73bb9488030371849e7c584a5e06935e8c8b9e375936c399d",
+ "estruturadoEm": "2026-12-07T06:29:08.617Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8399",
+  "ano": "1999",
+  "data": "1999-12-02",
+  "epigrafe": "LEI Nº 8399",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Praça Januario Pereirada Costa umlogradouro irregular localizado no Bairro Santa Tereza.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 02 de dezembro de 1999.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Praça Januario Pereira da Costa ologradouro irregular, atualmente conhecido como Praça 40, localizado no Bairro SantaTereza, nos termos da Lei Complementar nº 320, de 02 de maio de 1994, alterada pela LeiComplementar nº 412, de 24 de março de 1998."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintesdizeres: “Líder Comunitário e Sindical\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.955,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,484 @@
+{
+ "geradoEm": "2026-12-07T06:29:12.212Z",
+ "idSapl": 29460,
+ "rotulo": "Lei municipal nº 8.192, de 17 de julho de 1998",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8192/1998@1998-07-17",
+   "data": "1998-07-17",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 8192/1998@2003-06-03",
+   "data": "2003-06-03",
+   "fonte": {
+    "idSapl": 32529,
+    "rotulo": "Lei municipal nº 9.133, de 03 de junho de 2003"
+   },
+   "comandosAplicados": 7
+  },
+  {
+   "indice": 2,
+   "id": "l 8192/1998@2006-06-06",
+   "data": "2006-06-06",
+   "fonte": {
+    "idSapl": 34327,
+    "rotulo": "Lei municipal nº 9.992, de 06 de junho de 2006"
+   },
+   "comandosAplicados": 4
+  },
+  {
+   "indice": 3,
+   "id": "l 8192/1998@2011-01-18",
+   "data": "2011-01-18",
+   "fonte": {
+    "idSapl": 37123,
+    "rotulo": "Lei municipal nº 11.037, de 18 de janeiro de 2011"
+   },
+   "comandosAplicados": 6
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam as agências bancárias, no âmbito do Município, obrigadas a colocar à disposição dos usuários pessoal suficiente, no Setor de Caixas, para que o atendimento seja efetivado em tempo razoável.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para os efeitos desta Lei, entende-se como tempo razoável para atendimento: . E - até 30 (trinta) minutos em dias normais; . KH - até 45 (quarenta e cinco) minutos em véspera ou após feriados prolongados; HI - até 30 (trinta) minutos nos dias de pagamentos dos funcionários públicos municipais, | ] ] cipais, estaduais e federais. $ 1º. Os bancos ou suas entidades re presentativas informarão ao egado de fazer cumprir esta Lei as datas mencionadas nos incisos II e III. $ 2º. O tempo máximo de atendimento referido nos incisos LH e Hl leva em consideraçã [ l l rmal das atividades bancárias mto » tais como energia, telefonia e transmissão de dados. | DA 20.07. R - CÂMARA EmUNICIPAL DE PORTO ALEGRE mr NO o Àv. LOUREIRO DA SILVA, 255 — FONE 228-6055 | PROC. Nº 0841/98 RIO GRANDE DO SUL P.L.L. Nº 027/98 -2- te too",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "até 15 (quinze) minutos em dias normais;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.992/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "até 20 (vinte) minutos em véspera ou após feriados prolongados e em diasde pagamentos de funcionários públicos municipais, estaduais e federais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.992/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Os bancos ou suas entidades representativas informarão ao órgão encarregadode fazer cumprir esta Lei as datas mencionadas no inc. II deste artigo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.992/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "O tempo máximo de atendimento referido nos incs. I e II leva em consideraçãoo fornecimento normal dos serviços essenciais à manutenção do ritmo normalatividades bancárias, tais como energia, telefonia e transmissão de dados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.992/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º-A",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Ficamas agências bancárias obrigadas a fornecer ao usuário de seus serviços senhaidentificada para atendimento, contendo impressos, mecânica ou eletronicamente, a data eo horário de sua emissão e a comprovação de efetivo atendimento do usuário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.037/2011"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/par-unico",
+   "pai": "art-2-A",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Asenha referida no ‘caput’ deste artigo deverá ser fornecida gratuitamente,ficando vedada a cobrança, sob qualquer título, de valor correspondente aofornecimento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.037/2011"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As agências bancárias têm o prazo de 60 (sessenta) \" dias, a contar da data da publicação desta Lei, para adaptarem-se às suas disposições.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O não- -cumprimento das disposições desta Lei sujeitará o infrator às seguintes punições: o",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O não-cumprimento das disposições desta Lei sujeitará osinfratoresàs seguintes punições:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.133/2003"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "advertência; |",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "multa de 2.000 UFIRs (duas mil Unidades Fiscais de Referência);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.133/2003"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-II",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "multa de 200 (duzentas) UFIRs (Unidades Fiscais de Refe- rência); HI - multa de 400 (quatrocentas) UFIRs (Unidades Fiscais de Referência), até a 5º (quinta) reincidência; |",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "multa de 4.000 UFIRs (quatro mil Unidades Fiscais de Referência) atéa 3a(terceira) reincidência;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.133/2003"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-III",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "suspensão do Alvará de Funcionamento, após a > (quinta) reincidência.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "suspensão do Alvará de Funcionamento, após a 3a (terceira) reincidência",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.133/2003"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As denúncias dos munícipes, devidamente | comprovadas, deverão ser encaminhadas à Secretaria Municipal da Produção, Indústria e Comércio (SMIC), órgão municipal encarregado de zelar pelo cumprimento desta Lei, concedendo-se direito de defesa ao Banco denunciado.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-1",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "VETADO.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.133/2003"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-2",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2°",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "O órgão fiscalizador do Município, além de apurar de forma célere asdenúncias recebidas, deverá realizar, com assiduidade, verificação direta,agências bancárias, do efetivo cumprimento desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.133/2003"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-3",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3°",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "VETADO",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 9.133/2003"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5-B",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º-B",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Ficamas agências bancárias obrigadas a divulgar, em mural ou cartaz visíveis aocom dimensões mínimas de 60cm (sessenta centímetros) de altura por 50cm (cinquentacentímetros) de largura:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.037/2011"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5-B/inc-I",
+   "pai": "art-5-B",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "o tempo máximo de espera para atendimento;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.037/2011"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5-B/inc-II",
+   "pai": "art-5-B",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "o endereço e o número de telefone do órgãomunicipal fiscalizador desta Lei; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.037/2011"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5-B/inc-III",
+   "pai": "art-5-B",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "o número desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.037/2011"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se as disposições em contrário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 32529,
+    "rotulo": "Lei municipal nº 9.133, de 03 de junho de 2003"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 37123,
+    "rotulo": "Lei municipal nº 11.037, de 18 de janeiro de 2011"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

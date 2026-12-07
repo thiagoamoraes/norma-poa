@@ -1,0 +1,75 @@
+{
+ "idSapl": 30108,
+ "rotulo": "Lei municipal nº 8.357, de 13 de outubro de 1999",
+ "sha256Origem": "b2756984c98421e16f2e52fa298ba12b6cddbe96b6776d4211c6701948b22021",
+ "estruturadoEm": "2026-12-07T06:29:08.658Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8357",
+  "ano": "1999",
+  "data": "1999-10-13",
+  "epigrafe": "LEI Nº 8357",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre a utilização de adesivos nosveículos de transporte individual de passageiros (táxis).",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de outubro de 1999.\nRaul Pont,\nPrefeito.\nMauri Cruz,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica permitida a utilização de adesivo nos veículos detransporte individual de passageiros (táxis) do sindicato da categoria emque o motoristaprofissional é filiado."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "O adesivo referido no “caput” não poderá ter mais de 120 cm²(cento e vinte centímetros quadrados)."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "A mensagem divulgada no adesivo referido no “caput” será somenteinstitucional."
+  },
+  {
+   "id": "art-1/par-3",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "texto": "O adesivo referido no “caput” deverá ser colocado junto ao adesivoobrigatório da Secretaria Municipal dos Transportes (SMT)."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 5,
+   "cobertura": 0.969,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

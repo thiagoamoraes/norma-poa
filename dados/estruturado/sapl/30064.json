@@ -1,0 +1,54 @@
+{
+ "idSapl": 30064,
+ "rotulo": "Lei municipal nº 8.341, de 22 de setembro de 1999",
+ "sha256Origem": "a1ff11bcf19830d0797e90ca554698b26409af9bf3e6f724e0ea959107d74021",
+ "estruturadoEm": "2026-12-07T06:29:08.674Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8341",
+  "ano": "1999",
+  "data": "1999-09-22",
+  "epigrafe": "LEI Nº 8341",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Declara de Utilidade Pública A SociedadeBeneficente Afro-Brasileira Reino de Ogum e Mãe Jurema.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de setembro de 1999.\nRaul Pont,\nPrefeito.\nJosé Clóvis de Azevedo,\nSecretário Municipal de Educação.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarada de Utilidade Pública, nos termos da Lei nº2926, de 12 de julho de 1966, a Sociedade Beneficente Afro-Brasileira Reino de Ogum e MãeJurema."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

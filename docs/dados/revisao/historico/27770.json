@@ -1,0 +1,277 @@
+{
+ "geradoEm": "2026-12-07T06:29:11.952Z",
+ "idSapl": 27770,
+ "rotulo": "Lei municipal nº 7.494, de 15 de setembro de 1994",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 7494/1994@1994-09-15",
+   "data": "1994-09-15",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 7494/1994@2023-03-20",
+   "data": "2023-03-20",
+   "fonte": {
+    "idSapl": 45699,
+    "rotulo": "Lei municipal nº 13.400, de 20 de março de 2023"
+   },
+   "comandosAplicados": 7
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "É obrigatória,  nas agências e postos de serviços bancários, a instalação de porta eletrônica de segurança individualizada  em todos os acessos destinados ao público.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Ficam as agências e os postos de serviços bancários em que haja cofre, guarda ou movimentação de numerário obrigados a instalar porta eletrônica de segurança individualizada na forma de porta giratória ou de sistema de eclusa.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.400/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A porta a que se refere este artigo deverá entre outras,   obedecer às seguintes caracteristicas técnicas: a) equipada com detector de metais; b) travamento e retorno automático; c) abertura ou janela para entrega, ao vigilante, do metal detectado; d) vidros laminados e resistentes ao impacto de projéteis oriundos de armas de fogo até calibre 45.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.400/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A exigência contida neste artigo poderá ser dispensada para uma ou mais agências ou postos de serviço, pela autoridade competente, com base em parecer técnico.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 13.400/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-3",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As fachadas das agências e postos de serviços bancários   deverão ser condizentes  com o equipamento  de segurança de que trata este artigo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-4",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "A obrigatoriedade de que trata o caput deste artigo não se aplica:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.400/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-4/inc-I",
+   "pai": "art-1/par-4",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "VETADO; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.400/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-4/inc-II",
+   "pai": "art-1/par-4",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "aos Postos de Atendimento (PA) e Postos de Atendimento Eletrônico (PAE).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.400/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-5",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 5º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "As agências dispensadas do uso de porta giratória deverão manter sistema de monitoramento ininterrupto em regime de 24 (vinte e quatro) horas por 7 (sete) dias semanais, bem como alarme.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.400/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O estabelecimento bancário que infringir    o disposto nesta Lei ficará sujeito às seguintes penalidades: a)advertência: na primeira autuação, o banco será notificado  para que efetue a regl}larização da pendência em até 10 (dez) dias úteis; b) mul ta: persistindo  a infração, será aplicada multa no valor de 10.000 UFMs (dez mil Unidades Financeiras Mupicipais);   se, até 30 (trinta) dias úteis após a aplicação da multa, não houver regularização     da situação, será aplicada uma segunda multa no valor de 20.000 UFMs (vinte mil Unidades Finan- ~iras   Municipais);                                               ~ 1°0  \\) r                                                                             2 1 c) interdição:  se, após 30 (trinta) dias úteis da aplicação da segunda multa, persistir a infração, o Município procederá à interdição do estabelecimento bancár~o.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Sindicato dos Empregados em Estabelecimentos    Bancários de Porto Alegre poderá representar junto ao Município contra o(s) infrator(es) desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os estabelecimentos  bancários terão um prazo de até 120 (cento e vinte) dias, a contar da aplicação desta Lei, para instalar o equipamento exigido no art. 12 desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se       as disposições   em contrário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 45699,
+    "rotulo": "Lei municipal nº 13.400, de 20 de março de 2023"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

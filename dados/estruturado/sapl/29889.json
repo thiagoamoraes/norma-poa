@@ -1,0 +1,62 @@
+{
+ "idSapl": 29889,
+ "rotulo": "Lei municipal nº 8.303, de 27 de maio de 1999",
+ "sha256Origem": "4ad91dba1c436b3a511525205707647137aee456264e08408fa3cc5035363954",
+ "estruturadoEm": "2026-12-07T06:29:08.739Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8303",
+  "ano": "1999",
+  "data": "1999-05-27",
+  "epigrafe": "LEI Nº 8303",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera a redação do art. 6º da Lei nº 2312,de 15 de dezembro de 1961, que criou o Departamento Municipal de Água e Esgotos.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 27 de maio de 1999.\nRaul Pont,\nPrefeito.\nCezar Alvarez,\nSecretário Municipal de Administração.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Dá nova redação ao art. 6º da Lei nº 2312, de 15 dedezembro de 1961, conforme segue:",
+   "blocoDeAlteracao": "“Art. 6º - O Cargo de Diretor-Geral é de livre nomeação e demissãoPrefeito, devendo a escolha do titular recair em profissional de nível superior.”"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.962,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

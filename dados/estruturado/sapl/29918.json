@@ -1,0 +1,62 @@
+{
+ "idSapl": 29918,
+ "rotulo": "Lei municipal nº 8.316, de 09 de junho de 1999",
+ "sha256Origem": "7e5318d19672ff33144d061126380c4345d7c2f20eb44dd8f3c2f72323e7f160",
+ "estruturadoEm": "2026-12-07T06:29:08.719Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8316",
+  "ano": "1999",
+  "data": "1999-06-09",
+  "epigrafe": "LEI Nº 8316",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dá nova redação ao §2º do art. 7º da Leinº 3790, de 05 de setembro de 1973, alterada pelas Leis nºs 4002, de 02 de1975; 4160, de 10 de setembro de 1976; 4387, de 29 de dezembro de 1977 e 6556, de 29 dedezembro de 1989, que estabelece normas para a exploração de serviços de táxis e dáoutras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 09 de junho de 1999.\nRaul Pont,\nPrefeito.\nMauri Cruz,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Dá nova redação ao §2º do art. 7º da Lei nº3790, de05 de setembro de 1973, alterada pelas Leis nºs 4002, de 02 de julho de 1975; 4160, de 10de setembro de 1976; 4387, de 29 de dezembro de 1977 e 6556, de 29 de dezembro de 1989,como segue:",
+   "blocoDeAlteracao": "\"Art. 7º - ...\n...\n§2º - Nos casos previstos no parágrafo anterior, para menor, e na alínea\"c\" deste artigo, para viúva e igualmente ao permissionário queestejacadastrado como tal na Secretaria Municipal dos Transportes (SMT) há pelomenos doisanos, tenha mais de 65 anos de idade ou seja impedido de dirigir em razãode problemasfísicos ou psíquicos, devidamente comprovados por laudo médico, será permitido dar oveículo em arrendamento a terceiro, atendidas as seguintes condições:\nI - os impedimentos supra devem ser de caráter permanente;\nII - o arrendamento referido somente poderá ocorrer se o arrendatário for motoristacadastrado na Secretaria Municipal dos Transportes;\nIII - o contrato será formalizado entre o permissionário e o arrendatário, napresença do Sindicato da categoria, e será procedido o registro do mesmo junto àSecretaria Municipal dos Transportes;\n...\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.984,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

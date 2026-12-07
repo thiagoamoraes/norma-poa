@@ -1,0 +1,65 @@
+{
+ "idSapl": 27466,
+ "rotulo": "Lei municipal nº 7.405, de 10 de janeiro de 1994",
+ "sha256Origem": "b1afdd20e3da7c6fa1381b18ab27b2b68b872c699c7b4fd147727e7ec73e95e6",
+ "estruturadoEm": "2026-12-07T06:29:09.245Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7405",
+  "ano": "1994",
+  "data": "1994-01-10",
+  "epigrafe": "LEI Nº 7405, de 10 de janeiro de 1994.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Praça Jardim do Salso -Carneiro Cruz um logradouro público, localizado no Bairro Jardim do Salso.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de janeiro de 1994.\nTarso Genro,\nPrefeito.\nEstilac Xavier,\nSecretário Municipal de Obras e Viação.\nRegistre-se e publique-se.\nSônia Berenice Rosler,\nSecretário do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Praça Jardim do Salso - José Luiz CarneiroCruz a atual praça sem nome, formada pelas Ruas Professor Pedro Santa Helena, GracilianoRamos, Afonso San Marin e São Benetido, no Bairro Jardim do Salso."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Fica autorizda a construção, no local, de um busto emJosé Luiz Carneiro Cruz, líder sindical."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.924,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

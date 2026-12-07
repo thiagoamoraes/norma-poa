@@ -1,0 +1,75 @@
+{
+ "idSapl": 30221,
+ "rotulo": "Lei municipal nº 8.402, de 03 de dezembro de 1999",
+ "sha256Origem": "4f147eac411acb8965040d0f39b91c8a53952a580621f817b00f608cd6db8a4a",
+ "estruturadoEm": "2026-12-07T06:29:08.613Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8402",
+  "ano": "1999",
+  "data": "1999-12-03",
+  "epigrafe": "LEI Nº 8402",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui, no Município de PortoAlegre, o Diada Cidadania e de Luta contra a Discriminação e autoriza o Poder Executivomonumento em homenagem a João Cândido.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 03 de dezembro de 1999.\nRaul Pont,\nPrefeito.\nMargarete Costa Moraes,\nSecretária Municipal da Cultura.\nGerson Almeida,\nSecretário Municipal do Meio Ambiente.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o Dia da Cidadania e de LutaDiscriminação no Município de Porto Alegre, em homenagem a João Cândido, oNegro."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O evento aludido no “caput” deste artigo serácomemorado, anualmente, no dia 22 de novembro."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica o Poder Executivo autorizado a construir monumento emhomenagem a João Cândido no Parque Marinha do Brasil."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Deverá acompanhar o monumento placa com os seguintesdizeres:João Cândido - o Almirante Negro: Herói Popular Gaúcho e Líder da Revoltada Chibata."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 5,
+   "cobertura": 0.944,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

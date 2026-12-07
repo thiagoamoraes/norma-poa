@@ -1,0 +1,68 @@
+{
+ "idSapl": 29737,
+ "rotulo": "Lei municipal nº 8.278, de 15 de janeiro de 1999",
+ "sha256Origem": "3e8a72494bc82367402fb9eff92a9fb167121e6c45cbdba218ae55a88fc9f242",
+ "estruturadoEm": "2026-12-07T06:29:08.796Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8278",
+  "ano": "1999",
+  "data": "1999-01-15",
+  "epigrafe": "LEI Nº 8278",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Largo Alfredo Le Pera opúblico localizado na confluência das Ruas Carlos Trein Filho e Carazinhocom asAvenidas Dr. Nilo Peçanha e Nilópolis, no Bairro Bela Vista.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 15 de janeiro de 1999.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Largo Alfredo Le Pera um logradouropúblico localizado na confluência das Ruas Carlos Trein Filho e Carazinhocom asAvenidas Dr. Nilo Peçanha e Nilópolis, no Bairro Belo Vista, nos termos daComplementar nº 320, de 02 de maio de 1994."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintesdizeres: “Homenagem a Alfredo Le Pera, parceiro do imortal Gardel\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.954,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

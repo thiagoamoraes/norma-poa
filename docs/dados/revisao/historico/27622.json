@@ -1,0 +1,395 @@
+{
+ "geradoEm": "2026-12-07T06:29:11.925Z",
+ "idSapl": 27622,
+ "rotulo": "Lei municipal nº 7.433, de 06 de junho de 1994",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 7433/1994@1994-06-06",
+   "data": "1994-06-06",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 7433/1994@2016-12-26",
+   "data": "2016-12-26",
+   "fonte": {
+    "idSapl": 40986,
+    "rotulo": "Lei municipal nº 12.180, de 26 de dezembro de 2016"
+   },
+   "comandosAplicados": 7
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica criada na Procuradoria—Geral do Município aAssistência Jurídica Municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Assistência Jurídica atuará de forma complementar àDefensoria Pública Estadual, no âmbito do Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Assistência Jurídica Municipal é o órgãoresponsável pela orientação jurídica e a defesa dos direitos individuais eem qualquer esfera ou grau de jurisdição, das pessoas e entidades do Municípiocomprovadamente necessitadas, nas questões atinentes à regularização fundiáriaurbana, devendo, ainda, prestar assistência jurídica criminal aos servidores públicosmunicipais por atos decorrentes do exercício de suas funções.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "A Assistência Jurídica Municipal é o órgão responsável pela:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.180/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "orientação jurídica e defesa dos direitos individuais e coletivos, em qualquer esfera ou grau de jurisdição, de pessoas e entidades do Município de Porto Alegre comprovadamente necessitadas, nas questões atinentes à regularização fundiária urbana;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.180/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "prestação de assistência jurídica criminal aos servidores públicos municipais, por atos decorrentes do exercício de suas funções;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.180/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "prestação de assistência jurídica cível e criminal, judicial e extrajudicial, ao prefeito e ao vice-prefeito, aos titulares de secretarias, autarquias e fundações públicas municipais e aos respectivos substitutos, em demandas decorrentes dos atos praticados em função de suas atribuições constitucionais, legais ou regulamentares, desde que não tenham sido praticados em desconformidade com prévia orientação da Procuradoria-Geral do Município.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.180/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "A assistência jurídica dependerá de requerimento expresso do interessado, nos termos do regulamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.180/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Aplica-se o disposto no inc. III do caput deste artigo aos ex-titulares dos cargos ou das funções referidas, em demandas decorrentes dos atos praticados em função de suas atribuições constitucionais, legais ou regulamentares, desde que não tenham sido praticados em desconformidade com prévia orientação da Procuradoria-Geral do Município.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.180/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "À Assistência Jurídica Municipal compete:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "atuar na defesa dos interesses dos cidadãos e entidades municipaisnecessitados, em questões relativas a regularização fundiária de terrenosurbanos,fornecendo orientação jurídica, promovendo ações, contestando, reconvindoerecorrendo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-II",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "promover, extrajudicialmente, a conciliação das partes em conflitos deinteresses, previstos no inciso anterior antes da propositura da ação;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-III",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "peticionar em juízo criminal, mediante requerimento, os interesses deservidores públicos municipais, em virtude de atos que praticarem no exercício dasfunções do cargo e dos quais não decorra conflito de interesses entre elesMunicípio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-V",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "prestar assistência jurídica cível e criminal, judicial e extrajudicial, ao prefeito e ao vice-prefeito, aos titulares de secretarias, autarquias e fundações públicas municipais e aos respectivos substitutos, em demandas decorrentes dos atos praticados em função de suas atribuições constitucionais, legais ou regulamentares, desde que não estejam em desconformidade com prévia orientação da Procuradoria-Geral do Município.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.180/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ao art. 2º da Lei nº 4120, de 03 de maio de1976, inclui-seo inciso seguinte: \"Art. 2º - ... ... \"XI — orientar e prestar defesa aos direitos individuais e coletivos daspessoas e entidades necessitadas, na forma da lei, em todos os graus de jurisdição, nasquestões atinentes à regularização fundiária urbana, bem como prestar assistênciajurídica criminal aos servidores públicos municipais por atos decorrentesdo exercícioda função.\"",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As especificações da classe de Procurador, do GrupoExecutivo e Assessoramento Superior, constantes da letra \"b\" do Anexo I danº 6309, de 28 de dezembro de 1988, passam a ser as seguintes: \"ATRIBUIÇÕES: \"a) Descrição Sintética: prestar assistência jurídica ao Prefeito e titularesdas repartições municipais; presar orientação jurídica e promover a defesadireitos individuais e coletivos das pessoas e entidades necessitadas; representar oMunicípio judicial e extrajudicialmente. \"b) Descrição Analítica: atuar em qualquer foro ou instancia, em nome doMunicípio, nos feitos em que ele seja autor, réu, assistente ou opoente; efetuar acobrança judicial da dívida ativa; emitir pareceres singulares ou relatarparecerescoletivos; responder consulta sobre interpretações de textos legais de interesse doMunicípio; prestar assistência aos órgãos em assuntos de natureza jurídica; prestarassistência jurídica as pessoas e entidades locais necessitadas, na formada lei, emtodos os graus de jurisdição, nas questões atinentes à regularização fundiáriaurbana, e aos servidores públicos municipais, em juízo criminal, por atosdecorrentes desuas funções; examinar anteprojetos de leis e outros atos normativos; estudar e minutarcontratos, termos de compromisso e responsabilidade, convênios, escrituraselaborar informações e mandados segurança; responsabilizar—se por equipesauxiliares necessárias à execução das atividades próprias do cargo; executar tarefasafins.\"",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam criados 10 (dez) cargos de Procuradorque passam aintegrar a letra \"A\", do Quadro de Cargos de Provimento Efetivo daAdministração Centralizada, no Grupo Executivo e Assessoramento Superior do Anexo I daLei nº 6309, de 28 de dezembro de 1988: DENOMINAÇAO DA CLASSE IDENTIFICAÇÃONº DE CARGOS CÓDIGOREFERENCIAS ProcuradorES—1.28.NSA, B, C, D10",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A fim de garantir a prestação do serviço de assistênciajurídica de que trata esta Lei, o Município poderá celebrar convênio comestabelecimentos de ensino que ministrem curso superior na área de ciências jurídicas esociais, bem como outras instituições que possam prestar serviços necessários aodesempenho das atribuições previstas nesta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Assistência Jurídica Municipal reserva-seo direito derecusar a prestação de assistência jurídica, após prévia averiguação ouavaliação justificada, considerando interesse público municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A estrutura da Assistência Jurídica Municipal seráestabelecida através de Decreto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica o Poder Executivo Municipal autorizadoa abrircréditos adicionais especiais necessários à instalação e funcionamento daAssistência Jurídica Municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se as disposições em contrario.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

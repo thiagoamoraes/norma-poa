@@ -1,0 +1,82 @@
+{
+ "idSapl": 28439,
+ "rotulo": "Lei municipal nº 7.773, de 21 de março de 1996",
+ "sha256Origem": "d2ad59f9eb6a5755c576056fd616109626ccfe9a460e0fcee861f6c13431764f",
+ "estruturadoEm": "2026-12-07T06:29:08.900Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7773",
+  "ano": "1996",
+  "data": "1996-03-21",
+  "epigrafe": "LEI Nº 7773",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre o expurgo de valores da Dívida Ativa.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono aseguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 21 de março de 1996.\nTarso Genro,\nPrefeito.\nArno Augustin Filho,\nSecretário Municipal da Fazenda.\nRegistre-se e publique-se.\nRaul Pont,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado a expurgarAtiva desde que não se encontrem em processo de cobrança executiva, nem parceladas e quenão tenham garantia ou depósito todos os valores lançados:"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "iguais ou inferiores a 4,7512 (quatro vírgula sete mil, quinzentos edoze) UFMs;"
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "iguais ou inferiores a 23,7562 (vinte e três vírgulasete mil,quinhentos e sessenta e dois) UFMs, após o decurso de 5 (cinco) anos;"
+  },
+  {
+   "id": "art-1/inc-III",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "superiores ao fixado no inciso anterior, após o decurso de 10 (dez)anos."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário, especialmente a Leinº 4673, de 10 de dezembro de 1979."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 6,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "geradoEm": "2026-12-07T06:29:19.264Z",
+ "idSapl": 30341,
+ "rotulo": "Lei municipal nº 8.456, de 04 de janeiro de 2000",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8456/2000@2000-01-04",
+   "data": "2000-01-04",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 8456/2000@2004-12-10",
+   "data": "2004-12-10",
+   "fonte": {
+    "idSapl": 33539,
+    "rotulo": "Lei municipal nº 9.642, de 10 de dezembro de 2004"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica denominado Rua Antônio Onofre da Silveira aunificação dos logradouros públicos localizados no Loteamento Barro Vermelho, no BairroRestinga, atualmente conhecidos como Rua 7102 e Rua T.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica denominado Rua Antônio Onofre da Silveira a unificação doslogradouros públicos localizados no Loteamento Barro Vermelho, no Bairro Restinga,atualmente conhecidos como Rua 7102, Rua T e Rua 7142.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.642/2004"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As placas denominativas conterão, abaixo do nome, osseguintesdizeres: Jornalista Emérito.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

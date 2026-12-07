@@ -1,0 +1,659 @@
+{
+ "geradoEm": "2026-12-07T06:29:12.065Z",
+ "idSapl": 28242,
+ "rotulo": "Lei municipal nº 7.690, de 31 de outubro de 1995",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 7690/1995@1995-10-31",
+   "data": "1995-10-31",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 7690/1995@2005-12-20",
+   "data": "2005-12-20",
+   "fonte": {
+    "idSapl": 34026,
+    "rotulo": "Lei municipal nº 9.879, de 20 de dezembro de 2005"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 2,
+   "id": "l 7690/1995@2006-11-16",
+   "data": "2006-11-16",
+   "fonte": {
+    "idSapl": 34591,
+    "rotulo": "Lei municipal nº 10.087, de 16 de novembro de 2006"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 3,
+   "id": "l 7690/1995@2008-07-02",
+   "data": "2008-07-02",
+   "fonte": {
+    "idSapl": 35623,
+    "rotulo": "Lei municipal nº 10.482, de 02 de julho de 2008"
+   },
+   "comandosAplicados": 4
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Aos funcionários detentores de cargo para cujo provimentoseja exigida formação universitária ou habilitação legal equivalente dos quadros daAdministração Centralizada, Autárquica e Fundacional do Município, convocados pararegime especial de trabalho, é atribuída, a título de produtividade, uma gratificaçãode incentivo técnico.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Excluem-se da vantagem instituída por esta Lei os detentoresdos cargos deProcurador, Agente Fiscal da Receita Municipal e Assessor para Assuntos Jurídicos, quandoautorizados para o exercício de representação judicial do Município.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Excluem-se da vantagem instituída por esta Lei os detentores dos cargosde Procurador e de Agente Fiscal da Receita Municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 9.879/2005"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Excluem-se da vantagem instituída por esta Lei os detentores de cargosde Procurador, Agente Fiscal da Receita Municipal e Exator Municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.087/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Excluem-se, ainda, do direito à vantagem de que tratadetentores de cargos vinculados às disposições da Lei nº 6151, de 15 de julho de 1988.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O valor da gratificação de que trata o art. 1º observaráproporcionalidade com o regime de trabalho a que estiver sujeito o funcionário, nostermos dos artigos 4º e 5º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º-A",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Se o comprometimento da despesa total com pessoal em relaçãoreceitas correntes situar-se abaixo de 51,3% (cinqüenta e um vírgula trêspor cento), avantagem de que trata esta Lei poderá ser remunerada em até 45% (quarentae cinco porcento) do vencimento básico inicial dos cargos de nível superior, quando operfizer carga horária de trabalho de 30 (trinta) horas semanais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.482/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Nos primeiros 12 (doze) meses de percepção da vantagem, o valor dorespectivo pagamento corresponderá, alternadamente:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a 40% (quarenta por cento) e 80% (oitenta por cento) do vencimentobásico inicialdos cargos de nível superior, quando o funcionário estiver convocado paraprestação detrabalho em regime de tempo integral;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-II",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a 50% (cinquenta por cento) e 100% (cem por cento) do vencimento básico inicialdos cargos de nível superior, quando o funcionário estiver convocado paraprestar regimede decicação exclusiva.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Findo o prazo de 12 (doze) meses a que se refere o artigo anterior, agratificação terá seu valor mensal fixado;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-I",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "em 50% (cinquenta por cento) do vencimento básico inicial dos cargos de nívelsuperior, na hipótese do inciso I do art. 4º;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-II",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "em 70% (setenta por cento) do vencimento básico inicial dos cargossuperior, na hipótese do inciso II do art. 4º.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-1",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Se o comprometimento da despesa total com pessoal, em relação àscorrentes, situar-se abaixo de 60% (sessenta por cento) nos últimos 12 (doze) mesesreferidos no \"caput\" deste artigo, a vantagem poderá ser remunerada em valoresequivalentes a 75% (setenta e cinco por cento) e 100% (cem por cento),respectivamente, nas hipóteses dos incisos I e II.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Se o comprometimento da despesa com pessoal em relação às receitasse situar abaixo de 51,3% (cinqüenta e um vírgula três por cento), a vantagem de quetrata esta Lei poderá ser remunerada em até:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.482/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-1/inc-I",
+   "pai": "art-5/par-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "75% (setenta e cinco por cento) do vencimento básico inicial dos cargos denível superior, quando o funcionário estiver convocado para prestação de trabalho emregime de tempo integral; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.482/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-1/inc-II",
+   "pai": "art-5/par-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "100% (cem por cento) do vencimento básico inicial dos cargos de nívelsuperior, quando o funcionário estiver convocado para prestar regime de dedicaçãoexclusiva. …",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.482/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-2",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A fórmula de cálculo da despesa com pessoal abragerá o Legislativo e oExecutivo - Administração Direta, Autárquica e Fundacional, excluídas apenas asentidades que, por serem auto-suficientes financeiramente, não recebam subvenção outransferências à conta do orçamento para garantir custeio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A gratificação instituída por esta Lei não servirá de base depara quaisquer outras vantagens.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A vantagem criada por esta Lei comporá o cálculo da gratificaçãoprevista no art. 98 da Lei Complementar nº 133, de 31 de dezembro de 1985.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "É assegurada a percepção da vantagem de que trata esta Lei durantes osafastamentos do funcionário:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/inc-I",
+   "pai": "art-8",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "previstos no art. 73 da Lei nº 6309, de 28 de dezembro de 1988;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/inc-II",
+   "pai": "art-8",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "previstos no artigos 1º, 4º e 6º da Lei Complementar nº 245, de 21de 1991.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para efietos do art. 8º, a gratificação terá como base de cálculo amédia dos percentuais dos 6 (seis) meses anteriores ao afastamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A incorparação desta vantagem aos proventos de aposentadoriaseráconcedida:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/inc-I",
+   "pai": "art-10",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "nos primeiros 5 (cinco) anos, contados da vigência do Decreto regulamentarprevisto no art. 11, ao funcionários que a tenha percebido pelo prazo mínimo de um ano ee esteja percebendo por ocasião da inativação;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/inc-II",
+   "pai": "art-10",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a partir do quinto ano da vigência do Decreto regulamentar previsto no art. 11,ao funcionário que a tenha percebido durante 5 (cinco) anos consecutivos ou 10 (dez) anosintercalados e a esteja percebendo por ocasião da inativação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/par-1",
+   "pai": "art-10",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "VETADO.",
+     "situacao": "vetado",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10/par-2",
+   "pai": "art-10",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "VETADO.",
+     "situacao": "vetado",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Decreto a ser expedido pelo Prefeito Municipal, no prazo mínimo de 30(trinta) dias, regulamentará, com efeitos pecuniários a contar da vigênciavantagem criada por esta Lei, estabelecendo critérios e condições para a suapercepção, que deverá contemplar, igualmente, os funcionários municipais que estejamoficialmente colocados à disposição de outro Órgão ou Poder Público do Município dePorto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As despesas decorrentes da aplicação desta Lei correrão à conta dedotações orçamentáris próprias, ficando O Prefeito Municipal autorizado aabrircréditos suplementares necessários à sua cobertura, em qualquer época do presenteexercício.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 14.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se as disposições em contrário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 34026,
+    "rotulo": "Lei municipal nº 9.879, de 20 de dezembro de 2005"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº7.613, de 9 de maio de 1995\",\"tipoAto\":\"LEI\",\"numero\":\"7613\",\"ano\":\"1995\",\"chave\":\"l 7613/1995\"}, versão: l 7690/1995)",
+   "enderecos": [
+    "art-1"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 34591,
+    "rotulo": "Lei municipal nº 10.087, de 16 de novembro de 2006"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "endereço-pai \"art. 47\" não encontrado — não é possível inserir \"parágrafo único do art. 47\"",
+   "enderecos": [
+    "art-47/par-unico"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 38702,
+    "rotulo": "Lei municipal nº 11.401, de 27 de dezembro de 2012"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 10.087, de 2006\",\"tipoAto\":\"LEI\",\"numero\":\"10087\",\"ano\":\"2006\",\"chave\":\"l 10087/2006\"}, versão: l 7690/1995) | operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-4",
+    "art-1",
+    "art-2/par-1",
+    "art-5",
+    "art-9",
+    "art-11"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 29441,
+    "rotulo": "Lei municipal nº 8.183, de 01 de julho de 1998"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1",
+   "desde": "2005-12-20"
+  },
+  {
+   "id": "art-4",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-4/inc-I",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-4/inc-II",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-5",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-5/inc-I",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-5/inc-II",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-5/par-1",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-5/par-2",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-9",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-11",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-5/par-1/inc-I",
+   "desde": "2012-12-27"
+  },
+  {
+   "id": "art-5/par-1/inc-II",
+   "desde": "2012-12-27"
+  }
+ ]
+}

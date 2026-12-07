@@ -1,0 +1,81 @@
+{
+ "idSapl": 27948,
+ "rotulo": "Lei municipal nº 7.577, de 02 de janeiro de 1995",
+ "sha256Origem": "af4bf3482de88023661aab7a4f76c4bca563b54bd12a3d58d75cf52c6a013615",
+ "estruturadoEm": "2026-12-07T06:29:09.046Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "-(oe        2.{~     (qf",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "VlG       5t--{ql( De 3 -, Dispõe sobre a concessão de avanços trienais, adicional por tempo de ser viço, licença-prêmio aos servidores celetistas municipais e dá outras providências.       .",
+ "preambulo": "o PREFEITOMUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara r~unicipal aprovou             e eu sanciono   a seguinte Lei: Art. lº - Os servidores públicos da Administração Direta, do Departamento Municipal de Água e Esgotos, do Departamento Municipal   de Limpeza Urbana e do Departamento   Municipal de Habitação,   regi.dos pela Consolidação das Leis do Trabalho, farão jus a avanços trienais, adic ionais por tempo de serviço, de 15% (quinze por cento) e 25% (vinte e cinco por cento) e licença-prêmio,  observadas   as normas da legislação aplicável aos f~ncionários detentores de cargos de provimento efetivo no Municipio,",
+ "fecho": "PREFEITURA   MUNICIPAL   DE PORTO   ALEGRE,   02 de Jade 1995.\nTarso Genro,\nPrefeito.\nLuiz Alberto R drigues,\nSecretário Mun~cipal de Administração.\nRaul Pont,\nSecretário   do Governo   Municipal.\nI\nI\nI\nI\nL                                                                           _I",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Exclui-se do c3mputo para fins de concessão das vantagens de que trata esta Lei, o tempo de serviço ~;~.       anteriormente  prestado  pelo servidor, em decorrência  do qual tenha auferido idênticas ou semelhantes vantagens."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os adicionais devidos aos servidores celetistas pelo exercicio de atividades   insalubres ou perigosas serão calculados sobre o salário básico."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Salário básico, para e fe itos da presente Lei, é a remuneração devida ao servidor, excluídos os valores referentes a quaisquer vantagens, tais como gratificações, adicionais, abonos, horas-extras, vales-alimentação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As despesas decorrentes   da aplicação da presente    Lei correrão à conta de dotações orçamentárias próprias. I I I publ ie açao, _     Art.   5º - Esta   Lei entra   em vigor   na data retroagindo seus efeitos a l' de outubro de 19~ ~~Jua I L OG~ I t"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.977,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    }
+   ]
+  }
+ }
+}

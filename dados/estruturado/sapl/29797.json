@@ -1,0 +1,82 @@
+{
+ "idSapl": 29797,
+ "rotulo": "Lei municipal nº 8.281, de 19 de março de 1999",
+ "sha256Origem": "cbd4157dd89f4727b49185434bf87c2164f4494ae11df26065c1ff334bd873bb",
+ "estruturadoEm": "2026-12-07T06:29:08.765Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8281",
+  "ano": "1999",
+  "data": "1999-03-19",
+  "epigrafe": "LEI Nº 8.281",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Permite a construção de cabinesprotetoras nospontos fixos de táxi do Município.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o parágrafo 3º, do art. 77, daLei Orgânica, que a Câmara Municipal de Porto Alegre aprovou e eu promulgoLei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 19 de março de 1999.\nNEREU D’AVILA,\nPresidente.\nRegistre-se e publique-se:\nADELI SELL,\n1º Secretário.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica permitida a construção de cabines protetoras, cominstalações sanitárias, nos pontos fixos de táxi do Município."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A instalação e conservação das cabines dar-se-á semônus para o Município, mediante utilização de recursos financeiros dospermissionários, ou através de publicidade contratada com terceiros."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Os permissionários do serviço de táxi, através do supervisor doponto fixo, deverão solicitar ao poder concedente licença para a instalação dascabines protetoras, indicando, se for o caso, a empresa de publicidade responsável porsua comercialização."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O poder concedente estabelecerá a forma, dimensões, corese material empregado nas cabines, com observância às normas da Lei Complementar nº 12,de 07 de janeiro de 1975, e da Lei nº 7.234, de 19 de janeiro de 1993, visando a suapadronização e adequação aos locais de instalação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 6,
+   "cobertura": 0.959,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

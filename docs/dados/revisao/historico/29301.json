@@ -1,0 +1,237 @@
+{
+ "geradoEm": "2026-12-07T06:29:12.205Z",
+ "idSapl": 29301,
+ "rotulo": "Lei municipal nº 8.138, de 20 de março de 1998",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 8138/1998@1998-03-20",
+   "data": "1998-03-20",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 8138/1998@2016-02-05",
+   "data": "2016-02-05",
+   "fonte": {
+    "idSapl": 40511,
+    "rotulo": "Lei municipal nº 12.004, de 05 de fevereiro de 2016"
+   },
+   "comandosAplicados": 9
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica proibida a promoção de lutas de vale-tudo, em todas as suas mo- dalidades, no Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os interessados, pessoa física ou jurídica, não obterão do Poder Executivo, sob nenhum pretexto, o Alvará de Localização, para a exibição, apresentação ou programação dessa modalidade de luta corporal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "À pessoa física ou jurídica não será concedido pelo Executivo Municipal Alvará de Localização para exibição, apresentação ou programação da prática da modalidade de luta de que trata o art. 1º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.004/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º-A",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "São permitidos, no Município de Porto Alegre, observado o disposto nos arts. 1º e 2º desta Lei, eventos de esporte olímpico boxe, esgrima, judô, lutas ou taekwondo, bem como de esporte de combate ou arte marcial, desde que praticados em consonância com as regras esportivas de suas respectivas confederações, federações, associações e entidades nacionais e internacionais reconhecidas e que seus promotores tomem as seguintes providências para a sua realização:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.004/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-I",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "fornecer e exigir o uso de equipamentos de proteção durante a competição;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.004/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-II",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "disponibilizar, durante a competição, ambulância com equipe médica devidamente habilitada para o atendimento dos presentes;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.004/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-III",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "observar, rigorosamente, ao determinar os enfrentamentos, o nível de aptidão dos competidores, levando em conta o tempo de treinamento, a faixa, o peso e a idade;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.004/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-IV",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "exigir do atleta, no ato da inscrição, atestado médico que declare a aptidão para competir;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.004/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-V",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "exigir, no ato da inscrição, além dos documentos de identificação do competidor, que esse declare a instituição, a academia, a equipe ou o técnico que está representando, os quais deverão, por sua vez, ter registro ou filiação na respectiva federação ou confederação;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.004/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-VI",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "exigir autorização dos pais ou do responsável, com a devida comprovação, em caso de competidor menor de 18 (dezoito) anos; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.004/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2-A/inc-VII",
+   "pai": "art-2-A",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "garantir que os locais das competições tenham condições de habitabilidade, bem como possuam Plano de Proteção Contra Incêndio (PPCI).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.004/2016"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se as disposições em contrário. GABINETE DA PRESIDÊNCIA DA 5º ago aa DE PORTO ALEGRE, 20 de março de 1998. j, 14» LUIZ BRAZ, ' Presidente. 2 O A. |Ncis DOPA: 27-03-98 JUAREAPINHEIRO, PÁG. O? 1ºSectetário /CBR PROC. n21.050160.97.4 1.050161.97.0",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

@@ -1,0 +1,77 @@
+{
+ "idSapl": 27739,
+ "rotulo": "Lei municipal nº 7.477, de 30 de agosto de 1994",
+ "sha256Origem": "7d155b06e6d550eff39443835f94e8b45da0a472571c2957f3c127b4f8131c32",
+ "estruturadoEm": "2026-12-07T06:29:09.179Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7477",
+  "ano": "1994",
+  "data": "1994-08-30",
+  "epigrafe": "nto star",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "veto_derrubado",
+   "baseLegal": "art. 77, § 7º, da Lei Orgânica"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Naad poa Mod. 9 - CAMARA MUNICIPAL DE PORTO ALEGRE PROC. Nº 0830/94 AV. LOUREIRO DA SILVA, 265 — FONE *28-6055 PLL Nº 033/94 RIO GRANDE DO SUL 1” Lab LEI Nº 7477 Denomina Rua Wolfram Metzler um To- gradouro irregular, localizado no Conjun to Residencial Rubem Berta - COHAB.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o parágrafo 7º, do art. 77, da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo a se guinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO AEEGRE, 30 de\nagosto de 1994.\nPresidente.\nRegistre-se ublique- se:\nWILTO ia\n1º Secretario.\n(IL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Wolfram Metzler o logradouro irregular, atualmente conhecido como Rua \"A\", localizado no Conjunto Residencial Rubem Berta — COHAB, nos termos da Lei Complementar nº 320/94."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: \"Medico, jornalista e político\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrario."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.957,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    }
+   ]
+  }
+ }
+}

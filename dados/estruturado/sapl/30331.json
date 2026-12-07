@@ -1,0 +1,69 @@
+{
+ "idSapl": 30331,
+ "rotulo": "Lei municipal nº 8.445, de 30 de dezembro de 1999",
+ "sha256Origem": "3d28ecb6d5d8bbb244a81d58577a278588f3cb5660113f76256af3fbf29a1e06",
+ "estruturadoEm": "2026-12-07T06:29:08.529Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8445",
+  "ano": "1999",
+  "data": "1999-12-30",
+  "epigrafe": "LEI Nº 8445",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Estabelece as condições legais para acobrança do Imposto Sobre Serviços de Qualquer Natureza sobre todos os meios dehospedagem que prestam serviços da mesma natureza dos prestados pelos hotéis e altera oart. 21 da Lei Complementar nº 07, de 07 de dezembro de 1973, e alterações",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de dezembro de 1999.\nRaul Pont,\nPrefeito.\nOdir Alberto Pinheiro Tonollier,\nSecretário Municipal da Fazenda.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam obrigados ao pagamento do Imposto Sobre Serviços deQualquer Natureza os meios de hospedagem que prestam serviços da mesma natureza dosprestados pelos hotéis."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "São caracterizados como meios de hospedagem todos oscondomíniosresidenciais, que alugam suas unidades condominiais, podendo ser quartos,apartamentos,entre outros, e que prestam serviços da mesma natureza dos prestados pelosdecisão dos seus proprietários, sob denominações diversas: \"apart hotéis, flats,resorts\" e outras denominações especiais."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Altera a redação do inc. XI e acrescenta inc. XII ao art.21 da Lei Complementar nº 07, de 07 de dezembro de 1973, e alterações posteriores, comosegue:",
+   "blocoDeAlteracao": "\"Art. 21 - ...\n...\nXI - serviços de cinemas prestados em locais com até 04 (quatro) salasde exibição:3% (três por cento);\nXII - demais tipos de prestação de serviços: 5% (cinco por cento).\""
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.97,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

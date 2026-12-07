@@ -1,0 +1,61 @@
+{
+ "idSapl": 30046,
+ "rotulo": "Lei municipal nº 8.337, de 03 de setembro de 1999",
+ "sha256Origem": "e6daf507e5768dc55a5d28c4c63ee9991a39b8edcddbc0a12692773e0cc966ac",
+ "estruturadoEm": "2026-12-07T06:29:08.677Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8337",
+  "ano": "1999",
+  "data": "1999-09-03",
+  "epigrafe": "LEI Nº 8337",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Revoga a Lei nº 7514, de 07 de outubro de 1994,que dispõe sobre a criação do Fundo Municipal de Apoio às Atividades de Segurança,Controle e Fluidez do Trânsito - FUNTRAN.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 03 de setembro de 1999.\nJosé Fortunati,\nPrefeito em exercício.\nMauri Cruz,\nSecretário Municipal dos Transportes.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica revogada a Lei nº 7514, de 07 de outubro de 1994, quedispõe sobre a criação do Fundo Municipal de Apoio às Atividades de Segurança,Controle e Fluidez do Trânsito - FUNTRAN."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica autorizada a reversão do saldo remanescente doFUNTRAN aos cofres do Município de Porto Alegre."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.966,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

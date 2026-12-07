@@ -1,0 +1,70 @@
+{
+ "idSapl": 29664,
+ "rotulo": "Lei municipal nº 8.243, de 10 de dezembro de 1998",
+ "sha256Origem": "1bd945ccbe80c94b08507ec85b3446b7160d31042da359739f3ed48e0a0b6529",
+ "estruturadoEm": "2026-12-07T06:29:08.813Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8243",
+  "ano": "1998",
+  "data": "1998-12-10",
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE PROC. Nº 1758/98.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "AV. LOUREIRO DA SILVA, 255 — FONE 228-6055 PLL Nº 081/98 RIO GRANDE DO SUL LEI Nº 8.243",
+ "ementa": "Inclui a Festa de São Jorge no Calenrio de Eventos Oficiais de Porto Alegre.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o paragrafo 3º, do art. 77 da Lei Orgânica, que a Camara Municipal de Porto Alegre aprovou e eu pro- mulgo a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 10 de  dezembro de 1998.\nRegistre-se e publique-se: Presidente.\nÕ DOPA: 15-12-98\nTUBO Tal PÁG.: 05\nJUA e PROC. Nº 01.063710.98.6\n18 Secretario;",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluída, no Calendário de Eventos Oficiais de Porto Alegre, a Festa de Sao Jorge, realizada anualmente, no domingo subsequente ao dia 23 de abril, pela Igreja Sao Jorge, situada na Avenida Bento Gonçalves nº 2.948. l"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Município, na medida de suas possibilidades, atraves de seus orgãos competentes, colaborarã anualmente para a realização do evento. Art, 3º, Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": ", Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.937,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    }
+   ]
+  }
+ }
+}

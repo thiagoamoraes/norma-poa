@@ -1,0 +1,54 @@
+{
+ "idSapl": 30025,
+ "rotulo": "Lei municipal nº 8.327, de 25 de agosto de 1999",
+ "sha256Origem": "2113a5c9816043fa93fb51c99f18a8c99676734e86879f0eefb0c2174efab2df",
+ "estruturadoEm": "2026-12-07T06:29:08.702Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8327",
+  "ano": "1999",
+  "data": "1999-08-25",
+  "epigrafe": "LEI Nº 8327",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Concede ao Senhor Luís Roberto Andrade Ponte otítulo honorífico de Cidadão de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 25 de agosto de 1999.\nJosé Fortunati,\nPrefeito em exercício.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido ao Senhor Luís Roberto Andrade Ponte otítulo honorífico de Cidadão de Porto Alegre, nos termos da Lei nº 1534, de 22 dedezembro de 1955, alterada pela Lei nº 1969, de 23 de julho de 1959."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "idSapl": 27245,
+ "rotulo": "Lei municipal nº 7.329, de 04 de outubro de 1993",
+ "sha256Origem": "47609e2debee1703b0c4816054949bd296b8ef7cd43694545c79cd4ec414a393",
+ "estruturadoEm": "2026-12-07T06:29:09.292Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7329",
+  "ano": "1993",
+  "data": "1993-10-04",
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE “de oc ACIS/ES",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "PL e 3M 75 Aco $ bo ti LEI Nº 7329 Altera a redação do art. 2º da Lei nº 3307, de 22 de setembro de 1969.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Camara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, O4 de outubro de 1993.\nDai do Genro,\n| efeito.\nAno Augustin Filho,\nSepretário Municipal da Fazenda.\nRegistre-se SA -Se.\nRaul Pont,\nSecretario do Nah Municipal.\nL a\n(PUBLICAÇÃO REPUBLICAÇÃO “| )\nPROCESSO & |& | RUBRICA\nFONTE DATA PAG | FONTE DATA PAG. PURA\nDOE |5-10-93 [22 410.85.9|x 4 )\n— ACMA MOD GM 22.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterada a redação do art. 2º da Lei nº 3307, de 22 de setembro de 1969, que passa a vigorar com o seguinte teor:",
+   "blocoDeAlteracao": "\"Art. 2º - Fica dispensada a Sucessão de Othelo\nMendes de recolher aos cofres municipais a diferença do valor\n- existente entre os imoveis descritos no artigo anterior\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicaçao."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.926,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

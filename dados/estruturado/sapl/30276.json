@@ -1,0 +1,54 @@
+{
+ "idSapl": 30276,
+ "rotulo": "Lei municipal nº 8.420, de 23 de dezembro de 1999",
+ "sha256Origem": "a3e213854effb79e10b6539fbfe58b84955e5ffc8610371e53417fda946089d9",
+ "estruturadoEm": "2026-12-07T06:29:08.579Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8420",
+  "ano": "1999",
+  "data": "1999-12-23",
+  "epigrafe": "LEI Nº 8420",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Dr. Arthur Mickelberg um logradouronão-cadastrado localizado no Bairro Vila Nova.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 23 de dezembro de 1999.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Dr. Arthur Mickelberg ologradouronão-cadastrado localizado no Loteamento Monte Cristo, no Bairro Vila Nova,Jasmim e Carlos Superti, atualmente conhecido como Rua 6359, nos termos daComplementar nº 320, de 02 de maio de 1994."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.969,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "idSapl": 27301,
+ "rotulo": "Lei municipal nº 7.346, de 28 de outubro de 1993",
+ "sha256Origem": "08197d78566e1dc2db1577ba919b5e84d65a12c27f645042587b60e0dec90fa7",
+ "estruturadoEm": "2026-12-07T06:29:09.283Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL     DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "/0'/ <-;'7' 0                           ij'/» ? L &-                   c:::r-.L/fJ              \\- .259l Altera o artigo 8º da Lei nº 7207, de 30 de dezembro    de 1992, e alterações posteriores.",
+ "preambulo": "o PREFEITO MUNICIPAL                       DE PORTO ALEGRE. Faço saber que a Câmara Municipal                                                aprovou     e              eu sanciono   a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O artigo 8º da Lei nº 7207, de 30 de dezembro de 1992, com a alteraç~o dada pela Lei nQ 7283, de 12 de julho de 1993, passa a ter a seguinte redação:",
+   "blocoDeAlteracao": "\"Art. 8º - Esta Lei terá vigência                                               até o dia                  31\nde dezembro    de 1993.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Q sua publicação. Tarso Genro, Prefeito. Luis Alberto Rodrigues, Raul Pont, Secretário n::- do Governo    Municipal. Secretário Municipal de Administraçoo. L -- ..• FONTE PUBlICACAo I      DATA     IpÁG   FONTéT REPUBlICACAo DATA      IpA<:; PROCESSO   ..'\".• \"-..•   RUBRICA I               I               I                  I"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.927,
+   "blocosDeAlteracao": 1,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 59
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

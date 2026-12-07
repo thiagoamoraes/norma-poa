@@ -1,0 +1,85 @@
+{
+ "idSapl": 27885,
+ "rotulo": "Lei municipal nº 7.543, de 06 de dezembro de 1994",
+ "sha256Origem": "815599c6ec68074f618f6a8d4bb6066b4c0e33e9133e164f827cc69d5fa3552c",
+ "estruturadoEm": "2026-12-07T06:29:09.078Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CÂMARA MUNICIPAL DE PORTO ALEGRE                                        PROC. NQ 1668/93",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "AV. LOUREIRO DA SILVA, 255 -       FONE ·28-6055                        PLL NQ 90/93 RIO GRANDE DO SUL !) l<, •. /J G:4' ) Determina o plantio de árvores frutlferas nas escolas e dá outras providências.",
+ "preambulo": "Faço saber, no uso das atribuições que me obriga o parágrafo 7Q, do art. 77, da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo             a seguinte Lei: Art. lQ. Todos os estabelecimentos de ensino do Municlpio de Porto Ale ~ gre, que disponham, em seu terreno, de local adequado ao plantio de arvores, deverão, num prazo máximo de 180 (cento e oitenta) dias, realizar o plantio de espécies que produzam frutas comestlveis pelo ser humano, supervisionados pela Secretaria Municipal do Meio Ambiente (SMAM). Parágrafo único. O plantio citado neste artigo deve ter caráter                comunitário, dele participando os alunos, professores, funcionários e pais.",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 06 de dezembro de 1994.\ni;}r;           e U:li~ue-se:\n(   ~\\\nWIL O ARAÚ   . f\nlQ Secretário.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Q. As espécies exóticas existentes, que não produzem frutos, poderão ser substituldas por espécies determinadas no artigo anterior, nos   locais e nos prazos especificados, consultando-se previamente a Secretaria Municipal do Meio Ambiente sobre sua conveniencia."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Q. Esta Lei será regulamentada pelo Executivo no prazo de 45 (qu~ renta e cinco) dias."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Q.         Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Q. Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.952,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art5"
+    }
+   ]
+  }
+ }
+}

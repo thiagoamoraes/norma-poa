@@ -1,0 +1,104 @@
+{
+ "idSapl": 29809,
+ "rotulo": "Lei municipal nº 8.285, de 25 de março de 1999",
+ "sha256Origem": "f5b722e386eff51be14adae63de17a374fa9f668ccbade3532082c48ee34ace2",
+ "estruturadoEm": "2026-12-07T06:29:08.757Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8285",
+  "ano": "1999",
+  "data": "1999-03-25",
+  "epigrafe": "LEI Nº 8.285",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "veto_derrubado",
+   "baseLegal": null
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Disciplina a venda de tintas em\"spray\" no Município de Porto Alegre e dá outras providências.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os parágrafos 5º e 7º, do art.77, da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo a seguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 25 de março de 1999.\nNEREU D’AVILA,\nPresidente.\nRegistre-se e publique-se:\nADELI SELL,\n1º Secretário.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Somente poderão comercializar tintas em \"spray\",no Município de Porto Alegre, empresas cadastradas na Secretaria MunicipalIndústria e Comércio - SMIC."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Para a comercialização a que se refere o artigo anterior,as empresas deverão registrar em talonário especial em três vias:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "sua razão social, endereço e número de registro no Cadastro Geral doContribuinte - CGC e no Ministério da Fazenda;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "o nome e o endereço legíveis do comprador, seu Registro Geral - RG, CGC ouidentificação que vier a substituí-los;"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "a quantidade do produto adquirido."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As empresas vendedoras do produto de que trata esta Leideverão, obrigatoriamente, até o quinto dia útil de cada mês, enviar a terceira via dotalonário de venda do mês anterior à Secretaria Municipal da Produção, Indústria eComércio - SMIC para fiscalização e arquivamento."
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Caberá a essa Secretaria a abertura do cadastro referido no art.1º, a fiscalização e a aplicação de penalidades e cassação do Alvará deLocalização no caso de descumprimento desta Lei."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 9,
+   "cobertura": 0.959,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

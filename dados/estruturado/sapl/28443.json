@@ -1,0 +1,78 @@
+{
+ "idSapl": 28443,
+ "rotulo": "Lei municipal nº 7.775, de 27 de março de 1996",
+ "sha256Origem": "77064dc66f56b786d51e4a819a5c845fe3b3eeb23e2b436e18ba0fb7bf490dd5",
+ "estruturadoEm": "2026-12-07T06:29:08.897Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC. N° 0446/95",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "CAMARA MUNICIPAL DE PORTO ALEGRE                                     P.L.L.   N° 0011/95 AV. LOUREIRO DA SILVA, 25& -   FONE -28-605& RIO GRANDE DO SUL 058 Altera dispositivos da Lei nO6.002, de 02 de dezembro de 1987, com alterações        introduzidas pela Lei nO6.806, de 21 de janeiro de 1991, e dá outras providências.",
+ "preambulo": "Faço saber, no uso das atribuições que me obrigam os parágrafos 5° e 7°, do art. 77 da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluído o inciso IV ao art. 2°, da Lei nO6.002, de 02 de dezembro de 1987, alterada pela Lei nO6.806, de 21 de janeiro de 1991, como segue:"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "50% (cinqüenta por cento) das funções existentes ou que venham a ser criadas especificamente   para o atendimento das tarefas de verificar o cumprimento do uso do cartão de estacionamento,      emitir o aviso de irregularidade e de vender o cartão ao usuário do estacionamento temporário pago nas vias e logradouros públicos e em áreas urbanas pré-determinadas         de Porto Alegre, denominada Área Azul, serão compulsoriamente    destinadas à contratação de adolescentes com idade entre 14 (quatorze) e 17 (dezessete) anos, quando o referido serviço for explorado sob a forma de convênio, contrato ou permissão.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica alterado o art. 8° para 9° e assim os demais sucessivamente da Lei nO6.806/91 e inclui na mesma Lei o art. 8°, com a seguinte redação: CAMARA MUNICIPAL DE PORTO ALEGRE                            PROC. N° 0446/95 AV. LOUREIRO DA SILVA, 20& -   FONE -28-600& RIO GRANDE DO SUL P. L.L. N° 0011/95 059 GABINETE DA PRESID~NCIA           DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 27 de março de 1996. ~IN~~'",
+   "blocoDeAlteracao": "\"Art. 8°. As vagas para as funções de que trata o inciso IV, incluído pelo art.\n1° desta Lei, serão obrigatoriamente preenchidas por adolescentes selecionados pela\nFundação de Educação Social e Comunitária            (FESC), oriundos de entidades de\natendimento direto e indireto, regularmente cadastradas no Conselho Estadual dos\nDireitos da Criança e do Adolescente/RS         e no Conselho Municipal dos Direitos da\nCriança e do Adolescente/Porto    Alegre.\""
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.819,
+   "blocosDeAlteracao": 1,
+   "lacunas": [
+    {
+     "tamanho": 161,
+     "amostra": "CAMARAMUNICIPALDEPORTOALEGREPROCN044695AVLOUREIRODASILVA20FONE28600RIOGRANDEDOSU",
+     "noFim": true
+    }
+   ],
+   "naoLocalizados": [
+    "Fica alterado o art. 8° para 9° e assim os demais sucessivamente da Lei nO6.806/"
+   ],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "I –",
+     "naOrigem": "IV"
+    }
+   ]
+  }
+ }
+}

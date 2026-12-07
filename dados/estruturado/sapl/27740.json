@@ -1,0 +1,77 @@
+{
+ "idSapl": 27740,
+ "rotulo": "Lei municipal nº 7.478, de 30 de agosto de 1994",
+ "sha256Origem": "ebc024fddbc39d2dafc63a1ab134813efae12b77bc33a298246ca1c3f28063fc",
+ "estruturadoEm": "2026-12-07T06:29:09.177Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7478",
+  "ano": "1994",
+  "data": "1994-08-30",
+  "epigrafe": "Mod. 9 -",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "veto_derrubado",
+   "baseLegal": "art. 77, § 7º, da Lei Orgânica"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "CAMARA MUNICIPAL DE PORTO ALEGRE PROC. Nº 0846/94 AV. LOUREIRO DA SILVA, 2565 — FONE *28-6055 o RIO GRANDE DO SUL PLL Nº qr 34 izo LEI Nº 7478 Denomina Acesso Jose da Silva  Bernardo um logradouro irregular, lTocalizado no Bairro Jardim Itu-Sabara.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o paragrafo 7º, do art. 77, da Lei Orgânica, que a Camara Municipal manteve e eu promulgo a se guinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 30 de\nagosto de 1994,\n0] se e Visuense!\nno A LA A\n1º secretário.\n/IL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Acesso Jose da Silva Bernardo o logradouro irregular, atualmente conhecido como Acesso \"2\", localizado no Conjunto Residencial Sabara, no Bairro Jardim Itu-Sabara, de acordo com a Lei Com- plementar nº 320/94."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: \"Antigo morador do bairro\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.96,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    }
+   ]
+  }
+ }
+}

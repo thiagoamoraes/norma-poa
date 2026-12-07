@@ -1,0 +1,54 @@
+{
+ "idSapl": 26985,
+ "rotulo": "Lei municipal nº 7.245, de 06 de maio de 1993",
+ "sha256Origem": "5eead32d5908de4a960ca426f69adadd77b975e4fb59eecf3d558b443029770d",
+ "estruturadoEm": "2026-12-07T06:29:09.310Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "p~<oc. 0Y-,-/.z/fs",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "/2 ~ L                00         r/f] M CúV\\~                       ,059 I Denomina Rua dos Maias um logradouro público, localizado no Bairro Santa Rosa.",
+ "preambulo": "o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou                                         e        eu sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Q - Fica denominado Rua dos Maias o atual Beco dos Maias, localizado no Loteamento Parque dos Maias,   no Bairro Santa Rosa."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Homenagem a antigos moradores. UN CIPAL DE PORTO ALEGRE, 06 de maio ~ Raul Pont, Prefeito em exercício. Estilac Xavier, Secretário Municipal de Obras e Via~ão. -se. Raul Pont, Secretário do Governo Municipal. L .J PUBlICACAO                      REPUBlICACAo                      .......• ..• IIUINMC:A \",OCESSO         i FONTE   I     DATA   IpAa   FONTE   I       DATA       IpAG J            J              J                  J      11I-.93.5       x"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 2,
+   "cobertura": 0.956,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

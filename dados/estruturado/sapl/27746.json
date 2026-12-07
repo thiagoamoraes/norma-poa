@@ -1,0 +1,52 @@
+{
+ "idSapl": 27746,
+ "rotulo": "Lei municipal nº 7.483, de 02 de setembro de 1994",
+ "sha256Origem": "95814c1fb9d48c2eaf6139ea82f9639594f7d36e64e14104144166a93ccda606",
+ "estruturadoEm": "2026-12-07T06:29:09.154Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE                                              PROC. NQ 0850/94",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "AV. LOUREIRO    DA SILVA,   255 - RIO GRANDE DO SUL FONE   *28.6055 PLL NQ    fGn  l Denomina Acesso Francisco Silveira Mello um logradouro irregular, localizado no Bairro Jardim Itu-Sabará.",
+ "preambulo": "Faço saber, no uso das atribuições que me obriga o parágrafo 7Q, do art. 77, da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo                        a seguinte Lei: Art. lQ. Fica denominado Acesso Francisco Silveira Mello                     o   logradouro irregular, atualmente conhecido como Acesso \"5\",                     localizado no Conjunto Residencial Sabará, no Bairro Jardim Itu-Sabará, de acordo com a Lei Complementar nQ 320/94. Parágrafo unico.             As placas denominativas conterao, abaixo do          nome, os seguintes dizeres: \"Antigo morador do bairro\".",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 02\n/it\nLUJZ\nt :,\nBR Z,\nPr side    e.\nRegtstre-se ~Jblique-se:\n\\           (- ri\nv\\JI    l~'\\I\nWILTON ARAÚl1,\nlQ Secretário.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Q. Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.942,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2"
+    }
+   ]
+  }
+ }
+}

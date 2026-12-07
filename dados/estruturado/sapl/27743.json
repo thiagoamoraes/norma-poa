@@ -1,0 +1,87 @@
+{
+ "idSapl": 27743,
+ "rotulo": "Lei municipal nº 7.480, de 02 de setembro de 1994",
+ "sha256Origem": "9d22d67ae6d2e334d92c808de6d7cfa987552fae9cd2949c098ae0cd7a5b74bd",
+ "estruturadoEm": "2026-12-07T06:29:09.163Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Autoriza a venda de imóvel, independentemente   de    lici tação, a Moacir Ribeiro\" Rosa.",
+ "preambulo": "o PREFEITO MUNICIPAL     DE PORTO ALEGRE. Faço saber   que   a Câmara Municipal    aprovou   e eu sanciono   a seguinte Lei:",
+ "fecho": "PREFEITURA     MUNICIPAL   DE   PORTO   ALEGRE,   02   de\nsetembro de 1994.\nArno Augustin Filho,\nSecretário Municipal da Fazenda.\nRegiS~-~        ublique-se.\nceza~~rtz,\nSecretario do   o\n~:~\n.\nI\nI\nI\nI\nL\n/KO\n-'",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Municipio autorizado       a vender a Moacir Ribeiro Rosa, uma fração de imóvel de sua propriedade, independentemente    de lici tação, si tuado no Bairro Menino Deus, com frente para a Rua General Caldwell, lado impar, voltado para o norte, distante 49,23m (quarenta e nove metros e vinte e três centimetros)   da Av. Érico Verissimo e localizado no quarteirão definido pelas duas ruas acima e mais as seguintes: Rua Gonçalves Dias e Rua Barão do Triunfo, com as seguintes medidas e confrontações: Um terreno de formato retangular,        com área de 64,64m2 (sessenta e quatro virgula sessenta e quatro metros quadrados), medindo, ao norte, 3,20m (três metros e vinte centimetros), no alinhamento da Rua General Caldwell. Medindo, a oeste, 20,20m (vinte metros e vinte centímetros),        Iimi tando-se com o imóvel nº 875 da Rua General Caldwell, de propriedade de Moacir Ribeiro Rosa. Medindo, ao sul, 3,20m (três metros e vinte centímetros), entestando com imóvel que é ou foi de Cabistani & Cia. Ltda. Medindo, a leste, 20, 20m (vinte metros e vinte centimetros), limitando-se com o restante do imóvel nº 883 da Rua General Caldwell,     que é o próprio      municipal,  no valor de Cr$ 5.602.904,70   (cinco milhões, seiscentos e dois mil,       novecentos e quatro cruzeiros e setenta centavos)."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Para a atualização   do valor do imóvel consignado no artigo anterior, deverá ser considerada a variação mensal do Índice Geral de Preços da Fundação Getúlio Vargas, que será aplicado sobre os valores alcançados desde janeiro de 1992 até 28 de fevereiro de 1994."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "A contar de 1º de março de 1994, o valor resultante da aplicação do disposto no artigo anterior será convertido em Unidade Real de Valor (URV). L"
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Adotando-se a faculdade do pagamento parcelado, as parcelas re~pectivas corresponderào a 1/6 (um sexto) do valor total do imovel, apurado em Unidade Real de Valor (URV), venciveis a cada 30 (trinta) dias, vinculando- -se o negócio à cláusula de pacto comissório."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua"
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 6,
+   "cobertura": 0.98,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art52"
+    }
+   ]
+  }
+ }
+}

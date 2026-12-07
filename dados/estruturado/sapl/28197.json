@@ -1,0 +1,64 @@
+{
+ "idSapl": 28197,
+ "rotulo": "Lei municipal nº 7.664, de 19 de setembro de 1995",
+ "sha256Origem": "eac5754ecbb6ab965ba0015e4361a4d1a9717e5c4d56a4236a25c88ec1c24a0c",
+ "estruturadoEm": "2026-12-07T06:29:08.975Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUN,ICIPAL DE PORTO ALEGRE                                       PROC. NQ 0736/94",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "AV. LOUREIRO    DA SILVA.   255 -   FONE   !28-6055                     PLL NQ 027/94 RIO GRANDE DO SUL 158 Acrescenta parágrafos lQ e 2Q ao art. 3Q da Lei nQ 6.997, de 09 de jane! ro de 1992.",
+ "preambulo": "Faço saber, no uso das atribuições que me obrigam os parágrafos 5Q e 7Q, do art. 77, da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo a seguinte Lei: Art. lQ. Ficam acrescidos os parágrafos lQ e 2Q ao art. 3Q da Lei nQ 6.997, de 09 de janeiro de 1992, como segue: ~",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 19 de\nsetembro de 1995.\n~'-'- I\nAI~t&~ONAfõ,\nPresidente.\n~OW~AM-CLOVIS ILGENFRITZ,\nlQ Secretário.\n/lL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Q. A presente Lei sera regulamentada no prazo de 60 (sessenta) dias, a contar da data de sua publicação."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Q. Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.641,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "ssarpelasroletasArt2"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3"
+    }
+   ]
+  }
+ }
+}

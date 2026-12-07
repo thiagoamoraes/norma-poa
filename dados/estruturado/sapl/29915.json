@@ -1,0 +1,68 @@
+{
+ "idSapl": 29915,
+ "rotulo": "Lei municipal nº 8.314, de 08 de junho de 1999",
+ "sha256Origem": "733259d5e7a339a74436ef8f4cc99bd86ffbe5044df397504be393d848a74f24",
+ "estruturadoEm": "2026-12-07T06:29:08.720Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8314",
+  "ano": "1999",
+  "data": "1999-06-08",
+  "epigrafe": "LEI Nº 8314",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui, no Município de PortoAlegre, o Diado Profissional de Educação Física e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 08 de junho de 1999.\nJosé Fortunati,\nPrefeito em exercício.\nRejane Penna Rodrigues,\nSecretária Municipal de Esportes,\nRecreação e Lazer\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído, no Município de Porto Alegre, o Dia doProfissional de Educação Física."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Para efeitos de comemorações alusivas ao DiaProfissional de Educação Física, fica estabelecida a data de 1º de setembro."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.956,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

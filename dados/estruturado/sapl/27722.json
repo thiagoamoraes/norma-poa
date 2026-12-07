@@ -1,0 +1,63 @@
+{
+ "idSapl": 27722,
+ "rotulo": "Lei municipal nº 7.470, de 10 de agosto de 1994",
+ "sha256Origem": "bb96464ea35334e3352fa471c43e2cb79cc9b5186941f8279d941687ff59ed86",
+ "estruturadoEm": "2026-12-07T06:29:09.196Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "AV. LOUREIRO    DA SILVA, 255 -   FONE   .28-~                            PROC. Nº 0481/94 RIO GRANDE DO SUL                                          PLL Nº ~9/94 111\"'   ~ ..l. ti,u Determina que as placas indicativas de parada para os passageiros do transporte coletivo sejam pintadas, em seus contornos, com tinta fosforescente.",
+ "preambulo": "Faço saber, no uso das atribuições que me obrigam o parágrafo 7º, do art. 77, da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo a se guinte Lei: Art. lº. Fica determinada a pintura, em tinta fosforescente, do contorno das placas indicativas de parada para os passageiros do transporte co letivo na cidade de Porto Alegre. Parágrafo único. As dimensões da faixa fosforescente, bem como a tonalidade da tinta, serão determinadas pelo órgão municipal competente.",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE,                 10       de\nagosto de 1994.\n- )1/ f. ~\ne\nReGs.~~-se~UbliqUe_se:\nl :~~\\\n'\nWILTON AR~Ú O~\nlº Secretar'o. J",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O Executivo Municipal terá o prazo               de 120   (cento e vinte) dias para regulamentar esta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.954,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

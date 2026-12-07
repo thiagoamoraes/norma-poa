@@ -1,0 +1,67 @@
+{
+ "idSapl": 29330,
+ "rotulo": "Lei municipal nº 8.144, de 14 de abril de 1998",
+ "sha256Origem": "ab8c5e3f058a15a0d7ccafa29f4324353c7be6d717603a00b434b4b606293369",
+ "estruturadoEm": "2026-12-07T06:29:08.834Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "f%      CÂMARA MUNICIPAL DE PÓRTO ÀLEGRE                                           PROC. N° 1097/97",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "AV. LOUREIRO DA SILVA, 255    —FONE 228-6055 RIO GRANDE DO SUL                                           PLL     N° 047/97 LEIN°8.144 Altera a denominação da classe Operador de Raio X para Técnico em Radiologia.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga o parágrafo 70, do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal manteve e eu promulgo a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterada a denominação Oper ador de              Raio X, definida na Lei n° 6.309, de .28 de dezembro de 1988, Anexo 1        -   B (Plano de Carreira dos Funcionários Pú blicos da Administração Centralizada do Mun icípio), para Técnico em Radiologia, man tendo-se, na íntegra, as especificações do carg o."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em cont rário. GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALE GRE, l4deabrilde 1998. /     .“     , LJJIZ BAZ, ,1 J Prente. Registre-se e publique-se: ‘t JU9R      PTNT-IEWO, 1°cr ário. Mod. 9"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.933,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art10"
+    }
+   ]
+  }
+ }
+}

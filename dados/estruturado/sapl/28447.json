@@ -1,0 +1,75 @@
+{
+ "idSapl": 28447,
+ "rotulo": "Lei municipal nº 7.777, de 01 de abril de 1996",
+ "sha256Origem": "c602fad69a8c4eb76320b25cb9e70e856daa1d600ce6ef621e7c6c05ec8e8ef7",
+ "estruturadoEm": "2026-12-07T06:29:08.895Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7777",
+  "ano": "1996",
+  "data": "1996-04-01",
+  "epigrafe": "LEI N.º 7777, de 01 de abril de 1996.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Cria espaços para portadores dedeficiêncianas feiras e dá outras providências. OPRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE",
+ "preambulo": "Façosaber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 01 de abril de 1996.\nTARSO GENRO,\nPrefeito.\nJosé Luiz Vianna Moraes,\nSecretário Municipal da Produção, Indústria e Comércio.\nRegistre-se e publique-se.\nRaul Pont,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica criado o espaço para participação de pessoas portadorasdeficiência, junto às feiras municipais de incentivo ao lazer, cultura, pequenocomércio e turismo. Parágrafoúnico – Os portadores de deficiência deverão se adequar às características decada feira municipal."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Executivo Municipal coordenará os licenciamentos e providenciará naadaptação e meios necessários para a atuação dos beneficiários, especialmenteparaplégicos usuários de cadeira de rodas."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Executivo Municipal regulamentará esta Lei no prazo de 60(sessenta)dias."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.945,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

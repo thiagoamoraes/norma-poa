@@ -1,0 +1,66 @@
+{
+ "idSapl": 27910,
+ "rotulo": "Lei municipal nº 7.559, de 20 de dezembro de 1994",
+ "sha256Origem": "54b71d9ff78abed25d89cf9c77233adbbd43336bd6e3874301d26a6105d785b4",
+ "estruturadoEm": "2026-12-07T06:29:09.058Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUN,ICIPAL DE PORTO ALEGRE                                           PROC. Nº 1698/92",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "AV. LOUREIRO    DA SILVA, 255 -   FONE   ·28-6055 PLL      Nº        138/92 RIO GRANDE DO SUL Cria, na Secretaria Municipal da Cultura, o Centro de Recepção, Triagem e Aproveitamento    e dá outras providências.",
+ "preambulo": "Faço saber,             no uso das atribuições                 que me obriga          o parágrafo    7º, do arte 77,               da Lei Orgânica,            que a câmara Municipal manteve        e eu promulgo          a seguinte          Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído,           na     Secretaria         Municipal       da Cultura,        o Centro        de Recepçâo,           Triagem       e     Aproveitamento          de trabalhos       elaborados         nas áreas de poesia,                  música,    literatura, peças de teatro              e outras    do gênero. parágrafo           único.     Das obras publicadas deste Centro,                       10% se destinarão         às unidades         de ensino,           especialmente         às escolas públicas       municipais."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os trabalhos          serao avaliados         mediante       parecer técnico    de Conselho            Editorial          composto    por membros         da comunidade cultural            e     indicados      pela mesma        e referendados            pelo Secretário       Municipal        da Cultura."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Executivo       regulamentará             esta     Lei no prazo de 90 (noventa) dias, contados                       da data de sua publicação. GABINETE           DA PRESID:t:NCIA DA          CÂMARA MUNICIPAL                DE    PORTO ALEGRE,     20 de dezembro             de 1994."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.94,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 21
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

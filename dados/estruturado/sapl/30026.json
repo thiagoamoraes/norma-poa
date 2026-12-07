@@ -1,0 +1,68 @@
+{
+ "idSapl": 30026,
+ "rotulo": "Lei municipal nº 8.328, de 25 de agosto de 1999",
+ "sha256Origem": "5f9f42fd5c770249d46db856f956c9dc7ddd469199003836e2a1b15846b38b2b",
+ "estruturadoEm": "2026-12-07T06:29:08.701Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8328",
+  "ano": "1999",
+  "data": "1999-08-25",
+  "epigrafe": "LEI 8328",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Cria cargos do Magistério Público Municipal naAdministração Centralizada do Município e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 25 de agosto de 1999.\nJosé Fortunati,\nPrefeito em exercício.\nCezar Alvarez,\nSecretário Municipal de Administração.\nRegistre-se e publique-se.\nElaine Paz,\nSecretária do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam criados na Administração Centralizada,cargos de provimento efetivo do Magistério Público Municipal, que passam aart. 5º da Lei nº 6151, de 13 de julho de 1988: Denominação IdentificaçãoNº de Cargos CódigoReferência ProfessorED.1.03.M1A,B, C, D45"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As despesas decorrentes da aplicação da presente Leicorrerão à conta das dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica o Executivo Municipal autorizado a abrir créditosadicionais necessários à cobertura das despesas geradas pela aplicação desta Lei."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.969,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

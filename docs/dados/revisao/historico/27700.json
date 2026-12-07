@@ -1,0 +1,110 @@
+{
+ "geradoEm": "2026-12-07T06:29:11.942Z",
+ "idSapl": 27700,
+ "rotulo": "Lei municipal nº 7.462, de 20 de julho de 1994",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 7462/1994@1994-07-20",
+   "data": "1994-07-20",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 7462/1994@2000-09-13",
+   "data": "2000-09-13",
+   "fonte": {
+    "idSapl": 30778,
+    "rotulo": "Lei municipal nº 8.600, de 13 de setembro de 2000"
+   },
+   "comandosAplicados": 2
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica acrescentado                                   inciso   111  ao art. 1º   da    Lei   nº 6998,   de 10 de janeiro    de                                 1992,   com a seguinte redação: 111 - aos professores   de estabelecimento                                                 de ensino localizado      fora dos limites  da Capital,  residentes                                               em Porto Alegre. II",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "aos alunos de estabelecimentos de ensino superior, cursos supletivos de 1º e 2º graus, preparatórios e profissionalizantes, localizados fora",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.600/2000"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-III",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "aos professores e alunos de estabelecimentos de ensino localizados fora dos limites da Capital, residentes em Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.600/2000"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica   acrecentado   parágrafo   único,    ao art.   1º da     Lei nº 5548,   de 28 de dezembro de 1984, modificado pela   Lei nº    6431, de 03 de agosto    de 1989, com a seguinte    redação: \"Art.    1 º - ...",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os professores   só poderão obter as passagens       escolares      se não receberem     o beneficio   do vale- -transporte.\" Nazareno           S anislau   Affonso, Secretário           Municipal   dos Transportes. Municipal. PUBlICACAo                           REPUBlICACAo                      ... ... PROCESSO    ~ ~       RUBRICA FONTE   I      DATA     IPAG    FONTEI            DATA      IPAG I               I                I                  I",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [],
+ "aConferir": []
+}

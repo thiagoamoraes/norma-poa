@@ -1,0 +1,60 @@
+{
+ "idSapl": 30418,
+ "rotulo": "Lei municipal nº 8.611, de 28 de fevereiro de 2000",
+ "sha256Origem": "947bbb6579c262c3990f24e35d033220fede62c1cc6b2b81a04b9685cc6a2d17",
+ "estruturadoEm": "2026-12-07T06:29:08.493Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8611",
+  "ano": "2000",
+  "data": "2000-09-28",
+  "epigrafe": "LEI Nº 8.611, de 28 de setembro de 2000.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Denomina Rua Erva-Mate um logradouro irregularlocalizado no Bairro Cascata.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de setembro de 2000.\nRaul Pont,\nPrefeito.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nLúcia Bertini,\nSecretária do Governo Municipal,\nRespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Erva-Mate o logradouro irregular,atualmente conhecido como Rua E - Vila Jardim Renascença, localizado no Bairro Cascata,nos termos da Lei Complementar nº 320, de 2 de maio de 1994, e alteraçõesposteriores."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintesdizeres: Produto Tradicional Gaúcho."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "data_diverge_do_catalogo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.925,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

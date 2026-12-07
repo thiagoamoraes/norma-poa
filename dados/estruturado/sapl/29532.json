@@ -1,0 +1,75 @@
+{
+ "idSapl": 29532,
+ "rotulo": "Lei municipal nº 8.203, de 10 de setembro de 1998",
+ "sha256Origem": "e28f9d4eed4dd864c3182a5485977e450645725759915c40ab93ec90047ac50e",
+ "estruturadoEm": "2026-12-07T06:29:08.815Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8203",
+  "ano": "1998",
+  "data": "1998-09-10",
+  "epigrafe": "LEI Nº 8.203",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre aabertura de \"shows\" internacionais que ocorrerem no Município de PortoAlegre.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPALDE PORTO ALEGRE Faço saber, no uso dasatribuições que me obriga o parágrafo 3º, do art. 77, da Lei Orgânica doMunicípio de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo aseguinte Lei:",
+ "fecho": "GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 10 de setembro de 1998.\nLUIZ BRAZ,\nPresidente.\nRegistre-se epublique-se:\nJUAREZ PINHEIRO,\n1º Secretário.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Em todos os \"shows\" de cantores ou conjuntos musicais internacionais, queocorrerem em Porto Alegre, deverá sua abertura ser realizada por músicos,cantores ou conjuntos musicais do Município."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "O disposto no \"caput\" deste artigo, não se aplicará para os \"shows\"internacionais que ocorrerem em recinto fechado com capacidade menor ou igual a2.000 espectadores."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "As empresas organizadoras dos eventos, que não cumprirem o dispositivo expressono \"caput\" deste artigo, deverão pagar multa referentre a dez por cento doarrecadado pela bilheteria."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 5,
+   "cobertura": 0.97,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

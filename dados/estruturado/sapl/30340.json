@@ -1,0 +1,55 @@
+{
+ "idSapl": 30340,
+ "rotulo": "Lei municipal nº 8.455, de 04 de janeiro de 2000",
+ "sha256Origem": "b01b2109462afc14b6ff518ba4a4f1397f2f0e088604b309bc6b01580f924346",
+ "estruturadoEm": "2026-12-07T06:29:08.508Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8455",
+  "ano": "2000",
+  "data": "2000-01-04",
+  "epigrafe": "LEI Nº 8455",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera a redação do §1º do art.14 da Leinº 3187, de 24 de outubro de 1968, acrescentado pela Lei nº 8134, de 12 de1998, que estabelece normas para a exploração do comércio ambulante e dá outrasprovidências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 04 de janeiro de 2000.\nRaul Pont,\nPrefeito.\nMilton Pantaleão,\nSecretário Municipal da Produção,\nIndústria e Comércio.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Altera a redação do §1º do art. 14 da Lei nº24 de outubro de 1968, acrescentado pela Lei nº 8134, de 12 de janeiro de1998, passandoa constar com o texto que segue:",
+   "blocoDeAlteracao": "\"Art. 14 - ...\n§1º - Quando o comércio for desenvolvido em veículo automotor, será concedido 01(um) alvará ao seu proprietário na modalidade 'Percorrendo Bairro', para exercício daatividade em, no máximo, 02 (dois) pontos do mesmo bairro, onde deverá ficar estacionadoo veículo, em horários não conflitantes, respeitada a distância mínima de50(cinqüenta) metros entre um veículo e outro, bem como estabelecimentos fixos eambulantes, devidamente licenciados, que vendam artigos similares.\" (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.981,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

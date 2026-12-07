@@ -1,0 +1,79 @@
+{
+ "idSapl": 27751,
+ "rotulo": "Lei municipal nº 7.485, de 06 de setembro de 1994",
+ "sha256Origem": "055f69634605ea74f35c8188a23b0ac293a365cf61e9846d4f64286ef62adf2c",
+ "estruturadoEm": "2026-12-07T06:29:09.151Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "f:,ov. JJ.3Y /9 3",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "PLL      5;2 /93 Dispõe sobre a proibição do uso de bancos de fibra de vidro no sistema de trans porte coletivo desta Capital e dá outras providências.",
+ "preambulo": "o PREFEITO MUNICIPAL         DE PORTO ALEGRE. Faço saber         que    a Câmara   Municipal    aprovou   e eu sanciono    a seguinte Lei:",
+ "fecho": "PREFEITURA    MUNICIPAL    DE    PORTO   ALEGRE,   06 de setembro     de 1994.\nII   Reg~.       e   publique-se.\nNazareno Sta islau Affonso,\nI Ce    AI are                            Secretário Municipal dos Transportes.\nI Se re ário                        Municipal.\nL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "VETADO.",
+   "vetado": true
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As inovações técnicas a serem introduzidas pelas indústrias de fabricação de carroceria, nos bancos, deverão ser acompanhadas de dois laudos técnicos favoráveis, par,a serem apreciados pelo setor técnico da Secretaria Municipal dos Transportes."
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Os laudos técnicos deverão ser emi tidos por instituições    públicas ou privadas com credibilidade comprovada, das quais pelo menos uma deverá ter sede nesta Capital. \"-                        §2º - As inovações técnicas a serem introduzidas, nos bancos do sistema de transporte coletivo, não podem contrariar a legislação existente, e deverão ser aprovados pelo Conselho Municipal dos Transportes."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "VETADO.",
+   "vetado": true
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "VETADO.",
+   "vetado": true
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [
+   "paragrafo_numerado_sem_irmao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.966,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "geradoEm": "2026-12-07T06:29:11.968Z",
+ "idSapl": 27969,
+ "rotulo": "Lei municipal nº 7.591, de 10 de janeiro de 1995",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 7591/1995@1995-01-10",
+   "data": "1995-01-10",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 7591/1995@2023-11-27",
+   "data": "2023-11-27",
+   "fonte": {
+    "idSapl": 47690,
+    "rotulo": "Lei municipal nº 13.743, de 27 de novembro de 2023"
+   },
+   "comandosAplicados": 3
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Todos os estabelecimentos comerciais e supermercados, com mais de 1.000m? de area construída, ficam obrigados a manter a disposição dos interessados, no mínimo, 02 (duas) cadeiras de rodas ou assemelhados, para uso de deficientes físicos ou pessoas circunstancialmente necessitadas do uso deste equipamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Ficam os estabelecimentos comerciais e supermercados obrigados a manter à disposição de deficientes físicos e de pessoas circunstancialmente necessitadas:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 13.743/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "no mínimo 2 (duas) cadeiras de rodas ou assemelhados nos estabelecimentos com área de loja – exposição e venda de produtos – entre 3.000m² (três mil metros quadrados) e 6.000m² (seis mil metros quadrados); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.743/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "no mínimo 2 (duas) cadeiras de rodas motorizadas nos estabelecimentos com área construída superior a 6.000m² (seis mil metros quadrados).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.743/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As cadeiras de rodas ou assemelhados, a disposiçao para uso do publico, deverao seguir as normas da Associaçao Brasileira de Normas Tecnicas - ABNT.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "VETADO.",
+     "situacao": "vetado",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "É concedido um prazo de 60 (sessenta) dias apos a regulamentação desta Lei pelo Executivo Municipal, para a adequação dos estabelecimentos comerciais de que trata esta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Poder Executivo Municipal regulamentara esta Lei no prazo maximo de 60 (sessenta) dias a contar da data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação. PUBLICAÇÃO REPUBLICAÇÃO uia À processo [lã | ruBRICA FONTE DATA PAG |FONTE DATA PAG (DOE | 12-01-55 [21 4 ACMA MOD GM 29 026",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se as disposições em contrario.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 47690,
+    "rotulo": "Lei municipal nº 13.743, de 27 de novembro de 2023"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 28862,
+    "rotulo": "Lei municipal nº 7.965, de 13 de janeiro de 1997"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

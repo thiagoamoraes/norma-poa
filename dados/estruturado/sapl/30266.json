@@ -1,0 +1,69 @@
+{
+ "idSapl": 30266,
+ "rotulo": "Lei municipal nº 8.414, de 20 de dezembro de 1999",
+ "sha256Origem": "23ce50dcde04e4d7b2c9f83871fa2259608b9ae18696e7549b42d97cf1e7199e",
+ "estruturadoEm": "2026-12-07T06:29:08.592Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "8414",
+  "ano": "1999",
+  "data": "1999-12-20",
+  "epigrafe": "LEI Nº 8414",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Desafeta do uso comum a área localizada juntoao Estádio Olímpico do Grêmio Foot-Ball Porto-Alegrense.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, de dezembro de 1999.\nRaul Pont,\nPrefeito.\nOdir Alberto Pinheiro Tonollier,\nSecretário Municipal da Fazenda.\nNewton Burmeister,\nSecretário do Planejamento Municipal.\nRegistre-se e publique-se.\nJosé Fortunati,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam desafetadas do uso comum as áreas de terra que,reunidas, compreendem o Largo dos Campeões e o trecho da Rua Dona Cecília,entre a Rua José de Alencar e o mesmo Largo dos Campeões, no Bairro Medianeira."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Os bens imóveis totalizam uma área medindo 18m (dezoito metros) anoroeste, de frente para a Rua José de Alencar, 75m (setenta e cinco metros) deprofundidade, por ambos os lados, tendo, nos fundos, 18m (dezoito metros)a sudeste,entestando, a nordeste, sudeste e sudoeste, com área pertencente ao GrêmioPorto-Alegrense, distando a referida área 130m (cento e trinta metros) daconfluência daRua José de Alencar com a Av. Dr. Carlos Barbosa."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "VETADO",
+   "vetado": true
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.962,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

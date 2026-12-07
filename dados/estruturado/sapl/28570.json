@@ -1,0 +1,82 @@
+{
+ "idSapl": 28570,
+ "rotulo": "Lei municipal nº 7.819, de 17 de julho de 1996",
+ "sha256Origem": "dffdca9dc74caf7c30d7335d635bc574e70b619bb155d0581b762f4441fdf684",
+ "estruturadoEm": "2026-12-07T06:29:08.885Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7819",
+  "ano": "1996",
+  "data": "1996-07-17",
+  "epigrafe": "LEI N° 7819, 17 de julho de 1996.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Inclui o \"Baile da Redenção\" nocalendário oficial da Semana de Porto Alegre e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 17 de julho de 1996.\nTarso Genro,\nPrefeito\nMargarete Costa Moraes,\nSecretaria Municipal da Cultura.\nRegistre-se e publique-se.\nCezar Alvarez,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica incluído, no calendário oficial da Semana de PortoAlegre, o \"Baile da Redenção\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O evento de que trata o artigo anterior seráprimeiro sábado da Semana de Porto Alegre."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Em caso de chuva, o evento será transferido para o fim de semanaseguinte."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "A organização e a divulgação do \"BailedaRedenção\" ficarão a cargo da Comissão Coordenadora da Semana de Porto"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 6,
+   "cobertura": 0.925,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}
