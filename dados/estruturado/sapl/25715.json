@@ -1,0 +1,81 @@
+{
+ "idSapl": 25715,
+ "rotulo": "Lei municipal nº 6.767, de 26 de dezembro de 1990",
+ "sha256Origem": "cffb0c6047096b632cc3ed1ac8a0fd68723192a0305085f9dd1e6a81318ffbf6",
+ "estruturadoEm": "2026-12-07T09:18:45.460Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "?   120 c.- 217f/6/J'-;;J",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PL&      F6/Y-JU~~;[ Altera o Anexo I e acrescenta o arte 52 à Lei n2 6653, de 19 de julho  de 1990, que estabelece o Programa Plurianual de Investimentos do Fundo Mu nicipal para o Desenvolvimento Urba-no e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal     aprovou e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Anexo I,_da Lei n2 6653, de 19 de j~ lho de 1990, passa a ter a enumeraçao que segue, na forma do Anexo I da presente Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica acrescido o arte 52 da Lein2 6653, de 19 de julho de 1990, com a seguinte redação:",
+   "blocoDeAlteracao": "\"Art. 52 - Fica o Executivo Municipal  autorizado\na abrir, no presente exerc1cio financeiro, os créditos    adicionais que se fizerem necessários para a operacionalização do PIa\nno de Aplicação e nos limites constantes do Anexo I.\""
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua João Carlos Vasconcellos, Secretário do Planejamento   Municipal. Registre-se   e publique-se. ,VÚ, ~ io Corbellini, ecretário do Governo Municipal. ,----                                                                                   Em Cr$   1,~ TOTAL ÁREA 1 - TRANSPORTE COLETIVO - CARRIS - para compra de ônibus - Linha T5            55.000.000                                  55.000.000 2 - SINALIZAÇÃO E EQUIPAMENTOS       (SMT)      5.000.000                                  15.000.000 3 - INFRA-ESTRUTURA      nas Vilas e Bairros Populares •••••••••••••••••••••      201.100.000    16.100.000    15.800.000     233.000.000 3.1 - Escritórios Comunitários               300.000       300.000       300.000         900.000 3.2 - SMOV (pavimentação e pluviais): 3.2.1 - Lei 6098/89, arte 42, letra b, vias pÚblicas Bai rro Sto.Antônio,Ban Jesus e V.Jardim. 3.2.2 - Outras vias pÚblicas.     160.483.000   10.000.000    10.000.000      180.483.000 3.3 - DEHIAB (remoção e relocalização)      5.317.000    5.800.000     5.500.000       16.617.000 4 - VIAS PÚBLICAS •••••••••••••••••••••        30.000.000   16.000.000    16.000.000       62.000.000 4.1 - SMOV(conservação)                   15.000.000    8.000.000     8.000.000       31.000.000 4.2 - SMOV(iluminação     pública)        15.000.000    8.000.000     8.000.000       31.000.000 5 - SAÚDE (Casa da Criança)                    10.000.000   10.000.000    10.000.000       30.000.000 6 - EDUCAÇÃO (obras em escolas)                 2.600.000    5.000.000    10.000.000       17.600.000 7 - Saneamento (DEP)                                                       5.200.000        5.200.000 8 - CÂMARA MUNICIPAL                            2.600.000                                   2.600.000 9 - DESAPROPRIAÇÕES                           199.000.000   108.000.000   108.000.000     415.000.000 9.1 - Precatórios                        152.000.000    32.000.000    32.000.000     216.000.000 9.2 - Vilas Populares                     47.000.000    76.000.000    76.000.000     199.000.000 10- HPS - Para compra de equipamentos           5.000.000                   5.000.000      10.000.000 L"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.985,
+   "blocosDeAlteracao": 1,
+   "tabelaNoCorpo": {
+    "linhas": 5,
+    "ate": 57
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    }
+   ]
+  }
+ }
+}

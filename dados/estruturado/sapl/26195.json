@@ -1,0 +1,81 @@
+{
+ "idSapl": 26195,
+ "rotulo": "Lei municipal nº 6.947, de 28 de novembro de 1991",
+ "sha256Origem": "5144915ec9eb5ff8de4dfd0215cce07f14afcba0b945bcee0cae821a9f955c46",
+ "estruturadoEm": "2026-12-07T09:18:45.395Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Av. Loureiro da SUva. 255 - Fone • 28-&055                         PROC. N2 1360/90 RIO GRANDE DO SUL PROC. N2 ')@4~0 \"c;, Õ Determina a colocação de placas         educativas de trânsito.",
+ "preambulo": "Faço saber, no uso das atribuições que me obriga o § 72,               do arte 77, da lei Orgânica, que a câmara Municipal aprovou e eu promulgo                 a seguinte lei:",
+ "fecho": "Gabinete da Presidência da Câmara Municipal de POrto Alegre,              28\nde novembro de 1991.\n~~b-ANTONIO HOHlFElDTj\nPRESIDENTE.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "• Fica determinada a colocação, na cidade de Porto              Alegre, de placas educativas de trânsito nas principais vias públicas."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas deverão conter os seguintes          dizeres: \"NÃO CORRA, NÃO MATE, NÃO MORRA\" ou outras frases no mesmo sentido, a critério do órgão público responsável."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "•    As placas deverão    ser colocadas,        prioritariamente, próximas aos locais de maior incidência de acidentes e próximas a             semáforos e escolas."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "•    Esta lei entra em vigor na data       de    sua   publicação, produzindo seus efeitos a contar de 01 de janeiro de 1992. \"Art. 52.   Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.932,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art42"
+    }
+   ]
+  }
+ }
+}

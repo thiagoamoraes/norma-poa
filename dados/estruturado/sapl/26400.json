@@ -1,0 +1,90 @@
+{
+ "idSapl": 26400,
+ "rotulo": "Lei municipal nº 7.017, de 27 de março de 1992",
+ "sha256Origem": "9868c6fd2d0db8de8773f51f1131ce8d703b29854c61ef1f33c310b6ab2184a5",
+ "estruturadoEm": "2026-12-07T09:18:45.234Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7017",
+  "ano": "1992",
+  "data": "1992-03-27",
+  "epigrafe": "LEI Nº 7017",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "veto_derrubado",
+   "baseLegal": null
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dá nova redação aos artigos 1º eNº 5397/84, que institui isenção do pagamento de tarifa nos transportes coletivos(ônibus) para soldados e cabos da Brigada Militar.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE. Faço saber, no uso das atribuições que me obrigam os parágrafos 5º e 7º, do art.77, da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo a seguinte Lei:",
+ "fecho": "Gabinete da Presidência da Câmara Municipal de Porto Alegre, 27 de março de 1992.\nDILAMAR MACHADO,\nPresidente.\nRegistre-se e publique-se:\nLeão de Medeiros.\n1º Secretário",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam isentos do pagamento da tarifa, nos transportes coletivos por ônibus,os soldados e cabos da Brigada Militar e os integrantes da Guarda Municipal, quando emserviço, nos termos desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Em cada ônibus, o benefício será concedido aos integrantes daMunicipal e aos Policiais Militares, devidamente identificados e nas seguintescondições:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "entrar pela porta do coletivo destinada ao desembarque;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "viajar sentado, somente quando não prejudique a lotação permitidapara oveículo."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Policiais Militares da Reserva e Reformados não gozam dos benefícios dapresente Lei."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 7,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

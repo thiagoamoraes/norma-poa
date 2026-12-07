@@ -1,0 +1,77 @@
+{
+ "idSapl": 26601,
+ "rotulo": "Lei municipal nº 7.118, de 20 de julho de 1992",
+ "sha256Origem": "5b217a2d451dfc425d4c96413dc4a2a4c47f18487e0c6a4475d24909f064cf92",
+ "estruturadoEm": "2026-12-07T09:18:45.170Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7118",
+  "ano": "1992",
+  "data": "1992-07-20",
+  "epigrafe": "Do",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "LEI Nº 7118",
+ "ementa": "Denomina Rua Luiz Mir logradouro publico, zado no Bairro Sarand",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Proc. OH Pe Proc RS A ms E E anda um localii. Faço saber que a Câmara Municipal aprovou e eu san- ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 20 de julho\nde 1992.\nO\nPaulo Nascimento,\nSecretario Municipal de Obras e Viação.\nRegistre-se e publique-se.\nglio Corbellini,\nSecretario do Governo Municipal.\n|\n|\n|\n|\n|\nLo AS\n/RGC\nPUBLICACÃO REPUBLICAÇÃO w\nemocêssO I|Zlg| RUBRICA\nFONTE DATA PAG IFONTE DATA PAG À\nq 926928528; 1 5 )\nnc A CAM PAfsSa\nLHASA",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Luiz Miranda a atual Rua \"B-1'' (antigo Acesso B-1), localizada no Loteamento dro I, no Bairro Sarandi."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas abaixo do nome, os seguintes dizeres: '\"Free-kick'\", jornal desportista."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data publicação. Dom Pe- conterao, ista e de sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrario."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.958,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    }
+   ]
+  }
+ }
+}

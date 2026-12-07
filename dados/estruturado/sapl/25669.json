@@ -1,0 +1,63 @@
+{
+ "idSapl": 25669,
+ "rotulo": "Lei municipal nº 6.744, de 05 de dezembro de 1990",
+ "sha256Origem": "e14fc4c82bdcdd6e0562256e7fca1ac97fddeaa7aaed499a6bc317f8d4e3a0ff",
+ "estruturadoEm": "2026-12-07T09:18:45.540Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6744",
+  "ano": "1990",
+  "data": "1990-12-05",
+  "epigrafe": "Prec (II SO e",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE /2 Lo /VEP E da OD LEI Nº 6744 Denomina Rua Joel Halpern um logradouro publico.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei: -",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, O5 de dezem\nbro de 1990.\nPrefeito.\nNewton Burmeister, .\nSecretario Municipal de Obras e Viação.\nRegistre-se e publique-se.\nA\n« ,\nlio Corbellini,\n(Secretario do Governo Municipal.\nLo | 5\n. a\ne PUBLICAÇÃO ' REPURLICAÇAU a\n/KO PROCESSO a lzjrunaca\nFONTE DAIA PAG |FONTE DATA PAG\nq tooes.03| [x )\nACMA MOD GM 79",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Joel Halpern a atual Rua \"31\", localizada no Loteamento Parque do Arvoredo, no Bairro Jardim Itu-Sabara. . Parágrafo único - As placas denominativas  conterao, abaixo do nome, os seguintes dizeres: \"Medico Humanitario!. . Art. 2º - Esta Lei entra em vigor na data de sua publicaçao. . ,"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se as disposiçoes em contrario."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr",
+   "possivel_dispositivo_embutido"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.974,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

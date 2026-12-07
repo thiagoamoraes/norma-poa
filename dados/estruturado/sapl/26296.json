@@ -1,0 +1,73 @@
+{
+ "idSapl": 26296,
+ "rotulo": "Lei municipal nº 7.001, de 10 de janeiro de 1992",
+ "sha256Origem": "ce4c926c00430512c4ba269e73bf5e00d5643f86a31ccd1c5a036e38c4bb644d",
+ "estruturadoEm": "2026-12-07T09:18:45.266Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": ")/I[JO C.     25/-02/eI",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "F~L /6r/~              020 Dispõe sobre a oficialização   do Festival do Chopp na Avenida Crís tóvào Colombo.",
+ "preambulo": "o PREfEITO      MUNICIPAL   DE PORTO ALEGRE. Faç;o sabe r que a Câmara Munic ipal aprovou san<'iono a s<'guinlc'Lei:",
+ "fecho": "PREFEITURA     MUNICIPAL    DE PORTO ALEGRE,    10 de jane!\nLuiz Pilla Vares,\nSecret~rio Municipal       da Sultura.\n'stre-se e publique-se.\n-   \\~-\\'\ne1io Corbellini,\necret~rio do Governo      Munic ipal.\nL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica oficializado, como evento do Muni-Cipío, o Festival do Chopp na Avenida, realizado anualmente    na Avenida Cristbvão Co1ombo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Q - O espaço destinado a tal comemoração se r~ na Avenida Cristbvão Colombo, no trecho compreendido entre as Ruas Santo Antônio e Ramiro Barcelos."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor   na data de     sua"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "'1 - Revogam-se       as disposiçl)es em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.954,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    }
+   ]
+  }
+ }
+}

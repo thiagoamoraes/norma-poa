@@ -1,0 +1,66 @@
+{
+ "idSapl": 26221,
+ "rotulo": "Lei municipal nº 6.961, de 09 de dezembro de 1991",
+ "sha256Origem": "a75fb989ce64e289e314cfa8bbc1058810693d1b549c51ab99a8e4f933282233",
+ "estruturadoEm": "2026-12-07T09:18:45.370Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "/~/?Oé.2JS-~/?L",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "/'::).l L            /? J/r.J 273 Concede o titulo honorifico de Cidadio de Porto    Alegre ao Senhor Iomeu Ne rci Luft.",
+ "preambulo": "o PREFEITO         MUNICIPAL          DE PORTJ ALEGRE. Faço saber que a Câmara Muni~ipal aprovou e eu sanciono  a seguinte Lei:",
+ "fecho": "PREFEITURA           MUNICIPAL          DE PORTO ALEGRE, 09 de de\nzembro   de 1991.\n.         ~\n~-.oDutra, -~7~-'\n..Pref ~to.\nij\nnegistre-se\ne ,pu/que-se.\n{ 2 --{,./~ ,\\\n11io Corbel.ini,\nS~cret~rio do Governo           Municipal.\nL\nPUBlICACAO                       REPUBlICAÇAo                        ...~ ~\n~\nPRocesso     ... ...   RUBRICA\nI\nFONTE\nI\nDATA   IpÁG\nI\nFONTEI\nI\nDATA       IpÁG\nI      O1?'C1~.91D       X\n-",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Q - Fica concedido o titulo  honorifico de Cidad~o de Porto Alegre ao Senhor Romeu Nerci Luft,    nos termos das Leis nQs 1534, de 22 de dezembr~ de 1955 e 1969 de 23 de junho de 1959."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data  de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Q - Revogam-se as disposições em contr~"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.968,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    }
+   ]
+  }
+ }
+}

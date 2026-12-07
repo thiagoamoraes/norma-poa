@@ -1,0 +1,108 @@
+{
+ "idSapl": 25753,
+ "rotulo": "Lei municipal nº 6.786, de 09 de janeiro de 1991",
+ "sha256Origem": "9d1890a3ae196d7d323efe77fe220a8814134c4180b27aaeefd21c415c3753da",
+ "estruturadoEm": "2026-12-07T09:18:45.446Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "?  /2c::>C. /   i<F'l;/ro",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~ Lv       b ~/J;>o Cria Cargos_e Funções e extingue Funçao no Quadro   de Cargos em Comissão   e Funções Gratificadas no Departamento Municipal de Limpeza Urbana.",
+ "preambulo": "o PREFEITO   MUNICIPAL   DE PORTO ALEGRE. Faço saber que a Câmara    Municipal    aprovou   e eu san ciono    a seguinte Lei:",
+ "fecho": "PREFEITURA    MUNICIPAL   DE PORTO ALEGRE,     09 de janei-\nJorge Santos   B\nSecretário\nRegistre-se   e publique-se.\nio Corbellini,\ncretário do Governo   Municipal.\nL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "são criados e incluldos no artigo      16, do Anexo lI, da Lei n2 6253, de 11 de novembro de 1988,    adaptada pela Lei nº 6410, de 09 de junho de 1989, os seguintes Cargos      e Funções Gratificadas:             . 1 - CARGOS   EM COMISSÃO QUANTIDADE 02                         Supervisor                            1.3.2.8 01                         Diretor                               1.3.2.7 02                         Chefe de Equipe                       1.3.2.5 QUANTIDADE 02                         Chefe de Eguipe                        1.3.1.5 01                         Chefe de Nucleo                        1.3.1.3 09                         Chefe de Setor                         1.3.1.3 21                         Chefe de Grupo                         1.3.1.2 10                         Responsável por Serviço                1.3.1.1 L \"'').JJ   ..., fi         .••• V J_~' r                                                                                        I"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica extinta 1 (uma) Função   Gratificada de Chefe de Seção (1.3.1.5) das criadas pelo artigo 16, do Anexo 11, da Lei n2 6253, de 11 de novembro de 1988 e adaptada pela Lei n2 6410, de 09 de jUnho de 1989.                   ."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Os Carsos em Comissão e Funções             Gratificadas criados   por esta Lei, serao lotados por decreto."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "As despesas decorrentes da aplicação                          des ta Lei, correrão à conta das dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor          na data        de           sua"
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Revogam-se      as disposições     em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 6,
+   "cobertura": 0.965,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 5,
+    "ate": 37
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art42"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art52"
+    }
+   ]
+  }
+ }
+}

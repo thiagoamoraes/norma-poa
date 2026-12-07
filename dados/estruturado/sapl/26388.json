@@ -1,0 +1,104 @@
+{
+ "idSapl": 26388,
+ "rotulo": "Lei municipal nº 7.015, de 19 de março de 1992",
+ "sha256Origem": "ff817a4c4b32ac0d987901b4a136386dab3953817ca4796c52cc79bc5293f02d",
+ "estruturadoEm": "2026-12-07T09:18:45.241Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "-::",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~   Y,\"\" ..- -                 ---- ..:. . CAMARA MUNICIPAL       DE PORTO ALEGRE                                           Ü1l7 AV. LOUREIRO O\" SILVA, 2~ -    FONE e28-60SS                       PROC. NP 921/91 RIO GRANDE DO SUL PLL      N2    50/91 Dispõe sobre normas de   segurança nos estacionamentos destinados a veículos automotores e dá outras providências.",
+ "preambulo": "Faço saber, no uso das atribuições que me obrigam os parágrafos 52 e 72, do art. 77, da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo a seguinte Lei: Art. lº. A pessoa física ou jurídica, independentemente             do ramo de sua atividade, que disponha ou ofereça área ou local, próprio                ou de terceiros, para estacionamento de veículos automotores .no Município              de Porto Alegre, fica obrigada a manter controle sobre a entrada e saída                de veículos das dependências destinadas a tal fim, bem como efetuar a cobertura de seguro contra roubo ou furto dos veículos sob sua guarda ou             vigilância, quando o número de vagas do estacionamento       seja superior a 50 (cin qUenta) veiculos.",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "•     O usuário receberá o t;quete do estacionamento        com data, hora de sua entrada, marca e número da placa do veículo, bem como r! gistro do horário de saida, quando o uso do local da estadia for eventual, por hora, pernoite ou diária e quando cliente permanente, mensalista, controle da ficha com registro de entrada, característica       do veiculo,        qualificação do proprietário ou us~ário e do estabelecimento prestador da guarda"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O detentor do estacionamento     ê o responsável         pela guarda e vigilância dos veiculos, respondendo pelos prejuízos           decorrentes da falta desse dever em caso de roubo ou furto. . C~MARA MUNICIPAL DE PORTO ALECRE                                              C~8 AV. LOUREIRO DA SILVA, 2&b -   FONE -28·&055                      PROC. N9 921/91 RIO GRANDE DO SUL PLL    N2    50/91"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "•   A infração    à presente Lei sujeitará o infrator        à multa mlnima correspondente       a 50 (cinqUenta) URMs, a um máximo de 100 (cem) URMs, e será arbitrada consoante a gravidade da infração e a condição cio-econômica    do infrator."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "É obrigatôria, na utilização de garagens em        ediflcios residenciais e comerciais, a contratação de seguro de responsabilidade civil, independente do número de vagas oferecidas pelo administrador."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "•   Esta Lei entra em vigor no prazo     de   60 {sessenta} dias, a contar da data de sua publicação."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "•   Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 6,
+   "cobertura": 0.983,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art42"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art59"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art69"
+    }
+   ]
+  }
+ }
+}

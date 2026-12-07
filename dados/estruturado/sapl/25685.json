@@ -1,0 +1,98 @@
+{
+ "idSapl": 25685,
+ "rotulo": "Lei municipal nº 6.751, de 14 de dezembro de 1990",
+ "sha256Origem": "cda7421b244511efe1ef12a0ccabe45558b9b92cebfac9e5ddc8eff6cdf62280",
+ "estruturadoEm": "2026-12-07T09:18:45.528Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "?         /i?;              r. ~..? t'~/~o",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~         < L-                       /\"/         r-9j 3 r-I Estipula sanções a estabelecimen tos comerciais e industriais que praticarem atos de violência     e discriminação contra mulheres no Município de Porto Alegre.",
+ "preambulo": "Faço saber que a Câmara Municipal       aprovou                       e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA   MUNICIPAL   DE PORTO ALEGRE,   14 de   dezembro   de 1990.\nJosé Luiz Viana   oraes,\nSecretário Municipal da Produção, Indústria e Comércio .\n.Registre-se    e publique-se.\n~~~\nSecretário    do Governo    Municipal.\nL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O Município de Porto Alegre adota    como princípio a igualdade de direitos e obrigações entre homens e mu lheres, coi bindo toda e qualquer prática ou forma de opressão,di~ criminação e violência cometidas contra a mulher em função de seu sexo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Dentro de sua competência, o Poder Executivo penalizará todo estabelecimento    da área de serviços,   com~rcio e ind~stria que por atos de seus proprietários ou prepostos discriminem mulheres em função de seu sexo, ou contra elas a dotem atos de coação ou violência."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Serão aplicadas como penalidades exclusiva ou cumulativamente: r - Advertência; 11 - Multa; IIr - Suspensão temporária do alvaril de funcionamento;"
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "Cassação do alvará de funcionamento."
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "A multa estabelecida será de 10 a 1000URMs ou índice equivalente que venha a substituir;"
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "A autoridade administrativa responsável pe Ia aplicação da multa deverá aumentá-Ia conforme os casos de re~ cidência e a capacidade econômica do estabelecimento     infrator."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "O contencioso administrativo decorrente das penalidades previstas obedecerão aos procedimentos e prazos ,da Lei Complementar nº 07, de 07 de setembro de 1973. I L . I                  I'.··.·     fi'. I Ir r..' I,   I\"   ,., I .   l        .. J 1~7iB·~·9Ljx                                  ,---,)"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 7,
+   "cobertura": 0.977,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "I –",
+     "naOrigem": "IV"
+    }
+   ]
+  }
+ }
+}

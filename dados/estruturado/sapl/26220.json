@@ -1,0 +1,63 @@
+{
+ "idSapl": 26220,
+ "rotulo": "Lei municipal nº 6.960, de 09 de dezembro de 1991",
+ "sha256Origem": "e0ca09d2953cf38bebd167a6d08e921c647046c9b4815ce245123b8caa8972c1",
+ "estruturadoEm": "2026-12-07T09:18:45.372Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC 1625/11",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "PLL   136/91 4)1I'j2 ~I Au tori za o Execu tivo Mun ic ipal a destinar ~rea do Municipio       para a Escolinha de Trânsito.",
+ "preambulo": "o PREFEITO             MUNICIPAL        DE PORTO                   ALEGRE~ Faço saber que a Câmara                             Municipàl             aprovou          e        eu sanciono   a seguinte Lei: Art. lº - Fica o Executivo Municipal autorizado a destinar    área do Município para a Escolinha   de Trânsito. Parágrafo          único        - VETADO.",
+ "fecho": "PREFEITURA             MUNICIPAL         DE PORTO ALEGRE,                          09 de            de-\nDiógenes Ol·veira,\nSecre t~rio\nRegistre-se    e publique-se.\n-!-/-'. Lfl?:\n~{io~corbellini,\nSecretário do Governo     Municipal.\nL                                                                                                                            .J\n... ~\nFONTE\nPUILICACAO\nI     OATA    IPAG   FONTE   I\nAEPUILlCAtAO\nOATA       I•.\nAo\n••1II0CII50     t ~  ..   IIIUIIIIICA\nI             I              I                  I",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A Escolinha de Trânsito                                         atenderá a crian ças com idades    que variam de 06 a 16 anos."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor                                na data          de sua A rt. 42     -     Revogam-se            as d ispos ições em                            contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.969,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art32"
+    }
+   ]
+  }
+ }
+}

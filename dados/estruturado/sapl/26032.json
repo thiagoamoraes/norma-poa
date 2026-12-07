@@ -1,0 +1,64 @@
+{
+ "idSapl": 26032,
+ "rotulo": "Lei municipal nº 6.887, de 04 de setembro de 1991",
+ "sha256Origem": "37f212ce3f803d4cab5a14b3d96853245ae40cc7b03a75f558f0b72cba264bf2",
+ "estruturadoEm": "2026-12-07T09:18:45.411Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "1~0~/91",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Ife@1 -1 Denomina Pra9a 20 de Novembro um logradouro publico, no BairrD Jar d im Carvalho.",
+ "preambulo": "o PREFEITO       MUNICIPAL    DE PORTO ALEGRE. Faço saber que a Câmara Municipal                 aprovou    e   eu sanciono   a seguinte Lei: Art. lQ - Fica denominada Praça 20 de Novembro   a atual praça sem nome localizada no Loteamento Vila Brasilia,   entre as Ruas Jos~ A.S. Cassol, Thom~s Francisco de Jesus e Rua Bom Principio, no Bairro Jardim Carvalho. Pal'flgr'afo ún ico - As P Iac as denomina tivas con terão, abaixo do nome, os seguintes dizeres: \"Dia Nacional da Consciência Negra\".",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta Lei entra em vigor na data      de sua"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se          as disposiç~es     em contr~rio. PREFEITURA       MUNICIPAL    DE PORTO ALi:GRE,     04 de setem ~~ o Dutra, ito. Newton Burmeister, Secret~rio Municipal   de Obras     e Viação. tre~s~~q~e-se                • elio Corbellini, ec re t~rio do Gove l'no Mun ic ipal. L                                                                                     ~"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.979,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

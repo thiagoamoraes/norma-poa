@@ -1,0 +1,74 @@
+{
+ "idSapl": 25666,
+ "rotulo": "Lei municipal nº 6.741, de 05 de dezembro de 1990",
+ "sha256Origem": "415b5f893ce7f90f35bdce32f081310d38623250a6a0285cff39024c862757b1",
+ "estruturadoEm": "2026-12-07T09:18:45.546Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "~ ~ ~~    tl,.i   f)",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Ví.J!:O .--- II Autoriza o Município a alienar o imóvel de sua propriedade à Tânia Maria Gonçalves Collin e seu marido Fernando Collin.",
+ "preambulo": "o PREFEITO   MUNICIPAL   DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA      MUNICIPAL   DE PORTO ALEGRE,   05   de dezem\nJoão Acir Verle,\nSecretário Municipal   da Fazenda.\nRegistre-se   e publique-se.\n~~\n,               ,\n/ elio Corbellini,\n~\nSecretário do Governo     Municipal.\nL                                                                              ...J",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Município de Porto Alegre autorizado a proceder a venda, independente de licitação, à Tânia Maria Gonçalves Collin e seu marido Fernando Collin, pelo preço     de Cr$ 51.670,28 (cinqüenta e um mil, seiscentos e setenta cruzeiros      e vinte e oito centavos), equivalentes a 24.791,4212 BTNs, de     imóvel de sua propriedade,   localizado no Bairro Santo Antônio,     no quarteirão formado pela Avenida Bento Gonçalves e Ruas Humberto de Campos, Paulino Chaves e Antônio Ribeiro, a seguir descrito: \"Um terreno com 158,97m2 de área, medindo     21,11m (vinte e um metros e onze centtmetros) de frente, ao norte,           no alinhamento tmpar da Avenida,Bento Gonçalves, eor 6,74m (seis metros e setenta e quatro centimetros) de extensao da frente ao fun do, a leste, no alinhamento da Rua Humberto de Campos,        a oeste~ com a medida de 8,13m (oito metros e treze centímetros),       dividindo-se com o imóvel que é ou foi da herança de Ernestino Lopes Dias, e, nos fundos, ao, sul, com a medida d~ 21,92m ~vinte e um metros e noventa e dois centimetros)entesta com imovel que e ou foi de Misericórdia de Faria\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O valor mencionado no arte 12 desta   Lei será recolhido aos cofres   públicos do Município, em moeda corren te nacional, em 06 (seis) parcelas iguais e consecutivas de       - 4131,9035 BTNs - Bônus do Tesouro Nacional, sendo que a primeira por ocasião da assinatura da Escritura de Compra e Venda e as demais venctveis a cada trinta dias, vinculando-se   os efeitos do ne góciO à cláusula do pacto Comissório. L d              J . ROCESSO   õ: ir-   ~HIRRtCA 474.87~5x , •   .. '-\" '   f' -    J   , li I.J c'. I"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se   as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.988,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art42"
+    }
+   ]
+  }
+ }
+}

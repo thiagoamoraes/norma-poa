@@ -1,0 +1,66 @@
+{
+ "idSapl": 25648,
+ "rotulo": "Lei municipal nº 6.737, de 26 de novembro de 1990",
+ "sha256Origem": "17bb6a546b716f5ed3498e70b59957ef6c3b84958afda8884cc2f84ed6bb2e74",
+ "estruturadoEm": "2026-12-07T09:18:45.555Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": ", .   .A",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "//:':'. Declara de Utilidade                              Pública a Associação Cristóvão                              Colombo.",
+ "preambulo": "Faço saber que a Câmara Municipal                                         aprovou       e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA       MUNICIPAL          DE PORTO ALEGRE, 26 de novem\n~\n15lrtra,\nEsther Pillar Gro si,\nSecretaria Municipal de Educação.\nRegistre-se   e publique-se.\n--iL. ~.'\n{ a~corbellini,\nSecretário do Governo   Municipal.\nL\n/LF\n.....• ..•..•\n,                                    ,\nPUBlICACAo                           REPUBllCAÇAO\nFONTE   I      DATA    IpAI>   FONTE     I        DATA      IPAG\nPROCESSO    li.      li.    RUBRICA\nI                                I",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarada de Utilidade Pública, nos termos da Lei nº 2926, de 12 de julho de 1966, a Associação Cri~ tóvão Colombo, sociedade civil, com sede e foro nesta Capital."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se                as disposições                          em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    }
+   ]
+  }
+ }
+}

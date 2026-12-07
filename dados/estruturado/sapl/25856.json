@@ -1,0 +1,54 @@
+{
+ "idSapl": 25856,
+ "rotulo": "Lei municipal nº 6.806, de 09 de abril de 1991",
+ "sha256Origem": "c3310f08f384c83da73ed57aac408aba9078bc5e2542b9abaf1a77be995c3da8",
+ "estruturadoEm": "2026-12-07T09:18:45.428Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6806",
+  "ano": "1991",
+  "data": "1991-04-09",
+  "epigrafe": "LEI Nº 6806",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dispõe sobre o estacionamento de veículos nas vias e logradouros públicosde uso comum, onde for permitido e nas áreas urbanas pré-determinadas. O PRESIDENTECÂMARA MUNICIPAL DE PORTO ALEGRE",
+ "preambulo": "Faço saber,no usodas atribuições que me confere o §7º, do Art. 77, da Lei Orgânica, que a CâmaraMunicipal manteve e eu promulgo dispositivo da Lei nº 6806, de 21 de janeiro de1191: Gabinete daPresidência da Câmara Municipal de Porto Alegre, 09 de abril de 1991. Antonio Hohlfeldt, Presidente. Registre-se e publique-se: Leão de Medeiros, 1º Secretário.",
+ "fecho": null,
+ "dispositivos": [],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "promulgacao_parcial",
+   "sem_artigos",
+   "sem_fecho",
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 0,
+   "dispositivos": 0,
+   "cobertura": 0.221,
+   "blocosDeAlteracao": 1,
+   "lacunas": [
+    {
+     "tamanho": 551,
+     "amostra": "Façosabernousodasatribuiçõesquemeconfereo7ºdoArt77daLeiOrgânicaqueaCâmaraMunicip",
+     "noFim": true
+    }
+   ],
+   "naoLocalizados": [
+    "Faço saber,no usodas atribuições que me confere o §7º, do Art. 77, da Lei Orgâni"
+   ],
+   "rotulosDivergentes": []
+  }
+ }
+}

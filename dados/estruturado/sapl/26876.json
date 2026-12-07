@@ -1,0 +1,92 @@
+{
+ "idSapl": 26876,
+ "rotulo": "Lei municipal nº 7.226, de 13 de janeiro de 1993",
+ "sha256Origem": "6ab2a8574e5ef69c33f89c6363972ec5f1242b5edc4fdb3fe199d86473567915",
+ "estruturadoEm": "2026-12-07T09:18:45.133Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "?(~OC l-S/;~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "ocr /:J/- é- 60/9 7.- 020 -, Dispõe sobre o ressarcimento da taxa de inscrição em concursos públicos no âmbito municipal.",
+ "preambulo": "Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de jane~\nJorge antos Buchabqui,\nSecretário Municipal de Adninistração.\nRegistre-se e\nI\nI RaulPont,\nI      '\n,Secretario do Governo Municipal.\nL\n.J\n/EB",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "As pessoas inscritas em concursos públicos no Executivo ou Legislativo Municipal, que venham a ser suspensos ou anulados, serão ressarcidas do pagamento da taxa de ins crição."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O valor a ser restituído será o da taxa de inscrição, acrescido de juros e atualizado segundo regulamento do Executivo Municipal."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O pagamento da restituição será feito mediante requisição do interessado, sem cobrança de tarifa de expediente, a partir de 30 (trinta) dias após o vencimento do prazo para o qual o concurso estava marcado, se não realizado, ou no prazo para divulgação dos resultados, se realizado, ou se for cancelado ou anulado."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua p~"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.958,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art42"
+    }
+   ]
+  }
+ }
+}

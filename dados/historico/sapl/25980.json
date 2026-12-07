@@ -1,0 +1,421 @@
+{
+ "geradoEm": "2026-12-07T09:18:47.183Z",
+ "idSapl": 25980,
+ "rotulo": "Lei municipal nº 6.873, de 25 de julho de 1991",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 6873/1991@1991-07-25",
+   "data": "1991-07-25",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 6873/1991@2013-12-12",
+   "data": "2013-12-12",
+   "fonte": {
+    "idSapl": 39159,
+    "rotulo": "Lei municipal nº 11.501, de 12 de dezembro de 2013"
+   },
+   "comandosAplicados": 6
+  },
+  {
+   "indice": 2,
+   "id": "l 6873/1991@2014-11-04",
+   "data": "2014-11-04",
+   "fonte": {
+    "idSapl": 39710,
+    "rotulo": "Lei municipal nº 11.712, de 04 de novembro de 2014"
+   },
+   "comandosAplicados": 4
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Municipio, no interesse p~blico, fiscali zará a fabricaçio, o com~rcio, o transporte, o depósito e o emprego de fogos de artificio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "sio considerados fogos de artif1cio: a) Os fogosde vista, sem estampido; b) os fogos de estampido; c) os foguetes com ou sem flecha de apito ou de                                                      lá- d) os demais dispositivos                    pirot~cnicos                 destinados                   a provocar   a explosio de uma carga.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As -fábricas e depósi tos de fogos de artifi cio só serio permitidos a uma distância minima de 2 (dois) quilôm~ tros da área urbana, ficando suas instalaç~es subordinadas ao est~ belecido pelos regulamentos do Municipio e Legislaçio Federal. Parágrafo ~nico - Nos pr~dios a que se refere o                                                        \"ca put\" do artigo nio será permitida a venda de fogos a varejo ..",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "t proibido depositar, comercializar ou con servar fogos de artificio, bem como queimar ou permitir a queimae;; pr~dios residenciais ou de uso misto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica proibido comercializar, conservar, depositar, queimar fogos de artifício ou permitir sua queima em prédios residenciais, de uso misto ou cuja distância, em relação a qualquer outro, residencial, comercial ou de uso misto, seja inferior a 300m (trezentos metros).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.501/2013"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Fica proibido comercializar, conservar, depositar e queimar fogos de artifício, ou permitir sua queima, em prédios residenciais ou de uso misto, conforme o disposto no Decreto Federal nº 3.665, de 20 de novembro de 2000.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.712/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "t proibido depositar, comercializar ou con servar nas vias p~blicas, embora provisoriamente, fogos de artifício bem como queimar ou permitir a queima em locais de grande con centraçio popular. L PUBlICACAo                      REPUBlICACAo -                    ... FONTE   I     DIUA   IpAa   FONTE   I       DATA       IpAa PROCfSSO     ...-' -'...-' DOEI 26-07-91115                   I                  I      J27732.91.6          x .'      Parágrafo único - É permitida a     exibição de \"show\" pirotecnico mediante a responsabilidade    de profissional habilita do com licença prévia do órgão competente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-unico",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Respeitadas as regras estabelecidas, somente será permitida a realização de shows pirotécnicos mediante a autorização do Executivo Municipal e o acompanhamento de técnico responsável.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.501/2013"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Somente serão vendidos      fogos de       artifício a maiores . de 18 (dezoito) anos de idade. ..",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Fica proibida a venda de fogos de artifício para pessoas com idade inferior a 18 (dezoito) anos completos, conforme o disposto na Lei Federal nº 8.069, de 13 de julho de 1990, e alterações posteriores.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.712/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6/par-unico",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Excetuam-se a este artigo              aqueles que, pelo seu reduzido potencial, sejam incapazes de              provocar qualquer dano físico em caso de utilização indevida.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Somente serão vendidos fogos de artifício para pessoas com idade igual ou superior a 18 (dezoito) anos que possuam autorização para compra concedida pelo Executivo Municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.501/2013"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 11.712/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Nenhum estabelecimento  comercial  poderá expor à venda, a varejo ou por atacado, os produtos constantes da presente Lei, sem licença prévia do órgão competente. parágrafo único - Os fogos de artifício só poderão ser expostos à venda devidamente acondicionados  e com rótulos ex plicativos de seu efeito e de seu manejo e onde estejam discrimI nadas sua denominação usual, sua classificação e sua     procedên= cia.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os estabelecimentos que comercializam   fo gos de artificio deverão informar à Secr~taria Municipal da Pro= dução, Indústria e Comércio os estoques existentes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/par-1",
+   "pai": "art-8",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Q - A Secretaria Municipal da Produção,   Indústria e Comércio estabelecerá a quantidade máxima de fogos de artificio que poderá ser armazenada nos estabelecimentos    que os co me rc ia lizem.                                                    -",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/par-2",
+   "pai": "art-8",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Q - Os estabelecimentos  referidos no \"caput\" des te artigo deverão ser vistoriados trimestralmente,    para verifici ção das condições de conservação e acondic ionamento dos produtos: objeto desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º-A",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Ficam os estabelecimentos que comercializam fogos de artifício obrigados a orientar os consumidores, por meio de folhetos explicati-vos, sobre os cuidados necessários à sua correta utilização.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.712/2014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O descumprimento  dos artigos 52, 6Q e 7º acarretará pena de multa   de 5 (cinco) Unidades de Referência Mu nicipal e, no caso de reincidência, também, cassação   do alvarã de licença do estabelecimento,  se for o caso, bem como a apreensão dos fogos sob venda irregular.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O descumprimento ao disposto nesta Lei sujeitará o infrator à multa de 500 (quinhentas) Unidades Financeiras Municipais (UFMs) e à apreensão dos fogos de artifício.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.501/2013"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/par-unico",
+   "pai": "art-9",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "No caso de reincidência será cassado o Alvará de Localização e Funcionamento do estabelecimento comercial.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 11.501/2013"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A presente Lei será regulamentada no pr!~ zo máximo   de 60 (sessenta) dias, a contar de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor        na data    de   sua",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se   as disposições     em contr&rio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 26624,
+    "rotulo": "Lei municipal nº 7.134, de 29 de julho de 1992"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": []
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-4",
+   "desde": "2013-12-12"
+  },
+  {
+   "id": "art-6/par-unico",
+   "desde": "2013-12-12"
+  },
+  {
+   "id": "art-9",
+   "desde": "2013-12-12"
+  },
+  {
+   "id": "art-5/par-unico",
+   "desde": "2013-12-12"
+  },
+  {
+   "id": "art-9/par-unico",
+   "desde": "2013-12-12"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 39159,
+   "rotulo": "Lei municipal nº 11.501, de 12 de dezembro de 2013",
+   "data": "2013-12-12"
+  }
+ ]
+}

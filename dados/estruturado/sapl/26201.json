@@ -1,0 +1,96 @@
+{
+ "idSapl": 26201,
+ "rotulo": "Lei municipal nº 6.948, de 02 de dezembro de 1991",
+ "sha256Origem": "863b84c9694cbca45dc96030a06f61040af72a321044fae6ef8cc1d3bd3babf3",
+ "estruturadoEm": "2026-12-07T09:18:45.392Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Autoriza a Fundaçio de Educaçio So cial e Comunitária - FESC -a abrir crédi tos adicione.is no  valor de Cr$ 62.774.663,25, e    dá outras providências.",
+ "preambulo": "o PREFEITO      MUNICIPAL      DE PORTO ALEGRE. Faço saber que a Câmara             Munlcipal    aprovou e eu sanciono   a seguinte Lei:",
+ "fecho": "PREFEITURA       MUNICIPAL   DE PORTO ALEGRE, 02 de de\nzembro de 1991.\nJoão Carlo    Vasconcellos,\nSecretário   do Planejamento   Municipal.\n~~tre-se      e publique-se.\n,         .Ut-.-\ne io Corbellini,\nSecretário do Governo     Municipal.\nL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica a Fundaçio de Educaçio Social e Comunitária - FESC - autorizada a abrir créditos       especiais no valor de Cr$ 58.074.375,00      (cinqUenta e oi to milhões, se tenta e quatro mil e trezentos e setenta e cinco cruzeiros~ destinados ao desenvolvimento   dos Projetos Becrel0 11 e Alfa betizaçio de Crianças, Jovens e Adultos, sob       as seguintei classificações   orçamentárias: FUNDAÇÃO DE EDUCAÇÃO SOCIAL E COMUNITÁRIA 6000-3132.00.00  - Outros Serviços e EncaE gos •••.•..••.••.•..••••          Cr$ 40.000.000,00 006 - Alfabetizaçio  de Crianças, Jovens e Adul tos. 6000- 08421881-006 6000-3132.00.00     - Outros Serviços e EncaE gos ••••••••.•••••••••••          I::r$   8.~)78.623,12 6000-3120.00.00     - Material de Consumo .••• Cr$              9.495.751,88 007 - Recreio 11 6000- 08462281-007"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica também  a Fundação de Educaçio Social e Comunitária - FESC - autorizada a abrir crédito su plementar, no valor de Cr$ 4.700.288,25  (q\\Jatro mi lhões ,se=- tecentos mil, duzentos e oitenta e oito cruzeiros e vinte e cinco centavos), sob a seguinte classifica,;io orçamentária.: FUNDAÇÃO DE EDUCAÇÃO SOCIAL E COMUNITÁRIA 6000-600-3132.00.00 - Material de Consumo                         Cr$     4.700.288,25"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Servirio de recursos para a cobertu ra dos créditos autorizados pelos artigos anteriores, os s~ guintes: L 26D r"
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "repasse do Ministério da Educação - MEC - conforme   Convênio nº 2851/90, no valor de Cr$ 40.000.000,00; A       11 - repasse da Fundação Legião Brasileira de Assistencia - LBA -, conforme Convenio n2 394/89, no valor de Cr$ 4.700.288,25; 111 - repasse do Ministério da Ação Social/Fundação Centro Brasileiro para Infância e Adolescência - FCBIAconforme Convênio de Cooperação Técnica e Financeira no valor de Cr$ 18.074.375,00."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data      de sua publicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se     as disposições   em contr~"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 6,
+   "cobertura": 0.985,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 27
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art42"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art52"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "idSapl": 25668,
+ "rotulo": "Lei municipal nº 6.743, de 05 de dezembro de 1990",
+ "sha256Origem": "79baa77c9318d0a92fd421b64b00e9599d89b114ed35e334335ac2179a2bc114",
+ "estruturadoEm": "2026-12-07T09:18:45.542Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6743",
+  "ano": "1990",
+  "data": "1990-12-05",
+  "epigrafe": "Prec Jr3e/Po",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE *. É pPec MSÍSO Vet E LEI Nº 6743 Denomina Rua Zeev Jabotinski um logradouro publico.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, OS de dezem\nbro de 1990.\nNewton Burmeister, 5\nSecretario Municipal de Obras e Viaçao.\nRegistre-se e publique-se.\ndglio Corbellini,\necretario do Governo Municipal.\n. -\n/KO dá PUBLICACAS REFUBLICAÇÃO a |\nE = puBBIr a\nPROCESSO\nFONTE DATA PAG jronNTE DAIA PAO\naa | 44 nd\nACMA MOD MM 26",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Zeev Jabotinski a atual Rua “39”, do Loteamento Parque do Arvoredo, no Bairro Jardim Itu-Sabara. , ."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Jornalista e politico. . Art. 2º - Esta Lei entra em vigor na data de sua publicaçao. . ."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se as disposiçoes em contrario."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.953,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

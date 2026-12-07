@@ -1,0 +1,53 @@
+{
+ "idSapl": 26423,
+ "rotulo": "Lei municipal nº 7.023, de 16 de abril de 1992",
+ "sha256Origem": "b09f2f982f06b577a6e93f5b2366842d805cf331af414550e5ca096e3d34202b",
+ "estruturadoEm": "2026-12-07T09:18:45.231Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "?   1.l..P C        a:?         .J/",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "í (;) t:/ tJ   C(1f:L C51 Denomina   de Largo    Jornalista     Gl~nio Peres   o local  situado      entr·c o Mercado P~blico    Municipal      e a Praça    XV de Novembro. o P\"EFEITO           MUNICIPAL        DE POHTO ALEGHE. Faço sabe r que              a Câmara        Mun ic ipa 1 aprovou             e eu sanciono       a seguinte      Lei: ArL.    1          º - Fica    denominado    de \"Largo   Jornal   ista                                Glp nio Peres\"     o local    situado      entre    o Mercado   P~blico   Municipal                                e     a Praça     XV de Novembro,      entre     a Av. Borges     de Medeiros    e a Rua                               Mal. Floriano.",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "As placas      denominativas                          conter~o,             abaixo do nome, os seguintes      di.zeres: \"Glênio     Peres    -                     Defensor               Intransigent.e do Direit.o    à Vicia\". Al'L.   Lj9     -   Hevogarn-se       as     disposiçõc>s        em contrario. PHEFETTUHA MUNICIPAL                  DE POHTO ALEGHE, 16                   de    abri      I Paulo    Nasci    ..monto, S~cretário        Municipal      de       Obras       e    Via gis~\"e-~i: ~quc-se. Het;.                   I çao. i 'lio Slcrctário Corbellini, do Governo            Municipal. L"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.983,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    }
+   ]
+  }
+ }
+}

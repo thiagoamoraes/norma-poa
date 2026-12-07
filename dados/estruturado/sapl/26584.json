@@ -1,0 +1,72 @@
+{
+ "idSapl": 26584,
+ "rotulo": "Lei municipal nº 7.113, de 08 de julho de 1992",
+ "sha256Origem": "2585b71c0ae11df67b857359827b7c909a94aa267c147dab3b2a566cebf39975",
+ "estruturadoEm": "2026-12-07T09:18:45.174Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Jifl9~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Ob!jZ i~n .J... •   \",' Denomina Pargue Chico Mendes um logradouro publico e um   logradouro irregular.",
+ "preambulo": "o PREFEITO MUNICIPAL         DE PORTO ALEGRE. Faço saber que a Câmara                Municipal   aprovou   e eu sm ciono a seguinte Lei:",
+ "fecho": "PREFEITURA      MUNICIPAL   DE PORTO ALEGRE, 08      de julho\nPaulo Nascim\nSecretário\n:l  I\ntre-se\negi\n,.../~.\n· \"r'd- \\\n. lio Corbellini,\nSecretário do Governo\ne publique-se.\nMunicipal.\n.J\nL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam denominados Parque Chico Mendes a atual Praça \"2\", localizada no Loteamento Jardim Dona Leopoldina e o atual logradouro irregular conhecido como Praça \"2\", localizado no Loteamento Jardim Dona Leopoldina 11, situados entre    as Ruas Irmão Ildefonso,Luiz,  José Pereira de Borba, Sargento   Silvio D. Hollenbach e area do DEMHAB, nos termos da Lei ComplementRr nº 137/86. _             Parágrafo único - As placas                 denominativas  conterao, abaixo do nome, os seguintes dizeres:                 Ecologista, seringuel ro e Líder sindical acreano."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de                sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se   as disposiç3es   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "possivel_dispositivo_embutido"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.975,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    }
+   ]
+  }
+ }
+}

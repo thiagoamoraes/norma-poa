@@ -1,0 +1,81 @@
+{
+ "idSapl": 26643,
+ "rotulo": "Lei municipal nº 7.135, de 25 de agosto de 1992",
+ "sha256Origem": "56a57109b49f4c54ec3248892ed7bcd96d99b8066788adbf38b8897b48538515",
+ "estruturadoEm": "2026-12-07T09:18:45.160Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALfGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "AV. LOUREIRO    DA SILVA, 255 -   FONE   ·28-8055                           PROC. Nº 835/91 RIO GRANDE DO SUL PLL              Nº            48191 ~~. ....i.,.V,IO ~     , Estabelece que as edificações destinadas a \"Shopping Centers\" e seus congêneres deverão ser providas de ambulatório para atendimento mêdico de emergência",
+ "preambulo": "Faço saber, no uso das atribuições que me obrigam os parágrafos 5º e 7º, do arte 77, da Lei Orgánica, que a Câmara Municipal manteve                                        e eu promulgo a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Todos os equipamentos de abastecimento                    da        população de que trata o artigo 313, inciso 111, da Lei Complementar nº 43/79                                   (Centros Comerciais), deverão ser providos de ambulatório para atendimento médico                                             de emergência ao público. § lº.    A implantação, manutenção e administração dos                       referidos ambulatórios médicos serão de responsabilidade             dos estabelecimentos                           citados"
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Os estabelecimentos       deverão possuir placas              indicativas, em lugar visivel, com orientação ao público."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei será regulamentada no'prazo de 60 (sessenta) dias a partir da sua publicação pelo Órgão competente do Municipio de                                          Porto Alegre."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se as disposições em contrário. GABINETE DA PRESIDÊNCIA DA CÂMARA MUNIC PAry DE PORTO ALEGRE, 25 DE AGOSTO DE 1992.                                           .     ~    A   ,   /       ~             • DILA -MAc~~of(r Re~.stre- se e pub 1ique- se:                                  Pre idente.          I L~AO DE .~EDEIROS,                                                         - .~.            ~O                                                                             ' - Secretário. lIod. I - 10••••• llftl • PM"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.954,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "2º"
+    }
+   ]
+  }
+ }
+}

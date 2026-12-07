@@ -1,0 +1,60 @@
+{
+ "idSapl": 25690,
+ "rotulo": "Lei municipal nº 6.753, de 18 de dezembro de 1990",
+ "sha256Origem": "b4268d5e07d51789bed477ae4b2145b3501ddd6be949f92cd23f844817bb545f",
+ "estruturadoEm": "2026-12-07T09:18:45.525Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "l/por . .?/~ J7~                  v ti-",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": ",~~~    ,ff) I/   L é:r   bS / 1/0 Autoriza o Executivo Municipal a abrir crédito suplementar no valor de Cr$ 49.000.000,00 e dá outras providências.",
+ "preambulo": "o PREFEITO   MUNICIPAL    DE PORTO ALEGRE. Faço saber que a Câmara      Municipal      aprovou    e eu sanciono   a seguinte Lei:",
+ "fecho": "PREFEITURA    MUNICIPAL   DE PORTO ALEGRE,       18 de de-\n~//dt,L'L\nzembro   de 1990.\n~v'~~:;:a\nPref   'to.\nJoão Carlos Vasconcellos,\nSecretário do Planejamento         Municipal.\nRegistre-se    e publique-se.\ni~or~\\\nSecretario    do Governo   Municipal.\nI\nL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado a abrir crédito suplementar, até o limite mencionado abaixo: ENCARGOS GERAIS DO MUNICípIO 2100 - 21101 - 4260.01 - Companhia Carris Portoalegrense    - Aumen to de Capital... Cr$ 49.000.000,00"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Servirá de recurso para cobertura  do crédi to aberto pelo artigo anterior, parte do excesso de arre cadação apurado nos termos do parágrafo 3º do artigo 43 da Lei Federal nº 4320, de 17 de março de 1964, no valor de Cr$ ..... 49.000.000,00."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor           na data d8 S'-18."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.969,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

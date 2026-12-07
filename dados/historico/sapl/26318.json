@@ -1,0 +1,62 @@
+{
+ "geradoEm": "2026-12-07T09:18:47.215Z",
+ "idSapl": 26318,
+ "rotulo": "Lei municipal nº 7.010, de 22 de janeiro de 1992",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 7010/1992@1992-01-22",
+   "data": "1992-01-22",
+   "fonte": null
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta    Lei     entra     em vigor     na data    de     sua",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se       as    disposiç~es     em contrário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 26686,
+    "rotulo": "Lei municipal nº 7.150, de 23 de setembro de 1992"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "endereço-pai \"parágrafo único do art. 24\" não encontrado — não é possível inserir \"inc. i do parágrafo único do art. 24\" | endereço-pai \"art. 24\" não encontrado — não é possível inserir \"al. e) do art. 24\"",
+   "enderecos": [
+    "art-24"
+   ]
+  }
+ ],
+ "aConferir": []
+}

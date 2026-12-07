@@ -1,0 +1,112 @@
+{
+ "geradoEm": "2026-12-07T09:18:47.211Z",
+ "idSapl": 26293,
+ "rotulo": "Lei municipal nº 6.998, de 10 de janeiro de 1992",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 6998/1992@1992-01-10",
+   "data": "1992-01-10",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 6998/1992@2000-09-13",
+   "data": "2000-09-13",
+   "fonte": {
+    "idSapl": 30778,
+    "rotulo": "Lei municipal nº 8.600, de 13 de setembro de 2000"
+   },
+   "comandosAplicados": 2
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Secretaria Municipal dos Transportes implantará um posto central para a distribuição das passagens escolares, como alternativa aos CAMARA            MUNICIPAL   DE PORTO ALEGRE AV. LOUREIRO         DA SILVA, 2&& -   FONE -28-150&&                   PROC. N2 0763/91 RIO GRANDE DO SUL PLL   NO   45/91 postos já existentes junto às empresas de transporte coletivo e à distribuiçio bancária existente.\"",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "aos alunos de estabelecimentos de ensino superior, cursos supletivos de 1º e 2º graus, preparatórios e profissionalizantes, localizados fora",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.600/2000"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/inc-III",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "aos professores e alunos de estabelecimentos de ensino localizados fora dos limites da Capital, residentes em Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.600/2000"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 27700,
+    "rotulo": "Lei municipal nº 7.462, de 20 de julho de 1994"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5548,   de 28 de dezembro de 1984\",\"tipoAto\":\"LEI\",\"numero\":\"5548\",\"ano\":\"1984\",\"chave\":\"l 5548/1984\"}, versão: l 6998/1992)",
+   "enderecos": [
+    "art-1"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 28468,
+    "rotulo": "Lei municipal nº 7.784, de 24 de abril de 1996"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1",
+   "desde": "1994-07-20"
+  },
+  {
+   "id": "art-1/inc-II",
+   "desde": "1994-07-20"
+  },
+  {
+   "id": "art-1/inc-III",
+   "desde": "1994-07-20"
+  }
+ ]
+}

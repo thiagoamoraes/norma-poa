@@ -1,0 +1,55 @@
+{
+ "idSapl": 25681,
+ "rotulo": "Lei municipal nº 6.748, de 12 de dezembro de 1990",
+ "sha256Origem": "f319004f5e70cf017ce763334db8c1144179fd4a4b870ce146a432f10e2d069e",
+ "estruturadoEm": "2026-12-07T09:18:45.532Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6748",
+  "ano": "1990",
+  "data": "1990-12-12",
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "LEI Nº 6.748",
+ "ementa": "Cria cargos de provimento efetivo na Administração Centralizada e Autárquica do Município de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE\nd) LEI nº 6310/88, alterada pela Lei nº 6411/89 - DEMHAB\nAC – GRUPO ATIVIDADES COMPLEMENTARES\nDENOMINAÇÃO                       IDENTIFICAÇÃO                  Nº DE CARGOS\nDA CLASSE                CÓDIGO          REFERÊNCIAS\nOPERÁRIO                  AC-4.06.02            A, B, C, D              293\nArt. 2º - As especificações das classes dos cargos\ncriados pelo artigo anterior constituem os Anexos I, II, III e TV, que fazem parte\nintegrante da presente Lei.\nArt. 3º - Para efeitos do que dispõe o art. 1º desta\nLei, os cargos de provimento efetivo para a Fundação de Educação Social e\nComunitária serão criados por lei específica.\nArt. 4º - As despesas decorrentes da aplicação desta\nLei correrão à conta das dotações orçamentárias próprias.\nArt. 5º - Fica o Executivo Municipal autorizado a abrir\ncréditos suplementares necessários para a cobertura das despesas geradas por esta\nLei.\nArt. 6º - Esta Lei entra em vigor na data de sua\npublicação.\nArt. 7º - Revogam-se as disposições em contrário.\nPREFEITURA MUNICIPAL DE PORTO ALEGRE,\n12 de dezembro de 1990.\nOlívio Dutra,\nPrefeito.\nJorge Santos Buchabqui,\nSecretário Municipal de Administração.\nRegistre-se e publique-se.\nHélio Corbelini,\nSecretário do Governo Municipal.\nPREFEITURA MUNICIPAL DE PORTO ALEGRE\nESPECIFICAÇÃO DA CLASSE DE OPERÁRIO DA\nADMINISTRAÇÃO CENTRALIZADA DO MUNICÍPIO\nCLASSE: OPERÁRIO\nGRUPO: ATIVIDADES COMPLEMENTARES\nIDENTIFICAÇÃO: a) Código: AC –1.10.02\nb) Referência: A, B, C, D\nATRIBUIÇÕES:\na) Descrição Sintética: realizar trabalhos braçais em geral.\nb) Descrição Analítica:",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Para os efeitos da Lei Complementar nº 233, de 05 de outubro de 1990, são criados e incluídos nos Anexos I, letra “a” da Lei nº 6309, de 28-12-88 e Lei nº 6203, de 03-10-88, alterada pela Lei nº 6412, de 09- 06-89; no Anexo II, letra “a” da Lei nº 6253, de 11-11-88, alterado pela Lei nº 6410, de 09-06-89; no Anexo I, letra “a” da Lei nº 6310, de 28-12-88, alterado pela Lei nº 6411, de 09-06-89 que estabelecem os Planos de Carreira, respectivamente, da Administração Centralizada, Departamento Municipal de Águas e Esgotos, Departamento Municipal de Limpeza Urbana e Departamento Municipal de Habitação, os seguintes cargos de provimento efetivo: a) LEI nº 6309/88 – ADMINISTRAÇÃO CENTRALIZADA AC – GRUPO ATIVIDADES COMPLEMENTARES DENOMINAÇÃO                     IDENTIFICAÇÃO                    Nº DE CARGOS DA CLASSE               CÓDIGO            REFERÊNCIAS OPERÁRIO                   AC-1.10.02           A, B, C, D              1952 b) LEI nº 6203/88, alterada pela Lei nº 6412/89 - DMAE AC – GRUPO ATIVIDADES COMPLEMENTARES DENOMINAÇÃO                     IDENTIFICAÇÃO                    Nº DE CARGOS DA CLASSE               CÓDIGO            REFERÊNCIAS OPERÁRIO                   AC-2.04.02           A, B, C, D              529 c) LEI nº 6253/88, alterada pela Lei nº 6410/89 - DMLU AC – GRUPO ATIVIDADES COMPLEMENTARES DENOMINAÇÃO                     IDENTIFICAÇÃO                    Nº DE CARGOS DA CLASSE               CÓDIGO            REFERÊNCIAS GARI                       AC-3.08.02           A, B, C, D              2392"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "fecho_com_texto_demais",
+   "tabela_no_corpo"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.984,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 30
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

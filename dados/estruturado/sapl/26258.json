@@ -1,0 +1,52 @@
+{
+ "idSapl": 26258,
+ "rotulo": "Lei municipal nº 6.979, de 20 de dezembro de 1991",
+ "sha256Origem": "61ed2e1b0fba04b745ce5776edc5d43f1a6a94d043909348557ac4f27afc5db6",
+ "estruturadoEm": "2026-12-07T09:18:45.283Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "-",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PREFEITURA MUNICIPAL                DE PORTO ALEGRE    ') -(\" f2..<:>C    ~~t S\"\"53 ~ l- \\ ':::U. .p LL. -L~1~J.... Denomina Rua Mário '['avaresde Souza um logradouro irregular, localizado na Vila Triingulo l, no Bairro ARro nornia.                            -",
+ "preambulo": "o PREFEITO               MUNICIPAL     DE PORTO ALEGRE. Faço saber que a Cimara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Q - Fica denominado Rua Már-io Tavares   de Souza o atual logradouro irregular conhecido como Rua \"A\", localizado lia Vila TI'iângulo l, nos termos da Lej Complementar nll 137/86. Parúgrafo único - As placas denominativas conter~o, abaixo do nome. os seguintes dizeres: LidEI' Comunit~rio. Ar't. :? ÇI          -   Esta Lei entra em vigor' na data de sua J\\r't,.    Revogam-se J ÇI   -                 as disposições em contrário. PREFI:;[']'lJHA MUNICIPAL                  DE POR'rO ALEGRE, 20 de de- 1991. Newton Burmeis er, Secret~rio Municipal                         de Obras e Viação. Reg,~tre-s~      ~.e     ublique-se. IJ      ,{ (~                 \\ ~,fi() Coc'bellini, (Secretário do Governo                       Municipal. L"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.994,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 30
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

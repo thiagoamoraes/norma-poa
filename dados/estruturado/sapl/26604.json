@@ -1,0 +1,69 @@
+{
+ "idSapl": 26604,
+ "rotulo": "Lei municipal nº 7.121, de 20 de julho de 1992",
+ "sha256Origem": "b4fb678dd70236259720a2bf9f5c994b4e6a70a0991e3fb063f36c385754b32c",
+ "estruturadoEm": "2026-12-07T09:18:45.166Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7121",
+  "ano": "1992",
+  "data": "1992-07-20",
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE 1)",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "[A proc. cpa Fe LEI Nº 7121 L 4 Denomina Rua Maria Natalícia da Silva um logradouro irregular, localizado na Lomba do Pinheiro.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Camara Munlclpal aprovou o eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 20 de julho de 1992.\n2\nio Dutra,\ncito.\nPaulo Nascigfento,\nSecretario/Municipal de Obras e Viação.\nRegistre-se e publique-se.\nelio Corbellini,\nSecretario do Governo municipal.\n' :\n: e\nEpa AL ate | Moltssias ad fds i t E | “+ |\npocos\n/NSC E RR] “o, ace)\no o do À JW2I dx)\nACAM SANIICAS %",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Maria Natalícia da Silva o logradouro irregular conhecido como Rua \"F\", localizado na Vila Esmeralda, Lomba do Pinheiro, nos termos da Lei Complementar nº 137, de 22 de julho de 1986."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Antiga moradora."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.922,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

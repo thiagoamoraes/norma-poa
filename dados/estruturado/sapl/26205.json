@@ -1,0 +1,99 @@
+{
+ "idSapl": 26205,
+ "rotulo": "Lei municipal nº 6.949, de 04 de dezembro de 1991",
+ "sha256Origem": "4f0ebcfc1befa20b82c5049e7ac80a7eb44e8145411194177a9c73ca056fd185",
+ "estruturadoEm": "2026-12-07T09:18:45.389Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Av. Loureiro da Silva, 255 - Fone • 28-6055                         PROC. N2 1234/91 RIO GRANDE DO SUL PLL    N2     86/91 Determina a execução do Hino Nacional Brasileiro, antes do inicio das aulas, na rede de ensino público municipal de Porto Alegre.",
+ "preambulo": "Faço saber, no uso das atribuições que me obriga o § 72, do art. 77, da Lei Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei:",
+ "fecho": "Gabinete da Presidência da Câmara Municipal de Porto Alegre,         04\nde dezembro de 1991.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "• Ficam as escolas da rede de ensino público     municipal de Porto Alegre obrigadas a executar, às segundas-feiras, antes do      inicio das aulas de cada turno de funcionamento, o Hino Nacional Brasileiro, o qual será acompanhado por todos os alunos do respectivo turno."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Para o atendimento do disposto nesta Lei,              poderá ser utilizada gravação do Hino Nacional Brasileiro, em sua versão ofici al, em discos ou fitas, desde que contenham, integralmente,        sua música e sua letra cantada."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "• É de inteira responsabilidade   das direções das escolas munlclpais a promoção dos meios necessários para o atendimento           do    disposto na presente lei, bem como o próprio cumprimento da mesma."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As escolas da rede de ensino público         municipal deverão promover a discussão da letra do Hino Nacional Brasileiro,               de • modo a estimular os estudantes a interpretar e debater o seu conteúdo."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "• Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "• Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.937,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art42"
+    }
+   ]
+  }
+ }
+}

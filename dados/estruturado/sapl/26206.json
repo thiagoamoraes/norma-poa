@@ -1,0 +1,63 @@
+{
+ "idSapl": 26206,
+ "rotulo": "Lei municipal nº 6.950, de 04 de dezembro de 1991",
+ "sha256Origem": "4c10372408ecb26bda140a0628607fde4a0651015f1ba98f03975c8c3d36524d",
+ "estruturadoEm": "2026-12-07T09:18:45.388Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6950",
+  "ano": "1991",
+  "data": "1991-12-04",
+  "epigrafe": ". CC Pee 2356/98!",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE P LE OBS [934 2g2 LEI Nº 6950 Declara de Usilidade Pública o Clube de Mues e Pais Bem Me Quer. O FREFEITO MUNICIPAL DE PORTO ALIIGRE.",
+ "preambulo": "Faço saber que a Câmara Municipa:. aprovou e eu sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarado de Utilidade Pública,nos termos da Lei nº 2926, de 12 de julho de 1966, wo Clube de Maes e Pais Bem Me Quer, sociedade civil com sede e foro nesta Capi tal. s Art. 2º - Esta Lei entra em vigor na data de sua publicaçao."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se as disposições em contrário. PREFEITURA MUNICIPAK DE PORTO ALEGRE, 04 de de- zembro de 1991, Esther Pillar |Grossi, . Secretaria Municipal de Educaçao. ” Regibtre-se e publivyuc-se., Cl: lio Corbellini, Secretario do Governo Municipal. L. + N /RGC N «a PUBLICAÇÃO REPUBLICAÇÃO us - enrocesso |z[%| averica FONTE DATA PAG |FONTE DATA ph:3 q Jeso gd x J ACIMA MOD GM 29"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.969,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

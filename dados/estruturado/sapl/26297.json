@@ -1,0 +1,74 @@
+{
+ "idSapl": 26297,
+ "rotulo": "Lei municipal nº 7.002, de 10 de janeiro de 1992",
+ "sha256Origem": "6b9da0afa7052190c6a24269a76379918a3958bdd56254219ace99ecb0a68259",
+ "estruturadoEm": "2026-12-07T09:18:45.265Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "P   Ro C·      .2f'/t?/I-/",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "pL.- L       , J-6/14. Autoriza o Poder Executivo Municipal a criar o \"Serviço de orlel)ta2ão e ~ listamento de Doadores de Orgaos\"   e dá outras providências. o PREFEITO         MYNICIPAL'DE   PORTO ALEGRE.",
+ "preambulo": "Faço saber que a Câmara            MunicipaJ   aprovou     e eu san -::ionoa seguinte Lei:",
+ "fecho": "PREFEITURA          MUNICIPAL   DE PORTO ALEGRE,     10    de janeiro de 1992.\n__ -:~Dutra.\n~--  ~   __   .._·~to.\nMaria Luiza\nSecretária\neial •\n.st?Z~        pubU que-se.\nélio Corbellin'i,\necretário do Governo           Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Poder Executivo Municipal autori zado a criar o \"Serviço de Orientação e Alistarpento de Doadores de Órgãos\". com 8. fina!idade de promover a organlza~ão, o _escl~ rec!mento e a integraçao das iniciativas atinentes a ~oaçao    de orgaos humanos, bem como o recebimento das manjfestaçoes   de von tade quanto ~s doaç~es.                                         -"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Para fins de implementação do serviço re ferido no arte 12, poderá o Municipio, atrav~s da Secretaria M~ nicieal de Saúde e Serviço Social, ou órgão equiva!ente, firmar convenios com o Estado do Rio Grande do Sul, atraves da sua Secretaria da Saúde e Meio Ambiente, ou órgão equivalente, bem co mo com outras entidades públicas ou privadas.                  - Art. J~ - Os dados obtidos atravis do alistamento referido no art. 1\\,serão encaminhados ao órgão estadual competente relativamente ,~questão de doação de órgeos humanos."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de                  sua Art.    ~),1   -   Revogam-se   as disposiçees   em eontr.3.rio."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.979,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    }
+   ]
+  }
+ }
+}

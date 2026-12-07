@@ -1,0 +1,70 @@
+{
+ "idSapl": 26243,
+ "rotulo": "Lei municipal nº 6.971, de 19 de dezembro de 1991",
+ "sha256Origem": "8144844016b691a7eb0cc406046a005135df881ca927d208daa36f4db7b64cd2",
+ "estruturadoEm": "2026-12-07T09:18:45.335Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6971",
+  "ano": "1991",
+  "data": "1991-12-19",
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE Prec. IE SL",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "PE 019/94) SU1 q LEI Nº 6971 Autoriza o Executivo Municipal a abrir credito suplementar no valor de Cr$ 200.000.000,00 e da outras providencias.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Camara Municipal aprovou ec eu sam ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado a suplementar dotação do orçamento vigente que se tornou insuficiente, ate o Limite mencionado, como segue: SECRETARIA MUNICIPAL DE SAÚDE E SERVIÇO SOCIAL 1802 - 18103 - 4110.04 - Obras e Instala- ções - Sistema Ú nico de Saude... Crê 200.000.000,00"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Servirã de recurso para cobertura do cré dito autorizado pelo artigo anterior, o excesso de arrecacdaçao apurado nos termos do $ 3º do artigo 43 da Lei Federal nº 4320, de 17 de março de 1964, no valor de Cr$ 200.000.000,00. e Art. 3º - Esta Lei entra em vigor na data de sua publicaçao."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário. PREFELTURA MUNICIPAL DE PORTO ALEGRE, 19de degsembro de 1991. Joao Carlos Vasconcellos, Secretario do Planejamento Municipal. Registre-se e publique-se. | tio Corbellini, |pSecretario do Governo Municipal. | I L a PUBLICAÇÃO REPUBLICAÇÃO w | us —| processo lalz| numaica /RGC FONTE DATA PAG |FONTE DATA FAG q CBT788 91,4 ) ACMA MOD GM 29 | Biblioteca da Câmara Municipal de P. A. ea -— —— - ."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.947,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    }
+   ]
+  }
+ }
+}

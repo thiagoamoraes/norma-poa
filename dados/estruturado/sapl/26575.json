@@ -1,0 +1,74 @@
+{
+ "idSapl": 26575,
+ "rotulo": "Lei municipal nº 7.108, de 03 de julho de 1992",
+ "sha256Origem": "3b3d55b5897166bb61ca36afa32054a75c4c2f54b31e87fbdab6cdb96ac4ab60",
+ "estruturadoEm": "2026-12-07T09:18:45.193Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL   DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~r f, Á   '.L..~.~ ~fOr,                      o):J6/rc:. j?L               L- l-C/r7 LEI N2 7108       \"\"\"'l'\\ ..,r,          /\"'   I   A ~C             \\ \\)   '-7CY I0\\.V   v-e'-1 Altera a denominação da Vila Santa Catarina, anexada ao Município  de Porto Alegre pela Lei Estadual  nº 9.641, de 26-03-92; para Vila Bonsucesso.",
+ "preambulo": "o PREFEITO    MUNICIPAL         DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL           DE PORTO ALEGRE, 03 de julho\nPaulo Nas\nSecretár·\nRegistre-se    e publique-se.\n~      ~~',\n~~corbellini,\nSecretário do Governo Municipal.\nL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A Vila Santa Catarina, incorporada   ao Município de Porto Alegre através da alteração de limites estabe lecida pela Lei Estadual n2 9.641, de 26-03-92, passa a denomi= nar-se Vila Bonsucesso."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam~se           as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.925,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    }
+   ]
+  }
+ }
+}

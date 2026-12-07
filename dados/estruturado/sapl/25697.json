@@ -1,0 +1,74 @@
+{
+ "idSapl": 25697,
+ "rotulo": "Lei municipal nº 6.758, de 20 de dezembro de 1990",
+ "sha256Origem": "c0fb42875b7ec19ccc2bba48f8d99a18db119bef920b227903b4598d47c932da",
+ "estruturadoEm": "2026-12-07T09:18:45.508Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Autoriza a abertura de crédito supl~ mentar no valorde Cr$ 75.CXlO.CXlO,OO, no De partamento Municipal de Água e Esgotos e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara   Municipal   aprovou   e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica aberto crédito suplementar no Depar tamento Municipal de Água e Esgotos - DMAE, no valor de Cr$ .... ~ 75.000.000,00  (setenta e cinco milh~esde  cruzeiros), sob a seguinte classificação orçamentária: DEPARTAMENTO MUNICIPAL DE ÁGUA E ESGOTOS 13764471.001 - AMPLIAÇÃO DOS SISTEMAS DE ABASTECIMENTO D'ÁGUA 4.1.1.0.00 - Obras e Instalaçaes •.•• ~.•••••••• Cr$ 75.000.000,00"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Servirá de recurso para a cobertura   do crédito aberto pelo artigo anterior, a redução da dotação   orçamentária abaixo discriminada, pertencente ao orçamento vigente: DEPARTAMENTO MUNICIPAL DE ÁGUA E ESGOTOS 13764491.003 - AMPLIAÇÃO DOS SISTEMAS DE COLETA DE ESGOTOS 4.1.1.0.00 - Obras e Instalaç~es •••••••••••••• Cr$ 75.000.000,00"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O recurso para a cobe rtura do c rédi to aberto de que trata o artigo 1º deverá integrar a dotação 4.1.1.0.00 - Obras e Instalaç~es - Ampliação dos Sistemas de Coleta de EsgQ tos - no prazo de 180 dias, com correção monetária, a contar     da data da publicação da Lei."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de         sua L Jorge Santos Buchabqui, Secretário Municipal de Administração. Registre-se     e publique-se. ~.        ~\\            L (~;:-   Corbellini, Secretário     do Governo   Municipa~. L"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.981,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    }
+   ]
+  }
+ }
+}

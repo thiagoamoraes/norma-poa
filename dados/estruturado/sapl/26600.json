@@ -1,0 +1,76 @@
+{
+ "idSapl": 26600,
+ "rotulo": "Lei municipal nº 7.117, de 20 de julho de 1992",
+ "sha256Origem": "87f595de37556e63527aa1793a77f2b4d07f7d89c470b37a0750e6f88dd0f92c",
+ "estruturadoEm": "2026-12-07T09:18:45.171Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7117",
+  "ano": "1992",
+  "data": "1992-07-20",
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE Cs)",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "( Poc TIL LEI Nº 7117 Denomina Praça Capataz João Ribeiro um logradouro publico, localizado no Bairro Cavalhada.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Camara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 20 de julho\nde 1992.\nvio Dutra,\nPaulo Nascimefto,\nSecretario Múnicipal de Obras e Viação.\nRegistre-se e publique-se.\nfolio Corbellini,\njSecretario do Governo Municipal.\nLo =\no PUBLICAÇÃO REPUBLICAÇÃO A E .\nPROCESSO E RUBRICA\n/RGC FONTE DAIA PAG |FONTE DATA PAG é ja vem\nq CELU/ Sol) ix )\nACMA MOD GM 29",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Praça Capataz João Ribei ro a atual Praça \"4\", situada entre as Avenidas Paulo Pontes e Jo sé Correa da Silva, e as Ruas Adroaldo Novo Correa e Joana Ribeiro Rodrigues, localizada no Loteamento Jardim das Palmeiras, no Bairro Cavalhada."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterao, abaixo do nome, os seguintes dizeres: Dedicado Funcionario Publico Municipal."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicaçao."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrario."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.928,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    }
+   ]
+  }
+ }
+}

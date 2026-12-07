@@ -1,0 +1,70 @@
+{
+ "idSapl": 25638,
+ "rotulo": "Lei municipal nº 6.729, de 22 de novembro de 1990",
+ "sha256Origem": "bb00bbb584b21a9b7a7da26598f30329ecfbf29f235dce3da52f486969607cad",
+ "estruturadoEm": "2026-12-07T09:18:45.566Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6729",
+  "ano": "1990",
+  "data": "1990-11-22",
+  "epigrafe": ") pec. p2f EP? or pr",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "PREFEITURA MUNICIPAL DE PORTO ALEGRE /) ) ( 745 2 Po Vo + ,: LEI Nº 6729",
+ "ementa": "Denomina Rua Cecília Oliveira Costa um logradouro publico. t",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de novembro\nde 1990.\nPrefeito.\nNewton Burmeister,\nSecretario Municipal de Obras e Viação.\nRegistre-se e publique-se.\nlio Corbellini,\n| Secretário do Governo Municipal.\n/ mr PUBLICAÇÃO REPURUICAÇAO - |\neuanraica\nprocesso rir\nFONTE DATA PAG jFrONTE CAIA PAG\nq — A2BZ.O.S) |X\nMENA PROD CeMA 48",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Cecília Oliveira Costa a atual Rua \"C-H'! (0682), localizada no Loteamento Castelo Branco - Bairro Farrapos."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conteraão, abaixo do nome, os seguintes dizeres: Moradora simbolo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.945,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

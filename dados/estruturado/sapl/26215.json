@@ -1,0 +1,62 @@
+{
+ "idSapl": 26215,
+ "rotulo": "Lei municipal nº 6.957, de 06 de dezembro de 1991",
+ "sha256Origem": "b81794f7903a4c62b5c85fb09812b03e8ff7c5d43f8ab69d2c2e20ae6b6c57ac",
+ "estruturadoEm": "2026-12-07T09:18:45.378Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6957",
+  "ano": "1991",
+  "data": "1991-12-06",
+  "epigrafe": "Proo .232H9)",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "PLL 196/24 20 Jo ai 1 PREFEITURA MUNICIPAL DE PORTO ALEGRE LEI Nº 6957 Denomina Rua Jardim Vitoria um logradouro irre gular, localizado no Loteamento Passo das Pedras 2.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALIGRE. Faço saber que a Camara Municipai aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 06 de dezembro de 1991.\nem\nNewton Burmeister,\nnecretario Municipal de Obras e Viaçao.\nRegistre-se e publique-se.\nA Le:\nio Corbellini,\nSecretario do Governo Municipal.\nL. —\n« PUBLICAÇÃO REPUBLICS.TÃO E\n' PROCESSO & la | rugaca\nFONTE DAIA PAG |FONTE DATA PAG .\nACMA MOD GM 29",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam denominados Rua .ardim Vitoria os atuais logradouros irregulares conhecidos como Ruas \"Jº, \"K, \"O\" e \"N\", localizados no Loteamento Passo das Pedra: 2, nos termos da Lei Complementar nº 137/86. 5 Art. 2º - Esta Lei entra em vigor na data de sua publicaçao."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se as disposições em contrario."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.974,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

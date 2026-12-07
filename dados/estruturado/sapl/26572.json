@@ -1,0 +1,76 @@
+{
+ "idSapl": 26572,
+ "rotulo": "Lei municipal nº 7.105, de 02 de julho de 1992",
+ "sha256Origem": "e5a455a7728839d373e7a04f5fe1c4c4dd0a0c65e47a9286830a4596082ea5fc",
+ "estruturadoEm": "2026-12-07T09:18:45.196Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE O/ ( o 29 219 4",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Proc AC 4 Pas do 4 a | /cere DUNA 1] LET Nº 7105 Denomina Praça Ruben Medeiros um logradouro publico, no Bairro Rubem Berta, O PREFEDVTO MUNICIPAL DE PORTO ALEGRE.",
+ "preambulo": "Faço saber que a Camara Municipal aprovou e eu sa: ciono a seguinte Lei: o atual Praça \"2\",",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Praça Ruben Medeiros a localizada no Loteamento Parque dos Mayas 1, ng Bairro Rubem Berta. rão, abaixo do gaucho. publicação. de 1990, e quai de 1992."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas contenome, os seguintes dizeres: Advogado e Magistrado"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se a Lei nº 6632, de 11 de julho squer outras disposições em contrário. PREFETTURA MUNICIPAL DE PORTO ALEGRE, 02 de julna io Dutra, Perfeito. elio Corbellin Secretario do G Re ss” A co. A N Paulo Nasg Secretari ublique-se., ímento. >? Municipal de Obras e Viação, À, overno Municipal. a a PUBLICAÇÃO REPUBLICAÇÃO as met PROCESSO E FONTE DATA PAG [FONTE DATA PAG (OE [06-07-92 pe DOE los 08 -9427 01BLE.R 4 |xi tj gl euumra BCM A AMST CA DA"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.917,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    }
+   ]
+  }
+ }
+}

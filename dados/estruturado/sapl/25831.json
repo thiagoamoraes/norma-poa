@@ -1,0 +1,60 @@
+{
+ "idSapl": 25831,
+ "rotulo": "Lei municipal nº 6.812, de 14 de março de 1991",
+ "sha256Origem": "7eec5039191460f793fba4f9664acd08b254805044f9def22e5f95296812a8a3",
+ "estruturadoEm": "2026-12-07T09:18:45.431Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "LEI Nº",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "DECLARA DE UTILIDADE PÚBLICA A GRANDE ASSOCIAÇÃO BENEFICENTE DE SENHORAS DOGRANDE ORIENTE DO RIO GRANDE DO SUL.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a câmara Municipal aprovoue eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 14 de março de 1991.\nOlívio Dutra,\nPrefeito.\nEsther Pillar Grossi,\nSecretária Municipal de Educação.\nRegistre-se e publique-se.\nHélio Corbellini,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficadeclarada de Utilidade Pública, nos termos da Lei nº 2926,de 12 de julho de 1966, a GRANDE ASSOCIAÇÃO BENEFICENTE DE SENHORAS DO GRANDEORIENTE DO RIO GRANDE DO SUL, sociedade civil com sede e foro nesta Capital."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "EstaLei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-seas disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.968,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

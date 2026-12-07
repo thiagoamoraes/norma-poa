@@ -1,0 +1,66 @@
+{
+ "idSapl": 25654,
+ "rotulo": "Lei municipal nº 6.739, de 28 de novembro de 1990",
+ "sha256Origem": "235c3000c0c8abf7f11b0f29c9ba7218fab635dd09ca2eed35ce8052996e4168",
+ "estruturadoEm": "2026-12-07T09:18:45.552Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "-.-~-------------------------------,.........,--------~------",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": ",Í 5   /.;J PC' .   .?-?crJ/'Y-::::> :\"   C\":' I'>· PREFEITURA MUNICIPAL    DE PORTO ALEGRE   P   L   tr    )..!/'/C/. \\.-;i.J' r~--' I Autoriza o Executivo Municipal a abrir cr~ditos suplementares no valor de Cr$ 65.000.0C'0,00 e dá outras providências.",
+ "preambulo": "o PREFEITO    MUNICIPAL    DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou  e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA     MUNICIPAL   DE PORTO ALEGRE,                   28 de novembro\n~~U'\nio Dutra,\nPrcf ito.\nJorge Santos  uchabqui,\nSecretário Municipal de Administração.\n'stre-sc/c ~bljque-sc.\n,~~~,\nlio Corbellini,\nI       '\nL§ecretario   do Governo      Municipal.\n/EB\n\"\n;    f ,~'   '   \"\nj                                     ~\ncm:m.g).8 X'              ~_.j",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Q - Fica o Executivo Municipal autorizado a su plementar dotações do orçamento vigente, que se tornaram      insuficientes emlimites superiores permitidos pelo inciso I do art. 3Q da Lei nQ 6514, de 18 de dezembro de 1989, sob a seguinte classificação orçamentária: DEPARTAMENTO MUNICIPAL DE LIMPEZA URBANA 5100.10600212.200  - ADMINISTRAÇÃO E MANUTENÇÃO                  DO DEPAWrAf1ElITO 3191.00 - Sentenças Judiciárias                              Cr$ 12.000.000,00 5100.10603252.400  - LIMPEZA PÚBLICA 3132.00 - Outros Serviços e Enc8r~os                            Cr$ 51.000.000,00 TOTAL DAS SUPLEMENTAÇÔES                              Cr$ 65.000.000,00"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Q - Servirá de recurso para a cobertura dos cr~ ditos abertos pelo artigo anterior, o excesso de arrecadação apur~ do nos termos do § 3Q do artigo 43 da Lei Federal nQ 4320,   de 17 de março de 1964, no valor de                    Cr$ 65.000.000,00 TOTAL DOS RECURSOS                Cr$ 65.000.000,00"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Q - Revogam-se       as disposições               em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.989,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4"
+    }
+   ]
+  }
+ }
+}

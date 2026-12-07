@@ -1,0 +1,56 @@
+{
+ "idSapl": 26401,
+ "rotulo": "Lei municipal nº 7.018, de 27 de março de 1992",
+ "sha256Origem": "031e34e91d5d6a517ff95a90f72c2de339d64eba3d399439df02bfbb3e69f8e9",
+ "estruturadoEm": "2026-12-07T09:18:45.232Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Av. Loureiro da Silva. 255 -   Fone\" 28·6055 O~3 PROC. NO 1702/91 RIO GRANDE DO SUL PLL       N~        144191 oá nova redação        ao Art.         20     da Lei nO 3653, de 05 de julho de 1972, que dispõe     sobre a autorização                    de doação    de uma área de terras                situada no Bairro        Cristal    ao Grêmio            Foot -Ball Porto-Alegrense              e     acrescenta parágrafos.",
+ "preambulo": "Faço saber, no uso das atribuições                 que me obrigam              os parágrafos       50 e 70, do art. 77, da Lei Orgãnica,                     que a       Câmara Municipal      manteve     e eu promulgo         a seguinte    Lei:",
+ "fecho": "Gabinete da Presidência          da Câmara Municipal   de Porto\nAlegre,     27 de março de 1992.\nRegistre-se       e\n~d   Medeiros",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O Art.      20 da Lei nO 3653, de 05                  de     julho de 1972, passa         a ter a seguinte          redação: CAMARA    MUNICIPAL    DE PORTO ALEGRE Av. Loureiro da Silva. 255 -   Fone\" 28·6055 RIO GRANDE 00 SUL                           PROC. NO 1702/91 PLL    NO   144/91",
+   "blocoDeAlteracao": "\"Art. 20 - A referida            área destinar-se-á             à construçao de um parque          esportivo     para     o clube donatário,             que não poderá utilizá-lo         para outro      fim, ressalvada        a implantação             de equipamento       e comércio      de apoio ao fortalecimento                de      recursos\nfinanceiros      para a entidade        esportiva.\nS 10 - Caso seja dada destinação                 diversa        da prescri\nta nesta Lei, o imóvel objeto                 da doação    reverterá          ao patr~o\ndo Município.\nS 20 - Fica estabelecido            para a área definida                nesta\nLei o seguinte        regime urbanístico:          175 - 25 - 03 - 07 - 19                    e\n03.\""
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.821,
+   "blocosDeAlteracao": 1,
+   "lacunas": [
+    {
+     "tamanho": 94,
+     "amostra": "CAMARAMUNICIPALDEPORTOALEGREAvLoureirodaSilva255Fone286055RIOGRANDE00SULPROCNO17"
+    }
+   ],
+   "naoLocalizados": [
+    "O Art.      20 da Lei nO 3653, de 05                  de     julho de 1972, pass"
+   ],
+   "rotulosDivergentes": []
+  }
+ }
+}

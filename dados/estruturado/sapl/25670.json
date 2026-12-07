@@ -1,0 +1,63 @@
+{
+ "idSapl": 25670,
+ "rotulo": "Lei municipal nº 6.745, de 05 de dezembro de 1990",
+ "sha256Origem": "79992f13d2088a68e7b350b07d6a3ee6a3f694ee702dbe4fc6e244a3c99e0499",
+ "estruturadoEm": "2026-12-07T09:18:45.539Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6745",
+  "ano": "1990",
+  "data": "1990-12-05",
+  "epigrafe": "preco AEE TO",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Peel LI Pe SU PREFEITURA MUNICIPAL DE PORTO ALEGRE Do LEI Nº 6745 Denomina Rua Oscar Pinto de Sa um logradouro publico.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei: o",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 05 de dezembro de 1990.\nNewton Burmeister, '\nSecretario Municipal de Obras e Viaçao.\nRegistre-se e publique-se.\nÉ élio Corbellini,\nISecretario do Governo Municipal.\n!\nLo 1\n/KO R /\nPUBLICAÇÃO , REPUBLICAÇÃO no\nPROCESSO ã E PUBRRICA\nFONTE DATA PAG [FONTE DAIA PAG\n4 —.\nq À (628065.90.7 xt\nACMA MOD GM 28",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Oscar Pinto de Sa a atual Rua \"B-E'! (0656), localizada no Loteamento Castelo Branco, no Bairro Farrapos. o Parágrafo único - As placas denominativas conterao, abaixo do nome, os seguintes dizeres: \"Um amigo do 4º Distri e Art. 2º - Esta Lei entra em vigor na data de sua publicaçao. - ."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se as disposiçoes em contrario."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr",
+   "possivel_dispositivo_embutido"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

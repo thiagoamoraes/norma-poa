@@ -1,0 +1,77 @@
+{
+ "idSapl": 26304,
+ "rotulo": "Lei municipal nº 7.008, de 14 de janeiro de 1992",
+ "sha256Origem": "4d9bf521d6d92fe469bda1b11f0fc159dc8d1ade3a022eea63fd22e4b666ea50",
+ "estruturadoEm": "2026-12-07T09:18:45.251Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "7008",
+  "ano": "1992",
+  "data": "1992-01-14",
+  "epigrafe": "PREFEITURA          MUNICIPAL                  DE PORTO ALEGRE    17 R CJD P      '1p If f« j/ .02 [)",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "l ~.   ; ;::> L L 5~/rl            ~(\\'. I        (j                                                                                                         ., LEI Nº 7008 Altera a denominação da atual Rua Barão de são Jos~ do Norte para ínsp. Adalberto   de Souza Remião, localizada no Bairro    Bel~m Novo. o PHFFEITO MUNICIPAL                         DE PORTO ALE}RE.",
+ "preambulo": "Faço saber que a Câmara Municipal                                    aprovou      e eu san ciono         a seguinte Lei: AI'L. lÇ!- Fica den:)mtnada Rua Insp. Adalbecto    de SOUZ? Remi~o              a atuol Rua Bario de sio Jos~ do Norte,      localizada no Bairro              Bel~m Novo. Par~grafo ~nico - As placas denominativas                                                 conterão, abaixo do nome, os seguintes dizeres: Policial morto no                                                   curnprimento do dever.",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O Executivo Municipal d8ver~    comunicar formalmente ~s instituiç;es diretamente interessadas na substituição, notadamente a Empresa Brasileira de Correios e Tel~grafos, a Companhia Estadual de Energia EI~trica, a Companhia      Riograndense de Telecomunicaç;es,   o Departamento Municipal de Água e Esgotos e editores de guias e mapas da Cidade, a      modificação proposta no artigo anterior."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor        na data    de sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se                        as disposiç~8s     em contr~rio. PREFE ['fURA MUNICIPAL                      DE PORTO ALEGRE t 14 de           ja- Newton Bur Sec re tário ?t  1/ /. /ist, e -(~ [,'e-se ,e\"P,',lblj(IUe-se. ~lio Corbellini, , t..--/' ' , // \",/ /.-/(1 /Secretário do Govern.) Municipal. \", ~/ [.-- . .,A' . \".,,, L"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.936,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art39"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    }
+   ]
+  }
+ }
+}

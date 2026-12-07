@@ -1,0 +1,70 @@
+{
+ "idSapl": 25637,
+ "rotulo": "Lei municipal nº 6.728, de 22 de novembro de 1990",
+ "sha256Origem": "0b90cf0a8d6532c8940a2efd3c5029393229ad2735fa94cb68e60f098590e8a4",
+ "estruturadoEm": "2026-12-07T09:18:45.567Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6728",
+  "ano": "1990",
+  "data": "1990-11-22",
+  "epigrafe": "pec LITE SE A IA",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "PREFEITURA MUNICIPAL DE PORTO ALEGRE Do Né LEI Nº 6728",
+ "ementa": "Denomina Rua Deusdé Cardoso um logradouro irregular.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de novem\nbro de 1990.\nDutra,\nPrefeito.\nNewton Burmeister,\nSecretário Municipal de Obras e Viação.\nRegistre-se e publique-se.\nélio Corbellini,\n! .\njSecretario do Governo Municipal.\n1f\nPUBLICAÇÃO REFUBHICAÇTÃO\ngeme, creep io miar geme é o censores é tm tap\nFONTE DATA PAG ed DATA je",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Rua Deusdé Cardoso o atual logradouro irregular sem nome, localizado na Rua Amapa, ao lado do imóvel nº 1008, Bairro Vila Nova, nos termos da Lei Complementar nº 137/86."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterao, abaixo do nome, os seguintes dizeres: Policial e Líder Reli gioso."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.947,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "idSapl": 26185,
+ "rotulo": "Lei municipal nº 6.944, de 26 de novembro de 1991",
+ "sha256Origem": "30e11c669eb9e4417143cfdac55856b31e709c7df09068abceb2614713d4c916",
+ "estruturadoEm": "2026-12-07T09:18:45.397Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Av. Loureiro da SUva, 255 - Fone • 28-6055                    PROC. Nº 941/91 RIO GRANDE DO SUL Pll   N2    53/91 ~r2 ~tI Isenta do pagamento do ISSQN as Cooperativas que se enquadrarem nos dispositivos da presente Lei.",
+ "preambulo": "Faço saber, no uso das atribuições que me obriga o § 7º,    do arte 77, da Lei Orgânica, qüe a câmara Municipal manteve e eu promulgo         a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "• Serão isentas do pagamento do Imposto Sobre Serviços de Qualquer Natureza - ISSQN - as cooperativas sediadas     no Munictpio de Porto Alegre que:"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "sejam formadas exclusivamente por pessoas fisicas,      independentemente do número de associados;"
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "através de demonstrativos contábeis legais,   apresentados periodicamente, comprovem que a divisão de sua receita bruta anual pelo número de sócios regularmente inscritos não ultrapasse o valor de       (05) cinco salários mlnimos por sócio-mês ou tndice equivalente que      venha       a substitui-lo;"
+  },
+  {
+   "id": "art-1/inc-III",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "tenham como associados, exclusivamente, pessoas      que, enquanto prestadoras de serviços autônomos, se enquadrem no Art. 71,        inciso 111, da Lei Complementar nº 07, de 07.12.73, e suas posteriores        alterações, que disciplinem a matéria."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As cooperativas que, ao longo do tempo e apos  - verificação do órgão competente, não mais se enquadrarem nos critérios        estabelecidos pela presente Lei perderão a isenção ora estabelecida, no        exercicio fiscal posterior ao da negativa de cumprimento do aqui disposto. CAMARA MUNICIPAL DE PORTO ALEGRE Av. Loureiro da SUva, 255 - Fone • 28-6055                    PROC. N51 941/91 ~                  RIO GRANDE DO SUL ~                                                                 PLL   N51    53191 2;;3"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "• Esta Lei será regulamentada,   no que couber,       pelo órgão competente, entrando em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "• Revogam-se as disposições em contrário. Gabinete da Presidência da Câmara Muniéipal de Porto         Alegre, 26 de novembro de 1991. ~o~etT?- PRESIDENTE. Registre-se e publique-se: ao"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 7,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art42"
+    }
+   ]
+  }
+ }
+}

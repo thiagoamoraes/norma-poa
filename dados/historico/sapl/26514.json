@@ -1,0 +1,110 @@
+{
+ "geradoEm": "2026-12-07T09:18:47.229Z",
+ "idSapl": 26514,
+ "rotulo": "Lei municipal nº 7.078, de 04 de junho de 1992",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 7078/1992@1992-06-04",
+   "data": "1992-06-04",
+   "fonte": null
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituido o estacionamento  rotative de veiculas em frente às 'farmácias e drogarias localizadas no Municipio de Porto Alegre, no limite máximo de quinze   minutos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Executivo         regulamentará     a presente Lei (sessenta) dias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor       na data de sua",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se   as disposlç~es     em contrário. PREFEITUHA      MUNICIPAL   DE PORTO ALEGRE,     04 de junho Diógenes 01, ve i ra, Secret~rio/Municipal       dos Transportes.       ' -L/--z . c/Ú·. li  ia Corbe 11in i, Secretário do Governo          Municipal. L                                                                                    ~",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 28068,
+    "rotulo": "Lei municipal nº 7.615, de 12 de maio de 1995"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": [
+    "art-2"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 31389,
+    "rotulo": "Lei municipal nº 8.755, de 29 de agosto de 2001"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.615, de 12 de maio de 1995\",\"tipoAto\":\"LEI\",\"numero\":\"7615\",\"ano\":\"1995\",\"chave\":\"l 7615/1995\"}, versão: l 7078/1992)",
+   "enderecos": [
+    "art-2/par-1"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-2",
+   "desde": "1995-05-12"
+  }
+ ]
+}

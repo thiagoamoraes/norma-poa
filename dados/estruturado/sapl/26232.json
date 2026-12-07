@@ -1,0 +1,70 @@
+{
+ "idSapl": 26232,
+ "rotulo": "Lei municipal nº 6.966, de 16 de dezembro de 1991",
+ "sha256Origem": "68fda9010b26b0f0ad665c9befadb90f77b9ecbc507d6b7aad5157db4b56c5d3",
+ "estruturadoEm": "2026-12-07T09:18:45.347Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6966",
+  "ano": "1991",
+  "data": "1991-12-16",
+  "epigrafe": "Vpoc. LEILA",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "pro (SAE PREFEITURA MUNICIPAL DE PORTO ALEGRE 232 LEI Nº 6966 Revoga a Lei nº 6845/91 e denomina Avenida Dona Adda Mascarenhas de Ho raes a um logradouro publico. O PREPETTO MUNICIPAL DE PORTO ALEGRE...",
+ "preambulo": "Faço saber que a Camara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica revogada a Lei nº (843/91, que de nomina Avenida Joao Carlos Bertussli da Silva a um logradouro pu blico."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica denominada Avenida Adda Masecarenhas de Moraes o prolongamento da Avenida, com « mesmo nome, o calizada no Loteamento Parque do Arvoredo, Bairro Jardim Itú-Sa bara. ” . Art. 3º —- Esta Lei entra em vigor na data de sua publicaçao."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário. PREPFRIPURA MUNICIPAL DE PORTO ALEGRE, 16 de cezembro de 1991. e Olivio|Dutra, < Prefeito, Newton Burmeister, Secretario Municipal de Obras e Viação, Registre-se e publique-se. A elio Corbellini. / Secretário do Goverii Municipal. PUBLICAÇÃO REPUBLICAÇÃO uv ds qu meme RROSESC) s lg] avaaica FONTE DATA PAG [FONTE Dara PAG O O O PO q AB ..0) dx A CASA AMIIEL fins nã"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    }
+   ]
+  }
+ }
+}

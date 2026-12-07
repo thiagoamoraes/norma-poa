@@ -1,0 +1,70 @@
+{
+ "idSapl": 26318,
+ "rotulo": "Lei municipal nº 7.010, de 22 de janeiro de 1992",
+ "sha256Origem": "72fe4aec756c76b01fb37e8348752f6eeab29b7ca21b5177d43f3f8aab5c6145",
+ "estruturadoEm": "2026-12-07T09:18:45.244Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Altera     a alinea    \"e\" e inclui       Pa rágrafo     único    ao artigo     24     dã Lei nQ     6151,    de 13 de julho        de 1988,     e dá outras    provid~ncias. {) I'HEFEITü    MUNICIPAL DE PORTO ALEGRE.",
+ "preambulo": "faço saber     que a Cimara Municipal          aprovou     e eu san ('iono       n seguintE' Lpt: Arte 10 - Fica aI terada          a alínea     \"e\" e incluído        Pa rágl'flfo   único   ao artigo      24 da Lei nll 6151, de 13 de julho              de 1988-; com n segutnte        rpdaç~o:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22                      de Janel\nTarso\\~'o,\npref~~~~n~m          exercício.\nJorge   Santos   Buchabqul,\nSpc~pt~rio     Municipal    de Administração.\nlHegistl't'-SE'       (' publique-se.\n:-;1- ê·. ~?l--'.\n111/   fi C I'bp 1 I \\11\\ ,\nn     ('I\n~pcr'ctiu'lo         do Gove/'IlO Municipal.                                                            .J",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta    Lei     entra     em vigor     na data    de     sua"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se       as    disposiç~es     em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "texto_fora_da_arvore",
+   "rotulo_nao_confere_com_a_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.422,
+   "blocosDeAlteracao": 1,
+   "lacunas": [
+    {
+     "tamanho": 720,
+     "amostra": "Art24eM5ProfessorouEspecialistaemEducaãocomLicenciaturaPlpnacomplementadaporCurs"
+    }
+   ],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "aáreadeEducaçãoArt20"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art30"
+    }
+   ]
+  }
+ }
+}

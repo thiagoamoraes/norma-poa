@@ -1,0 +1,82 @@
+{
+ "idSapl": 26514,
+ "rotulo": "Lei municipal nº 7.078, de 04 de junho de 1992",
+ "sha256Origem": "f5ea355cedbdabd290cd88636da0c28aa0fdb6bc2b7bb91c5690a4e8552a2cdf",
+ "estruturadoEm": "2026-12-07T09:18:45.213Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL   DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "í?POc. j/ L- L 2:5> F2/~/ 2~2,/57J-::: = Faculta e rotacionamento    tempor~- rio e rotativo de veiculas defron te às farmác ias e dá outras providências.",
+ "preambulo": "o PREFEITO      MUNICIPAL    DE PORTO ALEGRE. Faço saber que a Câmára          Municipal     aprovou e eu san ciono    a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituido o estacionamento  rotative de veiculas em frente às 'farmácias e drogarias localizadas no Municipio de Porto Alegre, no limite máximo de quinze   minutos."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Executivo         regulamentará     a presente Lei (sessenta) dias."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor       na data de sua"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se   as disposlç~es     em contrário. PREFEITUHA      MUNICIPAL   DE PORTO ALEGRE,     04 de junho Diógenes 01, ve i ra, Secret~rio/Municipal       dos Transportes.       ' -L/--z . c/Ú·. li  ia Corbe 11in i, Secretário do Governo          Municipal. L                                                                                    ~"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.918,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art49"
+    }
+   ]
+  }
+ }
+}

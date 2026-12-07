@@ -1,0 +1,70 @@
+{
+ "idSapl": 25922,
+ "rotulo": "Lei municipal nº 6.846, de 26 de junho de 1991",
+ "sha256Origem": "0d7fbde987029fc460d2c5c2017db6de095e03aa4105c3bdfffbc116f199c755",
+ "estruturadoEm": "2026-12-07T09:18:45.427Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6846",
+  "ano": "1991",
+  "data": "1991-06-26",
+  "epigrafe": "Proc, DHME(M",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE ' “PL 4 tb 5 / 9º 165 a LEI Nº 6846 Altera o artigo 3º, itemkX, da Lei nº 6063, de 30 de de zembro de 1987.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O inciso X do artigo 3º da Lei nº 4629, de 23 de novembro de 1979, com a redaçao da Lei nº 6063, de 30 de dezembro de 1987, passa a ter o seguinte teor: . \"X - Salário do Motorista - Fica estabelecido, no horario normal, valor correspondente ao piso salarial do Motorista de Transporte Coletivo Urbano de Porto Alegre, mais encargos sociais.\" a ."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A forma de reajuste obedecera a mesma epoca e valor dos reajustes concedidos aos motoristas profissionais do transporte coletivo de Porto Alegre. - Art. 3º - Esta Lei entra em vigor na data de sua publicaçao. = ,"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrario. PREFEITURA MU AL DE PORTO ALEGRE, 26 de junho de 1991. o — lâvio Dutra, Pai Prefeito. Diógenes Oliveira, Secretario Municipal dos Transportes. istre-se e publique-se. — Z4 O : | élio Corbellini, Secretario do Governo Municipal. L a /KO (PUBLICAÇÃO REPUBLICAÇÃO é | = FONTE DATA PÁG |FONTE DATA pAG| \"NOCESSO |5 || RUBRICA | DOE] 27-06-91) 35 13.9.0 ix F ACMA MOD GM 9"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.975,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "idSapl": 26121,
+ "rotulo": "Lei municipal nº 6.919, de 22 de outubro de 1991",
+ "sha256Origem": "a29c26ae8d6f20cfe488e9b8f917f944dadac8ecaf2c98ce9ac7c6a8136a692f",
+ "estruturadoEm": "2026-12-07T09:18:45.400Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "/)/foC   oorL/fL",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "jJ\"- t- ooJ/~t Institui o Programa Municipal de Albergues para a Mulher Vitima de Viol~ncia e d~ outras provid~ncias. Faç;o saber que a Câmara   Municlpal    aprovou    e eu     sanciono a seguinte Lc!i: Art. :l9 - Fica criado o Programa       Municipal    de Albergues para a Mulher vitima de viol~ncia. § 1º - O referido Programa objetiva aC9lher, em albergues mantidos especialmente para este fim, em carater   emergencial e provisório, as mulheres vitimas de violência e seus   filhos menores, assim como prestar apoio às entidades que desenvolvam    ações sociais de atendimento à mulher. § 22 - O Programa prev~ a instalação de rede municipal de albergues, sob a responsabilidade     do Municipio, que oferece rão abrigo e alimentação, prestação de assist~ncia social, m~dica, psicológica e jurldica, às mulheres vitimas de viol~ncia, com o ob jeti vo de superar D.S si tuações de crise e carência. psicossocial    e valoriza.r as potencialidades    da mulher, despertar sua consciência de cidadania e favorecer sua capacJtação profissional. § 3!1 .- Serão acolhidas nos alberr:ues da rede as mu·- lheres vi timas de 'l:iol~nciae seus filhos meno::'es,cujo retorno ao domicllio habitual represente efetivo risco de vida, segundo      avaliação e trülgem realizada no próprio albergue, por equipe espet::ia.! mente organizada para este fim, por encaminhamento     de qualquer Delegacia de Policia do Município de Porto Alegre. § 40 - Ser~ garantido,  igualmente, o acolhimento aos albergues daquelas mulheres que não tiverem registrado queixa poli cial em nenhuma De legacia de Pol ieia, sendo, por~m, obrJgaté)rio,nes ses casos, o imediélt~ encaminhamento  destas à Delegacia de Mulheres para o registro da ocorrência policial. I t-.-:. . L                                                                              J 221 l",
+ "preambulo": null,
+ "fecho": "PREFEITURA   MUNICIPAL   DE PORTO ALEGRE,      22 de outubro\n~.&-..~1_\nAntonio Ho~lfe~t,     ~\nPrefeito    em exercicio~\nMaria Luiza Jaeger,\nSecretária Municipal        de Sa~de e Serviço Social.\nRegistre-se    e publique-se.\n7h-c~r~'·\nSecretário    do Governo Municipal.\nL\n/EB",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Para a implementação do Programa, o Mun:icí pio poderá contar com a participação de entidades civis e governa: mentais que desenvolvam ações sociais de atendimento à mulher. Par~grafo ~nico - Serão consideradas habilitadas  ao credenciamento no Programa, aquelas entidades que se mostrarem aptas e dispostas a assumir a administração e manutenção dos albergues do Município."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Q - O presente Programa será mantido à conta de recursos orçamentário próprios do Municipio, verbas originárias de convênios e outros."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Executivo      regulamentará,    no que couber,a"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se     as disposições     em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.986,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art6º"
+    }
+   ]
+  }
+ }
+}

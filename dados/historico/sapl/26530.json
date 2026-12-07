@@ -1,0 +1,67 @@
+{
+ "geradoEm": "2026-12-07T09:18:47.232Z",
+ "idSapl": 26530,
+ "rotulo": "Lei municipal nº 7.085, de 16 de junho de 1992",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 7085/1992@1992-06-16",
+   "data": "1992-06-16",
+   "fonte": null
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica denominado Praça Mansueto Bemardi um logradouro público, localizado no Loteamento Jardim das Pal meiras, no Bairro Cavalhada. é Parágrafo único - As placas denominativas conterao, abaixo do nome, os seguintes dizeres: Emocionado poeta da serra gaucha. e Art. 2º - Esta Lei entra em vigor na data de sua publicaçao.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se as disposições em contrário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 27456,
+    "rotulo": "Lei municipal nº 7.398, de 04 de janeiro de 1994"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "já existe artigo com o rótulo de \"art. 1 º\" — insert_node não pode criar um segundo; se a intenção era dar nova redação, o endereço na alteradora não foi reconhecido como o do artigo existente | operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-1"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1",
+   "desde": "1994-01-04"
+  }
+ ]
+}
