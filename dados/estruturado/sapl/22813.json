@@ -1,0 +1,77 @@
+{
+ "idSapl": 22813,
+ "rotulo": "Lei municipal nº 5.454, de 09 de outubro de 1984",
+ "sha256Origem": "c9ab4171789ed4ed97cd58a5e0286f10309e36d12155f4ade900d4242f42472f",
+ "estruturadoEm": "2026-12-08T09:19:02.217Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Pode:",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE PROC. NO 1873/88 PLL. N9 8€/83 cms meme o LEI Nº SMASH Concede o título de Cidadão de Porto Alegre ao Senhor Cândido Josê dos Santos. O PREFEITO MUNICPAL DE PORTO ALEGRE.",
+ "preambulo": "Faço saber que « Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica voncedido ao Senhor Cândido Josê dos Santos o titulo de Cidadão de Forto Alegre, nos termos das Leis nºs 1534, de 22 de dezembro de 1955, e 1969, de 23 de julho de 1959."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lzi entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogan-se as disposições em contrário. PREFEITURA MUNICI£PAL DE PORTO ALEGRE, DSI de outubro de 1984. ECC Dib, Prefeito. == q Registre-se e publique-se. A, O Filippi, rio do Governo Municipal. du x, proresso fg | E | BUBRICA ) /3L Ad DD O O -1036369.84.5 1x CÍ"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.969,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

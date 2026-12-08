@@ -1,0 +1,206 @@
+{
+ "geradoEm": "2026-12-08T09:19:03.664Z",
+ "idSapl": 22666,
+ "rotulo": "Lei municipal nº 5.395, de 05 de janeiro de 1984",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 5395/1984@1984-01-05",
+   "data": "1984-01-05",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 5395/1984@1999-06-15",
+   "data": "1999-06-15",
+   "fonte": {
+    "idSapl": 29928,
+    "rotulo": "Lei municipal nº 8.319, de 15 de junho de 1999"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 2,
+   "id": "l 5395/1984@2009-05-29",
+   "data": "2009-05-29",
+   "fonte": {
+    "idSapl": 36150,
+    "rotulo": "Lei municipal nº 10.687, de 29 de maio de 2009"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "É vedada, ao Município, a contratação de mão-de-obra de terceiros porintermédio de pessoas físicas ou de locadoras de serviços, salvo nos casostemporário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Excetua-se das disposições deste artigo a contratação deempresas para a execução de serviço de limpeza, higiene e manutenção nos próprios doMunicípio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.319/1999"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Trabalho temporário, para os efeitos da presente Lei, é aquele prestado emcaráter transitório, com a finalidade específica de atender à necessidadede serviçoeventual.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Nenhum trabalho temporário poderá exceder a 90 (noventa) dias, salvo emsituações excepcionais, devidamente comprovadas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Os custos decorrentesdos condicionantes estabelecidos nesta Lei constarão de planilha de custosapresentada, no processo licitatório, tanto pelas empresas como pelascooperativas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.687/2009"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "VETADO.",
+     "situacao": "vetado",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "VETADO.",
+     "situacao": "vetado",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se as disposições em contrário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 36150,
+    "rotulo": "Lei municipal nº 10.687, de 29 de maio de 2009"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-3/par-unico",
+   "desde": "2009-05-29"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 36150,
+   "rotulo": "Lei municipal nº 10.687, de 29 de maio de 2009",
+   "data": "2009-05-29"
+  }
+ ]
+}

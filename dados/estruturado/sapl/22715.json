@@ -1,0 +1,99 @@
+{
+ "idSapl": 22715,
+ "rotulo": "Lei municipal nº 5.409, de 02 de maio de 1984",
+ "sha256Origem": "d79e8c6eedf1c54b54cfa4652f5145e4252e012b04991df88319d4feac83d661",
+ "estruturadoEm": "2026-12-08T09:19:02.259Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CÂMARA   MUNICIPAL   DE PORTO ALEGRE                                      ~'G r ,           (",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "RIO QRANDE DO SUL                                Proc. n9 907/8Y        -r~. PLL      n9   36/83 Institui   a passagem    gratuita para desempregados       nos serviços     de transportes    coletivos    no Município de Porto Alegre.",
+ "preambulo": "Faço saber,     no uso das atribuições          que me confere          o § 5?, do arte 47, da Lei Orgânica,              que a câmara     Municipal     aprovou-e    eu promulgo      a seguinte    Lei:",
+ "fecho": "Gabinete       da Presidência   da Câmara   Municipal   de Por\nto Alegre,           02 de maio de 1984.\nValdir\n~r~'\nFrag-ª',\nPresidente.\nRegistre-se             e publique-se:\n(~í /\n. - _.-/ é:-\" /; /'\nl----;JU-é?4ZvVl'\\.       .\nLauro Hagemann,\n19 Secretário.\n/RHR\nMod. 9 • 25.000 • ~/83",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituída         a passagem-desemprego        nos serviços    de transportes     coletivos       explorados,     concedidos    ou peE mitidos    pelo Município     de Porto Alegre."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As passagens-desemprego            darão direito ao uso gratuito        nos serviços       de transportes     coletivos."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O trabalhador          de ~ (três) salários-mh~ ou menos    terá direito' a 30 (trinta) passagens              quinzenais     gratu~ tas,    até o máximo     de 6 (seis) quinzenas."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Para exercitar       o direito    as passagens-desemprego,     o beneficiário       provará    quinzenalmente,     junto ao      respectivo     sindicato,     sua condição      de desempregado,     pelas     anomçães constantes     em sua Carteira        Profissional    de Trabalho,         recebendo talão     com 30 (trinta) passagens."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "As passagens-desemprego          serao distribuídas pela Secretaria        Municipal    dos Transportes,      atendendo    à requisição dos sindicatos."
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Os sindicatos       dos trabalhadores         re novarao,     quinzenalmente,       os pedidos     de passagens-desemprego,             for necendo     à Secretaria     Municipal       dos Transportes     relação    dos beneficiários     atendidos     em cada período. '.\"'r; ....;\".,~1~•. '•..... ,;.. !•. .....   '_,        I. CAMARA        MUNICIPAL       DE PORTO ALEGRE '. -          I :i'   ~' '                         RIO GRANDE DO SUL                                   Proc. n9 907/83       G G C '_   ! PLL      n9   36/83"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.943,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art49"
+    }
+   ]
+  }
+ }
+}

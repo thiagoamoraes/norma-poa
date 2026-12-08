@@ -1,0 +1,76 @@
+{
+ "idSapl": 22812,
+ "rotulo": "Lei municipal nº 5.453, de 09 de outubro de 1984",
+ "sha256Origem": "7b4dd3bc429d7d317c7cbdf2588117e463fb916542efcc565e0af411dfc4f075",
+ "estruturadoEm": "2026-12-08T09:19:02.219Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE . PROC. N9 1110/84",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLL. Nº 54/84 LEI Nº USB Concede o título de Cidadão de Porto Alegre a Ari Marinho, o Pinguinho.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, OR de outubro de 1984.\nPesa M as\nLA ne ;\n> “João Antônio\nPrefaito, =\" Do\nRegistre-se e publique-se.\nmaio\nto Filippi,\nio do Governo Municipal.\nLo ud\n/IL\nmeira?\nTT ATT\nE\nCEI",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica councedido a Ari Marinho, o Pinguinho, o título de Cidadão de Porto Alegre, nos termos das Leis nºs 1534, de 22 de dezembro de 1955, e 1969, de 23 de julho de 1959,"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogar-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.898,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "idSapl": 22290,
+ "rotulo": "Lei municipal nº 5.277, de 10 de janeiro de 1983",
+ "sha256Origem": "3440d62605d94305728dc3deb3f38117dae587467a2c4f26b4a0ffca187b40fc",
+ "estruturadoEm": "2026-12-08T09:19:02.275Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE PROC. Nº 1046 92, 4",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLL. Nº gi, fº . LEI Nº D2 AM Denomina Rua Dr. Irineu Torres de Vasconcelos um logradouro público. < » O PREFEITO MUNICIPAL DE PORTO ALEGRE. N Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Loi:",
+ "preambulo": null,
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 4O de janei\nro de 1983. . /\ndá o No\n' t MM NA LN Wo A ARA ED\nGuilherme Socias Villela”\nb Prêfeito.\nÀ\nA\nRenzo Antônio Franceschini,\nSecretário Municipal de Obras e Viação.\nRegistre-se e publique- se.\n0\nen\nx JA ntonio D\ne Secretario a Sâria dO fnvasãa Municipal.\nTT\n/MECS, 53329/8º x",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Dr. Irineu Torres de Vasconcelos a atual Rua \"C!', localizada no Loteamento Chacara Fir miano, no Bairro São Jose."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Médico e líder comunitário. |"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação. :"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.9,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

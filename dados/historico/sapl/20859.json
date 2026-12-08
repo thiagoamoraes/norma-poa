@@ -1,0 +1,519 @@
+{
+ "geradoEm": "2026-12-08T09:19:03.612Z",
+ "idSapl": 20859,
+ "rotulo": "Lei municipal nº 4.729, de 12 de maio de 1980",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 4729/1980@1980-05-12",
+   "data": "1980-05-12",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 4729/1980@1999-03-19",
+   "data": "1999-03-19",
+   "fonte": {
+    "idSapl": 29798,
+    "rotulo": "Lei municipal nº 8.282, de 19 de março de 1999"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 2,
+   "id": "l 4729/1980@2008-02-08",
+   "data": "2008-02-08",
+   "fonte": {
+    "idSapl": 35367,
+    "rotulo": "Lei municipal nº 10.385, de 08 de fevereiro de 2008"
+   },
+   "comandosAplicados": 23
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Nos estandes    padronizados       pela Lei n9 ... 4114, de 9 de janeiro        de 1976, permitir-se-á,          unicamente,        a propaganda   pintada,      cujos dizeres   não contrariem        disposições        legais vigentes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Am 1º, Nos estandes padronizados pela Lei nº 4.114, de 09 de janeiro de 1976, permitir-se-á, unicamente. a propaganda pintada na parte posterior externa, em dimensões que não ultrapassem o equipamento, cujos dizeres não contrariem disposições legais vigentes. vedada a veiculação de publicidade sobre tabagismo e consumo de bebidas alcoólicas. 8 1º. A publicidade a que se refere esta Lei será fiscalizada pelo Município e supervisionada e administrada pela entidade de classe dos vendedores de jornais e revistas do Estado do Rio Grande do Sul.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 8.282/1999"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "O exercício do comércio em bancas, estandes e grades metálicaslogradouros públicos municipais dependerá de alvará a ser expedido pela SecretariaMunicipal da Produção, Indústria e Comércio – SMIC.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A propaganda       realizada,       segundo   a presente Lei, sera supervisionada,        fiscalizada    e administrada       pela Entidade         de Classe    dos Distribuidores     e Vendedores       de Jornais    e Revistas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Nas bancas, nos estandes e nas grades metálicas licenciados pela SMIC, ficapermitida a venda de:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-I",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "jornais;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-II",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "revistas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-III",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "livros;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-IV",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "cartões postais e de datas comemorativas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-V",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "cartões telefônicos indutivos e de celulares;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-VI",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "filmes fotográficos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-VII",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "pilhas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-VIII",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "cigarros;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-IX",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "IX –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "isqueiros;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-X",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "X –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "canetas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-XI",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "XI –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "aparelhos de barbear;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-XII",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "XII –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "gomas de mascar;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-XIII",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "XIII –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "balas, doces ou assemelhados;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-XIV",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "XIV –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "biscoitos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-XV",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "XV –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "salgadinhos industrializados;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-XVI",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "XVI –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "refrigerantes não-fracionados ou em copos; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1/inc-XVII",
+   "pai": "art-1/par-1",
+   "tipo": "inciso",
+   "rotulo": "XVII –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "picolés industrializados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica estabelecido          o prazo de 60           (sessenta) dias, contados     do inIcio    da vigência       desta Lei, para que os lice~ ciados adaptem     seus estandes       às exigências     nela contidas,          sob pe-na de cassaçao     da respectiva       licença.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "As estruturas das bancas, dos estandes e das grades metálicas quecomercializarem produtos que necessitem de refrigeração não excederão as dimensões deseus padrões, em conformidade com a Lei nº 4.114, de 9 de janeiro de 1976,arts. 9º e 10 desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-3",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Independe de licença a venda de jornais exercida de maneira itinerante.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-4",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "O comércio de que trata esta Lei poderá funcionar durante as 24 (vinte equatro) horas do dia.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-5",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 5º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Nos casos em que a banca se situe em praça ou parque, o titular dafica responsável pela manutenção e jardinagem do entorno desse local, mediantesupervisão da Secretaria Municipal do Meio Ambiente – SMAM.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.385/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A Entidade    de Classe       comunicará     ao      Orgão Municipal    competente     qualquer    infração    à presente    Lei, para o fim de aplicação     das sançoes    previstas    no artigo       14 da Lei n9          3397, de 2 de julho de 1970. cAMAIA MUNICItAL DI PORtO MIGB RIO GRANDE DO SUL Proc. n9 235/80 P.L.L.n9       6/80    aOC~3",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se    as disposições     em contrário,     e~ pecialmente    o parágrafo    único do artigo    10 da Lei n9 3397, de 2 de julho de 1970. GABINETE   DA.PRESID~NCIA     DA CÂMARA    MUNICIPAL     DE PORTO ALEGRE,   EM 12 DE MAIO DE 1980 . ..~>'C_,._~~~~~.     /\\:~__ Cleom Guatimozim, .~:-==~._~, ~~===_~=-c,= __ '\\ Presidente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 35367,
+    "rotulo": "Lei municipal nº 10.385, de 08 de fevereiro de 2008"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 3.397, de 1970\",\"tipoAto\":\"LEI\",\"numero\":\"3397\",\"ano\":\"1970\",\"chave\":\"l 3397/1970\"}, versão: l 4729/1980) | operação \"indeterminado\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-9",
+    "art-9/inc-I",
+    "art-9/inc-II",
+    "art-9/inc-III",
+    "art-9/par-1",
+    "art-9/par-2",
+    "art-9/par-3",
+    "art-9-A",
+    "art-9-A/par-1",
+    "art-9-A/par-2",
+    "art-9-A/par-3",
+    "art-9-A/par-3/inc-I",
+    "art-9-A/par-3/inc-II",
+    "art-9-A/par-4"
+   ]
+  }
+ ],
+ "aConferir": []
+}

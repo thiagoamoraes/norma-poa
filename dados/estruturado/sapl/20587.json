@@ -1,0 +1,69 @@
+{
+ "idSapl": 20587,
+ "rotulo": "Lei municipal nº 4.676, de 12 de dezembro de 1979",
+ "sha256Origem": "33c5601f120b61d8ac93664ed982b69b3c00ddb8e7620cd01743bbaae5fa440d",
+ "estruturadoEm": "2026-12-08T09:19:02.546Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "211",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PREFEITURA         MUNICIPAL    DE PORTO    AlEGRE          noo. 1046/79 SECRETARIA    DO    GOVERNO    MUNfCtPAl PU •       50/79 Orça a Receita e fixa a Des pesa do Departamento Municipal  d~ Âgua e Esgotos para o exercício de 1980.",
+ "preambulo": "o PREFEITO          MUNICIPAL        DE PORTO ALEGRE. Faço saber que a Câmara                  Municipal     aprovou   e eu     san ciono   a seguinte        Lei:",
+ "fecho": "PREFEITURA         MUNICIPAL    DE PORTO      ALEGRE     PROC. :    1046/79\nSECRETARIA    DO    GOVERNO    MUNICIPAL\nPLE. :        50/79\ncruzeiros)    e será realizada               de conformidade          com os quadros       de dota\nção por Unidade        Orçamentária            anexos,      que ficam      fazendo     parte    inte\ngrante    desta   Lei.\nArt.       39 - O valor        atribuido       a cada Atividade        ou Pro\njeto,    representa        uma previsão         de custo que será considerada                automa\nticamente     reajustada          pela efetiva           execução,    respeitados      os limites\nfixados    por elemento           de despesa        da Unidade       Orçamentária.\nArt.       49 - De acordo           com as disposiç6es         contidas     nos\nartigos     79, 42 e 43 da Lei Federal                    nQ 4320, de 17 de março           de 1964,\nfica o Executivo           Municipal         autorizado         a abrir,   durante    o exerclcio,\ncrãditos     suplementares:\nI - atê o limite de 10%                    (dez por cento)      da    Despesa\nTotal Autorizada;              e\nArt.       59 - Fica,       ainda,        o Departamento     Municipal       de\nÂgua    e Esgotos     autorizado            a realizar,         em qualquer     mês do exercíc~o,\noperaç6es     de crãdito          por antecipação           da Receita      e oferecer       as    ga\nrantias     usuais.\nArt.       69 - Será levada           a Reserva      de    Contigência        a\narrecadação       a maior        verificada        sobre a previsão         da Receita.\n213\nPREFEITURA MUNICIPAL DE PORTO ALEGRE\nSECRETARIA    DO   GOVERNO   MUNICI.-Al                        PROC. ;     1046/79\nPLE. :            50/19\nPREFEITURA        MUNICIPAL            DE PORTO ALEGRE,    )..2,r   de dezem\n\\       \\/\\,                                 (~\n,,,,--,,,\nGuilherme     Socias   Villela,\n(\nI        Prefeito.\nCarlos   Alberto         do Amaral,\nSecretário      Municipal          de Administração.\nRoberto   Eduardo     Xavier,\nSecretário    do Governo         Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O Orçamento         do Departamento      Municipéll      de Âgua e Esgotos     para o exercício                de 1980 orça a Receita       em Cr$      .... 863.000.000,00       (oitocentos            e sessenta    e três milhões      de cruzeiros), que sera arrecadada             na forma da legislação            vigente,   obedecendo        a seguinte    classificação           geral: Cr$ 862.200.000,00 Peceita Patrirronial              .        3.000.000,00 Peceita Industrial               .    797.000.000,00 TransferênciasCorrentes .                  9.000.000,00 Peceitas Diversas                .        53.200.000,00 ~rações    de Crédito ..... Alienação de Bens r-bveise"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A Despesa          para o exercício     de 1980 é fixa da em Cr$ 863.000.000,00               (oitocentos        e sessenta     e três milhões       de 212"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "fecho_com_texto_demais",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.993,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 5,
+    "ate": 37
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

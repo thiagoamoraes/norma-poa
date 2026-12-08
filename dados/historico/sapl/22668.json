@@ -1,0 +1,164 @@
+{
+ "geradoEm": "2026-12-08T09:19:03.666Z",
+ "idSapl": 22668,
+ "rotulo": "Lei municipal nº 5.397, de 10 de janeiro de 1984",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 5397/1984@1984-01-10",
+   "data": "1984-01-10",
+   "fonte": null
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam isentos do pagamento da tarifa, nos transportes coletivos(ônibus), soldados e cabos da Brigada Militar, nos termos desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Em cada ônibus, o benefício será concedido para até 3 (três)policiaismilitares, devidamente fardados e nas seguintes condições:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "entrar pela porta do coletivo destinada ao desembarque; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "viajar sentado, somente quando não prejudique a lotação permitidapara oveículo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Policiais militares da Reserva e Reformados não gozam dos benefícios dapresente Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se as disposições em contrário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 26400,
+    "rotulo": "Lei municipal nº 7.017, de 27 de março de 1992"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 39841,
+    "rotulo": "Lei municipal nº 11.768, de 05 de janeiro de 2015"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-2"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-2",
+   "desde": "2015-01-05"
+  },
+  {
+   "id": "art-2/inc-I",
+   "desde": "2015-01-05"
+  },
+  {
+   "id": "art-2/inc-II",
+   "desde": "2015-01-05"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "idSapl": 21350,
+ "rotulo": "Lei municipal nº 4.872, de 23 de dezembro de 1980",
+ "sha256Origem": "e6c138d350774c2d0a063104b28dc6a53e024f2cc3e110b538eb170a02e47426",
+ "estruturadoEm": "2026-12-08T09:19:02.444Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": ",;02\\\"",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "''t                   . ~í·~~·.·I·.·· t;l: v_i,) \". ·.·.f···· .::. L, '6 i- 2 \" .~,,-, LE I   N9 Denomina Av. Juscelino Kubit schek de Oliveira uma via púlJ1i= ca.",
+ "preambulo": "Faço saber que a Câmara                                Municipal   aprovou   c eu saneio no a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada               Av. Juscelino Kubitschck de Oliveira                  a atual Av. \"A\" no Jardim               Dona Leopoldina, nest.a Capi tal."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas                                denominativas conterão, a baixo do nome, os seguintes dizeres:                                Notável estadista   brasi= leiro e eX-Presidente da República."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data ~e                 sua   publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se          as disposições      em contrário. PREFEITURA     MUNICIPAL        DE POR'rO ALEGRE, 23 de        dezembro Guilherme     Socias Villela, Prefeito. Renzo Antônio Franceschini, Secretário Municipal de Obras e Viaç~o. João Antônio Dib, Secretário do Governo                       Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.948,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

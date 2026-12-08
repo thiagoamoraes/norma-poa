@@ -1,0 +1,51 @@
+{
+ "geradoEm": "2026-12-08T09:19:03.613Z",
+ "idSapl": 20866,
+ "rotulo": "Lei municipal nº 4.730, de 15 de maio de 1980",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 4730/1980@1980-05-15",
+   "data": "1980-05-15",
+   "fonte": null
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam criados e incluídos no arti go 26, da Lei nº 3.862, de 25 de março de 1974, os seguintesCar gos em Comissão e Função Gratificada: CARGOS EM COMISSÃO 2. CARGOS DE ASSESSORAMENTO Quantidade Denominação Código 1 Assistente 2.2.2.4 3 Auxiliar de Gabinete 2.2.2.3 FUNÇÕES GRATIFICADAS 1. FUNÇÃO DE DIREÇÃO Quantidade Denominação Código 1 Chefe de Equipe 2.1.4 — o = um mm . A-CMA. MOD. GM — 500",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 24897,
+    "rotulo": "Lei municipal nº 6.434, de 04 de agosto de 1989"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4793, de 31 de outubro de 1980\",\"tipoAto\":\"LEI\",\"numero\":\"4793\",\"ano\":\"1980\",\"chave\":\"l 4793/1980\"}, versão: l 4730/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4793, de 31 de outubro de 1980\",\"tipoAto\":\"LEI\",\"numero\":\"4793\",\"ano\":\"1980\",\"chave\":\"l 4793/1980\"}, versão: l 4730/1980) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4793, de 31 de outubro de 1980\",\"tipoAto\":\"LEI\",\"numero\":\"4793\",\"ano\":\"1980\",\"chave\":\"l 4793/1980\"}, versão: l 4730/1980)",
+   "enderecos": [
+    "art-1"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1",
+   "desde": "1989-08-04"
+  }
+ ]
+}

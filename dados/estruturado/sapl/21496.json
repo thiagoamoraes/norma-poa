@@ -1,0 +1,71 @@
+{
+ "idSapl": 21496,
+ "rotulo": "Lei municipal nº 4.918, de 25 de junho de 1981",
+ "sha256Origem": "8f1fe49a978c4efa61f40ebadfa4a37549002729ac74583e7ee3dd9853d19c2b",
+ "estruturadoEm": "2026-12-08T09:19:02.403Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CÂMARA                MUNICIPAL      DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "RIO GRANDE DO SUL                                    PROC. N9 353/81 PLL      N9   18/81 Denomina       Av. Santo Dias        da Silva uma via pública.",
+ "preambulo": "Faço saber,          no uso das atribuições        que me confere     o     § 29, do Art.                     47 da Lei Orgânica,     que a Câmara       Municipal    aprovou e eu promulgo                     a seguinte    Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada     Av. Santo Dias da Silva                 a atual Av. \"A\", no Loteamento                         Vila Mapa."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas        denominativas     conterão, abaixo               do nome,       os seguintes:     Operário    paulista     morto   na greve de 1979. Companheiro,                        você está presente."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra     em vigor    na data de sua publ~ GABINETE       DA PRESID~NCIA     DA CÂMARA    MUNICIPAL       DE   PORTO ALEGRE,               25 de junho de 1981- =~~~~,.~ Presidente. Registre-se                     e publique-se: ......    --) f'~fY~/~ Wi~91l / 1';>   sec70' / Arruda, I /jp Mod. o . 90000 • 0/76 • SAUT 540"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.911,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

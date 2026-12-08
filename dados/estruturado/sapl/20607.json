@@ -1,0 +1,74 @@
+{
+ "idSapl": 20607,
+ "rotulo": "Lei municipal nº 4.683, de 20 de dezembro de 1979",
+ "sha256Origem": "9c76729202c8b6cb0859f61802e99ae39f2305f676e10f9bd2fd5afeb73b9914",
+ "estruturadoEm": "2026-12-08T09:19:02.529Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "4683",
+  "ano": "1979",
+  "data": "1979-12-20",
+  "epigrafe": "c4b",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "CÂMARA MUNICIPAL DE PORTO ALEGRE ks RIO GRANDE DO SUL PROC.N9 972/79 PLL Nº 56/79 LEI Nº 4683",
+ "ementa": "Dã nova redação ao 8 1º, do Art. 19, da Lei nº 4.572, de 26 de junho de 1979.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE. Faço saber, no uso das atribuições que me confere o 8 59, do art. 47 da Lei Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei:",
+ "fecho": "Gabinete da Presidência da Câmara Municipal de Porto Ale\ngre, 20 de dezembro de 1979.\nN N\nAm ADO HDs\nCleom Guatimozim,\nPresidente.\nRegistre-se e-publique-se\n29 Secretário.\n/HTG\nMod. 9 - 90000 - 6/76 - SAUT 540",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O 8 192, do Art. 19, da Lei nº 4.572, de 26 de junho de 1979, passa a vigorar com a seguinte redação: \"8 19 - O aluno terã direito a, no mínimo 75 (setenta e cinco) passagens escolares mensais, durante o período do ano leti vo\","
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.974,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

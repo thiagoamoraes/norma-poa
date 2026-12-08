@@ -1,0 +1,91 @@
+{
+ "idSapl": 20590,
+ "rotulo": "Lei municipal nº 4.679, de 12 de dezembro de 1979",
+ "sha256Origem": "e8dbd0635a9ba90b628101fe33e6283e83ebb9c84dcb41e8cdd05671ad755abc",
+ "estruturadoEm": "2026-12-08T09:19:02.537Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "219",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "PREFEITURA         MUNICIPAL    DE PORTO      ALEGRE            PRoc. 948/79 --'',te ~.\".\"\":,-\" \" - ~,.' SECRETARIA    DO    GOVERNO    MUNICIPAL                        PLE.   40/79 Autoriza o DEMHAB a contra tar empr~stimo com o BNH, o MunI cípio a integrar, como intervenI ente o contrato a ser   celebrado e dá outras provid~ncias.",
+ "preambulo": "o PREFEITO        MUNICIPAL         DE PORTO ALEGRE. Faço saber que a Câmara                 Municipal     aprovou       e eu sanciono      a seguinte           Lei:",
+ "fecho": "PREFEITURA                      MUNICIPAL    DE PORTO     ALEGRE\nSECRETARIA DO GOVERNO MUNICIPAL\n.' 'f. ·:·c.··.:·· .\n--\n,,'\n-   ...\n-'/\n--\n.\naplicação                          dos recursos                      oriundos     da operaçao          de crédito      autor i\nzada pelo                          artigo                     19, bem como a atender             uOS   serviços   de juros,\ncomissões                          e demais                     despesas      relacionadas        com a referida        oper~\nçao, no corrente                                              exercício.\nArt.    39 - Os Orçamentos          do Departamento           Munic~\npaI de Habitação,                                              a partir      de 1980, consignarão           dotações neces\nsãrias                      a cobertura                         das obrigações         contratuais.\nArt.    49 - Fica o Município             autorizado      a    integrar,                   como interveniente,                                 o contrato     objeto      da presente      Lei.\nParãgrafo         finico - A interveni~ncia          a que se re\nfere este artigo                                              terã por objeto         a obrigação        do Município      em\noferecer,                          como garantia                          subsidiária     do empréstimo       a que se re\nfere o artigo                                       19, para pagamento                do principal,        correção      mone\ntária,                      juros,                  taxas,         contratualmente         estabelecidos,         o produto\nda quota-parte                                           do Imposto         sobre Circulação           de Mercadorias,     nos\ntermos                      da legislação                          em vigor.\nGuilherme        Socias Villela,\nPrefeito.\nCarlos     Alberto     do Amaral,\nSecretário         Municipal     de Administração.\nRegistre-lê                                e publique-se\n<\"'11       '/           J\n/ ,/             r   i           l J\n-             I       i     '\nRoberto                          Eduardo~a~ier,\nSecretário                             do Governo                  Municipal.\nPrbc. n9 48.037/79\nIres",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Departamento                Municipal     de           Ha bitação      - DEMHAB          - autorizado        a contratar,         com o Banco          Nacio nal de Habitação               - BNH - e seus agentes              financeiros,        um errpre~ timo no       valor        de       1.000.000          UPCs    (hum milhão     de      Unidades Padrão      de Capital),           equivalentes          a Cr$ 390.100.000,00           (treze~ tos e noventa            milh6es     e cem mil cruzeiros),                no terceiro                tri mestre      de 1979, pelo prazo               de 300      (trezentos)       meses,     com           carência      de at~ 48 (quarenta               e oito)         meses,   destinados      a aquis~ ção de áreas no Município                    de Porto Alegre,             (vetado)."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Dar-se-á              prefer~ncia      para   aquisição              as glebas      que possuam          maior     densidade          familiar,     levadas,    sempre, em conta,        as disponibilidades               de recursos,           face às áreas              gl~ bais das mesmas."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Al~m dos encargos,                    com juros,     fica o De partamento        Municipal         de Habitação          autorizado        a assumir     ares ponsabilidade            do pagamento          das demais        despesas      acessórias,tais como correçao            monetâria,        comiss6es          bancárias     e demais     encargos financeiros            decorrentes          do empr~stimo           de que trata           esta .•. Lei.                                                                                          .',"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica o Departamento                 Municipal     de          Ha bitação      autorizaio           a abrir cr~ditos             adicionais      necessários             a"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "fecho_com_texto_demais",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 4,
+   "cobertura": 0.992,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 7,
+    "ate": 30
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "§ 1º",
+     "naOrigem": "19"
+    },
+    {
+     "rotulo": "§ 2º",
+     "naOrigem": "49"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

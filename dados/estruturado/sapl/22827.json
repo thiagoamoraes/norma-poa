@@ -1,0 +1,54 @@
+{
+ "idSapl": 22827,
+ "rotulo": "Lei municipal nº 5.459, de 31 de outubro de 1984",
+ "sha256Origem": "11cdc8e1e06d738457c543e3e0dcf5291d5774d1ef7604663b04d0b6a915eb71",
+ "estruturadoEm": "2026-12-08T09:19:02.200Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "5459",
+  "ano": "1984",
+  "data": "1984-10-31",
+  "epigrafe": "LEI N° 5459",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina RuaDr. Pio Fiori de Azevedo um logradouro público.",
+ "preambulo": "OPREFEITO MUNICIPAL DE PORTO ALEGRE Façosaber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 31 de outubro de 1984.\nJoão Antônio Dib,\nPrefeito\nWladimir RomualdoAlberto Sohne,\nSecretário Municipal de Obras e Viação.\nRegistre-se e publique-se.\nAdaury Pinto Filippi,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Denomina Rua Dr. Pio Fiori de Azevedo a atual Rua \"3\", localizadano Loteamento Parque Salomoni, na Vila Nova."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres:Desembargador e enxadrista. Art.publicação. Art."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 2,
+   "cobertura": 0.953,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

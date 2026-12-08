@@ -1,0 +1,75 @@
+{
+ "idSapl": 22752,
+ "rotulo": "Lei municipal nº 5.425, de 29 de junho de 1984",
+ "sha256Origem": "f8d5a2a214890ee5600498a368847ce3bbca4bc20c43bb64275c871ec0685d2c",
+ "estruturadoEm": "2026-12-08T09:19:02.256Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC.N9 828/84",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "cabecalhoTexto": "PLE N9        081.4 LEI N9",
+ "ementa": ".s l..\\2.S Declara de utilidade pública o Centro de Integração Empre sa-Escola do Estado   do Rio Grande do Sul - CIE-E-RS.",
+ "preambulo": "Faço saber que a Câmara Municipal                          aprovou   e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA       MUNICIPAL     DE PORTO ALEGRE,         2'1 de junho\n')\n,     /\nd/                       .?/\n/ - r\n~ntônio\nPrefei\n~----\nto .____--\nJoão Mano José,\nSecretãrio Municipal         de Educação      e Cultura.\nRegistre-se      e publique-se.\n4      ;'     )      •\n.   ~-~----",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarado de utilidade pública, nos termos da Lei n9 2926, de 12 de julho de 1966, o Centro de Integração Empresa-Escola  do Estado do Rio Grande do Sul - CIE-E-RS, sociedade civil, com sede e foro nesta Capital."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data                    de   sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-~e         as disposiç6es         em contrãrio."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.952,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

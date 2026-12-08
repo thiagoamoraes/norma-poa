@@ -1,0 +1,64 @@
+{
+ "idSapl": 22546,
+ "rotulo": "Lei municipal nº 5.332, de 23 de novembro de 1983",
+ "sha256Origem": "8458ce576790abd6b5d55e16155854090c735b15527bc7c7aff577a9bd60319c",
+ "estruturadoEm": "2026-12-08T09:19:02.268Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC.N' 111'/13",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLI                N'     31/13 Declara de utilidade pública a Associação Comunitária do Parque Moinhos de Vento.",
+ "preambulo": "o PREFEITO                   MUNICIPAL                   DE PORTO ALEGRE. Faço saber que a Câmara                                                               Municipal                      aprovou          e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA               MUNICIPAL                      DE PORTO ALEGRE,                         23 de novem-\nJoão Mano José,\nSecretário Municipal                                       de Educação                    e Cultura.\nRegistre-se                e publique-se.\n/-\\,\n//          \\\n,I   /\n//   I/\n/\n---~\"/,.<..~-/\n---+----//.'   ,.-Y - / /'~\n.-/) ,:::.-- -T\n'!-Adaury ~~totilippi,\n1 S~etár1.6          do Governo                        Municipal.\nL.\n+------:~:\"~---f~\"~\n----~-\nI\n------------------------------- --,------- -------....- ------------]------ ------------'\"\nfu\nrUBi.1CACAO\n-~·,·----··r·\"---·-- __ --\nf '~\"---\nq! PI iP: i(','\\CAO\n-----r------~---------'-- _ P\"OCfSS()\n--'----·--l---------~\nl\ni --I\n.\n-~J\n;;: , H()i,nu,,')\nL- -i---\n'-'--'''''+--!l-''~-''----f2.':;-I------------ --- t---\n\\._--1____                          _            .1__________                  J~~36_ªL§1_lXLJ.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarada de utilidade pública, nos termos da Lei n9 2926, de 12 de julho de 1966, a Associação Comuni tária do Parque Moinhos de Vento, sociedade civil, com sede e fo ro nesta Capital."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se                              as disposições                        em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "fecho_com_texto_demais",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.966,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

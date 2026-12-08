@@ -1,0 +1,75 @@
+{
+ "idSapl": 21355,
+ "rotulo": "Lei municipal nº 4.877, de 24 de dezembro de 1980",
+ "sha256Origem": "66ee3aa900bdfdaf6b83cdd89dc52f5293f439843b0c2bd3331831b4170e845f",
+ "estruturadoEm": "2026-12-08T09:19:02.443Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Prec. n8 1325~/130",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLL :nl 87/00 PHEFEITURA           MUNICIPAL                    DE                 PORTO         t,LEGRE :ECRE fI,RIA   LJO   (;OVERNO          MUNICIF-'AL 002~2 Denomina Avenida                 Pastor Ernesto Schlieper                   uma via pública.",
+ "preambulo": "Faço    saber que a Cãmar~                                    Municipal                 aprovou       e eu saneio nO a segUinte                         Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Avenida Pastor ErnestoSchlie per a atual Avenida \"5\" do Loteamento Parque S~o   Sebastião -; Bairro são Sebastião, entre a Rua Lasar Segall e a Avenida As sis Chateaubriand. parágrafo único - As placas denominativas conterão, a baixo do nome, os seguintes dizeres: \"Destacado lIder da Igr~ ja Evang~lica de Confissio Luterana no Brasil\"..            - .."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor                                                    na data de sua             publicaçio."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se                           as disposições                             em contrário. PREFEITURA                                HUNICIPAL                    DE PORTO ALEGRE,                             02.4        de   dezembro de 1980. , /\" , \\'    \\,,' '\\   I, \\1 \\.,'   \\..   \\-' \\.:.. , ~:\"\\:>\"'-- Guilherme                                     Socias Villela, Prefeito. Renzo Antônio Franceschini, Secretário Municipal de Obras e Viação. ~..   \"\"\"1-   -,,-.   __ .~oio Antônio Dib, Secretário do Govern~_~~Il:!-cipal.'"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.962,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

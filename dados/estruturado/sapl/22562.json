@@ -1,0 +1,79 @@
+{
+ "idSapl": 22562,
+ "rotulo": "Lei municipal nº 5.340, de 12 de dezembro de 1983",
+ "sha256Origem": "0126e1c3688a16d04583596d917dc4bd5f2d749604b7dfe9391e8affeea25548",
+ "estruturadoEm": "2026-12-08T09:19:02.267Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "npçrmo",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "PROC.N? 1213/83 ta PREFEITURA MUNICIPAL DE PORTO ALEGRE PLL Nº 48/85 LEI No SD4O Denomina Rua Diomário Moojen uma via pública.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, = de dezembro de 1983.\n. e\n=\n. Dad\nDs ed a a\nq E Ad ' Eme oO\n“Soão Antônio Dib,\n— Prefeitenn\nWladimir Romualdo Alberto Sohne,\nSecretário Municipal de Obras e Viação.\nPad\nRegistre-se e publique-se.\n( jAdaúry Bárto Filippi,\nSecret io do Governo Municipal.\n— PUBLIÇACAS REPUBLICACAO 5\nE,\n/IL PROCESSO air Cho:\nFONTE DATA PAG LFONTE DATA PAC tinto a ja) RUBRICA:\nf 51188/83 j",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Diomário Moojen a atual Rua \"1\", localizada no Loteamento Jardim Campos Velho, Bairro Cristal."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Comandante da Brigada Militar, de 21.01.1960 a 21.01.1963."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua pu blicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.957,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

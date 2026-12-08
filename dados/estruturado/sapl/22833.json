@@ -1,0 +1,73 @@
+{
+ "idSapl": 22833,
+ "rotulo": "Lei municipal nº 5.462, de 07 de novembro de 1984",
+ "sha256Origem": "53093cf809d7a382437bb15cbba5ca6257f8415bee74440b38de614e9d4900e9",
+ "estruturadoEm": "2026-12-08T09:19:02.191Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "5462",
+  "ano": "1984",
+  "data": "1984-11-07",
+  "epigrafe": "É PEA",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Edo ITURA MUNICIPAL DE POR A. PRErE ORTO ALEGRE proc. Nº 1553/84 PLE. Nº 19/84 LEI Nº 5462 E Denomina Francisco Aurélio Pache co uma praça pública.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovoueeu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 04 de novem\nbro de 1984.\n/\nrd\nÉ Va\noao António Di Dib,\nPrefoito-\nWladimir Romualdo Alberto Sohne,\nSecretário Municipal de Obras e Viação.\na\nPUBLICAÇÃO REPUBLICAÇÃO E o\nE | aUBA\n- PROCES Zi:\nFONTE DATA PÃG [FONTE DATA PAG ESSO ala\n!\nq 0521/84 |x )\nA CMA MOD GM 29",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Francisco Aurélio Pache co, a praça pública localizada no loteamento Jardim Itu e limita da por área de escola, Rua Paul Harris, passagem de pedestres, Rua Dr. José Éboli e Av. Prof. Paula Soares. Parâgrafo único - As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Capitão Aviador da FAB."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.976,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

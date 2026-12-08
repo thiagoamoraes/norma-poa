@@ -1,0 +1,71 @@
+{
+ "idSapl": 21765,
+ "rotulo": "Lei municipal nº 5.025, de 15 de dezembro de 1981",
+ "sha256Origem": "490646acce92a83d97c85b8af1465ce916ba44e44374e20f3c37c795e4a6933a",
+ "estruturadoEm": "2026-12-08T09:19:02.334Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC. N9                        967/81",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLL.                    N9             77/81 PREFEITURA       MUNICIPAL    DE PORTO ALEGRE t seCRETARIA   DO GOVERNO MUNICIPAL 00i95 Denomina Rua Tarcila Moraes                  Dutra uma via pública.",
+ "preambulo": "o PREFEITO             MUNICIPAL                  DE PORTO ALEGRE. Faço saber que a Câmara                                        Municipal                      aprovou                      e eu san clono a seguinte Lei:",
+ "fecho": "PREFEITURA             MUNICIPAL                  DE PORTO ALEGRE,                                        16 de\n\\ ;vV.. M\\\" &1,'11V\\ \\V\\\\                            i' !'\n~~~erme                   Socias Villela,\n__ ~itO.\n~~)                    -\nRenzo Antonio Franceschini,\nSecretário Municipal de Obras e Viação.\na81i8tret;Se               ~\n~.             ~\n~nio                 Dib,\n••••.•   _& •..10 Munic!\n....      _-------~_._                        ..   _---\nPUBlI,:A\\ ,\\,\nF\"ot.I ..... Ual'   .-   I' -    I;   I\nI      I A [',A!,)\n,,'---:-l----·..\n~.,\n[',i',)        1',1'..•1'1'\n,> '\"\nfr;(,.r.\n\"\nIPlF. Pll\n[\n..J I J\n-L.__                                                  __ k97631Bll_\nJ                                                     ..",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Tarcila Moraes Dutra a atual Rua \"12\", localizada no Loteamento Vila dos Mayas,   no Bairro Rubem Berta."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterã~ abaixo do nome, os seguintes dizeres: Filha, esposa e mãe de ! lustres rio-grandenses. J"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor                                                na data de                                        sua"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "fecho_com_texto_demais",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.947,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

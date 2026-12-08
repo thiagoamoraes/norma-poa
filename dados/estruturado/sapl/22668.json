@@ -1,0 +1,89 @@
+{
+ "idSapl": 22668,
+ "rotulo": "Lei municipal nº 5.397, de 10 de janeiro de 1984",
+ "sha256Origem": "7dce75c05a836e2f565fde7b4fa4a552759bf917f10d30637236e138477b1729",
+ "estruturadoEm": "2026-12-08T09:19:02.264Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "5397",
+  "ano": "1984",
+  "data": "1984-01-10",
+  "epigrafe": "LEI Nº 5397",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Institui isenção de pagamento detransportes coletivos (ônibus) para soldados e cabos da Brigada Militar.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE. Faço saber, no uso das atribuições que me confere o § 2º, do Art.Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei:",
+ "fecho": "Gabinete da Presidência da Câmara Municipal de Porto Alegre, 10 de janeiro de 1984.\nValdir Fraga,\nPresidente.\nRegistre-se e publique-se.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam isentos do pagamento da tarifa, nos transportes coletivos(ônibus), soldados e cabos da Brigada Militar, nos termos desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Em cada ônibus, o benefício será concedido para até 3 (três)policiaismilitares, devidamente fardados e nas seguintes condições:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "entrar pela porta do coletivo destinada ao desembarque; e"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "viajar sentado, somente quando não prejudique a lotação permitidapara oveículo."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Policiais militares da Reserva e Reformados não gozam dos benefícios dapresente Lei."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 7,
+   "cobertura": 0.957,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

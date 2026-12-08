@@ -1,0 +1,71 @@
+{
+ "idSapl": 21519,
+ "rotulo": "Lei municipal nº 4.935, de 17 de julho de 1981",
+ "sha256Origem": "d0e06b247755061295adece0167b8038253bb6f06629d6c7e679f7128b49b51b",
+ "estruturadoEm": "2026-12-08T09:19:02.374Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Proc. n9 505/81",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLL n9 29/81 ,              PREFEITURA SECRETARIA        DO MUNICIPAL GOVERNO DE MUNICIPAL POI,]O    ALEGRE OOü6~ Denomina Rua Or. Francisco da Cunha Corr~a um  logradouro público.",
+ "preambulo": "Faço saber que a C~mara                                 Municipal       aprovou      e   eu $ancionó! a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Or. Francisco   da Cunha Corrê a a atual Rua \"C\", do Loteamento Vila Santo   Antônio, no Bairro Ipanema."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conte rão, abaixo do nome, os seguintes dizeres: Deputado   Estadual e Prefei~o de QuaraI."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor                      na da ta de sua PREFEITURA            MUNICIPl\\L        DE POR'fO      l\\LEGHl';,    i -.( de j~ /~ ~     (\\JV) J\\i~          jV\\t'\\/~ uilherme          Socias Vill~la, P feito. Renzo Antônio Franceschini, Secretário Municipal de Obras                         e viação. Registre~se             e publigue~se. \"' /~ /- /, -_.~-~-~/.- - /\"        :' /' )Têão Antônio Oib, Secr~tª~!o do~overnô                       Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.943,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

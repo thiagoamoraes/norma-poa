@@ -1,0 +1,65 @@
+{
+ "idSapl": 20836,
+ "rotulo": "Lei municipal nº 4.721, de 29 de abril de 1980",
+ "sha256Origem": "1823fda91b291c93538eb108e208f9fa71c858022afe8c34181cff9eade10a20",
+ "estruturadoEm": "2026-12-08T09:19:02.456Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "clMARA MUNIC.AL DI PORTOALIGM",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "RIO GRANDE DO SUL                                             PROC.    N91244/79 PLL      N9   69/79 Altera    e dá nova redação       ao inciso 11 do Art. 29 da Lei            n9 4.080, de 15 de dezembro de 1975.",
+ "preambulo": "Faço saber, no uso das atribuições                       que me confere       o    § 59, do arte 47 da Lei Orgânica,                            que a Câmara     Municipal      aprovou    e eu promulgo            a seguinte              Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O inciso             11 do Artigo    29 da Lei n9 4.080, de 15 de dezembro                de 1975, passa             a ter a seguinte       redação:",
+   "blocoDeAlteracao": "\"11 - Zelar pela                   limpeza    do Município,    através     da cole\nta diária          do lixo residencial,                   comercial,    industrial      e hospitalar; limpeza                dos logradouros             pGblicos    e terrenos    baldios\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publ! GABINETE            DA PRESID~NCIA           DA CÂMARA   MUNICIPAL    DE ALEGRE,         EM 29 DE ABRIL DE 1980. ~~:~GUS,                          Presidente. Registre-se            e publique-se: (    'u' Rubem Thomé, {J \";;'L,(ti ri.. ' ~i/LA..,r-...., 19 Secretário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.945,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "idSapl": 22666,
+ "rotulo": "Lei municipal nº 5.395, de 05 de janeiro de 1984",
+ "sha256Origem": "a0f07e5843497247a05179aba953274ecc185886ea4a8b8ef443f841e31b5187",
+ "estruturadoEm": "2026-12-08T09:19:02.265Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "5395",
+  "ano": "2009",
+  "data": "2009-01-05",
+  "epigrafe": "LEI Nº 5.395, de 05 de janeiro de 2009.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Proíbe a contratação de força de trabalho, em caráter permanente,através de pessoas físicas e de empresas intermediárias ou locadoras de mão-de-obra.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 05 de janeiro de 1984.\nJoão Antônio Dib,\nPrefeito.\nValter Luiz de Lemos,\nSecretário Municipal de Administração.\nRegistre-se e publique-se.\nAdaury Pinto Filippi,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "É vedada, ao Município, a contratação de mão-de-obra de terceiros porintermédio de pessoas físicas ou de locadoras de serviços, salvo nos casostemporário."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Trabalho temporário, para os efeitos da presente Lei, é aquele prestado emcaráter transitório, com a finalidade específica de atender à necessidadede serviçoeventual."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Nenhum trabalho temporário poderá exceder a 90 (noventa) dias, salvo emsituações excepcionais, devidamente comprovadas."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "VETADO.",
+   "vetado": true
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "VETADO.",
+   "vetado": true
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "data_diverge_do_catalogo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 7,
+   "dispositivos": 7,
+   "cobertura": 0.931,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

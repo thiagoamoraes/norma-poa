@@ -1,0 +1,58 @@
+{
+ "idSapl": 21618,
+ "rotulo": "Lei municipal nº 4.952, de 18 de setembro de 1981",
+ "sha256Origem": "cf4026d1ebc216a73242d3dd7395d7aa088e50e74f4b44847ebd62645929d49a",
+ "estruturadoEm": "2026-12-08T09:19:02.351Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CÂMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "RIO GRANDE   DO SUL                             PROC. N9 304/81 PLL      N9        14/81 00082 Dá nova redação           ao item 11, do Art. 29, da Lei n9 4258,                     de 31 de dezembro        de 1976, que cria o Programa     de Desenvolvimento               do Transporte     Coletivo          - PRODESCOLe dá outras providências.",
+ "preambulo": "Faço saber, no uso das atribuições                  que me confere          o    § 20, do Art.             47 da Lei Orgãnica,           que a C~mara        Municipal       aprovou      e eu promulgo             a seguinte        Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O item 11, do Art. 29, da Lei n? 4258, de 31 de dezembro             de 1976, passa           a vigorar    com a seguinte           redação: GABINETE     DA PRESID~NCIA        DA CÂMARA     MUNICIPAL           DE   PORTO ALEGRE,             18 de setembro        de 1981. ~=-x~~~-- - Cleo~    Guatimozim, \\ Prcsident(~ . Rc']istrc_::sc publique-se': ~/ 7~~:e'-- ~H'1son A~~ua, 19 Secretário. /jp y   \\.,   I;,~ •.-,",
+   "blocoDeAlteracao": "\"11 - Subsidiar        a aplicação       de recursos,           contribuindo\ncom percentual          na fixação    da tarifa          única,   objetivando       executar    política    sLcial     no sistema              de\ntransporte          coletivo    do Município\"."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.643,
+   "blocosDeAlteracao": 1,
+   "lacunas": [
+    {
+     "tamanho": 137,
+     "amostra": "GABINETEDAPRESIDNCIADACÂMARAMUNICIPALDEPORTOALEGRE18desetembrode1981xCleoGuatimo",
+     "noFim": true
+    }
+   ],
+   "naoLocalizados": [
+    "O item 11, do Art. 29, da Lei n? 4258, de 31 de dezembro             de 1976, pa"
+   ],
+   "rotulosDivergentes": []
+  }
+ }
+}

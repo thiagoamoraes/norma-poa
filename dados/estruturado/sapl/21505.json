@@ -1,0 +1,63 @@
+{
+ "idSapl": 21505,
+ "rotulo": "Lei municipal nº 4.925, de 03 de julho de 1981",
+ "sha256Origem": "ca9b442cfc42d1f52e5fb96b25e343f8635422ec798a61e24de34fc70dfe15c5",
+ "estruturadoEm": "2026-12-08T09:19:02.389Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "P IH. F E I I U H A    M UNI C I P fi l    DE   P O In \\)   tI L E G H E",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~ECREr ARi A         DO    GOVmNO       MUNICIPAL Declara de utilidade pública o Circulo         de Pesquisas Literárias - CIPEL.",
+ "preambulo": "Faço saber que a Câmara                          Municipal      aprovou     e eu san~iono          a seguinte Lei:",
+ "fecho": "PREFEITURA         MUNICIPAL         DE PORTO          ALEGRE,   O~   de\njulho   de 1981.\n/\\/\\/\\;~V\\ /1 C '. V --\\/\\        J\n'\\j\"n J\\v,\nGui lherme Socias Vi 1Iela,         '-~\nPrefeito.\n\\,\"\n~ Carlos Rafael dos Santos,\nSecretário Municipal de Educação e Cul tura .\nVaJ\ni\nR~e/g~(e-S~fa,e\nter, lj~&/ e e\n;;;li\nL\nue- e.\nsicretãrio( o Gov                            nicipal,         respondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarado de utilidade pública, no~ termos\"da Lei n9 2926, de 12 de julho de 1966,    o Círcul~ de Pesquisas Literárias - CIPEL, com sede e    foro nesta Çidade."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor                     na data de sua pu~licação. I I"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.922,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

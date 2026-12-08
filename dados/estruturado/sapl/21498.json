@@ -1,0 +1,70 @@
+{
+ "idSapl": 21498,
+ "rotulo": "Lei municipal nº 4.919, de 29 de junho de 1981",
+ "sha256Origem": "6b931483de25e6d1a60fe56cd1bd5867bfbd63985a3d7018fdcd70482d5aaf63",
+ "estruturadoEm": "2026-12-08T09:19:02.401Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Proo.nI330/81",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLI,'     n' 17/81 PREFEITUF.A         MUNICIPAL        DE      PORTO       ALEGRE SECRETARIA    DO    (3JVERNO    MUNICIPAL LEI N9     ~q-lC1 Denomina Rua Theonila Carvalho da Motta urna via pública.",
+ "preambulo": "Faço saber que a Câmara                           Municipal                aprovou                            e eu sanciono    a seguinte Lei:",
+ "fecho": "PREFEITURA         MUNICIPAL         DE PORTO ALEGRE P14                                           de j~\n\"~      f'\\!\\i\\ J\\ iIh    ~      J   :1/\\/\\~\nG~~rme    Socias                 Villela,\nPre )itO.\nLuiz Inácio Sebenello,\nSecretário Municipal de Obras                                     e Viação,\nsubstituto.\nR~stre-       e     publique-se.\nl~           , ~2emos,\nS cretári      do~~verno            Municipal,\n~ sponden\n\"\nI 1;;;C1\n]~;;;~~~1\n, . , .. o.\"   _   .•.   0.0\nPlé\n••••••   __\npu\n••   _   ••   0_   ••••   __   ._   ,)",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Theonila                                                                 Carvalho da Motta a atual Rua \"8\" localizada no Loteamento                                                                 Parque Santa Fé, no Bairro Rubem Berta."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Homenagem à dedi cação materna."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Est~ Lei entra                   em vigor                na data                                          de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.946,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

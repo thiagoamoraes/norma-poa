@@ -1,0 +1,75 @@
+{
+ "idSapl": 21628,
+ "rotulo": "Lei municipal nº 4.955, de 24 de setembro de 1981",
+ "sha256Origem": "d336dfd91dd6d18f807838843698b14a19aa8b86fc676593b464cda200c3ec00",
+ "estruturadoEm": "2026-12-08T09:19:02.345Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "l'HOC. 706/81",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "P 1\\ E F E I T U F\\ A         M LJ N I C I P 1\\ I..                         U [         I U i \\ i :) PLE.      25/81 SECf~ETAf\\IA         DO       G:JVl-Hi'JC)                     MlH JIClf' ;·L ~~~ .••...   '                                                                                                                  OOC86 Autoriza venda de imóvel, independentemente  de  li citação.",
+ "preambulo": "o PREFEITO MUNICIPAL                                                         DE PORTO ALEGRE. Faço saber qu~ a Câmara                                                                           Municipal   aprovou   e eu   san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Municlpio autorizado a vender a Con ceito Arquitetura e Construções Ltdo., independentemente de licitação, pelo valor de Cr$ 602.122,17 (seiscentos e dois mil, cento e vinte e dois cruzeiros e dezessete centavos), o imóvel a seguir descrito: Um terreno de forma retangular, situado no    Bairro Bom Fim e no quarteirão formado pelas Ruas Felipe Camarão,    Vasco da Gama, Fernandes Vieira e Henrique Dias, medindo 3,ü7m (três me tros e sete centímetros) de frente, a Leste, no alinhamento ímpar da Rua Felipe Camarão, por 21,40m (vinte e um metros e    quarenta centímetros) de extensão da frente aos fundos, dividindo-se,    por um dos lados, ao Sul, com imóvel que é ou foi de IIenrique Juniman e outros; e, pelo outro lado, ao Norte, por onde também faz frente com o alinhamento ímpar da Rua Vasco da Gama; limitando-se, nos fundos, a Oeste, onde tem a mesma largura da frente, com     imóvel de quem de direito."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O preço referido no artigo 19 sera reaju~ tado de acordo com a variação dos' Indices de correção   monetária aplicáveis às Obrigações Reajustáveis do Tesouro Nacional (ORTNs) , pelo prazo de um ano, a contar de 05 de março de 1981, data da ava liação, findo o qual, se não for celebrada a escritura, será rea= valiado o imóvel."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se                                                as disposições em contrár ia. PREFEITURA                          MUNICI~L                                 DE PORTO ALEGRE, ~~                de setem ., /'v 'v\"'~\\ i\\V I   f\\li\"~I ,'\\   L'             <\", \\ \",\" , ':,.'. '          '.j    I'\\' ,   \\,,\\   .\\(/, Guilherme                                         , Socias Vill~l'a'-' Prefeito. \\       Renzo Antônio Franceschini, \\, Secretário Municipal de Obras e Viação. Jaime Oscar Silva Ungaretti, Secretário Municipal da Fazenda. {qu"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.983,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art49"
+    }
+   ]
+  }
+ }
+}

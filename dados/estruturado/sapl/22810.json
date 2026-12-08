@@ -1,0 +1,76 @@
+{
+ "idSapl": 22810,
+ "rotulo": "Lei municipal nº 5.451, de 09 de outubro de 1984",
+ "sha256Origem": "13ccfe0242636e0b11cd765464cfa30bf8c203d9f5ecf22d2251d238ed4765ef",
+ "estruturadoEm": "2026-12-08T09:19:02.222Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Pet",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE PROC. NO 1112/84 PLE. Nº 13/84 LET 9 SHSL Declara de utilidade pública a Obra Social Imaculado Cora ção de Maria - OSICOM.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, OS de outubro\nde 1984.\nJoão Mano vosée,\nSecretário Municipal de Educação e Cultura.\nRegistre-se e publique-se.\nágeis pTÃ£O A Lippi,\necretário do Governo Municipal.\nPd\n/DP | | Figos x |",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarada de utilidade pública, nos termos da Lei n9 2926, de 12 de julho de 1966, aObra Social Imacu lado Coração de Maria - OSICOM, sociedade civil, com sede e foro nesta Capital."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua pu blicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

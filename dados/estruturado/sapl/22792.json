@@ -1,0 +1,110 @@
+{
+ "idSapl": 22792,
+ "rotulo": "Lei municipal nº 5.445, de 12 de setembro de 1984",
+ "sha256Origem": "322ada10131d46b511383edb317a858601e6eb05175a1c3f34ffd9095c47df5f",
+ "estruturadoEm": "2026-12-08T09:19:02.229Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PI'Oc.n9 1~16/8~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLE n9     16/8~ Autoriza o Município a receber recursos do Governo Federal   e dá outras providências.",
+ "preambulo": "o PREFEITO       MUNICIPAL     DE PORTO ALEGRE. Faço saber que a C~mara            Municipal   aprovou     e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA      MUNICIPAL     DE PORTO ALEGRE,l~         de setern-\n.,-'\"   /'       ~)\n~A~;;7o~~\n_------,-~Fre=feTto.-----.-.----~ ..-.-.-\"'--\n-~---\nLotário Lourenço Skolaude,\n~    Secretário do Planejamento            Municipal.\n-se.\nf.-~~\n-FIlippi,\ndo Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado  a receber em doação recursos financeiros do Governo Federal, no mon tante de Cr$ 2.000.000.000,00  (dois bilhões de cruzeiros), de acordo com o estipulado no Convênio firmado entre o Ministério dos Transportes, Departamento Nacional de Estradas de Rodagem e o Município de Porto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os recursos de que trata esta Lei   serão aplicados na recuperação do Sistema Viário Municipal,  seriamente atingido pelas chuvas, enchentes e inundações."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "A receita decorrente desta transferência de recursos será classificada sob código 2421.09.01 -Auxílio e/ou Contribuições da União."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Para a utilização dos recursos descritos no artigo 19 desta Lei, fica o Executivo Municipal autorizado     a abrir, em qualquer época, os créditos adicionais necessários, bem como fazer constar dotações nos orçamentos subseqüentes, enquanto viger o Convênio."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "O Orçamento Plurianual de Investimentos, no período abrangido pelo Convênio, passa a vigorar com as altera ções oriundas desta Lei."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Esta Lei entra em vigor          na data     de   sua"
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "Revogam-se      as disposições     em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 7,
+   "dispositivos": 7,
+   "cobertura": 0.963,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art49"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art59"
+    }
+   ]
+  }
+ }
+}

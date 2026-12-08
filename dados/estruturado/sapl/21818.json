@@ -1,0 +1,66 @@
+{
+ "idSapl": 21818,
+ "rotulo": "Lei municipal nº 5.064, de 23 de dezembro de 1981",
+ "sha256Origem": "eb5af8418f76375a0bacfa37c0e3595fcee18106a8a606187f4d3686cd38f678",
+ "estruturadoEm": "2026-12-08T09:19:02.333Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC. 1208/81",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE PLI 105/81 SECRETARIA DO GOVERNO MUNICIPAL 2 VO/ Md ter no SPEA 00242 Denomina Rua Gredório Perez uma via pública.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. | Faço saber que a Câmara Municipal aprovou e eu san \"tono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Gregório Perez a a- al Rua-\"9\", localizada no Loteamento Jardim das Palmciras, no jirro Cavalhada. * Parâgrafo único - As plavas denominativas conte- rão, abaixo do nome, os seguintes direres: Representante e líder a classe municipal de Porto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei cntra em vigor na data de sua | publicação. Foo Art. 39 - Revogam-se as disposições em contrário, ] ; FR PREFEITURA MUNICIPAL DE PORTO ALEGRE, —* de dezem- - bro de 1981. . Vac Guilhernre Socias Villela, Prefeito. Renzo Antônio Franceschini, Secretário Municipal de Obras e Viação. unicipal. 51041/81"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}
