@@ -1,0 +1,124 @@
+{
+ "idSapl": 22962,
+ "rotulo": "Lei municipal nº 5.548, de 28 de dezembro de 1984",
+ "sha256Origem": "d36cf457a06f7820eeb0d80e956e98f2f01034b6fb9c20b4052f761a8f24b453",
+ "estruturadoEm": "2026-12-08T06:29:34.384Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CÂMARA MUNICIPAl         DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "RIO GRANDE DO SUL PROC. N9      2109/84 PLL      N9    115/84 Consolida    dispositi-vos relativos        ~ instituição da Passagem         Escolar no Município     de Porto Alegre e dá outras providências.",
+ "preambulo": "Faço saber,               no uso das atribuições           que me confere o   §   59,     do Art. 47, da Lei Org~nica,                   que a         C~mara Municipal     manteve         e eu promulgo           dispositivo        da Lei       n9 55 4 R, de 28 de de ze l1l b ro de 1~)84 . \"Art. 19           -    Ficam instituídas        passagens      escolares aos alunos e professores de estabelecimentos  de ensi no localizados no Município de Porto Alegre, nos serviços de transporte coletivo em 6nibus, explorados,   perm~ tidos ou concedidos pelo Município.",
+ "fecho": "Porto Alegre,                                28 de dezembro                de 1984.\n/1             /-)\ni C,J_,; lii          J\nndre Forster,\n.\nl ,-\\::\n\\\nI\nPresidente.\nRe~gistre-se e ~ublique-se:\n~\\\n-~\n(\n~\n/                      ::;..--\n~~- ~\n__\n~ecret5rio.\n-,   ~-:.:-.   ---\n0\n-   •\n-\n•   !",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A passagem     escolar     corresponderá           a 50% (cinqUenta         por cento)             das tarifas       em vigor no        siste ma de transporte             coletivo         em 6nibus,       em operaçao     no Muni"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os beneficiários         terão direito:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "A at~ 75 (setenta                  e cinco) passagens            mensais, quando         utilizar            apenas urna linha de transporte               p! ra deslocar-se          uté           o estabelecLlIlellto     de ensino. 11 - A at& 100 (cem) passagens                  mensais,       quando utilizar      duas linhas               de transporte        para deslocar-se         ate o estabelecimento             de ensino. ..   \"            .~ 1\"•• :SiiJt, CÂMARA MUNICIPAL                                 DE PORTO ALEGRE                                PRac. N9            2109/84 4~»~1~ ~~.                                       RIO GRANDE DO SUL                                                           PLL            N9    115/84 l.~.h' ..,; I .•.                ,jI ~-~. ~ ,.        \\:"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As passagens        escolares                serao distribui das pelo sistema hanc~rio.                                           preferencialmente                       pelos      bancos estatais."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "As passagens                                 escolares                serão distribui das mediante                             a apresentação,                ao agente distribuidor,                                de caderneta                  especifica                          a esse fim, padronizada                          pela SMT,      ca rimbac1a e assinada                                       pelo Diretor            do estabelecimento                   de ensl no ou pelas entidades                                           representativas              dos beneficiários,as quais,                inclusive,                      terão a seu encargo                    a distribuição                    das cadernetas."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "As passagens         escolares,                uma vez adquiridas pelos beneficiários,                                           terão validade                       em qualquer          p~ rÍodo,                inclusive ao ano subseqUente ao da compra."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "a inicio da distribuição das passagens escolares                 e das cadernetas será no dia 15 de fevereiro."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "texto": "Revogam-se        as disposições                  em contrário. Gabinete                         da Presid~ncia         da C~mara Municipal                        de"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 8,
+   "dispositivos": 9,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art39"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art49"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art59"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art69"
+    }
+   ]
+  }
+ }
+}

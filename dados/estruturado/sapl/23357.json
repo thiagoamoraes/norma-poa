@@ -1,0 +1,154 @@
+{
+ "idSapl": 23357,
+ "rotulo": "Lei municipal nº 5.738, de 07 de janeiro de 1986",
+ "sha256Origem": "dca24289f139de9e56d35d84d2abb41b2ba5b51bb8ed9e5aaab4fc0d7f17dfde",
+ "estruturadoEm": "2026-12-08T06:29:34.339Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "••••••• 14/.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "cabecalhoTexto": "••.••    \"IU LEI N2",
+ "ementa": "5\"'1- 1>& Regula, no Municipio de Porto Alegre, as atividades dos guar ... - dadores e lavadores autonomos de veiculos automotores.",
+ "preambulo": "Faço saber que a Câmara Municipal         aprovou       e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta Lei regula, no Municipio  de Porto Alegre, as atividades dos guardadores e lavadores autônomos de vei culos automotores."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Para o exercicio, no âmbi to do Munic1.pio, das profissões de que trata esta Lei, deverão estar os profissionais devidamente registrados junto ao órgão competente."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Para a realização dos registros, o Municipio firmará convênio com a Delegacia Regional do Trabalho, nos termos da Lei Federal 6242/75."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "A concessão do registro somente              se fará mediante   a apresentação, pelo interessado, dos seguintes              documentos:"
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "Prova de Identidade;"
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "Atestado   de bons antecedentes; seu domicilio;"
+  },
+  {
+   "id": "art-3/inc-III",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "Prova de estar em dia com as obrigações                  eleito rais, se eleitor;"
+  },
+  {
+   "id": "art-3/inc-IV",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "Prova de quitação     com o serviço   militar,          se       a"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Os guardadores e lavadores  de veiculos atuarão    em áreas públicas externas, destinadas a estacionamento."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Nos estacionamentos  em logradouros expl~ rados por órgãos públicos ou entidades estatais, poderão estes uti lizar os serviços dos guardadores e lavadores autônomos de    vei-los, mediante autorização do órgão licenciador. •    •    •    •    •   J _J"
+  },
+  {
+   "id": "art-5/par-unico",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A autorização de que trata   este artigo levará em conta seja assegurado percentual sobre o valor to tal a ser cobrado do usuário e destinado: a) a pagamento dos serviços prestados pelos guard~ dores e lavadores autônomos de veiculos; b) a remuneração dos serviços administrativos     do Sindicato, associação ou cooperativa, se houver e nesta ordem    de preferência, relativos a seleção dos profissionais,    organização das escalas de rodizios e turnos, fiscalização e outros, não exc~ dendo a 10% (dez por cento) do valor a ser cobrado dos usuários; c) a remuneração do Órgão público ou entidade est~ tal, pela marcação, manutenção e sinalização de áreas de estacionamento, não excedendo a 20% (vinte por cento) do valor total cobrado do usuário."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Os guardadores e lavadores de veiculos d~ verao possuir cartão de identificação, fornecido pelo   Sindicato, para exibição ao usuário e à fiscalização dos Órgãos públicos, no qual deverá constar a autenticação do órgão licenciador."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "O Executivo Municipal regulamentará esta Lei no prazo de 60 (sessenta) dias, em especial seu artigo 4º (quarto). nn, Municipal   dos Transportes. dir Fraga, Secretário do Governo Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 7,
+   "dispositivos": 13,
+   "cobertura": 0.965,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "III –",
+     "naOrigem": "IV"
+    },
+    {
+     "rotulo": "IV –",
+     "naOrigem": "V"
+    }
+   ]
+  }
+ }
+}

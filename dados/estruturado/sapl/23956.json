@@ -1,0 +1,81 @@
+{
+ "idSapl": 23956,
+ "rotulo": "Lei municipal nº 5.986, de 10 de novembro de 1987",
+ "sha256Origem": "bdec3904d17dfe9e65ed525ade91e122c4394078223dba0c733f51aa53d49db7",
+ "estruturadoEm": "2026-12-08T06:29:33.931Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "LEI N2 ~~                ~~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Denomina Rua Bruno Kiefer um logradouro público.",
+ "preambulo": "Faço saber que a Câmara Municipal                                            aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA       MUNICIPAL             DE PORTO ALEGRE, J\"o de novem-\nWilton Araújo,\n---\"-\"~                        Secretário Municipal                           de Obras e Viação.\n-se e publiqu~-se.\n~.\nVaidir Fraga,\nSecretário do Governo Municipal.\nFONTE\nPUBlICACAo\nI      DATA   .lpAa    FONTE\\\nREPUBllCACAO\nDATA      IpAG\nPROCESSO\n..\n'11.\"\n,J\n,J\n11.   RUBRICA\nI             I                 I              \\      ~7.87.              X",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Bruno Kiefer a atual Rua \"N\", localizada no Loteamento Parque Residencial Morumbi, BaiE. ro Jardim Itu-Sabará."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Ilustre compositor, professor e musi~ólogO gaúcho."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data                                          de            sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se                   as disposições                  em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.945,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art42"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "idSapl": 22859,
+ "rotulo": "Lei municipal nº 5.479, de 23 de novembro de 1984",
+ "sha256Origem": "83e9b3a8ed48dd1b159954ce7b15dab20ee73a7ef09e7981e4365ba455626954",
+ "estruturadoEm": "2026-12-08T06:29:34.432Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE des",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Proc.nf 1903484 PLL nº 100/84 q À à LEI Nº 5499 Denomina Rua Octávio Sagebin um logradouro público.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san. ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, £'3 de novembro de 1984,\nJoão Antônio Dib,\nPrefeito.\nWladimir Romualdo Alberto Sohne,\nSecretário Municipal de Obras e Viação.\nRegistre-se e publique-se.\nSR\n040447.84.7 x 4",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Octávio Sagebin a atual Rua \"24\", localizada no Loteamento Parque Santa Fê, no Bairro Rubem Berta. Parãâgrafo unico - As placas denominativas conterao, abaixo do nome, os seguintes dizeres: Pelo trabalho venceu."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.922,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "idSapl": 23743,
+ "rotulo": "Lei municipal nº 5.888, de 05 de maio de 1987",
+ "sha256Origem": "093713ee3e3c0ca3745af1c0bedc13574cb244ea548a5216063d6655c570fd83",
+ "estruturadoEm": "2026-12-08T06:29:34.019Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "~~e.   6''= t8\"'\"",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~UE:     ~~ l 8-=t Altera os valores da Lei nº 5858, de 12 de janeiro   de 1987.",
+ "preambulo": "Faço saber que a Cimara    Municipal   aprovou   e eu san ciono    a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam aI terados os valores dos imóveis de Cz$ 7.573.868,01    (sete milh~es, quinhentos e setenta e tr~s     mil, oitocentos e sessenta e oito cruzados e um centavo), para       Cz$ ... 29.579.797,36  (vinte e nove milh~es, quinhentos e setenta e nove mil, setecentos e noventa e sete cruzados e trinta e seis       centavos), e de Cz$ 7.448.219,67     (sete milh~es, quatrocentos e quarenta e oito mil, duzentos e dezenove cruzados e sessenta e sete cen tavos), para Cz$ 28.724.352,34     (vinte e oito milh~es,   setecento~ e vinte e quatro mil, trezentos e cinqüenta e dois cruzados e trin ta e quatro centavos), constantes no artigo lº da Lei nº 5858, de 12 de janeiro de 1987. § lº - Fica alterado o valor da diferença constan-te no artigo 2º da referida Lei, de Cz$ 125.648,34 (cento e vinte e cinco mil, seiscentos e quarenta e oito cruzados e trinta e qu~ tro centavos), para Cz$ 855.445,02 (oitocentos e cinqüenta e cinco mil, quatrocentos e quarenta e cinco cruzados e dois     centavos) ."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Os valores estabelecidos neste artigo referem-se    ao m~s de fevereiro de 1987, e serão reajustados no ato da 65 1-:· ... escritura pela mesma variação de Índice           de Preço   ao Consumidor IPC, a partir de março de 1987. -            Dilma Vana Rousseff Linhares, Secretária Municipal da Fazenda. é e.. -s / Valdir Fraga, e publique-se. .-----\" / Secretário do Governo           Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 2,
+   "cobertura": 0.99,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "2º"
+    }
+   ]
+  }
+ }
+}

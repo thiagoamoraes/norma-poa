@@ -1,0 +1,85 @@
+{
+ "idSapl": 25146,
+ "rotulo": "Lei municipal nº 6.553, de 28 de dezembro de 1989",
+ "sha256Origem": "93178efe8a1752e98d3fcdf9950e2c230f86b767b95f2d9784af27c1fd456eb9",
+ "estruturadoEm": "2026-12-08T06:29:32.991Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6553",
+  "ano": "1989",
+  "data": "1989-12-28",
+  "epigrafe": "LEI Nº 6553.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "“Altera dispositivos das Leis nºs 3615, “de 10 de janeiro de 1972; 5857, de 09 de janeiro de 1987; e 6323, de 30 de de zembro de 1988. | (O) PREFEITO MUNICIPAL DE PORTO ALEGRE.",
+ "preambulo": "Faço saber. que a Câmara Municipal aprovou e eu san- -— ciono a seguinte lei: o o Art. 1º - O art. 19 da Lei nº 3615, de 10 de janeiro de 1972, passa a vigorar com a seguinte redação:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O parágrafo 1º do art. 2º da Lei nº 5857, de 09 de janeiro de 1987, passa a vigorar com a seguinte redação: oo o o o = | | y O ryBuICACAD REPUBLICAÇÃO vt. LV pa : PROCESSO a la | RUBRICA FONT DATA PAG |LONTE DATA PAG q 7 7872.89.6]X ) a e | | 2 À : ng 1º - Nos- termos do art. 1º desta Lei, os casos comprovados de discriminação racial ou de cor serao . penalizados com multa de 100 URM. e"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O art. 4º da Lei nº 6328, de 30 de dezem- - bro de 1988,. passa a vigorar com a seguinte redação: “Art. 4º - O não cumprimento das disposições desta Lei implicará na aplicação de multa no valor de 21 URM e interdiçao de prédio a critério da Secretaria Municipal de Obras e Via- ção.!! | e \" Art. 4º — Esta Lei entra em vigor-na data de sua pu blicação. o |"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário. o PREFEITURA MUNICIPAL DE PORTO ALEGRE, . 8 qe dezembro de 1989. o Prefeixo. | 'oão Acir Ve Secretario Municipal” da Fazenda. Registre-se e publique- Tarso Genro, | o Secretário do Governo Municipal, respondendo. o je | | |"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho",
+   "texto_fora_da_arvore",
+   "rotulo_nao_confere_com_a_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.645,
+   "blocosDeAlteracao": 1,
+   "lacunas": [
+    {
+     "tamanho": 533,
+     "amostra": "Art19AsmultassaoestabelecidasemfunçãodaUnidadedeReferênciaMunicipaleterãoossegui"
+    }
+   ],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "entesdoinfratorArt2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art5º"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "idSapl": 23144,
+ "rotulo": "Lei municipal nº 5.624, de 18 de setembro de 1985",
+ "sha256Origem": "aadf515a545f644a5aa20e7f8dacb1d7d1b9b36e62a084f6f0b4649a21eb8cba",
+ "estruturadoEm": "2026-12-08T06:29:34.367Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC.        NC?     0467/84",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  }
+ },
+ "ementa": "PLL          N9       01.6/84 Estabelece            a isenção              do pagamento          de t~rifas            de          Transpor-te Coletivo              do Município                 de Porto Alegre para as pessoas                                       de mais de 60 anos e dã outras                                  providências.",
+ "preambulo": "o PRESIDENTE                   DA CAMARA           MUNICIPAL           DE PORTO            ALEGRE. Faço         saber,          no uso         das    atribuições              que     me     confere               o § 59,     do art.          47,         da Lei      Orgânica,             que     a câmara           ~unicipa1               a provou      e eu promulgo                   a seguinte            Lei:",
+ "fecho": "Gabinete       da Presidência             da Câmara   Municipal      de Porte\nAlegre,      18 de setembro                de 1985.\nAndrê    Forster,\nPresidente.\nVa -1di r    Fr a 9 a ,\n1 '! S e c r e tã r i o .",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam               isentas         do     pagamento            das     tarifas            de transporte  coletivo                      por 6nibus,   no MunicTpio                          de Porto    Alegre, as pessoas    com                    idade igualou    superior                          a 60 (sessenta) anos,     que      tenham            ganhos       mensais         ate      03    (três)            salãrios            mírllmos     regionais. Parâgrafo                 unlCO     - Para         fazer      jus      ao benefício                de que trata      o artigo,                 os usuãriós             deverão       apresentar               uma        carteir a c o n f e c c i o n a d a p e 1 a S e c \\~e t a r i a t1 uni c i p a 1 d e T r a n s p o r t e s , especialmente                  pa~a      este     fim. f1, r t.    2 ry    -     A Se c r e t a r ia      r,~u 11 i c i p a 1 dos Tr a n s p () r t e s          tera- o prazo            de 30          (trinta)         dias,         a contar         do requerimento,p~ ra confeccionar                     as carteiras             e entregâ-las                  aos     requerentes que     preencherem                 os requisitos               da     presente        Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Executivo                      Municipal           regulamentarâ                    a pre sente      Lei         no prazo               de 60     (sessenta)             dias     a contar              da      dat' da publ icação. CAMARA     MUNICIPAL        DE PORTO                                       0105 FUO GRANDE        DO SUL"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "? - Esta         Lei      entra   em vigor    na data     de sua   publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se              as disposições         em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 4,
+    "ate": 25
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art39"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art59"
+    }
+   ]
+  }
+ }
+}

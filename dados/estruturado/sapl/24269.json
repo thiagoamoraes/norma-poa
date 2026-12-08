@@ -1,0 +1,75 @@
+{
+ "idSapl": 24269,
+ "rotulo": "Lei municipal nº 6.124, de 14 de junho de 1988",
+ "sha256Origem": "dec4f0e786f7fd37d7d0a35d8806bb8d9012708ccc6bbc2aa89e91c78f3bfbee",
+ "estruturadoEm": "2026-12-08T06:29:33.751Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Proc. nº 414/88 .",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLE nº 12/88 106 PREFEITURA MUNICIPAL DE PORTO ALEGRE LEI Nº GA24y Denomina Professor Isidoro La Porta uma via publica.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, AL de junho\nde 1988. /\nCc\nPrefeito.\nJoão Alberto Schaan,\nSecretário Municipal de Obras e Viação.\nRegiigtre-se e publique-se.\nNM la—\nGeral&s Nogue (aa Gama,\nSecretário dd| Governo Municipal.\n| Pod\nPo, Poa | OMOI9.87.3 X",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada de Rua Professor Isidoro La Porta a atual Rua 16 do Loteamento Parque do Arvoredo, no Bairro Jardim Itú-Sabara."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Abaixo do nome, as placas conte rao os seguintes dizeres: \"Grande musico gaucho”."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.94,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    }
+   ]
+  }
+ }
+}

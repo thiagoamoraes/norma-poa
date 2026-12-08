@@ -1,0 +1,117 @@
+{
+ "idSapl": 24142,
+ "rotulo": "Lei municipal nº 6.095, de 20 de janeiro de 1988",
+ "sha256Origem": "b1e810a2beda92bc91fe129fe634f8b67d2f1c471ba5f10a23be4da751937c7c",
+ "estruturadoEm": "2026-12-08T06:29:33.796Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "o( ri' 1-:;rrf   '",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "/IJ/P1 ~1 Autoriza o Executivo Municipal a conceder vales-refeição   a f~nci~ nário ativo e servidor celetista e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal       aprovou    e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA   MUNICIPAL   DE PORTO ALEGRE,   oâJ   de janei-\nValdir Fraga,\nSecretário do Governo    Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado    a ~       conceder vales-refeição,  que serão adquiridos mediante  licitação pública, ao funcionário ativo classificado até o padrão 9 e ao ser vidor regido pela Consolidação das Leis do Trabalho das Funções de Operário, Operário de Limpeza, Gari e Mandalete. t----              Art. 2º - os vales-refeição serão concedidos           na ba se de 25 (vinte e cinco) unidades por mês."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O valor unitário       do vale-refeição     - VETA DO - será fixado por Decreto do Executivo       Municipal."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Estarão excluídos das disposições           da pr~ sente Lei o funcionário ou servidor celetista: b) à disposição ou em exercício     em quaisquer    entidades estranhas    aos quadros do Município; c) em gozo de licença não remunerada; d) em gozo de licença sob qualquer uma das formas previstas no artigo 141 da Lei Complementar nº 133, de 31 de dezembro de 1985; e) licenciados para participar de curso fora do Mu nicípio   por período superior a 15 (quinze) dias; f) em gozo de férias   regulamentares; g) ausentes   ao trabalho   pem motivo justificado . ."
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "não integrará o vencimento, remuneração ou salário nem se incorpora a estes para quaisquer efeitos;     ~ L ~2 ~    .... 11 - não será computado para efeitos de vantagens    que o servidor perceba ou venha a perceber; 111 - não está sujeito a incidência     de quaisquer      con tribuições    de competência do Município."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "A presente Lei será regulamentada por de creto no prazo de 30 (trinta) dias, contados a partir de sua vigência."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "As disposições desta Lei aplicam-se,  no que couber, às Autarquias Municipais."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Fica o Executivo Municipal autorizado   a abrir, em qualquer época do exercício de 1988, os créditos adicio nais correspondentes,  para atender as despesas decorrentes da apll cação da presente Lei."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "Revogam-se     as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 7,
+   "dispositivos": 8,
+   "cobertura": 0.974,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art6º"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art7º"
+    },
+    {
+     "rotulo": "Art. 6º",
+     "naOrigem": "Art8º"
+    }
+   ]
+  }
+ }
+}

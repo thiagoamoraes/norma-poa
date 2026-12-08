@@ -1,0 +1,93 @@
+{
+ "idSapl": 23795,
+ "rotulo": "Lei municipal nº 5.910, de 07 de julho de 1987",
+ "sha256Origem": "a7c8c97bbce6f0e180c12d73fc01f7e9a91d8537e2fd42a1acfae1279b8b18d2",
+ "estruturadoEm": "2026-12-08T06:29:33.971Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "102",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "LEI   Nº   S'~~O Cria e extingue           Funções Gratificadas.",
+ "preambulo": "Faço saber que a Câmara         Municipal        aprovou   e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA    MUNICIPAL       DE PORTO ALEGRE, 0'1 de julho\n;        ,/\n/ /\nrefeito.\n/\nGabriel Pauli FadeI,\nSecretário Municipal       de Administração.\ne publique-se.\nValdir Fraga,\nSecretário do Governo     Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "são criadas as seguintes                 Funções Gratif! cadas, que passam a integrar a letra \"c\" do anexo                 I, do artigo 20, da Lei nº 5732, de 31 de dezembro de 1985: 02           Chefe de Equipe                                                 1.1.1.5 01           Assistente                                                      2.1.1.5 01           Chefe de Setor                                                  1.1.1.3 06           Chefe de Zonal                                                  1.1.1.3 08           Responsável por Ronda                                           1.1.1.3 02           Encarregado                                                     1.1.1.2"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Ficam extintas cinco (5) Funções Gratifi cadas de Chefe de Zonal (1.1.1.2), das criadas pela letra \"c\" do anexo do artigo 20, da Lei nº 5732, de 31 de dezembro de 1985. Artw 3º - As Funções Gratificadas              criadas   por esta Lei, serao    lotadas através de Decreto. i, I     Cli2243.ffi.8x r.o . . . ."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As despesas            decorrentes da aplicação     des ta Lei correrão à conta das dotações            orçamentárias próprias."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor            na data de   sua"
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se          as disposições     em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.967,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 6,
+    "ate": 28
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art5º"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art6º"
+    }
+   ]
+  }
+ }
+}

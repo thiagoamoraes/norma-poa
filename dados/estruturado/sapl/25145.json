@@ -1,0 +1,135 @@
+{
+ "idSapl": 25145,
+ "rotulo": "Lei municipal nº 6.552, de 28 de dezembro de 1989",
+ "sha256Origem": "68feb8d9c5e3f86e0f32c1154d8b45e99878fc0a10c5748e9156b9c90c2370f4",
+ "estruturadoEm": "2026-12-08T06:29:32.994Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PRO c· 2 Y6/cr6j",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "S pLL.      /.L{~/cJ?y li   3\"/~t\" ~ -, Prolbe    o uso do fumo em ambientes públicos    dentro da jurisdição do Municl pio.",
+ "preambulo": "Faço saber que a C~mara      Municipal   aprovou    e sanciono    a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE,  ~8   de de-I\n,zembro de 1989.\nI       ;\nJoão Carlos Vasconcelos,\nSecretário Municipal da Produção,\nIndústria e Comércio.  I\nRegistre-se       e publique-se.\niTarso Gent40'\nSecret~rio d        Governo   Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica proibido o uso do fumo, bem como o porte de cigarros acesos, ou assemelhados como cachimbos,   charutos, nos locais abaixo relacionados, dentro da jurisdição do Mun! clpio:"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "Ambientes Públicos fechados, coletivos  e de trabalho das repartições públicas do Municlpio, Autarquias e Departamentos, bem como na Câmara Municipal de Porto Alegre; 11 - VETADO; 111 - Recinto de hospitais,     ambulatóriais, postos      de demais    estabelecimentos de saúde;"
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "Estabelecimentos     de ensino;"
+  },
+  {
+   "id": "art-1/inc-III",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "No recinto   dos estabelecimentos     banc&rios."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Nos estabelecimentos  acima, poder~ ser per mitido fumar em salas selecionadas, especificamente  designadas p~ ra este fim."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Deverão ser colocados, nos locaiS acima, a visas de que é proibido fumar, claramente vislveis, devendo    tam= bém ser indicada a existência da sala especial para o fumo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "VETADO.",
+   "vetado": true
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica proibido ao Poder. Público   Municipal, compreendendo o Executivo e/ou Legislativo, patrocinar,       apoiar, ou participar de eventos que envolvam presença de empresas produtoras, distribuidoras  ou comercialização  de fumo, cigarros ou assemelhados."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "As pessoas que desacatarem o     disposto nesta Lei serão convidadas a retirarem-se dos recintos     referidos no arte 1º, sem prejuizo da aplicação dos arts. 203 e 294 da L~i Complementar nº 133/85, no caso de se tratar de funcionaria       publico municipal. vJ\\\\ L PREFEITURA MUNICIPAL DE PO\"TO AlEaf:lE ,         ' I           ' I I            Art. 62 - A Administração Municipal, desenvolverÁ e aeoiar~ aç~es educativas e de combate ao fumo destinadas ~ pop~ laçao em geral."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "~ Esta Lei entra em vigor na data de sua Ipublicação."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Revogam-se as disposições em contrário. I"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 11,
+   "cobertura": 0.97,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "II –",
+     "naOrigem": "IV"
+    },
+    {
+     "rotulo": "III –",
+     "naOrigem": "V"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art72"
+    },
+    {
+     "rotulo": "Art. 6º",
+     "naOrigem": "Art82"
+    }
+   ]
+  }
+ }
+}

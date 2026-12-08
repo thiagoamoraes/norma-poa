@@ -1,0 +1,124 @@
+{
+ "idSapl": 23658,
+ "rotulo": "Lei municipal nº 5.863, de 12 de janeiro de 1987",
+ "sha256Origem": "97ff58e8256492d750ecfac7758585dc785e57d6a60c748e1f388d57771e9db4",
+ "estruturadoEm": "2026-12-08T06:29:34.195Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "21",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "r- Dispõe sobre a fixação de cartazes, faixas ou dizeres em bancas estabelecidas para vendas ou exposições d,!. versas.",
+ "preambulo": "Faço saber que a Câmara   Municipal   aprovou   e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA   MUNICIPAL   DE PORTO ALEGRE,   i~ de janei-\nPaulo Satte,\nSecret~rio Municipal   do Meio Ambiente.\nSonia Maria Pacheco,\nSecret~ria Municipal    da Produção,    Indústria e Comércio.\nlique-se.\nValdir Fryaga,\nSecret~rio do Governo   Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Nenhuma banca estabelecida na Cidade p~ derá conter cartazes, faixas ou dizeres sem a devida  autorização da SMAM, compreendida esta como exame do tamanho e composição   do texto."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Em hipótese   alguma poderá   constar mais de um cartaz   ou uma faixa em cada banca   liberada."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Com referência aos dizeres, poderão   ser pintados em um dos lados, à escolha dos interessados, com    letras que não ultrapassem 30 (trinta) centimetros de altura."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Os cartazes, para o caso especifico            de vendas, poderão apenas conter o preço da mercadoria e tamanho          de, no máximo, 30x30 centimetros."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "As faixas somente poderão ser   afixadas tendo como tamanho máximo o comprimento da banca, não ultrapassa~ do a altura de 30 centimetros."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Os dizeres constantes das faixas citadas no artigo anterior poderão conter o nome do estabelecimento   e a espécie da mercadoria oferecida à população, assim como o nome da entidade e os produtos expostos em caso de simples exposição   sem caráter comercial."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "Quando a liberação se der para         veIculos como camionetas ou caminhões, aplicam-se os dispositivos        da presente Lei em toda a sua extensão, como se banca fosse."
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "texto": "No caso das chamadas bancas do comércio de ambulantes   e camelôs, somente poderão conter um cartaz, confoE L                                                                . . . . _.~J 22 r-me o estabelecido pelo arte 42 da presente     Lei, não sendo permit! da, de nenhuma forma, a afixação de faixas     ou pinturas com  dizeres."
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "texto": "Revogam-se   as disposiç~es   em contr~rio."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 9,
+   "dispositivos": 9,
+   "cobertura": 0.969,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art52"
+    },
+    {
+     "rotulo": "Art. 6º",
+     "naOrigem": "Art62"
+    },
+    {
+     "rotulo": "Art. 7º",
+     "naOrigem": "Art72"
+    },
+    {
+     "rotulo": "Art. 8º",
+     "naOrigem": "Art82"
+    }
+   ]
+  }
+ }
+}

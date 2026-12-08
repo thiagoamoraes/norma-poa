@@ -1,0 +1,63 @@
+{
+ "idSapl": 23809,
+ "rotulo": "Lei municipal nº 5.924, de 07 de julho de 1987",
+ "sha256Origem": "998f671f93f287dc5cfe302506bbfe75959c71c088a461543075fd72439f159d",
+ "estruturadoEm": "2026-12-08T06:29:33.952Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "5924",
+  "ano": "1987",
+  "data": "1987-07-07",
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE (a voe - S26 (G3 H : 9",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "eLu o (920 LEI Nº 5924",
+ "ementa": "Denomina Rua Álvaro Difini um logradouro público.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, of de julho\nde 1987.\nPjeteito,\nwilton Araújo,\nSecretário Municipal de Obras e Viação.\naldir Fraga,\nSecretário do Governo Municipal.\neus",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Álvaro Difini a atual Rua \"H\", localizada no Loteamento Vila Nova Restinga. Parágrafô únicc - As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Emérito Professor do Colegio Farroupilha."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.904,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

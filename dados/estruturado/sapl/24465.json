@@ -1,0 +1,64 @@
+{
+ "idSapl": 24465,
+ "rotulo": "Lei municipal nº 6.218, de 17 de outubro de 1988",
+ "sha256Origem": "84b0bf0003c07c7f358da61c1602d81f36593fd967e429d45ce632e8d4b37319",
+ "estruturadoEm": "2026-12-08T06:29:33.509Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "39~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Cria Bairros com as denominações de Humaitá e de Farrapos  e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal   aprovou   e eu san ciono a seguinte Lei: Art. lº - Ficam denominados de Bairro Humaitá e de Bairro Farrapos, respectivamente, os segmentos urbanos   compreendidos nos limites e logradouros públicos a seguir descritos e co~ postos de partes dos Bairros Navegantes e Marcilio Dias e da tota lidade do Bairro Dona Teodora. - ao norte, limite com o Municipio de Canoas, div! dindo-se com este pelo Canal do Rio Gravatai, a partir do encontro com o Saco do Cabral até a Travessia da BR 116; - a leste, a partir da Travessia da BR 116 com     o Rio Gravatai, seguindo a linha do Trem Metropolitano,   junto à Av. dos Estados até o ponto de encontro desta com a Rua Dona Teodora; - ao sul, a partir do ponto de encontro da Av. Fa~ rapos com a Rua Dona Teodora, seguindo a mesma linha do Trem Metropolitano, junto à Rua Lauro Müller até o ponto de encontro des ta com a Rua Simão Kappel; - a oeste, do ponto de encontro da Rua Lauro    Müller com a Rua Simão Kappel, seguindo até a Travessa Venezuela,     e por esta até o encontro com a Avenida A. J. Renner,    prolongando- -se dai até o encontro desta com a Avenida Padre Leopoldo Brentano, estendendo-se até a faixa do limite portuário. - ao norte, desde o limite da Faixa portuária, seguindo pela Avenida Padre Leopoldo Brentano, em toda a sua extensão; - a leste, a partir do ponto de encontro das Aven! das Padre Leopoldo Brentano e A. J. Renner, seguindo na extensão desta até a Rua Dona Teodora; - ao sul, pela Rua Dona Teodora, desde a      Avenida 395 A.J. Renner até o ponto de encontro dessa (Dona Teodora) com     a Rua Voluntários da pátria, seguindo em linha perpendicular até e no sentido do Cais Marcllio Dias; - a oeste, a partir do Cais Marcllio Dias, na altu ra da Rua Dona Teodora, daI, seguindo no sentido da Rua João   Moreira Maciel até o limite da faixa portuária.",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O limite norte do Bairro Navegantes, ab~ tralda a porção de área pelos Bairros Humaitá e Farrapos e mantidos os demais limites anteriores, passa a ser definido por uma li nha assim constitulda: - a partir do encontro das Ruas Voluntários da pátria com a Dona Teodora, estendendo-se até a Avenida A.J. Renner."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O limite norte do Bairro Marcllio   Dias, abstralda a porção de área absorvida pelo Bairro Farrapos e mantl dos os demais limites anteriores, passa a ser definido por uma li nha assim constitulda:                                           - - a partir do Cais Marcllio Dias, no sentido e até o ponto de encontro das Ruas Voluntários da Pátria e Dona   Teodora. Newton Paulo Baggio, Secretário do Planejamento   Municipal. Reg~re-:e ,e PUb~lique_se. I 11~1'1....   ~\"\"   I\" 10   V\\/'IMI~ Ge ral do Nogue 1ra ré!' 't1ãtna, fI '                   l seclftario do GoUerno Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.994,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

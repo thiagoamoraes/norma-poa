@@ -1,0 +1,66 @@
+{
+ "idSapl": 24254,
+ "rotulo": "Lei municipal nº 6.119, de 06 de junho de 1988",
+ "sha256Origem": "68ccf829736d3558535354aaa8f2d50602f8f8fe349b3e5e1b9be8a76ad80320",
+ "estruturadoEm": "2026-12-08T06:29:33.757Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "0\"'1( r<r",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "/JJ( f~ 100 I LEI Nº    ~.J 9 Denomina Rua Frei Antonio de Caxias um logradouro público.",
+ "preambulo": "Faço saber que a Câmara Municipal                                   aprovou         e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA      MUNICIPAL            DE PORTO ALEGRE,C~de                                        junho\nJoão Alberto Schaan,\nSecretário Municipal                            de Obras e Viação.\nGera  ol),~!~;   ~ama.\nSecr tário do \\Jverno Municipal.\nL\nPUBlICACAo                       REPUBlICAÇAO\n'\"-'... -'...-'\nFONTE   I      DATA   IPAG   FONTE   I        DATA      IPAG\nPROCESSO                         'lUBRICA\nI             I              I                  I      ce:I.2OO.tE. ~            X",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Frei Antonio de Caxias a atual Rua Projetada \"B\", localizada no Arruamento Carrefour."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Capuchinho da Igreja  Santo Antônio."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se                 as disposiç~es                      em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.95,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

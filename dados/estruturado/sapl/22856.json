@@ -1,0 +1,83 @@
+{
+ "idSapl": 22856,
+ "rotulo": "Lei municipal nº 5.477, de 22 de novembro de 1984",
+ "sha256Origem": "478303b79a88fbcee3bfce7aeb49eaeb3df98b0edf1d9d385a3c96c9b18b599a",
+ "estruturadoEm": "2026-12-08T06:29:34.435Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Procen?* 1044/84 PLL mº 48/84 LEI Nº SSiVTY Denomina Praça RBS um logradouro público.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovoue eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE,2. 2 de novem\nbro de 1984.\nJoão Antônio Dib,\nPrefeito.\nWladimir Romualdo Alberto Sohne,\nSecretário Municipal de Obras e Viação.\nRegistre-se e publique-se.\nO a\nans\nFilippi,\nGretário do Governo Municipal.\n/SLB 040256.84.7 X",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Praça RBS o logradouro atualmente nomeado como Praça \"2\", no Loteamento Jardim Novo Petrópolis, no Bairro Jardim Itu-Sabarã, na Rua Dr. Otávio Santos."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas indicativas conterão, abaixo do nome, os seguintes dizeres: Empresa de comunicação com notável atuação comunitária."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.917,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

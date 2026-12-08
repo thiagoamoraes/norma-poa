@@ -1,0 +1,88 @@
+{
+ "idSapl": 24119,
+ "rotulo": "Lei municipal nº 6.075, de 08 de janeiro de 1988",
+ "sha256Origem": "bebe5d2881fb2e11a52ffe617c4d665b8b2518ffcad9379c2c16a73c56f3b694",
+ "estruturadoEm": "2026-12-08T06:29:33.806Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "a",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "visa uu nglorôncia dra] ue ça te CHE, “PREFEITURA MUNICIPAL DE PORTO ALEGRE — Sil to to. , e SQM/UMUA per ne 6075 - Estabelece a exoneração do pagamento da tarifa na falta de troco nos serviços de transpor te coletivo do Município e da”. outras providências...",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei: o “Art. 1º - Fica estabelecida a exoneração da obrigacao de pagamento da tarifa para o usuario do transporte coletivo, quando ocorrer a falta do troco devido ao mesmo. Paragrafo único - A exoneração aplica-se aos serviços prestados por onibus de transporte coletivo. o",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O disposto nesta Lei nao prejudica a com-: petência da autoridade municipal na aplicação de pena pecuniária por falta de troco, infração as posturas nos termos do art. 24, Vs da Lei Complementar nº 12, de 07-01-75."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Para efeitos da aplicação da presente Lei, o troco máximo é de 20 vezes o valor da tarifa, na proporção de 20/1 estabelecida no mesmo diploma legal referido no art. 2º."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua pu blicaçaão."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se as disposi oes em contrário. PREFEITURA untoreoj JF posses 0% de janei- ro de 1988. Pass Guimaraes, Secretario Municipal dos Transportes. aldir Fraga, secretario do Governo Municipal. o J AAF 4 ( PUBLICAÇÃO REPUBLICAÇÃO w ls NS . PAQCESSO gta) nunca É FONTE DATA PAG | FONTE DATA PAG Da DOE /11-01-88 /40 . (5288.87.94 |x |"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.981,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art5º"
+    }
+   ]
+  }
+ }
+}

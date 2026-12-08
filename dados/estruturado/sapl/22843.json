@@ -1,0 +1,76 @@
+{
+ "idSapl": 22843,
+ "rotulo": "Lei municipal nº 5.469, de 12 de novembro de 1984",
+ "sha256Origem": "d2b09f0426673fc0c3a7041d50b7cec62b83f0b080acd03ddad0dddcdb2ddda1",
+ "estruturadoEm": "2026-12-08T06:29:34.454Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "mm",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "AMA EC: PREFEITURA MUNICIPAL DE PORTO ALEGRE Proc.n?º 1528/84 U Ú aa PLL nº 72/84 LEI No SHU69 Declara de utilidade pública a Escola Metodista João Wesley de 19 Grau Incompleto.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san Ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, À2Q de novembro de 1984.\nJoão Mano José,\na Secretário Municipal de Educação e Cultura.\nRegistre-se Publique-se.\n/JL\n00692.84.1 XxX",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarada de utilid termos da Lei nº 2926, de 12 de julho de 1966, João Wesley de 19 Grau Incompleto. ade pública, nos a Escola Metodista"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.97,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

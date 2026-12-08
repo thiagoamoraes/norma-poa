@@ -1,0 +1,81 @@
+{
+ "idSapl": 22872,
+ "rotulo": "Lei municipal nº 5.492, de 23 de novembro de 1984",
+ "sha256Origem": "9b12583a54cd95660c9f7d878e35f9d6e003baa9bf6df09a2939fb73c385213e",
+ "estruturadoEm": "2026-12-08T06:29:34.417Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Proo.n' 1432/..-",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLL  n'   84/84 Denomina Praça Major Augusto Koch um   10- gradouro público.",
+ "preambulo": "o PREFEITO     MUNICIPAL    DE PORTO ALEGRE. Faço saber que a Câmara         Municipal     aprovou     e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA      MUNICIPAL     DE PORTO ALEGRE,    ~~      de novem\n,/\nJOãõ-Antõnio     Dib,\nPrefeito.\nWladimir Romualdo Alberto Sohne,\nSecretário Municipal de Obras e Viação.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Praça Major Augusto Koch a atual praça sem nome, localizada no Loteamento Parque   Minuano e contornada pelas Ruas Baden Powell, Bagdá e Joâo Conrado Wolf."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas   conterâo, abaixo do nome, os seguintes dizeres: Conselheiro municipal e des portista emérito."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data                de   sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se        as disposições    em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.937,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

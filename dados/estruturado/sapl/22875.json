@@ -1,0 +1,72 @@
+{
+ "idSapl": 22875,
+ "rotulo": "Lei municipal nº 5.495, de 23 de novembro de 1984",
+ "sha256Origem": "aec328913d9d85bc0ab0e127dba080f3e76c822c35d44c765d1dd184468241db",
+ "estruturadoEm": "2026-12-08T06:29:34.413Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE É () 1 E E",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Proc.n? 1608/84 PLL nº B0/84 -— LEI Nº SUAS Concede o título de Cidadão de Porto Alegre ao Dr. Ce lestino Granato Goulart.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, &3 de novem\nbro de 1984.\nPi\n»\nJoão Antônio Dib,\nPrefeito. .\nem cat\nRegistre-se e publique-se.\n) sas\nO Filippi,\nrio do Governo Municipal.\n: au 4 arumsacho 1\n/DP [oo] Cao fone ben Cond Toa]\ní :\nNed",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido o titulo de Cidadão de Por to Alegre ao Dr. Celestino Granato Goulart, nos termos das Leis nºs 1534, de 22 de dezembro de 1955, e 1969, de 23 de julho de 1959."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.916,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

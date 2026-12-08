@@ -1,0 +1,108 @@
+{
+ "idSapl": 23407,
+ "rotulo": "Lei municipal nº 5.756, de 28 de abril de 1986",
+ "sha256Origem": "7a378229cf2367713068d36b56f21655463218b4a40360feded1b40cea4a4ce6",
+ "estruturadoEm": "2026-12-08T06:29:34.334Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "29",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "-~? ~ CÂMARA MUNICIPAL DE PORTO ALEGRE RIO GRANDE DO SUL =-' PROC.    NQ 1475/85 PLL      N9   068185 Autoriza o Executivo   Municipal  a criar o Programa de Ampliação    de Bibliotecas Escolares  e dã outras providêndas.",
+ "preambulo": "Faço saber, no uso das atribuições             que me confere          o § 5 9, d o a r t. 4 7, d a L e i O r9 â n ic a, que a Câ m a ra M uni c ipa 1 a pr~ vou e eu promulgo a seguinte Lei:",
+ "fecho": "Gabinete  da Presidência           da Câmara   Municipal     de     Porto Alegre,    28 de abril de 1986.\nAndre Forster,\nPresidente.\nw~se~~~e:\nIsaac Ainhorn,\n19 Secretãrio.\n/RSC\nMod. 9 • 30.000 .02/85",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo   Municipal    autorizado    a cri ar o Programa de Ampliação  de Bibliotecas     Escolares,     de carater permanente,  segundo as disposições    desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Programa de Ampliação    de Bibliotecas      Escolares tem como objetivo carrear recursos especlficos         da arrecadação    municipal para a reposição,  manutenção   e ampliação dos acervos de livros das bibliotecas     escolares   das     escolas municipais."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Serão  destinados      a este    programa,     anualmen-te, recursos     oriundos    de: a) 10% das dotações orçamentãrias 1.500 - 1.502 - ... 4120-01 e 4120-02, conforme o Decreto Municipal   nO 8.101,   de 05 de novembro de 1982, em relação ã instituição    do Programa \"Leitura em Ação nas Escolas Municipais\",  instituldo   pelo Decreto n9 7.033, de 26 de outubro de 1979; b) 100% do \"quantum\"   arrecadado   do Imposto sobre Serviços de Qualquer Natureza,    referente   às empresas     cadastradas na Secretaria   Municipal  da Fazenda, que desenvolvam       atividades com serviços de cópias fotostãticas,      xerogrãficas     ou simi lares no Municipio    de Porto Alegre. CÂMARA MUNICIPAL DE PORTO ALEGRE 3D RIO GRANDE DO SUL PROC.N9   1475/85 PLL    N9  068185"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Caberã ã Secretaria          Municipal    de  Educação e Cultura    o planejamento,      a implantação     e a execução    do Programa de Ampliação      de Bibliotecas      Escolares,     com a colaboração da Associação      Rio-Grandense     de Bibliotecãrios,       Clrculos de Pais     e Mestres    das escolas  municipais     e outras entidades, mediante     convênios    a serem firmados,     quando  e se necessários."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "O Executivo   Municipal  deve rã             regulamentar a presente    Lei em prazo máximo  de 60 (sessenta)              dias."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Q - Esta   Lei   entra    em vigor   na data     de sua     publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 6,
+   "cobertura": 0.982,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 54
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art30"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art49"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art59"
+    }
+   ]
+  }
+ }
+}

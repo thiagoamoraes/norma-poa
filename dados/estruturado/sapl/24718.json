@@ -1,0 +1,75 @@
+{
+ "idSapl": 24718,
+ "rotulo": "Lei municipal nº 6.373, de 20 de janeiro de 1989",
+ "sha256Origem": "305fa64c9f6638ade6021e73e9032feb63c6a7a3d1721f933363b6dd5a79192b",
+ "estruturadoEm": "2026-12-08T06:29:33.175Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "fp,-. ~ '3fS            !YV",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "cabecalhoTexto": "PREFEITURA MUNICIPAL   DE PORTO ALEGRE                          P L l- {+-6/1K LEI N2",
+ "ementa": "Co~3 -, 041 Denomina Rua do Agenor um logradouro público.",
+ "preambulo": "o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal                                        aprovou         e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA         MUNICIPAL             DE PORTO ALEGRE, 20 de janei\nNewton Burmeister,\nSecret&rio Municipal                                de Obras e Viação.\nRegistre-se   e publique-se.\nf.\nSan         qui,\nc et&ri do Governo Municipal,\nespondendo.\nL\nPUBlICAÇAO                   REPUBlICAÇAO\nPROCESSO\n..• ..•\n~ ..•~\nlU\nRUBRICA\nFONTE   I     DATA   \\PAG   FONTE\\       DATA       IPAG.\nI            I           r                  T       Offi.f9.4         Ix",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua do Agenor o atual Be co do Agenor,   localizado no Bairro Guaruj&. par&grafo único - As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Agricultor e Comerciante."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data                                                de        sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se             as disposições                     em   contr&rio."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.966,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    }
+   ]
+  }
+ }
+}

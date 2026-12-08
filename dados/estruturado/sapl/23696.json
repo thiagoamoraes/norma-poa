@@ -1,0 +1,86 @@
+{
+ "idSapl": 23696,
+ "rotulo": "Lei municipal nº 5.879, de 09 de fevereiro de 1987",
+ "sha256Origem": "e79c05e018028820d4ba500ad935af2fcc7474b510498fcf2ce204b00e21d01c",
+ "estruturadoEm": "2026-12-08T06:29:34.041Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Autoriza a subscrever ações, em aumento de capital, da    Companhia Carris Porto-Alegrense,   au toriza a abertura de    crédito; adicionais e d~ outras provid~n cias.",
+ "preambulo": "Faço saber que a C~mara Municipal   aprovou   e eu san ciono a seguinte Lei: Art. lº - Fica o Executivo Municipal autorizado  a subscrever, em ações ordin~rias nominativas, um aumento de capital social da Companhia Carris Porto-Alegrense,   até o valor   de Cz$ 11.000.000,00 (onze milhões de cruzados).",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica igualmente o Executivo autorizado a efetivar   a integralizaç~o de que trata o artigo anterior  median-te: a) compensaç~o de créditos tribut~rios do Munici- , pio dos quais e devedora a Companhia Carris Porto-Alegrense,   inclusive de seus acess6rios, pelo valor dos mesmos no dia 31 de d~ zembro de 1986, nos termos do disposto nos artigos 156, inciso 11, e 170 do C6digo Tribut~rio Nacional e nos artigos 1009 a 1024 do C6digo Civil Brasileiro, no que forem aplic~veis; b) transfer~ncias de recursos financeiros até o li mite de Cz$ 6.357.000,00 (seis milhões, trezentos e cinqüenta    e sete mil cruzados)."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica, ainda, autorizado a abrir, em qual quer época, os créditos adicionais necess~rios para a    execuç~o desta Lei.                               ?"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Servir~ de recurso para cobertura do cr~ dito adicional autorizado pelo artigo 3º desta Lei, reduç~o da d~ taç~o orçament~ria do orçamento vigente: r:-.... RESERVA   DE CONTINGÊNCIA 2200 - 22999 - 9.0.0.0.00      - Reserva       de Contingência .. 11.000.000,00."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entrará                    em vigor na data de sua l/k{;.' I   i I j,\"\" P/(     / / lceu Col'~ares, refeito. . ,0,/./ c: .0 Dilma Vana Rousseff Linhares, Secretária Municipal da Fazenda. Newton Paulo Baggio, Secretário do Planejamento                 Municippl. Registre-se   e-publtque-se. Valdir Fraga, Secretário do Governo Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.985,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art5º"
+    }
+   ]
+  }
+ }
+}

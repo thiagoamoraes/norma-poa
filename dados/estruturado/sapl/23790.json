@@ -1,0 +1,69 @@
+{
+ "idSapl": 23790,
+ "rotulo": "Lei municipal nº 5.907, de 01 de julho de 1987",
+ "sha256Origem": "f3d71521b5ffea391955d25a0e01414f149701b2cbe4a4597a7b264b8b4930b0",
+ "estruturadoEm": "2026-12-08T06:29:33.975Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "O",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "W PREFEITURA MUNICIPAL DE PORTO ALEGRE Poe. gia L8% pre MC 8% LEI Nº São Denomina Praça Pedro Vergara um logradouro público.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, O4 de julho\nde 1987.\nPrefeit\nWilton Araújo,\nSecretário Municipal de Obras e Viação.\nRegistre-se e publique-se.\nValdir Fraga,\nSecretario do Governo Municipal.\n/JL\n011587.87.3x",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Praça Pedro Vergara a atual praça localizada entre as Ruas \"H\", \"EN e \"Lº e divisa dos Loteamentos Ipanema Imperial Parque e Jardim Parque Ipanema."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Grande Vulto Cultural do Rio Grande do Sul."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as dispcsições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.956,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

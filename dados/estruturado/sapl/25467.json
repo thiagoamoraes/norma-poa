@@ -1,0 +1,107 @@
+{
+ "idSapl": 25467,
+ "rotulo": "Lei municipal nº 6.664, de 01 de agosto de 1990",
+ "sha256Origem": "5fff90fe22e6624949bfbe5c5e7b7594cb1bf71669a912cd686857b6b40afc4b",
+ "estruturadoEm": "2026-12-08T06:29:32.946Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "'--1",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Transfere atividades do DMLU para a SMSSS e dá outras providências.",
+ "preambulo": "o PREFEITO   MUNICIPAL   DE PORTO ALEGRE. Faço saber que a Câmara Municipal    aprovou e eu    sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica excluído o inciso IX do artigo 2º       da Lei nº 4080/75, do DMLU, renumerando-se os itens subseqüentes."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica incluido o inciso VII no artigo 4º,da Lei 2662/63 de criação da SMSSS, com a seguinte redação:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "Controlar animais domésticos, insetos, roedorese outros animais que possam atuar como reservatórios, portadores    ou transmissores de doenças ao homem, bem como proceder à apreensãode animais soltos nos logradouros públicos e remover animais mortos\"."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica o Executivo Municipal autorizado          a transferir para\" a SMSSS os bens móveis utilizados atualmente       pelo DMLU, relativo às atividades referidas no arte 1º."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "O arrolamento, tombamento e contabilização dos bens mencionados no artigo anterior serão procedidos por    uma Comissão Especial, designada pelo prefeito, que lhes fixará o prazo para conclusão dos trabalhos."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Fica o Executivo Municipal autorizado a c~ brar os serviçcs decorrentes da atividade de apreensão e remoçãofo ra dos logradouros públicos de animais, de acordo com a Lei Compl; mentar n2 12/75, que institui posturas municipais, cujos valoresse rão regulamentados através de Decreto.                            -"
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Inclui no artigo     2º da Lei nº 5557/85   a a- Corbellini, Secretário do Governo Municipal. L",
+   "blocoDeAlteracao": "'linea \"g\" com a seguinte redação:\n····i /\n.~\n~   ..; í\"'\"' ~\nli j\"J, ~\nI\ng) recei tas provenientes da.prestação      de serviços       do\nCentro   de Controle de Zoonoses da SMSSS\".\nArt. 72 - Os resultados operacionais decorrentes  da\naplicação desta Lei serão carreados ao Fundo Municipal de Saúde\nFMS, criado pela Lei nº 5557/85.\nArt. 82 - O Executivo implementará no prazo de até 90\ndias, as medidas decorrentes da aplicação desta Lei.\nArt. 9º - Esta Lei entra em vigor na data de sua pu-\nArt. 10 - Revogam-se     as disposições   em contrário.\nPREFEITURA   MUNICIPAL   DE PORTO ALEGRE,    01   de   agosto\nJorge Santos Buchabqui,\nSecretário Municipal de Administração.\nRegistre-se   e publique-se.\n~\nIL ,é/?c:'"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "trecho_nao_localizado_na_origem",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 7,
+   "cobertura": 0.938,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [
+    "Inclui no artigo     2º da Lei nº 5557/85   a a- Corbellini, Secretário do Gover"
+   ],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "I –",
+     "naOrigem": "VII"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art52"
+    }
+   ]
+  }
+ }
+}

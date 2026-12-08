@@ -1,0 +1,68 @@
+{
+ "idSapl": 24299,
+ "rotulo": "Lei municipal nº 6.141, de 06 de julho de 1988",
+ "sha256Origem": "96db25a86f84e8427e033c0e43587bb49781042056f28ae065c1ccacfe8ea055",
+ "estruturadoEm": "2026-12-08T06:29:33.716Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "~.      3~(~8",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~~~, o 11R?           135 - Estabelece a exoneraçao do pagamento da tarifa na fal ta de troco no serviço   de transporte de passageiros operado por táxi-lotação no Município e dá outras providências.",
+ "preambulo": "Faço saber que a Cimara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica estabelecida a exoneração da obrig~ ção de pagamento da tarifa para o usuário do serviço de transpor-te de passageiros operado por táxi-lotação no Município,       quando ocorrer a falta de troco devido ao mesmo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O disposto nesta Lei não prejudica a,co~ petência da autoridade municipal na aplicação da pena      pecuniaria por falta de troco, infração à posturas nos termos do artigo       24, V, da Lei Complementar nº 12, de 07-01-75."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Para efei tos da apl icação da presente Lei, o troco máximo é 20 vezes o valor da tarifa, na proporção        20/1, estabelecida no mesmo diploma legal, referido no artigo 2º."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "• Esta Lei entra em vigor na data     de sua Nelson José Fernandes, Secretário Municipal dos Transportes. ublique-se. a~   ~o~ue   f~     Gama, retário d    Governo Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "idSapl": 23650,
+ "rotulo": "Lei municipal nº 5.856, de 08 de janeiro de 1987",
+ "sha256Origem": "f0b8d0ed48b8bd2371c7df9fa6c17de1fa8b864b77d0cc813108729cc333705c",
+ "estruturadoEm": "2026-12-08T06:29:34.202Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "06",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Autoriza o Municipio a elevar o n~mero de Vales-Transporte a seus servidores e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara    Municipal       aprovou e eu san ciono   a seguinte Lei: Art. lº - Fica o Municipio autorizado a conceder at~ 90 (noventa) Vales-Transporte,  por mês, aos servidores integrantes do Sistema de Transporte Coletivo P~blico Urbano que tenham necessidade de utilizar mais de uma condução, para o deslo camento casa-trabalho e vice-versa.",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O servidor beneficiado por esta Lei paE ticipará no custeio com um percenLual de, no minirllo,?,r>% (dois e meio por cento) e de, no máximo, 6,0% (seis por cento),   incidente sobre o vencimento ou salário básicos."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A presente Lei será regulamentada no pra zo de 30 (trinta) dias, contados a partir de sua vigência."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de lº de janeiro   de 1987. Gabriel Pauli FadeI, Secretário Municipal Marcos Ledermann, Secretário Municipal     dos Transportes. ,\" e-se e publique-se. Valdir   raga, Secretário do Governo    Municipal. \"   I CE43J7 .ffiA x"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.979,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    }
+   ]
+  }
+ }
+}

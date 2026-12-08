@@ -1,0 +1,84 @@
+{
+ "idSapl": 24078,
+ "rotulo": "Lei municipal nº 6.055, de 28 de dezembro de 1987",
+ "sha256Origem": "b18502d4140bba2f90d2db7d5ba08f217b42c8944d79a45ff007bb35a7955368",
+ "estruturadoEm": "2026-12-08T06:29:33.818Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "sa.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "mo o 402 PREFEITURA MUNICIPAL DE PORTO ALEGRE PROC, 2228/87 PLE 73/87 LEI Nº 6059 Concede contribuição à Associação Beneficente dos Funcionários da Ca mara Municipal de Porto Alegre-ABE CAPA, e dã outras providencias.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado a dar contribuição, no valor de Cz$ 610.000,00 (seiscentos e dez mil cruzados), a Associação Beneficente dos Funcionários da Câmara Mu nicipal de Porto Alegre-ABECAPA, destinada a atender as seguintes finalidades:"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "Cz$ 110.000,00 (cento e dez mil cruzados), para despesas de manutenção e conservação da Colônia de Ferias;"
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "Cz$ 500.000,00 (quinhentos mil cruzados), para des pesas de fins assistencial e social."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Orçamento Municipal consignará, em 1988, - dotação necessária a execução desta Lei."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor em 1º de janeiro de 1988."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL PY PORTO ALEGRE, C$ de dezem- bro de 1987. Lo Newton Paulo Baggio, Da Secretário dc Planejamento Municipal. e-se” e publique-se. ldir Fraga, (Secretário do Governo Municipal. a pa PURHICAT AO REPURUICAD | ; | RUBRICA dm mm rtems! ooo tamBerox!"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.975,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

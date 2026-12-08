@@ -1,0 +1,85 @@
+{
+ "idSapl": 25083,
+ "rotulo": "Lei municipal nº 6.513, de 18 de dezembro de 1989",
+ "sha256Origem": "9124185d5ba7a732f26de7abee6290914bf2c07038354d9a6407c3578c2cb6f1",
+ "estruturadoEm": "2026-12-08T06:29:33.052Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "R~- )952)~9",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "1>L t; -      2.-1- )~9 6'5 J3 Autoriza o Municipio a alienar imóvel de sua propriedade a Alber to Vicente Bonatto.",
+ "preambulo": "o PREFEITO    MUNICIPAL    DE PORTO ALEGRE. Faço saber que a Câmara Municipal       aprovou e eu san ciono a seguinte    Lei:",
+ "fecho": "PREFEITURA     MUNICIPAL   DE PORTO ALEGRE,     J~ de dezem\n~\nJoão Acir Ver e,\nI                      '         Secretário Mu icipal       da Fazenda.\n'Registre~      e pu bl lque-se.\nI\n,Tarso Genr ,\n,Secretario ~o Governo       Municipal,\nu:.espondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Municipio de Porto Alegre autori zado a proceder a venda, independente de licitação, a Alberto Vi= cente Bonatto, pelo preço de NCz$ 3.155,64 (três mil, cento e cin qüenta e cinco cruzados novos e sessenta e quatro centavos), equi valentes a 2.675,6317 BTNs, o imóvel de sua propriedade   localiza= do na Av. Assis Brasil n2 7178, no Bairro Sarandi, a seguir    descrito: \"Um terreno, parte de um todo maior, com   63,26m2 (sessenta e três metros e vinte e seis centimetros quadrados)     de ~rea, situado no Bairro Sarandi, medindo 16,50m (dezesseis metros e cinqüenta centimetros) de frente, a sudeste, no alinhamento     da Avenida Assis Brasil e 5,29m (cinco metros e vinte e nove centime tros) por ambos os lados, dividindo-se a nordeste com o imóvel que é ou foi de Herminio Silveira Dias e a sudoeste com o imóvel que é ou foi de Arciminio Machado Flores e nos fundos, a noroeste, com a medida de 16,50m (dezesseis metros e cinqüenta centimetros) entesta colTiimóvel de Alberto Vicente Bonatto.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O valor mencionado no art. 12 desta Lei ser~ recolhido aos cofres públicos do Município, de uma só     vez, . em moeda corrente nacional e por ocasião da assinatura da escritu ra de compra   e venda, devendo o mesmo ser corrigido pela   varia= ção do BTN, tendo como data-base o dia 19-05-89."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se   as disposições     em contr~rio."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.982,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art42"
+    }
+   ]
+  }
+ }
+}

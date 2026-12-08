@@ -1,0 +1,84 @@
+{
+ "idSapl": 25077,
+ "rotulo": "Lei municipal nº 6.510, de 14 de dezembro de 1989",
+ "sha256Origem": "779e62f8926e78205b9aa291532f530fa83084b3da2e585babd62e2550f923b4",
+ "estruturadoEm": "2026-12-08T06:29:33.059Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "1/tRx:::- _ 2 3~   18~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "rL~- 39{97 LEI Nº GS 10 Autoriza alienação de imóvel, como dação em pagamento, a PEDRO GO MES DA SILVA, e dá outras  provi= dências.",
+ "preambulo": "o PREFEITO MUNICIPAL   DE PORTO ALEGRE. Faço sabe r que a Câmara   Mun ic ipal aprovou e eu san ciono a seguinte    Lei:",
+ "fecho": "PREFEITURA   MUNICIPAL   DE PORTO ALEGRE,   J4   de dezem\nJoão Acir Verle,\nSecretário Municipal     da Fazenda.\nI\nI\nI\nI\nL                                                                                 .J",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Municipio autorizado a alienar i móvel de sua propriedade como dação em pagamento a Pedro Gomes dã Silva  pelo imóvel absorvido pelo leito da Av. Ipiranga."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "O imóvel do Municipio, avaliado em NCz$ ... 34.491,60 (trinta e quatro mil, quatrocentos e noventa e um cruza dos novos e sessenta centavos), equivalentes a 16.549,0835   BTNs~ tem as seguintes metragens e confrontações: \"Um terreno situado no Bairro Santana, no quartei rão formado pelas Ruas são Francisco, Gasthão Rhodes e Avs.    Ipi= ranga e Princesa Isabel, que mede, a oeste 10,10m (dez metros     e dez centimetros) e mais 6,27m (seis metros e vinte e sete centime tros) no alinhamento da Rua são Francisco; ao norte, 25,39m (vin= te e cinco metros e trinta e nove centimetros),   limitando-se  com imóvel que é ou foi de Elza Ilha; a sudeste, 25,53m (vinte e cinco metros e cinqüenta e três centimetros),   limitando-se com  imóvel que é ou foi de Maria Amaro Rodrigues.\""
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "O imóvel de Pedro Gomes da Silva, absorvido pelo leito da Av. Ipiranga, avaliado em NCz$ 34.705,40 (trinta e quatro mil, setecentos e cinco cruzados novos e quarenta centavos), equivalente a 16.651,6687 BTNs, tem as seguintes metragens e confrontações: \"Um terreno situado no Bairro Santana, no quartei rão formado pelas Ruas Cel. Lucas de Oliveira, Monsenhor    Veras, Veador   Porto e Livramento, que mede, a leste, 6,60m (seis metros e sessenta centimetros) no alinhamento da Rua Cel. Lucas de Oliveira; ao sul, 33,00m (trinta e três metros); a    oeste,    6,60m (seis metros e sessenta centimetros); e ao norte, 33,00m   (trinta e três metros) limitando-se sempre com imóveis que são ou foram de Ignácio Domingos de'Souza Cabral.\" L ZG6 I"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Não haverá     pagamento   referente   à rença de valores    entre os imóveis."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de           sua publicação,   revogadas as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 5,
+   "cobertura": 0.984,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "§ 2º",
+     "naOrigem": "22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    }
+   ]
+  }
+ }
+}

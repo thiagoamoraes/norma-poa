@@ -1,0 +1,77 @@
+{
+ "idSapl": 23777,
+ "rotulo": "Lei municipal nº 5.903, de 18 de junho de 1987",
+ "sha256Origem": "1023de418f255dc3ae1078d5b8df9a1f58adea89a5dbc03707adc984796892d4",
+ "estruturadoEm": "2026-12-08T06:29:33.982Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "5903",
+  "ano": "1987",
+  "data": "1987-06-18",
+  "epigrafe": "·'hoo. 27••.1/15",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "P·LL.  1... é'l' LEI   Nº   5903 Denomina  Avenida        Dr.   Francisco Roberto Dall1Igna       uma via p~blica.",
+ "preambulo": "o PREFEITO       MUNICIPAL      DE PORTO ALEGRE. Faço saber que a C~mara             Municipal     aprovou      e eu san ciono   a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Avenida Dr. Francisco Ro berto Dall'Igna a atual Avenida \"M\", localizada no Loteamento Residencial AI tos do Ipê, e a Rua Ancara, anterior Rua \"5.\", no tre-' cho entre a Avenida Leonardo Calucci, até a divisa norte do Lotea mento Vila Esplanada do Esplrito Santo."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "A Lei altera o trecho'da Rua Ancara,   anterior Rua \"5\", do Jardim Vila Esplanada do Esplri to Santo, por con.ê, tituir-se prolongamento natural da Avenida \"M\", e estar seccionada do outro trecho da Rua Ancara, por área de praça."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "As Placas denominativas conterão,                      abaixo            do nome, os seguintes dizeres: Médico e Esportista."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra            em vigor     na data          de       sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se           as disposições         em contrário. PREFEITURA MUN:~~PAL7oRTO                   ALEGRE. H           de junho 'Prefei to. ~iltOn                    Araújo,          . Secretário       Municipal       de Obras     e V~ação. aldir Fraga, ,Secretário do Governo         Municipal. I L..... , t' ',;, '('\"                             I I 0lffi3J. 87.7 \\ ixl} \\ !I\"\"'\" ' I"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 5,
+   "cobertura": 0.969,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

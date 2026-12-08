@@ -1,0 +1,102 @@
+{
+ "idSapl": 24073,
+ "rotulo": "Lei municipal nº 6.050, de 28 de dezembro de 1987",
+ "sha256Origem": "a57e5bfb2f9d981b64296da3aceec9857b0d5462dfd38459932b97fe84182ed7",
+ "estruturadoEm": "2026-12-08T06:29:33.825Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC. '; 2 342.1 ~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLB~_       6S1/ 'ff----- LEI   N2    b050                                 I Autoriza o Municipio a doar imóvel de sua propriedade à Comunidade Ecumênica União e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Municipio de Porto Alegre autorizado a doar à Comunidade Ecumênica União um terreno de sua     propriedade, localizado na Estrada Campo Novo, a seguir descrito: UM TERRENO, de forma retangular, situado na Estrada Campo Novo, lado par, distante 45,00m da Estrada Juca Batista, medindo 13,00m (treze metros) de frente, à sueste, no alinhamento da referida estrada, por 30,00m (trinta metros) de extensão       de frente ao fundo onde divide em ambos os lados com imóvel de Raul Coelho de Magalhães e, ao fundo, mede 13,00m (treze metros) entes tando com imóvel de propriedade de Raul Coelho de Magalhães."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "° imóvel a ser doado destina-se ao    uso exclusivo da entidade donatária."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "No dito imóvel será construida a Sede So cial da Entidade no prazo máximo de dois (02) anos, contado da a~ sinatura da escri tura de doação, bem como a Comunidade se comprome te a fazer o atendimento do Posto de Saúde."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "No caso de descumprimento dos arts. 22 e 2 3 desta Lei, de extinção da Entidade ou cessação de suas ativida des, as edificações efetuadas sobre o imóvel deverão ser    removidas num prazo de sessenta (60) dias, sob pena de reversão ao patrimônio do Municipio, juntamente com o terreno doado."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data   de sua d\"sposições , em contrário. /~-----') //        ~       / //         ~                      Dilma Vana Rousseff //                                  Secretária Municipal ~e            publique-se. ldir Fraga, SecDetário do Governo         Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 43
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art42"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art52"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "idSapl": 23760,
+ "rotulo": "Lei municipal nº 5.896, de 29 de maio de 1987",
+ "sha256Origem": "b9348287c9ff16594d75761cb1030723b68e6b54c3f3455cc2f39bcfaabb44ee",
+ "estruturadoEm": "2026-12-08T06:29:33.999Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "LEI Nº SYGIAC",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Denomina Rua Rubem Antonio da fc. 2606 (96 PLL O gÍ)£LE Silva um logradeuro publico.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Camara Municival eprovou e eu san- ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Rubem Antonio da Silva a atual Rua \"JJ\", localizada no Loteamento Jardim Guanabara."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas cCenominativas conterao, ehaixo do nome, os seguintes dizeres: vio. Dedicado Servidor do Munici-"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor ra data de sua pu biicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposiçces em contrario. PREFEITURA MUNICIPAL DE PORTO ALECRE, BS de maio de Prefeitos Wilton Araújo, Rofistresse e publique-se. pá / q , rd (A pad (/ Secretário do Governo Municipal. /ERC Secretario Municipal de Cbras e Viação. 016550,87.6 X nas od é 3"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.935,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

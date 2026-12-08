@@ -1,0 +1,68 @@
+{
+ "idSapl": 23811,
+ "rotulo": "Lei municipal nº 5.926, de 07 de julho de 1987",
+ "sha256Origem": "70457e26172249abbb085aff881484063a81ce867307347a97836cb64f63ab77",
+ "estruturadoEm": "2026-12-08T06:29:33.950Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE fre - 201732: | 12(",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLL íAUl]G LEI Nº S9I2 6 Denomina Rua Clara Nunes uma via publica.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Leis.",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE,O É-de julho\nde 1987.\nPrefeito.\nWilton Araújo, .\nSecretario Municipal de Obras e Viação.\npublique-se.\nValdir Fraga,\nSecretário do Governo Municipal.\n, PURUICACA ne P uBue AG Ao us 4 o\nRA TDT [07 PROCES É lã À RUBRICA\n/MECS R O Ra eas \"ÀG cut : DAIA elo a |\no O 90.87.31 |x )",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Clara Nunes a atual Rua \"P\", localizada no Loteamento Vila Nova Restinga, 42 U. V."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conteraão, abaixo do nome, os seguintes dizeres: Interprete da Musica Popu- lar. o Art. 2º - Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.902,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

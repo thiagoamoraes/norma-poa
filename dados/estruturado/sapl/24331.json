@@ -1,0 +1,62 @@
+{
+ "idSapl": 24331,
+ "rotulo": "Lei municipal nº 6.162, de 22 de julho de 1988",
+ "sha256Origem": "fa156118c1c1e5452f57328ab30247669c94c7ed08d631e1d533a6a3a85e5ee8",
+ "estruturadoEm": "2026-12-08T06:29:33.656Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "-\\f,-:\"c.    \",.\" <trJ..{'Il",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "'(J L I- 11\\'.7 10 Ir; 1 19~ LEI   Nº   GaA ~ 2.. Altera dispositivo da Lei nº 6095, de 20 de janeiro de 1988, e dá outras  providências.",
+ "preambulo": "Faço saber que a Câmara Municipal                aprovou        e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O arte 1º da Lei nº 6095, de 20 de janel ro de 1988, passa a vigorar com a seguinte redação:",
+   "blocoDeAlteracao": "\"Art. 1º - Fica o Executivo Municipal autorizado a\nconceder vales-refeição,  que serão adquiridos mediante  licitação\npública, ao funcionário ativo classificado até o padrão 9 e ao servidor regido pela Consolidação das Leis do Trabalho, cujo salário\nbásico não ultrapasse o valor básico inicial atribuldo ao padrão\n9 da tabela de pagamentos dos cargos de provimento efetivo.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As despesas decorrentes da aplicação    da presente   Lei correrão          à conta das dotações orçamentárias própria~"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de sua p~ Luiz Alberto da Costa Chaves, Secretário Municipal de Administração. Registre-se     e publique-se. 1\\                     1 I        11    \\   I .         I I Gera,ldo Nog~~/ira\\1k'\" Gama, ISec~tário         do poverno        Municipal. L.;                      \\I"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

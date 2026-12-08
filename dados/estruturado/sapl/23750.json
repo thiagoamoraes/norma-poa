@@ -1,0 +1,63 @@
+{
+ "idSapl": 23750,
+ "rotulo": "Lei municipal nº 5.892, de 15 de maio de 1987",
+ "sha256Origem": "5194b9f13ae2c8bf5c1bf0d658c8b134fa95ce334a363cf34bb73d07d2cf1d92",
+ "estruturadoEm": "2026-12-08T06:29:34.004Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL   DE PORTO ALEGRE    PR o.c",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLL I····· Denomina Rua Rubens Torelly um logractouro público.",
+ "preambulo": "Faço saber que a Cimara          Municipal   aprovou     e eu san ciono       a seguinte Lei: Art. lº - Fica denominadà Rua Rubens Torelly a atual Rua \"A\", localizada na Vila Restinga (2ª Unidade Vicinal). Parágrafo único - As placas          denominativas    conterio, abaixo          do nome, os seguintes dizeres:          Operário e politico.",
+ "fecho": "PREFEITURA    MUNICIPAL   DE PORTO ALEGRE,        l~ de maio\nWilton Araújo,\n.   .----.-           ~      Secretário Municipal\n~-rstre-se            e pl=!blique-se.\n2~rFraga,\nISecretário do\ni\n0l4:l:Q.8?9.        x",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta Lei entra em vigor        na data          de       sua"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se    as disposiç6es     em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.909,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

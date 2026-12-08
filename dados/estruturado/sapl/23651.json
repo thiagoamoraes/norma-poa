@@ -1,0 +1,92 @@
+{
+ "idSapl": 23651,
+ "rotulo": "Lei municipal nº 5.857, de 09 de janeiro de 1987",
+ "sha256Origem": "b3403ddb3fd4290794447576a8e22417c5781d2c6a5a394c703c3198bdd5cf9a",
+ "estruturadoEm": "2026-12-08T06:29:34.200Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "07",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Estipula sanções a estabelecimentos comerciais,     a clubes e casas de    diversões e a condomínios imobi liários que praticarem di~ criminação por preconceito de raça ou de cor no Município de Porto Alegre.",
+ "preambulo": "Faço saber que a Câmara   Municipal   aprovou   e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA   MUNICIPAL   DE PORTO ALEGRE, Og de janei-\nSonia Maria Pacheco,\nSecretária Municipal da Produção,    Indús-\n_ tria e Comércio, substituta.\n,'-   J   ~            )\nRegi :_~~úê-se.\nValdir Fraga,\nSecretário do Governo     Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Terão cassados seus alvarás de  funcionamento pelos órgãos competentes da Prefeitura Municipal de     Porto Alegre os estabelecimentos  comerciais, casas de diversões e clubes que praticarem discriminação   de raça, de cor ou de sexo no Mu nicípio de Porto Alegre."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A cassação do alvará de funcionamento ocorrerá após decisão judicial que comprove a discriminação, nos termos da Constituição Federal e da Lei Afonso Arinos."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os condomínios imobiliários do    Município de Porto Alegre ficam obrigados a incluir em seus    estatutos proibição expressa da prática de discriminação  racial ou de cor."
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Nos termos do artigo lº desta Lei, os casos comprovados de discriminação  racial ou de cor serão penalizadospor multas de 20 (vinte) salários-mínimos."
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "O condomínio que reincidir em sua fal ta terá multa   dobrada a cada reincidência e, assim, sucessivamente. 08 r-..."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 5,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "§ 1º",
+     "naOrigem": "12"
+    },
+    {
+     "rotulo": "§ 2º",
+     "naOrigem": "22"
+    }
+   ]
+  }
+ }
+}

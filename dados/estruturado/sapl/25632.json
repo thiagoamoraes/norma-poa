@@ -1,0 +1,81 @@
+{
+ "idSapl": 25632,
+ "rotulo": "Lei municipal nº 6.723, de 22 de novembro de 1990",
+ "sha256Origem": "6b4ef040492d1967f7dd494ec1f2c097ef74b65f91e1a52fad4d441977bc2d84",
+ "estruturadoEm": "2026-12-08T06:29:32.924Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": ",       \",~. f'",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "V ~ ~v Ú ~                        CÂMARA MUNICIPAL DE PORTO ALEGRE                                                 PROC. n2 706/90 I   @li ~_._..,             Av. loureiro da Silva, 255 - Fone * 28-6055 -«~il..... l         -...l.'              RIO GRANDE      DO SUL PLL      n2    26190 Dispõe sobre a placa viaria                    de advertência     referente       à \"área escolar\"e dá outras providências.",
+ "preambulo": "Faço saber,no uso das atribuições            que me obriga o §72, do art. 77, da Lei Orgânica,        que a Câmara Municipal        manteve e eu promulgo a segui~ te Lei:",
+ "fecho": "Gabinete da Presidência        da Câmara Municipal           de Porto Alegr-~,22\n\\\n-1\n/\n'-V~-dtr-f;-~~a,\nPr2sidente.\nRegistre-se    e pu~Jique-se:\n/",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Nas calçadas fronteiras            aos estabelecimentos             de ensino, em locais tecnicamente         indicados,    o Municlpio    colocará       placas         oficiais de advertência,        que avisem os condutores        de velculos da ocorrencia                   a diante da travessia        de escolares."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A referida placa de advertência                 deverá     ter, no mlnimo, 60cm (sessenta centlmetros)            de lado."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se        as disposiões     em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.96,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    }
+   ]
+  }
+ }
+}

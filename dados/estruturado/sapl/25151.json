@@ -1,0 +1,76 @@
+{
+ "idSapl": 25151,
+ "rotulo": "Lei municipal nº 6.556, de 29 de dezembro de 1989",
+ "sha256Origem": "c05f3d74e1076aa31ea728ffa1ba9fcd8a459629363310150dd87f70fecb8a36",
+ "estruturadoEm": "2026-12-08T06:29:32.989Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "~.~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "•••.'l~\" ,. ~    cAMARA    MUNICIML     DE PORTO   ALEGRE                   PROC. NO 2345/89 . ~ '~~\"f I   '•••     Av. Loureiro da Silva, 255 - Fone • 28-6055 PLL       NO     130/89 ~1                   RIO GRANDE DO SUL Altera   a alinea      \"b\", do arte 70, da Lei nO J~90,          de 85 de ~ctcmbro   de 1973, com            ü   reda ção dada pela Lei nO 4387,de 29 de dezembro        de 1977. Faço 8Llber,        no uso das atribuições           que me obriga             o § 50, do arte 47, da Lei Orgânica,                     que a Câmara    Municipal           mante ve e eu promulgo           a seguinte        Le·t:",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A alinea         \"b\", do arte 70, da Lei nO 3.790, de 05 de setembro           de 1973,. alterada . pela Lei nO 4387,            de       29 de dezembro          de 1977, passa a ter a seguinte               redação:",
+   "blocoDeAlteracao": "\"Art. 7Q - •.....\nb) No caso de motorista              profissional        autônomo, entre' si, desde           q~e devidamente          cadastrado        na SMT     e       por\ndireito     hercditãrio,          na forma da Lei civil\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "~ Esta Lei entra           em·vigor    na data de sua publicaçilo."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se             as disposiç6cs-em-cori ..;-- Valdir    Fraga, Presidente."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.977,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art10"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art20"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art30"
+    }
+   ]
+  }
+ }
+}

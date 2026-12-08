@@ -1,0 +1,74 @@
+{
+ "idSapl": 23793,
+ "rotulo": "Lei municipal nº 5.908, de 07 de julho de 1987",
+ "sha256Origem": "7541d36d71b8f3ae6bf5ee6b9e568b6d2857d55ba89968de9d1878ec7f3e5441",
+ "estruturadoEm": "2026-12-08T06:29:33.974Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "R~c.       1Lfo1     I g1",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "R u;..       .3~ / R+ Autoriza a abertura de crédito suplementar   no valor de Cz$ 54.000.000,00 e   dá outras providências.",
+ "preambulo": "Faço saber que a Câmara           Municipal     aprovou   e eu san ciono a seguinte Lei: Art. lº ~ Fica o Executivo Municipal autorizado    a suplementar a dotação do orçamento vigente que se tornou   insuficiente, até o limite mencionado nesta Lei, conforme segue: ENCARGOS   GERAIS    DO MUNICíPIO 2100 - 21207 - 3.2.1.3.04           - DMLU - Contribuição - Lei nº 5828/86 ..",
+ "fecho": "PREFEITURA     MUNICIPAL   DE PORTO ALEGRE, 0'=1      de julho\nNewton Paulo Baggio,\n,\n/\nSecretário do Planejamento      Municipal.\npublique-se.\n~   Valdir Fraga,\n~   Secretário do Governo         Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Servirá de recursos para cobertura do cr~ dito autorizado pelo artigo anterior, parte do excesso de arrecadação apurado nos termos do § 3º do artigo 43, da Lei Federal   nº 4320, de 17 de março de 1964."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data         de    sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se       as disposições     em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.966,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    }
+   ]
+  }
+ }
+}

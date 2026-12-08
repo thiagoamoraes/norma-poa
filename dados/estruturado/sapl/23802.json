@@ -1,0 +1,68 @@
+{
+ "idSapl": 23802,
+ "rotulo": "Lei municipal nº 5.917, de 07 de julho de 1987",
+ "sha256Origem": "520b2dc5a29cdf858826f95da7f89cb2178f4099b746f8e15cbd0a28b834dacd",
+ "estruturadoEm": "2026-12-08T06:29:33.961Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Denomina Av. Túlio             de Rose uma via pública.",
+ "preambulo": "Faço saber que a Câmara        Municipal     aprovou         e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Av. Túlio de Rose a via pública conhecida como Av. \"A\", do Loteamento Iguatemi,    Bairro Boa Vista."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As placas denominativas conterão,                         abaixo do nome,os   seguintes dizeres: Jornalista e Esportista."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data de                           sua"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se       as disposições        em contrário. PREFEITURA     MUNICIPAL   DE iRTO   ALEGRE, O:ç.. de julho Wilton Araújo, Secretário Municipal    de Obras          e Viação. publique-se. V'aldir Fraga, Secretário do Governo   Municipal. ! ,                  I ,c:J:!EJ5.F51.8,       X"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.959,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

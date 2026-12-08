@@ -1,0 +1,73 @@
+{
+ "idSapl": 24102,
+ "rotulo": "Lei municipal nº 6.065, de 31 de dezembro de 1987",
+ "sha256Origem": "1ce9cb74edd0786ec87ca0174dd384907b59a91cf461f0117f72d34c58880d63",
+ "estruturadoEm": "2026-12-08T06:29:33.807Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "T''lVC",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "fJLL LEI Nº        CoOcoS- Inclui a classe dos assistentes legislativos nas disposições do artigo 47 da Lei nº 5811, de 08 de dezembro de 1986, e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal                                            aprovou              e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ao elenco dos cargos mencionados no arti go 47 da Lei nº 5811, de 08 de dezembro de 1986, é acrescida    a classe dos assistentes legislativos."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Farão jus, ainda, à gratificação mencionada no \"caput\" os detentores dos cargos dos padrões 12, 13 e 14, quando não convocados para Regime Especial de Trabalho    de Dedicação Exclusiva."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A despesa decorrente                                      da aplicação                     desta Lei correrá       à conta de dotações orçamentárias                                      proprias."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor em 1º de janeiro de [/ .    ... ~       Gabriel Pauli FadeI, _._--.-:>~ ,      Secretário Municipal ..... regi    ./ ~      publique-se. ~        al~~ \" \\    ~cretário     do Governo    Municipal. PUBlICACAO                           REPUBllCACAo                           lU    ..J FOI\\lTE   I      DATA    IPAG   FOI\\ITEI            DATA      IPAG PROCESSO     ... ... ..J   ..J RUBRICA I              I                 I                  I        U51W.fJ7.            x"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.956,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 49
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

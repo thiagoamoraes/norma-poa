@@ -1,0 +1,67 @@
+{
+ "idSapl": 23810,
+ "rotulo": "Lei municipal nº 5.925, de 07 de julho de 1987",
+ "sha256Origem": "ab798cc061a268bf43b541eaaf7d11ceef39fb690d6f5341381c38ab21a437f6",
+ "estruturadoEm": "2026-12-08T06:29:33.951Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "~'-toe: - b+=+ f+      l",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLL        A. t1. l 'f~ LE I   N   º ':5 c:.3.2. 'S Denomina Rua Martim Aranha um logradouro público.",
+ "preambulo": "o PREFEITO MUNICIPAL          DE PORTO ALEGRE. Faço saber que a Câmara               Municipal       aprovou        e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA    MUNICIPAL       DE PORTO ALEGRE,              D4 de julho\n7'refeito.\nWilton Araújo,\n.           Secretário Municipal                 de Obras      e Viação.\nPublique-se.\n8.ldir Fraga,\nSecretário   do Governo Municipal.\n,\nI\n\\. \"I\n!\ni\n,                i\n~.87.4       IX",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Martim Aranha a atual Rua \"10\", localizada no Loteamento Parque Residencial Dona Matilde."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas                   denominativas    conterão, abaixo do nome, os seguintes dizeres:                   Destacado Político     e Desportista Rio-grandense."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de                              sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se        as disposições              em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.94,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

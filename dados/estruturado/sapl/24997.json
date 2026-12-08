@@ -1,0 +1,75 @@
+{
+ "idSapl": 24997,
+ "rotulo": "Lei municipal nº 6.475, de 25 de outubro de 1989",
+ "sha256Origem": "d99d793c95c0715c642658369763599f75d440351cd1fdcc926326aca4e95c38",
+ "estruturadoEm": "2026-12-08T06:29:33.113Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "n'  • ~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "'-I I, ~   \".! • <:AMARA MUNICIPAL       DE POITO ALEGRE Av. Loureiro da Silva, ~.';:\" - Fone! • 28-6055                                PROC. Nº 1779/89 RIO GRANDE DO SUL PLl         NQ       90/89 Altera a Lei n9 4629, de 23 de no vembro de 1979, que dispõe sobre a concessão de reajustes tarifários para os serviços de táxis e táxis-lotação.",
+ "preambulo": "Faço saber, no uso das atribuições que me obriga o §5º, do arte 47, da Lei Orgânica. que a Câmara Municipal manteve e eu promulgo a seguinte Lei: Art.          - Fica acrescido parágrafo ao arte 22 da Lei nº 4629,de 23 de novembro de 1979, com a seguinte redação: comuns e especiais) a~torizados, em caráter provisório, a cobrar o valor referente ã BANDEIR~ DOIS nas 24 horas do dia, inclusive                   sábados, domingos                e feriados, sempre que houver aumentos de combustlveis em lndices iguais ou su periores a 14% (quatorze por cento), até que a Secretaria Mu~1cipa1 dosTr~- portes proceda aos c~lcu10s para atualização das tarifas.\"",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "? - O parágrafo único             do arte 22 da Lei nº 4629, de                 23. 11.79, fica renumerado como §2º."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "~ - Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "--- Revogam- se as di spos ições em contrári o ._''''_ ~, r\" .'.z/ (O   - ' Gabinete da Presidéncia da Câmara~~~'!iC~P8\"r-d~~p-orto Alrre,                         25 de outubro de 1989. Valdir Fraga, Presidente."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.986,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4"
+    }
+   ]
+  }
+ }
+}

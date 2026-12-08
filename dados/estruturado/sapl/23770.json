@@ -1,0 +1,84 @@
+{
+ "idSapl": 23770,
+ "rotulo": "Lei municipal nº 5.902, de 09 de junho de 1987",
+ "sha256Origem": "8f9cc7d7d27c499e68bc979dc5381aa4c653d6cb98cf70995695219a9317b9a8",
+ "estruturadoEm": "2026-12-08T06:29:33.985Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "5902",
+  "ano": "1987",
+  "data": "1987-06-09",
+  "epigrafe": "~ voc>   '2..~ 8::2-   l €b",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": ",,~           ~~ 186                  90 LEI   Nº   59",
+ "ementa": "02.... Altera, restabelece e acrescenta dispositivo~ na Lei nº 5732,   de 31 de dezembro de 1985, e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal        aprovou         e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA   MUNICIPAL   DE PORTO ALEGRE,pq   de     junho\nGabriel Pauli FadeI,\nSecretário Municipal de Administração.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam alterados, na Lei nº 5732, de 31 de ~   dezembro de 1985, os dispositivos abaixo discriminados, que passam a vigorar com a seguinte redação: 1) Art . .!1. 2) Art. 31 e §1º 3) Art. 55 - acrescenta     um parágrafo     que será o         2º passando   o §2º para 3º 4) Art. 67 - restabelece     Q §2º ~     ~            redação 91 -., ~     ..                                                                      2' 6) Art. 98",
+   "blocoDeAlteracao": "\"Art. 11 - As especificações de classe poderão  ser\nalteradas por Decreto no que se refere à descrição analitica das a\ntribuiçõese  lotações.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As despesas     decorrentes da aplicação       des ta Lei correrão à conta das dotaçães     orçamentárias próprias."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogadas as disposições     em contrário,e~ ta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem",
+   "rotulo_nao_confere_com_a_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.266,
+   "blocosDeAlteracao": 7,
+   "lacunas": [
+    {
+     "tamanho": 1316,
+     "amostra": "2Art31e1ºArt31AcadadoisanoscontadosapartirdavigênciadestaLeiserácompletadaaprogr"
+    }
+   ],
+   "naoLocalizados": [
+    "Ficam alterados, na Lei nº 5732, de 31 de ~   dezembro de 1985, os dispositivos "
+   ],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "própriasdocargoArt22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    }
+   ]
+  }
+ }
+}

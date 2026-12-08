@@ -1,0 +1,88 @@
+{
+ "idSapl": 23769,
+ "rotulo": "Lei municipal nº 5.901, de 09 de junho de 1987",
+ "sha256Origem": "9ce6da5adbfb2cc1d288720a7387162033aabf43db5b9fdceb0f66b2186c22fa",
+ "estruturadoEm": "2026-12-08T06:29:33.988Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "~~c,.   ~-'1  [8(,                      88",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~U;       :+cl8b LEI Nº   t5~O~ Autoriza o Muoicipio a alienar imó vel de sua propriedade, com   daçao           - em pagamento, a Juarez Guezzi Fermino, e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal   aprovou        e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA     MUNICIPAL    DE PORTO ALEGRE,   0'\\   de junho   •\nDilma Vana Rousseff Linhares,\nSecretária Municipal da Fazenda.\nique-se.\n;Valdir Fraga,\nSecretário do Governo       Municipal.\nI",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Municipio de Porto Alegre autorizado a vender, independente de licitação, imóvel de sua propried~ de a Juarez Guezzi Fermino, recebendo outro como dação em pagame~ to de parte do preço."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "O imóvel do Municipio, avaliado em    Cz$ •.• 95.928,06 (noventa e cinco mil, novecentos e vinte e oi to cruzados e seis centavos), equivalente a 901,580 OTNs (novecentos e um inteiros, quinhentos e oitenta milésimos de Obrigações do     Tesouro Nacional), tem as seguintes metragens e confrontações: \"Uma FAIXA DE TERRENO, localizada no Bairro Menino Deus, da Cidade de Porto Alegre, com frente para a Av. Érico Veris simo, lado ímpar, voltado para leste, distante 12,43m (doze metro~ e quarenta e três centimetros) da Rua Barão do Triunfo, localizada no quarteirão formado pela Av. Érico Verissimo e Ruas Barão do Triunfo, Gonçalves Dias e Visconde do Herval, com 58, 81m2 de área, medindo a leste, 20,73m (vinte metros e setenta e três     centlmetros) no alinhamento da Av. Érico Verissimo; a oeste, 20,60m (vi~ te metros e sessenta centimetros), limitando-se com imóvel perten cente a Juarez Guezzi Fermino e, ao sul, 3,40m (três metros e qu~ renta centimetros) limitando-se com imóvel que é ou foi de Alfre= do Mathias Wiltgen.\""
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "O imóvel de propriedade de Juarez Guezzi Fer mino, a ser recebido pelo Municipio como parte do pagamento, avaliad.o em Cz$8.238,00 (oito mil, duzentos e trinta e oito cruzados). equivalente a 77,425 OTNs (setenta e sete inteiros,     quatrocentos e vinte e cinco milésimos de Obrigações do Tesouro Nacional), é o seguinte: 077619.ffi.4 x   ~ r.-. . . \"Uma parte de terreno de forma triangular, com 4,62m   de área, com frente para a Rua Barão do Triunfo, lado   ímpar, voltado para o norte, fazendo esquina com a Av. Érico Veríssimo, medindo, ao norte, O~5m (setenta e cinco centímetros), no ~ linhamento da Rua Barão do Triunfo, a leste, 12,40m (doze metros e quarenta centímetros), no alinhamento da Av. Érico Veríssimo e, a oeste 12,43m (doze metros e quarenta e três centímetros), limitan do-se com o restante da área.\" O imóvel acima descrito acha-se localizado no Bair ro Menino Deus, no quarteirão formado pelas Ruas Barão do Triunfo, Visconde do Herval, Gonçalves Dias e Av. Érico Verlssimo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "No ato da assinatura da escritura, o Senhor Juarez Guezzi Fermino recolherá aos cofres municipais a importância de Cz$87.690,06  (oitenta e sete mil, seiscentos e nove~ ta cruzados e seis centavos), equivalente a 824,155 OTNs (oitocentos e vinte e quatro inteiros, cento e cinqüenta e cinco    milésimos de Obrigações do Tesouro Nacional), correspondente à diferença entre os valores dos imóveis e que será corrigida de acordo com a variação dos índices de atualização das Obrigações do     Tesouro Nacional."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se   as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 5,
+   "cobertura": 0.99,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art42"
+    }
+   ]
+  }
+ }
+}

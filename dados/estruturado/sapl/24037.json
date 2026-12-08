@@ -1,0 +1,78 @@
+{
+ "idSapl": 24037,
+ "rotulo": "Lei municipal nº 6.022, de 18 de dezembro de 1987",
+ "sha256Origem": "0553fb4fcee1767596c69abcde37f65b3121c49fe875419c63e7b8599b0f3e2d",
+ "estruturadoEm": "2026-12-08T06:29:33.925Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC.      2318}87",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLE ~, 92}87 '):-16 Altera dispositivos da Lei nº 5732, de 31 de dezembro de 1985, e dá outras providências.",
+ "preambulo": "o PREFEITO MUNICIPAL  DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou          e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA   MUNICIPAL    DE PORTO ALEGRE,   )g   de dezem\nGabriel Pauli FadeI,\nSecretário Municipal     de Administração.\nValdir Fraga,\nSecretário do Governo   Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam alterados na Lei nº 5732, de 31 de dezembro de 1985, os dispositivos abaixo discriminados, que passam a vigorar com a seguinte redação: 1) Art. 17 - inclui item 13 ao inciso          11 13 - Encanador   em cargos da classe de INSTALADOR. 2) Art. 51 - inclui parágrafo        único 3) Art. 76 - altera    a   redação    e inclui      parágrafo I L                                                                             ':J 2·~·,., , I 4) Art. 77 - restabelece   o artigo   com nova redação e inclui   incisos I e 11 5) Art. 78 - restabelece   ~ artigo ~     ~    redação 6) Anexo 11 - altera ~ especificações das classes de cargos de Apontador ~ Operário ~ parte relativa ~ letra    \"a\" ~   condições de trabalho que passam a vigorar ~   ~ seguinte redação: Operário",
+   "blocoDeAlteracao": "\"Parágrafo único - O Professor ou Especialista  em\nEducação que desempenhe suas funções em outros locais que não são\n.os vinculados ac Sistema de Ensino deverá cumprir as normas de tr.§:\nbalho da repartição ou setor em que atue, podendo   ser convocado\npara cumprir Regime Especial de Trabalho de Tempo Integral ou Regime de Dedicação Exclusiva.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As despesas      decorrentes da aplicação     des ta Lei correrão à conta das dotações      orçamentárias próprias."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor na data          de   sua"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se     as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.339,
+   "blocosDeAlteracao": 4,
+   "lacunas": [
+    {
+     "tamanho": 1182,
+     "amostra": "3Art76alteraaredaçãoeincluiparágrafoArt76sãoconsideradasatividadesperigosasaquel"
+    }
+   ],
+   "naoLocalizados": [
+    "Ficam alterados na Lei nº 5732, de 31 de dezembro de 1985, os dispositivos abaix"
+   ],
+   "rotulosDivergentes": []
+  }
+ }
+}

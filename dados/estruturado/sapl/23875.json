@@ -1,0 +1,56 @@
+{
+ "idSapl": 23875,
+ "rotulo": "Lei municipal nº 5.943, de 18 de setembro de 1987",
+ "sha256Origem": "18536890c7b2f4e2bd5c773c94fbc31f59125c84262c02a78bdaa84aedb7e7a8",
+ "estruturadoEm": "2026-12-08T06:29:33.934Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "4\"",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "p =o 149 PREFEITURA MUNICIPAL DE PORTO ALEGRE OC + + S72 t+ PLT US LEI Nº SAND Cria o Gabinete do Vice-Prefeito, cria cargos em Comissão e da outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE Ea 5 À)\nCe. 2\nArt. 3º - Fica o Executivo Municipal autorizado a\nabrir, em qualquer mês do exercício de 1987, com base no que dispõe o $ 1º do art. 43 da Lei Federal nº 4320, de 17 de março de\n1964, os créditos adicionais necessários a instalação e funcionamento do órgão criado por esta Lei.\nArt. 4º - Esta Lei entra em vigor na data de 'sua\npublicação.\nArt. 5º - Revogam-se as disposições em contrário.\nPREFEITURA MUNICIPAL DE PORTO ALEGRE, À 2 de setem\nbro de 1987.\nGabriel Pauli Fadel,\n200 Secretário Municipal de Administração.\nPublique-se.\nValdir Fraga,\nSecretário do Governo Municipal.\n/AAF",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica criado o Gabinete do Vice-Prefeito. na Administração Centralizada do Município, com a finalidade de as sessoria ao Vice-Prefeito."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Ficam criados os seguintes cargos em comissão: QUANT. DENOMINAÇÃO CÓDIGO 02 Assessor para Assuntos Especiais 2.1.2.8 03 Assessor Técnico 2.1.2.7 02 Oficial-de-Gabinete 2.1.2.4 $ 1º - Os cargos integram o quadro de CCs e FGs da Administração Centralizada, nos termos da Lei nº 5732, de 31 de dezembro de 1985. $ 2º - Os cargos serão lotados por Decreto do Prefeito Municipal. DOE ! 21-9-87 10 | | Q247Ox | MUS o"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "fecho_com_texto_demais"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.99,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

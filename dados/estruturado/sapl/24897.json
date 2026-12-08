@@ -1,0 +1,67 @@
+{
+ "idSapl": 24897,
+ "rotulo": "Lei municipal nº 6.434, de 04 de agosto de 1989",
+ "sha256Origem": "d2b6575d058d9ccf1056fa816564f356f401d205341991e868df62251f932c19",
+ "estruturadoEm": "2026-12-08T06:29:33.122Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "LEI Nº        to J.., 3 '-1                                            155",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Altera o artigo 1º da Lei nº 4793, de 31 de outubro     de 1980 e dá outras providências.",
+ "preambulo": "o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a C~mara Municipal aprovou e eu san ciono a seguinte  Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O artigo 1º da Lei nº 4793, de 31 de outubro de 1980, alteradé. pela Lei nº 5341, de 15 de dezembro de 1983, passa   a ter a seguinte redaçio:",
+   "blocoDeAlteracao": "\"Art. 1º - Fica estendida a denominação de táxi-Io\ntação, ou simplesmente lotação, ao veiculo automotor com capacidade de transportar até 21 (vinte e um) passageiros, acomodados      em\nassentos, com tarifa fixada e obedecendo ao itinerário previamente\nestabelecido pelo 6rgio competente do Executivo Municipal de Porto\nAlegre, sem locais definidos de embarque e desembarque, com exceção do central e do terminal.\n§ 1º - O Executivo Municipal definirá. as linhas que\npor sua dist~ncia e/ou n~mero de passageiros, poderio operar     com\ncarros de vinte e um passageiros.\n§ 2º - O Executivo Municipal definirá tarifa diferenciada para os táxis-lotação, conforme sua lotação de lugares.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de     sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se                  as disposições                       em contrário. PREFEITURA      MUNICIPAL                                J., DE PORTO ALEGRE, .;}                                de agosto / Antonio Hohlfeldt, Secretário Municipal                               dos Transportes. :~~. IJ     San      Buchabqui I  cr tário    o Governo Municipal, ~spondendo    . PUBlICACAO                          REPUBlICAÇAo ~ ::: fONTE   I      DATA    \\PAG    fONTEI            DATA      !PAG PROCESSO      Q.   Q.   RUBRICA I               I               I                  I      027422.89.(\":        x"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.975,
+   "blocosDeAlteracao": 1,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 49
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

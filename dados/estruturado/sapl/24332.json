@@ -1,0 +1,96 @@
+{
+ "idSapl": 24332,
+ "rotulo": "Lei municipal nº 6.163, de 22 de julho de 1988",
+ "sha256Origem": "14662ab6a4ed93a6c063e96a88435b77ecfc11053d054ccfe1e034afda056273",
+ "estruturadoEm": "2026-12-08T06:29:33.654Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "195",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "I Dispõe acerca da indenização, pelo Municl pio, do custo de lavagem de veiculo automotor que transportar acidentados,   feridos, enfermos e gestantes, em situação de emergência e no cumprimento de prestação de socorro e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA     MUNICIPAL   DE PORTO ALEGRE,.2~    de julho\nNelson José Fernandes,\nSecretário Munjcipal dos Transportes.\ni tre-se e           blique-se.\ní ~   t.~)   /1r   ill)N\\càldo Noguei ~~à  Gama,\nretário doi overno Mcnicipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Municipio autorizado a indenizar o custo de uma lavagem geral no veiculo automotor, cujalimpezase impuser em decorrência do transporte de acidentados, feridos,    en fermos e gestantes, em situação de emergência e no cumprimento de prestação de sccorro."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Para o cumprimento do disposto no \"caput\" do art. 12, fica o Municipio autorizado a firmar Convênios com pos tos de lavagem de veiculos automotores.                           -"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei deverá ser regulamentada por De ereto pelo Executivo Municipal nc prazo máximo de 30 (trinta) d.ias~"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data   de sua"
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se       as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.97,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art42"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art52"
+    }
+   ]
+  }
+ }
+}

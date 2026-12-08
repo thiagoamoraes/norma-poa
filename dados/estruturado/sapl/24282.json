@@ -1,0 +1,81 @@
+{
+ "idSapl": 24282,
+ "rotulo": "Lei municipal nº 6.131, de 27 de junho de 1988",
+ "sha256Origem": "41b3499c21a4b7348b0a85cb5a1df3d3a70ecfebcd3ed6ea580efb14d055ac8c",
+ "estruturadoEm": "2026-12-08T06:29:33.730Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "120",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Denomina Rua Associação Atlética Trienon um logradouro irregular.",
+ "preambulo": "Faço saber que a Câmara Municipal          aprovou      e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA       MUNICIPAL   DE PORTO ALEGRE,~~        de junho\nJoão Alberto Schaan,\nSecretário Municipal   de Obras e Viação.\nRegistre-se   e publique-se.\n'~/ltl/'\"\nGer              éirtfaGama,\nSec              overno Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada de Rua Associação Atlétl ca Trienon, nos termos da Lei Complementar nº 137/86, o logradouro irregular, atual Rua K, do Balneário Arado Velho."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Abaixo do nome, as placas              conterão a seguinte   expressão: Clube Esportivo do Bairro."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na      data     de sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se   as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.942,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    }
+   ]
+  }
+ }
+}

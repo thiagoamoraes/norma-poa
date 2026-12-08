@@ -1,0 +1,80 @@
+{
+ "idSapl": 24257,
+ "rotulo": "Lei municipal nº 6.122, de 06 de junho de 1988",
+ "sha256Origem": "33e496e982916f49fb1a9bffcb21714d663890a26f22ed67c7b6ebc16e985a05",
+ "estruturadoEm": "2026-12-08T06:29:33.753Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Cria uma função gratificada e dois cargos em comissão e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal         aprovou   e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "É criada uma função gratificada  e dois cargos em comissão, que passam a integrar o Quadro de CCs e FGs da Lei nº 5732, de 31 de dezembro de 1985, como segue: Coordenador                         1.1.2.7 Assessor Técnico                    2.1.2.7 Chefe de Equipe                     1.1.1.5"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A função gratificada e os cargos em comissao   criados   por esta Lei, serão lotados através de Decreto."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As despesas decorrentes da presente                Lei correrão   à conta   das dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data             de     sua"
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se    as    isposições   em contrário. PORTO ALEGRE, O~    de        junho Luiz Alberto da Costa Chaves, Secretário Municipal de Administração. Registre-se   e pu    ique-se. GeralK~~1+a      ~ma. secrttário do GL~erno Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.963,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 18
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

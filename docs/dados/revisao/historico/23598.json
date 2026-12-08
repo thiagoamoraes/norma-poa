@@ -1,0 +1,170 @@
+{
+ "geradoEm": "2026-12-08T06:29:36.349Z",
+ "idSapl": 23598,
+ "rotulo": "Lei municipal nº 5.824, de 22 de dezembro de 1986",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 5824/1986@1986-12-22",
+   "data": "1986-12-22",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 5824/1986@1999-01-05",
+   "data": "1999-01-05",
+   "fonte": {
+    "idSapl": 29721,
+    "rotulo": "Lei municipal nº 8.269, de 05 de janeiro de 1999"
+   },
+   "comandosAplicados": 6
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As instituições financeiras estabelecidas no Município de Porto Alegre abrirão suas portas para   atendimento ao público das 10h às 16h30min de segunda a sexta-feira.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "As instituições financeiras estabelecidas no Municípiode PortoAlegre abrirão suas portas para atendimento ao público das 9h às 17h, de segunda asexta-feira.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 8.269/1999"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "No período estabelecido, deverão funcionar, ininterruptamente, todos ossetores dos bancos os quais o público necessite, como: depósito, retiradade numerário,pagamento de contas de água, luz, telefone, carnês e outros serviços bancários,inclusive os caixas preferenciais destinados ao atendimento de idosos, gestantes eportadores de deficiência física.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.269/1999"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "As agências bancárias que efetuam pagamento de benefícios da PrevidênciaSocial deverão, nos dias de pagamento, abrir suas portas às 8h, para exclusivautilização dos beneficiários do sistema previdenciário, gestantes e deficientes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.269/1999"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-3",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Os estabelecimentos que não cumprirem as determinações desta Leisofrerão,na primeira vez, multa equivalente a 5.000 UFMs (Unidades Financeiras Municipais) e, nocaso de reincidência, seu alvará de funcionamento será cassado em caráterdefinitivo eirrevogável, ressalvadas as penalidades aplicáveis nas hipóteses de descumprimento dajornada de trabalho de seis horas diárias dos trabalhadores bancários.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.269/1999"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua p~",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "As instituições financeiras respeitarão a jornada de trabalho deseis horas da categoria bancária, estabelecida na CLT (Consolidação das Leis doTrabalho), em acordos e convenções coletivas vigentes, cuja fiscalização seráefetuada pelos órgãos competentes.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 8.269/1999"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se        as disposições        em contrário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "A abertura das instituições financeiras fora do horárioatendimento previstos nesta Lei poderá ocorrer somente mediante acordo prévio com osindicato da categoria.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 8.269/1999"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 42460,
+    "rotulo": "Lei Complementar municipal nº 876, de 03 de março de 2020"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "endereço-pai \"art. 9º\" não encontrado — não é possível inserir \"§ 4º do art. 9º\" | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.212, de 31 de janeiro de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11212\",\"ano\":\"2012\",\"chave\":\"l 11212/2012\"}, versão: l 5824/1986) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.212, de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11212\",\"ano\":\"2012\",\"chave\":\"l 11212/2012\"}, versão: l 5824/1986) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 12, de 7 de janeiro de 1975\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"12\",\"ano\":\"1975\",\"chave\":\"lc 12/1975\"}, versão: l 5824/1986) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 554, de 11 de julho de 2006\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"554\",\"ano\":\"2006\",\"chave\":\"lc 554/2006\"}, versão: l 5824/1986) | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | operação \"indeterminado\" não gera alteração na árvore desta lei | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"indeterminado\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-9/par-4",
+    "art-4",
+    "art-6/par-3",
+    "art-29/par-2",
+    "art-1-A"
+   ]
+  }
+ ],
+ "aConferir": []
+}

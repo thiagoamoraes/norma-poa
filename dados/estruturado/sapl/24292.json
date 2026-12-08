@@ -1,0 +1,66 @@
+{
+ "idSapl": 24292,
+ "rotulo": "Lei municipal nº 6.138, de 04 de julho de 1988",
+ "sha256Origem": "e01bf0989548f288b75e5437fe208313ee9750eec94ae5562fab8de4c95f52f8",
+ "estruturadoEm": "2026-12-08T06:29:33.722Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "cZoJ/Jr",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "tJt/ft 127 LEI Nº (Õ~ 3 2 Autoriza o Municlpio a alienar im6vel de sua propriedade  a JORGE FERRE IRA SPORLEDER e dá   outras providências.",
+ "preambulo": "Faço saber que a Câmara Munlcipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA   MUNICIPAL    DE PORTO ALEGRE ,oLt de julho\nDilma Vana Rousseff Linhares,\nSecretária Municipal da Fazenda.\nRegistre-se         e publique-se.\n~                \\,\n}                    \\\n•I r   ,,\\t Jl~ .LIIIli\\.\nGerrdO , Nogueir I V1oa'üama,\nSec etario do l1verno Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Municlpio de Porto Alegre autorl zado a proceder venda, independente de licitação, a JORGE FERREIRA SPORLEDER, pelo preço de Cz$ 363.401,63 (trezentos e sessenta e três mil, quatrocentos e um cruzados e sessenta e três centavos), do imóvel de sua propriedade, localizado no Bairro Menino Deus,no quarteirão formado pela Rua Baroneza do Gravatal e Avenidas Ganzo, Praia de Belas e Bastian, a seguir descrito: Um terreno situado no Bairro Menino Deus da Cidade de Porto Alegre, com frente para a Avenida Bastian, lado impar. voltado para o norte. fazendo esquina com a Rua Baroneza do Grav~ tal e localizado no quarteirão delimitado pela rua e avenida acima referidas e mais as Avenidas Praia de Belas e Ganzo,    medindo, ao norte, 6,45m (seis metros e quarenta e cinco centlmetros),     no alinhamento da Av. Bastian; ao leste, 38,77m (trinta e oito     metros e setenta e sete centlmetros), no alinhamento da Rua Baroneza do Gravatai; ao sul, 5,46m (cinco metros e quarenta e seis ce~ timetros), dividindo-se com o im6vel que é ou foi de Antonio Fra~ cisco de Castro; e, finalmente, ao oeste, mede 38,85m (trinta      e oito metros e oitenta e cinco centimetros), com imóvel    que é de Jorge Ferreira Sporleder."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O valor mencionado no artigo 1º   desta Lei será recolhido aos cofres públicos do Municlpio, em moeda co~ rente nacional, por ocasião da assinatura da escritura de compra e venda, devidamente corrigido com base na variação dos    indices das Letras do Banco Central (LBC) ou sucedâneo que for aplicável 128 i ....."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se         as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.987,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    }
+   ]
+  }
+ }
+}

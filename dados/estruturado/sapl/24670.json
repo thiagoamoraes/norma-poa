@@ -1,0 +1,96 @@
+{
+ "idSapl": 24670,
+ "rotulo": "Lei municipal nº 6.323, de 30 de dezembro de 1988",
+ "sha256Origem": "968e77580471dc799b9c51a37e3fc48c3590f4914c90f6097266680a6299743c",
+ "estruturadoEm": "2026-12-08T06:29:33.183Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PRESEITURA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "cabecalhoTexto": "LEI Nº 6325",
+ "ementa": "stabelece criterios para a conservacao de elementos nas fachadas dos predios.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. a ' “Faço saber que a Cama ira Municipal aprovou e eu san 7 . ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Compete aos proprietarios dos predios a manutenção e conservação dos elementos construtivos e/ou epostos as fechadas dos mesmos. Art. eº —- Os responsaveis, nas pessoas dos síndicos ou proprietários, pelos prédios que possuam merquises projetadas sobre logradouros públi COS, deverão apresentar 2 Secretaria Municipal de Obras e viação, laudo de estabili dade estrui tural das mes mas. $ 1º - O referido laudo devera ser efetuado necessariamente, com prova de carga, quande : a) apresentar fissuras ou deformações aparentes; b) apresentar manchas de infiltração de agua; c) possuir elemen tos de sobrecarga apostos sobre a estrutura, tais como: painéis publicitários, luminosos e outros; d) apresentar qualquer outra anomalia. . 8 2º —- Ag Cartas de Habitação somente serão forne- cides aos predios que possuam marquises mediante apresentação de teudo nos termos da Lei. ,"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Os laudos de estabilidade estrutural de- verao ser atualizados em perí odos de 3 (três) anos."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "'O nao cumprimento das disposições nesta 50 (cinguentajCiNs Lei implicara em aplicação de multa no valor de Municipal de Obras e interdição do predio a criterio da Secretaria e Viação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua pu blicação. R / | j f À / A fi if ty É fd A! É DOE 30-12-B8 3% C5/372.88.4x BErs a, | 2."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se as disposições em contrário. / - PREFEITURA MUNI 21 PAL DE RTO ALEGRE, 320 de dezembro de 1988. f Ad a [o feitor João Alberto Schaan, Secretário Municipal de Obras e Viação. jue-se. a Registre-se e publ ERA À e Lama Gera do\"NoguéiiS. h8Gama, a do Goyerno Municipal. [o | /EFC"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art5º"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art6º"
+    }
+   ]
+  }
+ }
+}

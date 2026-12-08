@@ -1,0 +1,67 @@
+{
+ "idSapl": 23806,
+ "rotulo": "Lei municipal nº 5.921, de 07 de julho de 1987",
+ "sha256Origem": "5ebe04c2a32bb9ae1d419593c80cdfebc6cdd7b5ee6c3d99c7c93bbc1ac5af08",
+ "estruturadoEm": "2026-12-08T06:29:33.956Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "f Lc~·",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "fLL LEI Nº   Sc;.:t A Denomina Rua Israel         Starosta uma via pública.",
+ "preambulo": "Faço saber que a Câmara Municipal                aprovou     e eu san ciono    a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Israel Starosta                                 a atual Rua \"M\", localizada no Loteamento Vila Nova Restinga                                 (4ª U.V.)."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominati vas conterão, abaixo    do nome, os seguintes dizeres: Llder da Comunidade    Judai-"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se          as disposições         em contrário. PREFEITURA   MUNICIPAL        DE 'pORTO ALEGRE, o:f-          de julho /'       .',I if!f!~'              es, Wilton Araújo, _ .. ,~- --'-\"\\   Secretário Municipal             de Obras     e Viação. '''p~blique-se• I                                I I 1   :   I\"\"   1            a?2942.B7.4   kI"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.94,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

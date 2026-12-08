@@ -1,0 +1,69 @@
+{
+ "idSapl": 24291,
+ "rotulo": "Lei municipal nº 6.137, de 04 de julho de 1988",
+ "sha256Origem": "b8f0c93bfad64f119514a23e773d59d31be644d3069f308058028619f898260b",
+ "estruturadoEm": "2026-12-08T06:29:33.724Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "pot det",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLl, 1/8) 126 PREFEITURA MUNICIPAL DE PORTO ALEGRE LEI Nº GADT Denomina Rua Pedro Raupp um logradouro público.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE,OU de julho\nde 1988.\nrefeit\nJoão Alberto Schaan,\nSecretário Municipal de Obras e Viação.\nRegistre-se e publique-se.\n31\nNA Cm d) ;\nGeraido Noguei a dA Yeama,\nPesgetário do Governo Municipal.\n, Pá\nV\n/KO o do CP66R2.88.5 X",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Pedro Raupp a atual Trav. “\"D\", localizada no Bairro Jardim Itu-Sabará."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterao, abaixo do nome, os seguintes dizeres: Benfeitor do 4º Distri to."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.945,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

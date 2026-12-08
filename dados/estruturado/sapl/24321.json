@@ -1,0 +1,63 @@
+{
+ "idSapl": 24321,
+ "rotulo": "Lei municipal nº 6.154, de 15 de julho de 1988",
+ "sha256Origem": "1d9b0ceffd740a224ae7199badfa939f1713de11da64d64708464a70b2e62309",
+ "estruturadoEm": "2026-12-08T06:29:33.671Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "r;~.rg69/!J",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "P/J.- 5V/fJ                    181 LEI Nº ~A   S4 Denomina Rua Joaquim Américo               Magadan um logradouro público.",
+ "preambulo": "Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei: Art. lº - Fica denominada Rua Joaquim Américo Maga dan a atual Rua \"C-F\" (0680), local izada no Loteamento Caste 10 Bran co, Bairro Dona Teodora. Parágrafo único - As placas denominativas conterão, abaixo do nome, os seguinte dizeres: Fotógrafo e Jornalista.",
+ "fecho": "PREFEITURA   MUNICIPAL   DE PORTO ALEGRE, AS         de ,julho\nJoão Alberto Schaan,\nSecretário Municipal   de Obras e Viação.\nRe istre-se       e publique-se.\ní, _'\")   ~   IV   J).-v-Ger~ldo Nogue' ~âa   Gama,\nsetretário do Governo Municipal.\nI\n;a:B574.éE. 5    x",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta Lei entra em vigor na data             de       sua"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se     as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.972,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

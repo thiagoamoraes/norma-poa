@@ -1,0 +1,106 @@
+{
+ "idSapl": 23703,
+ "rotulo": "Lei municipal nº 5.882, de 20 de fevereiro de 1987",
+ "sha256Origem": "95e2f7fff794ad427f726aaf9205458743e82c5d312457297cc968d7aae5b157",
+ "estruturadoEm": "2026-12-08T06:29:34.035Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "r-I",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "cabecalhoTexto": "LEI              Nº             5",
+ "ementa": "~~z Autoriza o Executivo Municipal a contratar operações de crédito junto à Caixa Econômica Federal e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal                                                                                                       aprovou   e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA     MUNICIPAL                   DE PORTO ALEGRE,   20 de      feve-\n/'\n//\n, I\n/   I            1'1\n/\n/ / /\",. IlI; /'\nJ\n1/ (,/ /1, ,-\n/>/\n.\n/i\nI.'\n?/     (    \"\n\"Aro~t Cér~~es,\nPtrefeitq.\nNewton Paulo Baggio,\nSecretário do Planejamento                          Municipal.\nRegistr~.-)e e. publiqu~-se .\n,,..'\n....   -/~\n••••\n~.;;,\nI\n./') /\n\"'-.._.   __\n/\n• ..' Valdir Fraga,\nSecretário do Governo                               Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado   a contratar operações de crédito com a Caixa Econômica Federal   até o limite de Cz$ 613.500.000,00  (seiscentos e treze milhões e quinhentos mil cruzados), equivalendo nesta data a 5.765.977,44 Obri gações do Tesouro Nacional."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O montante em cruzados autorizado por este artigo poderá ser atualizado pelo Executivo, tendo c~ mo base os valores das Obrigações do Tesouro Nacional, à época da assinatura dos respectivos contratos de empréstimos~"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As operações de crédito autorizadas  por esta Lei, serão contratadas dentro das condições de prazos, carên cias, juros e demais encargos vigentes à época da efetivação   do~ contratos."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica também o Executivo Municipal autorl zado a oferecer em garantia para as operações de crédito mencion~ das, aquelas que os agentes financeiros solicitarem, até o limite do valor dos empréstimos e de seus encargos e acessbrios, bem como a atender a todas as obrigações decorrentes das operações,   na época em que forem solicitadas."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Para aplicação dos recursos que vierem a ser contratados em função desta Lei, acrescidos da contrapartida do Município, bem como para atender as obrigações junto aos agentes financeiros que impliquem utilização de dotações   orçamentárias, fica ainda o Executivo autorizado a abrir, em qualquer época, os créditos adicionais necessários e, ainda, fazer constar do tações nos orçamentos subseqüentes. f L_ r .1.• P\" ~1'H'~' . ~J!1.il/!   ·1Ul •tiJI~j ,~a,,·, .,.,1.4   ••        P'~ ~j$ P I ~.~;;~~,'~~~ * ,   _ R..,       _-\"t..                 .,\",~ ••·-. •••.•• '\"\"\"\"'~••',M\"~'.;.I<l' ~:~;l\\,            ;,' .':·.~.'v, ~.,';:t:S•• t,,· .';,:';i'i,,;;.,it~: .'*~ ••••••• • 52"
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "o produto das operações de crédito   aqui previstas será empregado exclusivamente em despesas de capital,d~ vendo ter prévia aprovação da Câmara."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Os Orçamentos Plurianuais de Investimento, no período abrangido pelas operações aqui propostas, conterão as modificações oriundas desta Lei."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "Revogam-se                       as disposições    em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 7,
+   "dispositivos": 8,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art42"
+    },
+    {
+     "rotulo": "Art. 7º",
+     "naOrigem": "Art8º"
+    }
+   ]
+  }
+ }
+}

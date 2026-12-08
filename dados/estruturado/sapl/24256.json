@@ -1,0 +1,70 @@
+{
+ "idSapl": 24256,
+ "rotulo": "Lei municipal nº 6.121, de 06 de junho de 1988",
+ "sha256Origem": "76ddb204436c90556f4dfbd7ce7dab50fc17d8ab5dfacd3939c714d63a6414d3",
+ "estruturadoEm": "2026-12-08T06:29:33.755Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Poe FI. df",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE ML VITRAS 102 LEI Nº GAZA Denomina Rua Lenea Gaelzer um logradouro público.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Lenea Gaelzer a atual rua sem denominação, no Loteamento Parque Industrial."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterao, abaixo do nome, os seguintes dizeres: Emérita Professora."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL D) PORTO ALEGRE, OG de junho de 1988. Prefeito. João Alberto Schaan, Secretário Municipal de Obras e Viação. Regigtre-se e blique-se. Secnétario d Governo Municipal. Geraldo ad AV US cama, Do RR - CQI.BB.1 x"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.942,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

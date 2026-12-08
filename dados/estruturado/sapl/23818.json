@@ -1,0 +1,63 @@
+{
+ "idSapl": 23818,
+ "rotulo": "Lei municipal nº 5.929, de 08 de julho de 1987",
+ "sha256Origem": "8f16d1691ee923318f6e731dc8dbc0399e96e1f9a6cde50c60676b3d6a296d07",
+ "estruturadoEm": "2026-12-08T06:29:33.946Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "!",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "i 499 1%o PREFEITURA MUNICIPAL DE PORTO ALEGRE Pros - “463 | 8 > ' PL NL = LEI Nº 5345 Declara de utilidade pública a FUNDAÇÃO IRMÃO JOSÉ OTÃO.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica declarada de utilidade pública, nos termos da Lei nº 2926, de 12 de julho de 1966, a FUNDAÇÃO IRMÃO JO SÉ OTÃO, sociedade civil com sede e foro nesta Capital."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação. o"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL D ORTO ALEGRE, O É de julho de 1987. o; VA ares, refeito. . q Neuza Canabarro, ei \" Secretária Municipal de Educação e Cultura. Valdit Fraga, Secretário do Governo Municipal. PUBUCAÇÃO | pe o [Fonte DATA pat PONTE gema Jem) DÊ e"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.975,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "idSapl": 23832,
+ "rotulo": "Lei municipal nº 5.935, de 22 de julho de 1987",
+ "sha256Origem": "88cb9b3760fe6f520761d7973b5664a758856553455dad006eb3809186e80dfe",
+ "estruturadoEm": "2026-12-08T06:29:33.941Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE Po c- 1166 | 8% LO",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "QLL 33 [87 LeINº SIA 3G Altera o artigo 1º da Lei nº 4255, de 30 de dezembro de 1976, e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 2.2. de julho\nde 1987.\nNereu D'Ávila,\nDee Secretario Municipal da Industria e Comercio.\nValdir Fraga,\nSecretário do Governo Municipal. |\nIR + o\n/E sB , “PURLICACAO — “nreum MCAÇÃO\nFONTE of ORA p et DA “ AG\n024158.87.9 | | ]",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O artigo 1º da Lei nº 4255, de 30 de dezembro de 1976, passa a vigorar com a seguinte redaçao:",
+   "blocoDeAlteracao": "\"Art. 1º - Fica o Município autorizado a conceder\naté, no máximo, 62 (sessenta e duas) licenças para o exercício do\ncomércio ambulante no Centro da Cidade, perímetro compreendido en\ntre as Ruas Dr. Flores, Riachuelo, Caldas Júnior e Av. Maua\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua pu blicação. |"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.925,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

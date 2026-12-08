@@ -1,0 +1,137 @@
+{
+ "idSapl": 22852,
+ "rotulo": "Lei municipal nº 5.474, de 20 de novembro de 1984",
+ "sha256Origem": "9ec026bf636a64279e57202f96853699b8ad859926d3bebee06f1a35cc50c7ec",
+ "estruturadoEm": "2026-12-08T06:29:34.442Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": ",~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": ", I O O;,1 i' , \\1\"'   A   r\"....\" ,,~- \"I .' Proa.n'        2105/8-4 r-                                                              PLL     n       11~~ I                                                                         '       ;. Concede reajuste de vencimentos aos Funcionários da Câmara Muni cipal de Porto Alegre e dá ou= tras provid~ncias.",
+ "preambulo": "o PREFEITO   MUNICIPAL       DE PORTO ALEGRE. Faço saber que a Câmara           Municipal   aprovou        e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "são reajustados os valores básicos dos pa drões de vencimentos do Quadro Único de Funcionários da Câmara                       Mu nicipal, de acordo com os respectivos percentuais,   compreendidos nos intervalos constantes da tabela abaixo, para vigorar no perío do de 19 de novembro de 1984 a 30 de abril de 1985.                - 120.000                                 80,0 120.000                     146.000                                 78,0 146.000                     180.000                                 75,0 180.000                                                             72,0"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Ficam acrescidos dos percentuais  indicados, calculados sobre os valores vigentes em 31 de outubro de 1984, os padrões de vencimentos do Quadro de Cargos em Comissão   e Funções Gratificadas da Câmara Municipal, para vigorar no período a que se refere o artigo anterior: FAIXA   DE VALORES   EM CR$                                   PERCENTUAIS MAIS DE                         AT~                                 ( %) CC    180.000                            -                                72,0 -                         103.000                                75,0 FG    103.000                      206.000                                72,0 206.000                            -                                70,0"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "são acrescidos de 72% (setenta e dois por I   cento) , calculados sobre os valores vigentes em 31 de outubro de 1984, para vigorar no período a que se refere o artigo 19    desta Lei:"
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "a parcela autônoma dos Auditores,       instituída pela Lei Municipal         n9 3.563, de 19.11.1971; 11 -     a retribuição   pecuniária   dos Assessores   Parla-"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "A verba de representação do cargo em comissão de Diretor-Geral tem o valor de 75% (setenta e cinco   por cento) do respectivo vencimento, para vigorar no período a que se refere o artigo 19 desta Lei."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "As frações de Cr$ 10,00 (dez cruzeiros), decorrentes da aplicação dos percentuais referidos nesta Lei, serão arredondadas para a dezena de cruzeiros imediatamente     superior."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Os proventos dos inativos serão                 revisados com base nos reajustamentos concedidos por esta Lei."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "As despesas decorrentes da aplicação            des ta Lei correrão     à conta de dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "texto": "Fica o Executivo autorizado a abrir                  os créditos suplementares necessários para cobertura das despesas                g~ radas por esta Lei."
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "texto": "Esta Lei entra em vigor na data  de   sua publicação,   retroagindo seus efeitos a contar de 19 de   novembro de 1984. João--Ãntônio Dib, Prefeito. Valter Luiz de Lemos, Secretário Municipal de Administração. Registre-se   e    ublique-se."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 9,
+   "dispositivos": 10,
+   "cobertura": 0.975,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 5,
+    "ate": 51
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art49"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art59"
+    }
+   ]
+  }
+ }
+}

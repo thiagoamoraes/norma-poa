@@ -1,0 +1,70 @@
+{
+ "idSapl": 23807,
+ "rotulo": "Lei municipal nº 5.922, de 07 de julho de 1987",
+ "sha256Origem": "e7dc0be2314e391d6f862eb2a8736643ea0ca45fdf36f6cf934a072c8a0f495f",
+ "estruturadoEm": "2026-12-08T06:29:33.954Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Ae",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE Poe. 892189 4+4b PUL 22/85 LEI Nº BH L22 Denomina Rua Bernardo Tchernin um logradouro público.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei: atual Rua \"Nº\", abaixo do nome, Israelita. blicação. de 1987. Qldir Fraga, /EFC",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Bernardo Tchernin a localizada na Vila Nova Restinga (42 U.V.)."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterao, os seguintes dizeres: Diretor do Programa a Hora"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua pu"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL Vo ALEGRE ,Of de julho / Wilton Araújo, Te » Secretário Municipal de Obras e Viação. 2” publique-se. Tm Secretário do Governo Municipal. CAE"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.949,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

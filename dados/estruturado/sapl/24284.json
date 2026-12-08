@@ -1,0 +1,70 @@
+{
+ "idSapl": 24284,
+ "rotulo": "Lei municipal nº 6.133, de 27 de junho de 1988",
+ "sha256Origem": "e766d09973b64d28703f63092af9c9ab49e297d35754ea0fab11506c4d3656aa",
+ "estruturadoEm": "2026-12-08T06:29:33.728Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "-P-...oc. 5~oI8i'             122",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~l~          l~ \\89 Denomina Praça da União um logractouro público.",
+ "preambulo": "Faço saber que a Câmara Municipal                              aprovou    e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA   MUNICIPAL      DE PORTO ALEGRE,;2.';f                   de junho\nJoão Alberto Schaan,\nSecretário Municipal                     de Obras e Viação.\nRegistre-se    e publique-se.\nIA    \\1p/ltl\nGera do ~ogueir\nt\n~Gama,\nSec ~tário do Ebverno Municipal.\n,,,,.,,,,,,\n1\";\"-' ;\";;-;;1      ' ' I' l'~.ao.2\\,iX·..\n\\)A'f,   __    ~\"n   =",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Praça da União   a praça sem nome localizada entre as Ruas Marcirio da Silva Barbosa,  Júlio Dias de Souza e a divisa do Loteamento Vila Urubatan."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas                 denominativas            conterão apenas    o nome:    \"Praça da União\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se        as disposições                  em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.933,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Parágrafounico"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

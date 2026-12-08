@@ -1,0 +1,119 @@
+{
+ "idSapl": 25379,
+ "rotulo": "Lei municipal nº 6.619, de 19 de junho de 1990",
+ "sha256Origem": "a29c1ae902e1242ccf3f8f3a35b39237c058e4ae3454796a2c6535b51f593415",
+ "estruturadoEm": "2026-12-08T06:29:32.963Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6619",
+  "ano": "1990",
+  "data": "1990-07-19",
+  "epigrafe": "LEI Nº 6619, de 19 de julho de 1990.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Institui como evento oficial doMunicípio dePorto Alegre o Carnaval de Rua e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 19 de junho de 1990.\nOlívio Dutra,\nPrefeito.\nJorge Santos Buchabqui,\nSecretário Municipal de Administração.\nRegistre-se e publique-se.\nJorge Santos Buchabqui,\nSecretário do Governo Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "o Carnaval de Rua de Porto Alegre com todas as suas manifestaçõestradicionais, passa a ser considerado evento oficial do Município, com administração,execução e comercialização pelo Poder Público e Associação de EntidadesCarnavalescas, sob orientação do Conselho Popular do Carnaval."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Empresa pública municipal ou de economia mista sob ocontroleacionário deste Município constitui exceção à regra estabelecida neste artigo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Na organização e execução do Carnaval de Rua de Porto Alegre,observadas e mantidas, tanto quanto possível, as normas e os programas desua tradição."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Os desfiles de agremiações carnavalescas serão realizados emlogradourospúblicos deste Município, com as condições de infra-estrutura e ornamentaçãocolocadas à disposição pelo Executivo Municipal."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "VETADO.",
+   "vetado": true
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "VETADO.",
+   "vetado": true
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "VETADO.",
+   "vetado": true
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "O Executivo Municipal está autorizado a fazer as devidas previsõesorçamentárias anuais para atender ao disposto na presente Lei."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "O Executivo Municipal regulamentará, num prazo de sessenta (60) dias, apresente Lei."
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "data_diverge_do_catalogo"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 9,
+   "dispositivos": 11,
+   "cobertura": 0.929,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

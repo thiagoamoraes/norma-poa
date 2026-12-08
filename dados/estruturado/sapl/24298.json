@@ -1,0 +1,96 @@
+{
+ "idSapl": 24298,
+ "rotulo": "Lei municipal nº 6.140, de 06 de julho de 1988",
+ "sha256Origem": "3bfb1a548e7830bf712938942690e57cf8f7ef5baf69e576048b27508723ea64",
+ "estruturadoEm": "2026-12-08T06:29:33.717Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "~fLOC,. J::>\\~~1",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "?U~ ~~t8     1-        133 6A40 Estabelece a isenção do pagamento das tarifas de Transporte Coletivo do Municipio de Porto Alegre a todos os ex-combatentes da Segunda Guerra Mundial e dá outras pr2 vidências.",
+ "preambulo": "Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei: Art.,aº - Ficam isentos do p~gamento das   tarifas do transporte coletivo por ônibus, no Municipio de Porto     Alegre, todos os ex-combatentes da Segunda Guerra Mundial - da Marinha, Exérci to, Aeronáutica e Marinha Mercante, com residência   em Porto Alegre.",
+ "fecho": "PREFEITURA   MUNICIPAL   DE PORTO ALEGRE, O,\" de julho\nNelson Jos~ Fernandes,\nSecretário Municipal dos Transportes.\ncffi~Juri   J~ama,\ntário do    overno Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Para fazer jus ao beneficio, as pessoas que se enquadram no artigo 1º deverão comprovar sua condição       de ex-combatente mediante certidão emitida pelo órgão competente."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Municipio, através da Secretaria Muni cipal dos Transportes (SMT), confeccionará e distribuirá gratuit~ mente aos beneficiários, através de setor próprio, carteiras     de identificação, a exemplo das carteiras usadas pelas pessoas de mais de sessenta anos, conforme regulamenta a Lei nº 5624, de 18 de se tembro de 1985."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "A Secretaria Municipal dos Transportes terá o prazo de 30 (trinta) dias a contar do requerimento     para confeccionar as carteiras e entregá-Ias aos requerentes que pree~ cherem os requisitos da presente Lei. 13~"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "o Executivo Municipal regulamentará          a presente Lei no prazo de 60 (sessenta) dias a contar da data          de sua publicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se     as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.976,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art5º"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art7º"
+    }
+   ]
+  }
+ }
+}

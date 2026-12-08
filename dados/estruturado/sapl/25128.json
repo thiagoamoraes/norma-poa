@@ -1,0 +1,74 @@
+{
+ "idSapl": 25128,
+ "rotulo": "Lei municipal nº 6.547, de 27 de dezembro de 1989",
+ "sha256Origem": "b21eb1b77cf2f5bc14cb9cf02c0d4ef700dc119e5316079ed5095a863006d9c5",
+ "estruturadoEm": "2026-12-08T06:29:32.996Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "'1~ROC.       <b~ef~Y",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": ")/L. 6 SS/cP/ Concede contribuição à FUII dação de Educação Social; Comunitária, e dá   outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal aprovou e eu san cie_,noa seguinte Lei:",
+ "fecho": "PREFEITURA    MUNIC IPAL DE PORTO ALEGRE, 02 t- de de Zçlll\nClóvis llgenfritz da Silva,\nSecretário do Plan~jamento Municipal.\nRegistre-se   e publique-se.\n'!',H'SO  Gt~nro~\nSecretário do Qoverno Municipal,\n, re:::; 1.0 llde\nndo .\nI\nI\nI\n-_   -\n~o\"'.o    <'~\n1m.89.8 X",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado    a d,u' eon tribui ção, no, valor de NC z$ 53.500.000,00 (cinqüenta e tr0s e quinhentos mil cruzados novos), à Fundação de Educação So lIlilhõe,,: eial t; Comunitária, destinada a atender despesas de manutençâo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Orçamento Municipal consignará em 1990, dotaçao necessária à execução desta Lei. Esta Lei entrará em vigor em 1º de jane!"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se   as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.966,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art42"
+    }
+   ]
+  }
+ }
+}

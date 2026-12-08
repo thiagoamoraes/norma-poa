@@ -1,0 +1,68 @@
+{
+ "idSapl": 25566,
+ "rotulo": "Lei municipal nº 6.688, de 15 de outubro de 1990",
+ "sha256Origem": "7c32be06ed67135b1dc77182477d4e35ddd612ab85aaf8cd79465e32fc1a24e8",
+ "estruturadoEm": "2026-12-08T06:29:32.930Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6688",
+  "ano": "1990",
+  "data": "1990-10-15",
+  "epigrafe": "LEI N° 6688",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Parque Alemanha um logradouro Irregular.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara aprovou e eu sanciono a seguinte lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 15 de outubro de 1990.\nOlívio Dutra\nPrefeito\nNewton Burmeister,\nSecretário Municipal de Obras e Viação.\nRegistre-se e publique-se.\nHélio Corbellini,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Parque Alemanha o atual Parque sem nome (logradouroirregular), localizado entre as Ruas “B” e “C” e Antônio Carlos Berta e limitenorte do Loteamento Iguatemi, nos Bairros Boa Vista e Passo da Areia, emconformidade com a Lei Complementar n° 137, de 22-07-86."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres:Homenagem à Colônia Alemã."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.952,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

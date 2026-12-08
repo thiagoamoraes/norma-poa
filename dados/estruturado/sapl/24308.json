@@ -1,0 +1,67 @@
+{
+ "idSapl": 24308,
+ "rotulo": "Lei municipal nº 6.146, de 11 de julho de 1988",
+ "sha256Origem": "dffa4558d124e511b91ec11c94a7a61c6e37f3f88c475e3591eef9e08e4640aa",
+ "estruturadoEm": "2026-12-08T06:29:33.707Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "fll1toe",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLL 1~2 Denomina Rua Breno Martins            um logradouro público.",
+ "preambulo": "Faço saber que a Câmara Municipal                      aprovou         e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA          MUNICIPAL        DE PORTO ALEGRE,       ~l    de julho\nJoão Alberto Schaan,\nSecretário Municipal                 de Obras e Viação.\nRegistre-se      e publique-se .\n.'\" J ,,1 11..- ~-A~_\nGer lao No~ueir~vaa uama,\nsev:etário do Governo Municipal.\n~\nI'   ,\",'   .'\n!,,1 ,',\n\\,\nI'                                I\n'CQ7887.ffi.O    x",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Breno Martins a atual Rua \"B\", localizada no Loteamento Ipanema Imperial Parque."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas   conte- - rao, abaixo do nome, os seguintes dizeres: Comerciante, Desporti~ ta e Lider Comunitário."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data   de sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se                 as disposições       em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.936,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

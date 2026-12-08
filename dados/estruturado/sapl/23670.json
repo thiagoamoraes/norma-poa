@@ -1,0 +1,62 @@
+{
+ "idSapl": 23670,
+ "rotulo": "Lei municipal nº 5.868, de 26 de janeiro de 1987",
+ "sha256Origem": "554e8b5fc95b46b3d87e493095d4652b899686b39949637c68109f4b97aec6a5",
+ "estruturadoEm": "2026-12-08T06:29:34.192Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Pn,~k",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "cabecalhoTexto": "PREFEITURA MUNICIPAL    DE PORTO ALEGRE 28 LEI    Nº   56",
+ "ementa": "b ~ Autoriza o Município a alienar imóvel de sua propriedade a DANUNCIO FIDELIS NARDIN e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara          Municipal   aprovou e eu sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Município de Porto Alegre autorizado a proceder venda, independente de licitaç~o, a Danuncio Fid~ lis Nardin, pelo preço de Cz$ 122.531,56 (cento e vinte e dois mil, quinhentos e trinta e um cruzados e cinqüenta e seis centavos), do imóvel de sua propriedade, localizado no Bairro Menino Deus,     no quarteir~o formado   pelas Ruas Marcílio Dias, Baroneza do Gravataí, Múcio Teixeira e Av. Bastian, a seguir descrito: Parte de um terreno, situado no Bairro Menino Deus, da Cidade de Porto Alegre, com frente para a Rua Marcílio    Dias, lado ímpar, voltado para o norte, fazendo esquina com a Rua Baroneza do Gravataí, com 208,224m2 de área, medindo, ao norte, 3,76m (três metros e setenta e seis centímetros) no alinhamento da Rua Marcilio Dias; ao sul, mede 2,00m (dois metros) limitando-se   com imóvel de quem de direito; a oeste, mede 72,70m (setenta edoism~ tros e setenta centímetros) no alinhamento da Rua Baroneza do Gra vatai; a leste, mede 72,30m (setenta e dois metros e trinta centI metros), limitando-se com imóvel que é ou foi de Danuncio Fidelis Nardin."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O valor mencionado no art. 1º desta Lei será recolhido aos cofres públicos do Município, em moeda corren-te nacional, por ocasi~o da assinatura da escritura de compra    e venda, devidamente corrigido com base na variaç~o dos índices   de atualizaç~o das Obrigações do Tesouro Nacional-OTNs."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Os valores poder~o ser alterados quando, na ocasiio da assinatura de escritura, houver   alteraçio das avaliações dos imóveis envolvidos na transaçio, além da corre ,ç~o dos indices de atualizaçio ou modificações do 1Q PDDU. i :cm:B1.2II·0X, 29 PORTO ALEGRE,~6     de janei- \\), Dilma Vana Rousseff Linhares, '1 Secretária Municipal da Fazenda. RegiS;~§L-}~'3_bliqUe-Se . .,.-- ---   . /\"/ //_~-   .- ~   Valdir Fraga, Secretário do Governo Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.983,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

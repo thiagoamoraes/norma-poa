@@ -1,0 +1,79 @@
+{
+ "idSapl": 23437,
+ "rotulo": "Lei municipal nº 5.766, de 11 de julho de 1986",
+ "sha256Origem": "68e8ca33df283a5d8839cd9be6ea757bdcc88c36df43b219f6f4a63706fb5df7",
+ "estruturadoEm": "2026-12-08T06:29:34.332Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Proc.n9 1496/86",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLE n9    17/86 Altera a Lei nº 4162, de 17 de setembro de 1976, que autoriza o funcionamento  do Serviço  de Tele-Rádio-Táxi.",
+ "preambulo": "Faço saber      que a Câmara   Municipal      aprovou   e eu san ciono   a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O parágrafo único do artigo 2º da Lei nº 4162,   de 17 de setembro de 1976, passa a ter a seguinte redação:"
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A tarifa para este serviço será, quando estiver atendendo chamada tele-rádio-táxi,   a mesma dos ser viços convencionais   de táxi, sendo seu preço final acrescido   do valor de 50% (cinqüenta por cento) da bandeirada.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta   Lei entra   em vigor    na data de    sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário, em especial os parágrafos 32, 52 e 72 do arte 1º da Lei nº   4162, de 17 de setembro de 1976. -----.. Marcos , Ledermann, ::J -secretariO Municipal -:e~iqUe-se. ldir, Fraga~. Secretario do Governo         Municipal. L"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem",
+   "alteracao_sem_aspas_nao_delimitada"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.938,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    }
+   ]
+  }
+ }
+}

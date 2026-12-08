@@ -1,0 +1,70 @@
+{
+ "idSapl": 24077,
+ "rotulo": "Lei municipal nº 6.054, de 28 de dezembro de 1987",
+ "sha256Origem": "cd6804335da56c30f1745d2e7a94ddf3591a9083be49ab261dca330e16e3b408",
+ "estruturadoEm": "2026-12-08T06:29:33.820Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC rss port",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE PLE hd R3/8 7 - ter ne bod4 Concede contribuição a Associação dos Servidores da Secretaria Muni cipal de Saúde e Serviço Social, e dã outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado a dar contribuição no valor de Cz$ 16.000,00 (dezesseis mil cruzados) à Associação dos Servidores da Secretaria Municipal de Saúde e Serviço Social, destinada a atender despesas de manutenção."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Orçamento Municipal consignara, em 1988, dotação necessária à execução desta Lei."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor em 1º de janeiro de 1988."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se as disposições em contrario. PREFEITURA MUNICIPAL DJ ORTO ALEGRE, Cf de dezem bro de 1987. refeit ss a mr Newton Paulo Baggio, ” Ad Secretário do Planejamento Municipal. / Regist Se SC pubiianense. SA Naidir Fraga, ecretário do Governo Municipal. | /MECS . 'á PUBLICAÇÃO REPUBLICAÇÃO FONTE DATA PAG IFONTE DATA | PAG PROCESSO"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.963,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

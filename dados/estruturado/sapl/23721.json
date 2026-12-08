@@ -1,0 +1,78 @@
+{
+ "idSapl": 23721,
+ "rotulo": "Lei municipal nº 5.885, de 25 de março de 1987",
+ "sha256Origem": "06501607c2aa67694014d268c1b5204c3b1548a24cacac162a7c7c7dc0849850",
+ "estruturadoEm": "2026-12-08T06:29:34.025Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "a LU LA (EL 5»",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "cabecalhoTexto": "PREFEITURA MUNICIPAL DE PORTO ALEGRE LEI Nº 5425",
+ "ementa": "Denomina Parque Maurício Sirotsky Sobrinho o atual Parque da Harmonia.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Parque Maurício Sirotsky Sobrinho, o atual Parque da Harmonia, criado pela Lei nº 5066, : de 23-12-81, compreendido entre as Avenidas Loureiro da Silva, Augusto de Carvalho, Beira Rio e Arroio Dilúvio."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A atual Estância da Harmonia permanecerá ocupando a mesma área física e do Parque Maurício Sirotsky So brinho."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Notavel Comunicador Social e  Humanista."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua pu blicação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se as disposições em contrario. PREFEITURA MU jirgéba, DE PORTO ALEGRE ,49 de março de 1987. ilton Araújo, Secretario Municipal de Obras e Viação. ublique-se. Valdir Fraga, Secretário do Governo Municipal. E /EFC o ,"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.959,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "idSapl": 24957,
+ "rotulo": "Lei municipal nº 6.453, de 04 de outubro de 1989",
+ "sha256Origem": "45bfac135b3284a4e88450ca6a965dab5eb9c3ed1787ae97ab97cb9e7bc72987",
+ "estruturadoEm": "2026-12-08T06:29:33.115Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "?coe. I qL(~:(59",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "t'Lb       l+/ôB U 181 Altera dispositivos   da Lei                         n2 6151, de 13 de julho de 1988                           e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara   Municipal    aprovou          e      eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA   MUNICIPAL   DE PORTO ALEGRE,   dI, de outu-\nJorge Santo  Buchabqui,\nSecretário Municipal de Administração.\nRegistre-se     e publique-se.\nTarso ~enro. ~\nSecretario do Governo    Municipal,\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "os artigos 37 e 43 da Lei n2 6151, de 13 de julho de 1988, passam a vigorar com a seguinte redação: a) \"Art.37 - A convocação para regime   suplementar ou complementar de trabalho será efetivada através de Portaria do Prefei to mediante proposta fundamentada do ti tular da    Secretaria Municipal de Educação."
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "A convocação de que trata este ~ tigo deverá ser por perlodo de até (2) anos, prorrogando-se    automaticamente,  salvo manifestação em contrário do    Professor ou Especialista em Educação\". b) \"Art. 43 - Ao atingir 30 (trinta) anos de serv.!. ço, se do sexo masculino, ou 25 (vinte e cinco) anos de serviço, se do sexo feminino, dos quais 70% (setenta por cento) prestados exclusivamente  ao Municlpio, é assegurado ao Professor e ao Especialista em Educação a referência imediatamente' superiordaclas se de cargos que detém.                            .-"
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "A vantagem de que trata este artigo será in cluida no cálculo do provento do Professor ou Especialista   em ~ ducação considerado definitivamente  incapaz para o Serviço Públ.!. co em geral ou que atingir a idade para aposentadoria por limi-te de idade, desde que conte com, no minimo, o tempo de serviço municipal  previsto neste artigo."
+  },
+  {
+   "id": "art-1/par-3",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "texto": "Para efeito deste artigo será  considerado como efetivo exerclcio no serviço público municipal, a licença-                                    - -prêmio computada parcial ou totalmente como tempo de serviço.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As disposições da presente Lei, bem como o disposto na Lei n2 6311, de 28 de dezembro de 1988,   aplicam-se aos aposentados, observada a situação funcional que detinham na data da aposentadoria.                                 .•                              J       ;I L                                                                      v1\"'~ .•. ..• pAG.   PROCESSO       t t       RUBRICA 182 -1 r-o ....                                                                   2"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "As despesas decorrentes da aplicação   da presente    Lei     correrão   à conta    das    dotações orçameg tárias próprias."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data  de sua publicação,     retroagindo seus efeitos a 12 de janeiro de 1989."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se as disposições em contrário, especialmente     os artigos 22 e 42 da Lei n2 6311, de 28 de dezembro de 1988."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 8,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "§ 1º",
+     "naOrigem": "Parágrafoúnico"
+    },
+    {
+     "rotulo": "§ 2º",
+     "naOrigem": "12"
+    },
+    {
+     "rotulo": "§ 3º",
+     "naOrigem": "22"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    }
+   ]
+  }
+ }
+}

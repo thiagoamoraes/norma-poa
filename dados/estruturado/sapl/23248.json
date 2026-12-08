@@ -1,0 +1,77 @@
+{
+ "idSapl": 23248,
+ "rotulo": "Lei municipal nº 5.672, de 05 de dezembro de 1985",
+ "sha256Origem": "8468b72ee64f53f4e19f5b798fdfac8f3460450d6bf80cd9c242388706cee9b8",
+ "estruturadoEm": "2026-12-08T06:29:34.360Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "18~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "••••••    200'/\" .,.. D9       35/15 Altera dispositivos da Lei nº 4012, de 27 de agosto de 1975, e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara      Municipal    aprovou     e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA       MUNICIPAL   DE PORTO ALEGRE, OS de dezem\nValter Luiz de Lemos,\nSecretário Municipal de Administração.\n~.~H-           ·eSDutra,.---         ,\n(     cretário   do Governo       Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A Lei nº 4012, de 27 de agosto de 1975, alterada pelas Leis nº 4272, de 31 de janeiro de 1977, e nº 4398, de 29 de dezembro de 1977, passa a vigorar com as seguintes alte-"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "O art. 5º, acrescentado        de parágrafo único, pas sa a ter a seguinte redação: 11 - As alineas a), b), c) e d) do art. 6º passam           a vigorar    com a seguinte redação:",
+   "blocoDeAlteracao": "\"Art. 5º - Ao associado que deixar de ser Vereador\nde Porto Alegre é facultado continuar contribuindo,  até completar.\n96 (noventa e seis) ou mais contribuições mensais, uma vez que re\ncolha contribuições na base de 30% (trinta por cento) dos   subsi=\ndios vigentes no momento do recolhimento e desde que tenha exerci\ndo, pelo menos, 4 (quatro) anos de mandato no Legislativo Municipal de Porto Alegre.\nParágrafo único - N~o poderá ser antecipado, mediante pagamentos acumulados, o recolhimento das contribuições previstas neste artigo.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se          as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem",
+   "rotulo_nao_confere_com_a_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.569,
+   "blocosDeAlteracao": 2,
+   "lacunas": [
+    {
+     "tamanho": 576,
+     "amostra": "11Asalineasabceddoart6ºpassamavigorarcomaseguinteredaçãoacontribuiçãomensalcompu"
+    }
+   ],
+   "naoLocalizados": [
+    "O art. 5º, acrescentado        de parágrafo único, pas sa a ter a seguinte redaç"
+   ],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "traadesteartigoArt32"
+    }
+   ]
+  }
+ }
+}

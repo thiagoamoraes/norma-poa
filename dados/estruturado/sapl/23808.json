@@ -1,0 +1,63 @@
+{
+ "idSapl": 23808,
+ "rotulo": "Lei municipal nº 5.923, de 07 de julho de 1987",
+ "sha256Origem": "62fa0d454483eb7389ccb5c735ccfe87f44c019521a8197a522244e92aa77831",
+ "estruturadoEm": "2026-12-08T06:29:33.953Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "P.LoC' &> (I I ~+tf",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Pl.L       ;;L4 ) f 1- LEI NQ           t5Ci 2...3 Denomina Rua Decio Pelegrini uma via pública.",
+ "preambulo": "Faço saber que a Câmara                              Municipal        aprovou        e eu san ciono a seguinte Lei: Art. lQ - Fica denominada Rua Decio Pelegrini     a atual Rua \"H\", localizada nos Loteamentos Jardim Parque de Ipanema e Ipanema Imperial Parque. Parágrafo único - As placas denominati vas conterão, abaixo do nome, os seguintes dizeres: Desembargador Presidente do Tribunal de Justiça do Estado.",
+ "fecho": "PREFEITURA      MUNICIPAL                          DE PORTO ALEGRE, C)~ de julho\n/\nd/ttlll:.\n,l!efei to.\nWilton Araújo,\n..\n~---'\\     Secretário Municipal                                  de Obras     e Viação.\npublique-se.\n/\n,\nValdir Fraga,\nSecretário do Governo   Municipal.\n,    '\n~'1'11 f   !( r· I   \"\nr\nj\"\n.,\nII                       I,\nI\n\"'fi   I            <P2943.87.Ó\nI i'!\n\\ XI",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Q - Esta Lei entra em vigor na data de sua pi!"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Q - Revogam-se                               as disposições        em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.974,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3"
+    }
+   ]
+  }
+ }
+}

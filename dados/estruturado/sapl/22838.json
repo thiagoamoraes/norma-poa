@@ -1,0 +1,69 @@
+{
+ "idSapl": 22838,
+ "rotulo": "Lei municipal nº 5.464, de 12 de novembro de 1984",
+ "sha256Origem": "f590608f2d1873854a587fca8dd9aa0b5f0aae7b6866996f8b476795c7060ced",
+ "estruturadoEm": "2026-12-08T06:29:34.462Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "• •••• ft.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "••.•• aI 1\"\"'- lS1'\" Autoriza o Departamento Municipal de Âgua e Esgotos - U~~ a receber, em doação, três imóveis situados no Loteamento Vila Protásio Alves e dá outras providências.",
+ "preambulo": "o PREFEITO   MUNICIPAL   DE PORTO ALEGRE. Faço saber que a Câmara    Municipal   aprovou        e eu san ciono a seguinte ~ei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Departamento Municipal de Água e Esgotos - DMAE autorizado a receber, em doação, da União Terri t.o·- rial Ltda., três terrenos situados no Loteamento Vila Protásio Al ves, destinados à construção de estação de saneamento de água                e reservatórios para abastecimento de água na citada Vila,     assim descritos: a) \"Um terreno de forma irregular localizado     na quadra n9 18 do Loteamento Vila Protásio Alves, medindo,     a Oeste 46,OOm (quarenta e seis metros) de frente a Rua \"O\"; 21,OOm (vinte e um metros) pelo lado direito, na direção Sul-Norte, dividindo-se com urna passagem de pedestres; 61,SOm (sessenta e um      metros e cinqüenta centímetros) aos fundos, em dois segmentos de re ta, sendo o primeiro de 40,OOm (quarenta metros) ao Norte onde 11 mita com os lotes 1, 2, 3 e 4 e, o segundo, de 21,SOm(vinte e um metros e cinqüenta centímetros), também aos fundos,    na    direção Nordeste-Sudoeste,   onde faz divisa com os lotes 6, 7 e parte     do 8; pelo lado esquerdo, na direção Noroeste-Sudeste,   mede    23,OOm (vinte e três metros) dividindo-se com lote 14.\" b) \"Um terreno de forma retangular, constituído do lote n9 11, da quadra n9 6, do Loteamento Vila Protásio Alves, me dindo 12,OOm (doze metros) de frente, a Oeste, na Av. Dr. Alberto /~Vianna Rosa; 32,SOm (trinta e dois metros e cinqüenta      centíme- , tros), ao Sul, onde faz divisa com o lote n9 12; 12,00m (doze mel; tros) aos fundos, a Leste, dividindo-se com partes dos lotes 31 e r   32 e, pelo lado esquerdo, ao Norte, mede 32,SOm (trinta e dois me •     tros e cinqüenta centímetros) dividindo-se com o lote 10.\" j~/ ,',   1\"/ c) \"Um terreno de forma retangular, integrante   do }   'I           Loteamento Vila Protásio Alves, localizado em quarteirão não defi nido, formado parcialmente pelas Ruas Faixa Cidadão e Parlamento~ //                distanciado 231,30m (duzentos e trinta e um metros e trinta centI metros) da Rua Parlamento e 43,60m (quarenta e três metros e ses= 11202/82 x DMAE senta centímetros) do n9 188 da mesma rua, medindo lO,OOm (dez me tros) de frente, a Oeste, no prolongamento da Rua Faixa  Cidadão~ 32,70m (trinta e dois metros e setenta centímetros) ao Norte; 10, DOm (dez metros) nos fundos, a Leste e 32,70m (trinta e dois   metros e setenta centímetros), ao Sul, dividindo-se sempre com terrenos que são ou foram da União Territorial Ltda.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data     de   sua /- k       /~ João Antônio Prefei Jaime Oscar Silva Ungaretti, Secretário Municipal da Fazenda."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.994,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 29
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

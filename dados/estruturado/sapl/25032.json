@@ -1,0 +1,62 @@
+{
+ "idSapl": 25032,
+ "rotulo": "Lei municipal nº 6.490, de 22 de novembro de 1989",
+ "sha256Origem": "a814bda259f6c90ba21787ec6330e6fdee062c4df8776340c59b473c504b96d8",
+ "estruturadoEm": "2026-12-08T06:29:33.107Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Prec - À. 584)39 -",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE. PL. “A29 ] 89 to Sto an LEI Nº 6%90 Denomina Praça Augusto Ruski um lo gradouro irregular.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de no-\nvembro de 1989.\nOlívio Dutya,\nPrefeito.\nNewton Burmeister,\nSecretario Municipal de Obras e Viação.\nRegistre-se e publique-se.\nTarso Genro,\nSecretario do Governo Municipal,\nrespondendo.\nL E\n/NSC ( pusuicacao nepumicaÇãO | ul\n- a ' as 15\nFONTE baia | |PAG|roNIE DAIA [PAG PROCESSO fã [a | RUBRICA\nSIADAP RR OD O O,\n| DOE] 23-11-89) 19 J043506.89, x\nACMA MOD GM 294",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Praça Augusto Ruski o a tual logradouro irregular conhecido como Praça '\"5', do Loteamen to Jardim Dona Leopoldina II, localizado no quarteirao formado pela Rua '\"27!', Rua Germano Basler, passagem 15, Rua Rubem Berta e passagem 06, nos termos da Lei Complementar nº 137/86. . Parágrafo único - As placas denominativas conterao, abaixo do nome, os seguintes dizeres: Cientista e Naturalista Capixaba. ' Art. 2º - Esta Lei entra em vigor na data de sua publicaçao."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr",
+   "possivel_dispositivo_embutido"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.978,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

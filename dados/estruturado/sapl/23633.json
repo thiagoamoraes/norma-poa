@@ -1,0 +1,61 @@
+{
+ "idSapl": 23633,
+ "rotulo": "Lei municipal nº 5.847, de 31 de dezembro de 1986",
+ "sha256Origem": "b3562b340f4c0be28adafa0a5d7337a453962606876e665b450899354eb597bb",
+ "estruturadoEm": "2026-12-08T06:29:34.203Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "5847",
+  "ano": "1986",
+  "data": "1986-12-31",
+  "epigrafe": "LEI Nº 5847",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina RuaDr. PITREZ, uma via pública.",
+ "preambulo": "O PREFEITOMUNICIPAL DE PORTO ALEGRE. Faço saberque aCâmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 31 de dezembro de 1986.\nAlceuCollares\nPrefeito\nWilton Araújo,\nSecretário Municipal de Obras e Viação.\nRegistre-sepublique-se.\nValdir Fraga,\nSecretáriodoGoverno Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Dr. PITREZ, a atual Rua \"E\", localizada nosLoteamentos Jardim Parque de Ipanema e Ipanema Imperial Parque. Parágrafoúnico- A placa denominativa conterá, abaixo do nome, os seguintes dizeres: \"MédicoHumanitário do Alto da Bronze\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.96,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

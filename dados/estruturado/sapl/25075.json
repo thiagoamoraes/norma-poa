@@ -1,0 +1,72 @@
+{
+ "idSapl": 25075,
+ "rotulo": "Lei municipal nº 6.508, de 14 de dezembro de 1989",
+ "sha256Origem": "d8a4b11f26884dabe79f343c6b28b9ac24c8e5f7617d4bee5b7b892dde76cb18",
+ "estruturadoEm": "2026-12-08T06:29:33.065Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Prec ss 29sy",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE ? U l l JJo:fgs op oyo — AAA Vv GU 19 = LEI Nº G$08 Denomina Acesso Cirio Amaral de Oliveira um logradouro pu blico.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Camara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, Ig de dezem-\nvio Dutra,\nPráfeito.\nbro de 1989.\nNewton Burmeister, 5\nSecretario Municipal de Obras e Viaçao\nRegistre-se e publique-se.\niTarso Genro,\nISecretario dd Governo Municipal,\nirespondendo.\nI\n/KO 4 PUBLICAÇÃO REPUBLICAÇÃO w |,\na RE]\nFONTE DATA PAG |FONTE DATA pag | \"NOCESSO Ja | | RUBRIC\nq\nACMA MOD GM 29",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Acesso Cirio Amaral de Oliveira o atual Acesso \"A'!, localizado na 12 Unidade Vicinal, Vi- la Nova Restinga. . , -"
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterao, abaixo do nome, os seguintes dizeres: Desportista Comunitário. . Art. 2º - Esta Lei entra em vigor na data de sua publicaçao. s ,"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se as disposiçoes em contrario."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.956,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

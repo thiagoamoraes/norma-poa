@@ -1,0 +1,69 @@
+{
+ "idSapl": 24283,
+ "rotulo": "Lei municipal nº 6.132, de 27 de junho de 1988",
+ "sha256Origem": "d65e8bffe273c92df9050bab938c5137873da6a8eba3f07db249f587e89e88a7",
+ "estruturadoEm": "2026-12-08T06:29:33.729Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE fioc, 523/8? 121",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Pre q lês LEI Nº (132 Denomina Rua Serafina Correa uma via publica.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, É de junho\nde 1988.\n4\n/\nPrefeito.\nJoão Alberto Schaan,\nSecretário Municipal de Obras e Viação.\nRegistre-se e publique-se.\nGer PULA BANGA Gama,\nsecfetário ad Governo Municipal.\ny\nPUB sto\nBEPOBRCAÇÃO! .\n/KO FONTE | DALa o e DotA [o\nq DO1208.87.3; x |",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Serafina Corrêa, a atual Rua \"L'' do Loteamento Residencial Jardim Alpino, no Bairro Rubem Berta."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterao, abaixo do nome, os seguintes dizeres: Município do Rio Grande do Sul."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.894,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

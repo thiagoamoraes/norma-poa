@@ -1,0 +1,70 @@
+{
+ "idSapl": 24330,
+ "rotulo": "Lei municipal nº 6.161, de 22 de julho de 1988",
+ "sha256Origem": "b807b68d3ecbbd941a156b98dc2c125d86e5ee872d268ce975580ec4d5632d6e",
+ "estruturadoEm": "2026-12-08T06:29:33.657Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "To Pac. ué doa /5F",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "pLen: 23/88 PREFEITURA MUNICIPAL DE PORTO ALEGRE LEI Nº GACIO Denomina Acesso Alonso da Fonseca Coe lho um logradouro irregular.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado, nos termos da Lei Com plementar nº 137/86, Acesso Alonso da Fonseca Coelho o trecho existente entre os predios de números 10013 e 10027, da Avenida Bento Gonçalves, no Bairro Agronomia."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conte rão, abaixo do nome, os seguintes dizeres: \"Motorista e líder co munitario\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrario. PREFEITURA MUNICIPAL PORTO ALEGRE, 2&. de julho de 1988. Joao Alberto Schaan, . Secretário Municipal de Obras e Viação. Regi pre e publique-se. Geraldo Nogueira da Gama, Secretario do Governo Municipal. l | OL3885.88.0 x: | 153"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.944,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

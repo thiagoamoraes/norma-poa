@@ -1,0 +1,81 @@
+{
+ "idSapl": 24671,
+ "rotulo": "Lei municipal nº 6.326, de 30 de dezembro de 1988",
+ "sha256Origem": "e7c41370f16c1d17e0dbbe06c0a710f64a044cd30fcfd6f95e3e9b56765144fd",
+ "estruturadoEm": "2026-12-08T06:29:33.181Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "6326",
+  "ano": "1988",
+  "data": "1988-12-30",
+  "epigrafe": "LEI Nº 6326",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera a Lei nº 5595, de 04 de julho de 1985, que instituiVale-Transporte, e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eusanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam alterados na Lei nº 5595, de04 de julho de 1985, os dispositivos abaixo discriminados, que passam a vigorarcom a seguinte redação: 1 - Art. 1º - Altera o § 3º e acrescenta 2 - Art. 3º - Exclui os §§1º e 2º e acrescentaparágrafo único:",
+   "blocoDeAlteracao": "\"§3º - A ajuda de custo fica restrita aolimite máximo de 50 (cinquenta) ou 100 (cem) deslocamentos mensais,considerando-se como unidade um ou dois deslocamentos em qualquer sentidoou emturnos diferentes de trabalho, conforme o caso, mediante opção do funcionário.\n§ 4º - O funcionário que tiver necessidade deutilizar tanto o transporte coletivo urbano quanto o interurbano, ou sejadoisdeslocamentos em um único sentido, casa-trabalho e vice-versa, terá direito aajuda de custo correspondente a 50 (cinquenta) deslocamentos mensais paraotransporte urbano e 50 (cinquenta) para o interurbano.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As despesas decorrentes da aplicaçãodesta Lei, correrão á conta das dotações orçamentárias próprias."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta lei entra em vigor na data desua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se as disposições emcontrário, especialmente a Lei nº 5856, de 06 de janeiro de 1987. Alceu Collares, Prefeito. Luiz Alberto da Costa Chaves, Secretário Municipal de Administração. Registre-se e publique-se. Geraldo Nogueira da Gama, Secretário do Governo Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho",
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.643,
+   "blocosDeAlteracao": 2,
+   "lacunas": [
+    {
+     "tamanho": 396,
+     "amostra": "2Art3ºExcluios1ºe2ºeacrescentaparágrafoúnicoParágrafoúnicoOpercentualdeparticipa"
+    }
+   ],
+   "naoLocalizados": [
+    "Ficam alterados na Lei nº 5595, de04 de julho de 1985, os dispositivos abaixo di"
+   ],
+   "rotulosDivergentes": []
+  }
+ }
+}

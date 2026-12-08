@@ -1,0 +1,67 @@
+{
+ "idSapl": 23803,
+ "rotulo": "Lei municipal nº 5.918, de 07 de julho de 1987",
+ "sha256Origem": "46cefa812ba92a982207071a730d4249dcd89faedc165365c22083b2369bfbeb",
+ "estruturadoEm": "2026-12-08T06:29:33.960Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "5918",
+  "ano": "1987",
+  "data": "1987-07-07",
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE Roe. 822 182",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "PLC 20 1389 LEI Nº 5918",
+ "ementa": "í Denomina Rua Armando Czamanski uma via pública.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Leis, art. 1º - Fica denominada Rua Armando Czamanski atual Rua \"S'', localizada no Loteamento Jardim Parque Ipanema. a Paragrafo único - As placas denominativas conteraão, abaixo do nome, os seguintes dizeres: Fotógrafo de gerações.",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE,Of de julho\nde 1987. /\nprefeito.\nWilton Araújo,\nSecretário Municipal de Obras e Viação.\n=.\najftrssse é pumh ique-se.\n| Valdir Fraga,\n| Secretário do Governo Municipal.\nus\nad e)\na\nPp um K AC AO ne P URLIC AC Ao |\na\nf\n/MECS. po . ORA “p pa DMA |PAG metas -\nD22940.87.1|\nx\nn\nA\nf\n+\ndio,\n-\nRUBRICA\n2",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.926,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

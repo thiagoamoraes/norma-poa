@@ -1,0 +1,88 @@
+{
+ "idSapl": 24374,
+ "rotulo": "Lei municipal nº 6.176, de 19 de agosto de 1988",
+ "sha256Origem": "79abb7a5709263671e725eaec273e3d49bab440b4cc3e67a6363d077187d4c9f",
+ "estruturadoEm": "2026-12-08T06:29:33.647Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CÂMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Av. Loureiro da Silva. 255 \" Fone * 28-6055                                       Proc. n9 0160/88 RIO GRANDE DO SUL                                                      PLE             n9     13/88 219 Estende         as vantagens                   da Lei       n9 5913, de 07 de julho de 1987, aos funcionários                em atividades               em cre ches e unidades                    sanitárias           e   dá outras providências.",
+ "preambulo": "Faço saber, no uso das atribuições                                       que me obriga o § 59, do arte 47, da Lei, Orgânica,                            que a câmara Municipal                         manteve e eu promulgo           dispositivos         da Lei n9 6176, de 19 de agosto de1988: Gabinete     da Presidência to ~1egre,       04 de outubro           de 1988. 8h30mln às 11h30min        '2.8s e 4.8s: das 14 às 18h       3.8s e 5.8s: à partir   das 17h 13h30min às 18h            3.\"s e 5.8s: das 14 às 16h 6.8S: das 9h30min   às 13h30min r~, ~bol~                  217 Vl\"f'         ~~Ig'8 LEI    Nº   <o.X~ç, Estende as vantagens da Lei nº 5913, de 07 de julho de 1987, aos funcion~ rios em atividades em creches e unidades sanitárias e dá outras  providências. Faço saber que a Câmara Municipal                     aprovou      e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Estende aos funcionários detentores    de cargos das classes arroladas no quadro anexo, em atividades em cre ches e unidades sanitárias, a gratificação de 25% (vinte e cinco por cento) de que trata a Lei nº 5913, de 07 de julho    de  1987, observados, no que couber, os principios estabelecidos pela referida Lei para a auferição da vantagem."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "VETADO.",
+   "vetado": true
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Q - As despesas                   decorrentes da aplicação         des ta Lei correrão à conta das dotações                   orçamentárias próprias."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação,                               Q retroagindo seus efeitos a 1 de novembro de 1987."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Q - Revogam-se              as disposições        em contrário. Luiz Alberto da Costa Chaves, ,         Secretário Municipal de Administração. e p     1 lque-se. Ger !V')),fVl do Noguelr Sec   tário do G ,, 11]'\"    I           1' -; I, I     I I Cffilffi .00.5 218 ANEXO À LEI N Q (0)'4<;, CLASSES DE CARGOS, INERENTES A FUNCIONÁRIOS EM ATIVIDADES EM CRECHES E UNIDADES SANITÁRIAS, QUE FARÃO JUS À GRATIFICAÇÃO DE 25%: VETADO Assistente Social Atendente VETADO Auxiliar de Enfermagem Auxiliar de Fisioterapia Auxiliar de Gabinete Odontológico Auxiliar de Serviço Social VETADO Cirurgião-Dentista VETADO Enfermeiro Farmacêutico Médico Monitor Nutricionista VETADO Técnicos em Nutrição Visitador Sanitário"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [
+   "tem_anexo"
+  ],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.648,
+   "blocosDeAlteracao": 1,
+   "lacunas": [
+    {
+     "tamanho": 581,
+     "amostra": "Façosabernousodasatribuiçõesquemeobrigao59doarte47daLeiOrgânicaqueacâmaraMunicip"
+    }
+   ],
+   "naoLocalizados": [
+    "Faço saber, no uso das atribuições                                       que me "
+   ],
+   "rotulosDivergentes": []
+  }
+ }
+}

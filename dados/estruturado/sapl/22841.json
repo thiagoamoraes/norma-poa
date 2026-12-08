@@ -1,0 +1,70 @@
+{
+ "idSapl": 22841,
+ "rotulo": "Lei municipal nº 5.467, de 12 de novembro de 1984",
+ "sha256Origem": "7e986d8e96f18a1e8d029eb773f29c5604f75e6d712695bf5c888e16145aa5c5",
+ "estruturadoEm": "2026-12-08T06:29:34.457Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Proo.nl 2049/83              ./.)9",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLI    nl   17183 Autoriza o recebimento, em doação, de imóvel situado na     Av. Bento Gonçalves, cancela   d~bitos e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal   aprovou      e   eu sanciono   a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 12 de                         no\nvembro               de   1984.\nJaime    Oscar  Silva    Ungaretti,\nSecretário     Municipal    da Fazenda.\n//-,           \"-\nRegistre-                       ~ yublique-se.\n-;;;:;_\n__\n.~:-.\n__\n?~~=>:::'7\n~-              L_/\n_~<:icillr-                           ,'Pinto      Filippi,\n----   .-,....        /,\n_------<          Secretario                    do Governo          Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Município de Porto Alegre autorizado a receber, em doação, da União Gaúcha dos Policiais  Civis - UGAPOCI, o imóvel a seguir descrito, destinado ao alargamento da Av. Bento Gonçalves: Um terreno, parte de um todo maior que tem as se guintes metragens e confrontações: na frente, a Sudoeste,    mede 35,60m (trinta e cinco metros e sessenta centímetros) no alinh~ mento par da Av. Bento Gonçalves; por um lado, a Noroeste, mede 5,lOm (cinco metros e dez centimetros) limitando-se com   imóvel que ~ ou foi de Arlindo Seixas;por outro lado, a Sudeste,    mede 6,56m (seis metros e cinqüenta e seis centímetros) em dois seg- -~ mentos: o 12 com 4,66m (quatro metros e sessenta e seis centim~ tros) e o 22 com 1,90m (um metro e noventa centimetros)   frente à Rua Guilherme Schell; nos fundos, a Nordeste, mede 39,20m (trin a e nove metros e vinte centímetros) entestando com a área re= /// Y /..   manescente. O re~erido imóvel está situado no Bairro Santo Antª nio, no quarteirao definido pelas Ruas Santana, Vicente da Fontoura, Guilherme Schell e Av. Bento Gonçalves."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "são cancelados os d~bitos relativos incidência do Imposto Predial e Territorial Urbano e dos ônus gulamentares existentes at~ a data desta Lei sobre o predio 642 da Av. Bento Gonçalves."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Q        -   t revogado   o art.   2º   da   Lei   nQ   1531, de 19 de               dezembro       de 1955."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.98,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    }
+   ]
+  }
+ }
+}

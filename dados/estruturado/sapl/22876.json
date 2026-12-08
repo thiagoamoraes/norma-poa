@@ -1,0 +1,75 @@
+{
+ "idSapl": 22876,
+ "rotulo": "Lei municipal nº 5.496, de 23 de novembro de 1984",
+ "sha256Origem": "c028e89b2ceb176d5a64dd5b29386c21d7441f94fae97c5f578e4700f427acaf",
+ "estruturadoEm": "2026-12-08T06:29:34.412Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": ";i1,.\"_ft\" ~0I1/.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLa nO       24/. Ratifica a criação de cargos \"ad referendum\" da Cãmara Mu nicipa1 de Porto Alegre    no Quadro de Cargos de Provimen to Efetivo do DMLU e dá ou= tras providências.",
+ "preambulo": "Faço saber que a Câmara         Municipal       aprovou e eu san ciono    a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica ratificada a criação de cargos \"ad referendum\" da Câmara Municipal de Porto Alegre no Dr1LU,efetivada na forma da Lei n9 3900, de 14 de agosto de 1974 e para os efeitos das Leis Complementares n9s 10, de 22 de março de 1974, e 21, de 11 de junho de 1976, através dos seguintes decretos: 1) Decreto    n9 5562, de 20.07.76     - Operário    (03); 2) Decreto   n9 5605, de 13.08.76 - Apontador            (03), Escriturário           (04), Fiscal   (02), Operário (42); 3) Decreto    n9 6331, de 17.05.78     - Apontador        (01), 4) Decreto n9 6799, de 22.06.79 Escriturário           (11), Operário (15); 5) Decreto n9 7064, de 19.11.79 -                      Escriturário (02), Auxiliar de Escritório (01), Operário (16),                    Capataz (01), Barbeiro (01); 6) Decreto    n9 7273, de 31.03.80     -      Escriturário (01), Operário          (04) ; 7) Decreto   n9 7334, de 22.05.80     - Operário     (01) ; 8 ) Decreto   n9 7669, de 31.12.80     - Pintor     (01), Ga ri   (02) ; 9) Decreto   n9 7742, de 09.06.81     - Gari    (01) ; 10) Decreto    n9 7859, de 16.10.81     - Contínuo         (01), Gari     (02) ; 11 ) Decreto   n9 7996, de 30.06.82     -      Escriturário (01) ; 12 ) Decreto   n9 8089, de 28.10.82     - Contínuo         (01) , Capataz       (01) . ,n n'\" r\"'''' ,}JL't"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de        sua publicação,       retroagindo seus efeitos às datas de vigência          dos respectivos       decretos arrolados no artigo anterior."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se   as disposições   em contrário. João Antônio   Dib, Prefeito. Valter Luiz de Lemos, Secretário Municipal de Administração. Registre-se        e pub~ique-se. // /'          >     \\ CÂd~~~Ô;:                 ri:PPi, ~,~ret?        io do Governo    Municipal. ->         /"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.982,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

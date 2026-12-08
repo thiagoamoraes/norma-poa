@@ -1,0 +1,113 @@
+{
+ "idSapl": 25066,
+ "rotulo": "Lei municipal nº 6.503, de 07 de dezembro de 1989",
+ "sha256Origem": "a7c33b693b2550730607cf2a48c32ca6ed82383fd4adc3a251430d80330b4e1e",
+ "estruturadoEm": "2026-12-08T06:29:33.080Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Estima a Receita e fixa a Despesa do",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Município para o exercicio econômico -financeiro de 1990.",
+ "preambulo": "o PREFEITO   MUNICIPAL   DE PORTO ALEGRE. Faço saber que a Câmara      Municipal   aprovou   e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA    MUNICIPAL   DE PORTO   ALEGRE,   ofde     dezem-\nClóvis Ilgenfritz da Silva,\nSecretário do Planejamento Municipal.\nRegistre-se   e publique-se.\nTarso G\nSecret' io do Governo     Municipal,\nrespo dendo.\nI\nI\nI\nI\nL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A Receita para o exercício econômico-finan ceiro de 1990 é estimada em NCz$ 4.945.683.900,00   (quatro bilhões~ novecentos e quarenta e cinco milhõesl   seiscentos e oitenta e três mil e novecentos cruzados novos) e sera realizada de acordo com     a legislação vigente, obedecendo a seguinte classificação    geral: RECEITAS   CORRENTES 1.Receita Tributária             1.709.930.000,00 2.Receita Patrimonial              284.060.000,00 3.Receita Agropecuária                   40.000,00 4.Receita Industrial                85.000.000,00 5.Receita de Serviços               30.819.000,00 6.Transferências  Correntes      2.050.587.300,00 7.0utras Receitas Correntes         52.000.000,00 1.0peraçõ~s de Crédito             670.043.200,00 2.Alienaçao de Bens                 28.000.000,00 3.Transferências de Capital         35.204.400,00            733.247.600,00 4.945.683.900,00"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A Despesa para o exercício econômico-finan ceiro de 1990 é fixada em NCz$ 4.945.683.900,00   (quatro   bilhões~ novecentos e quarenta e cinco milhões, seiscentos e oitenta e três mil e novecentos cruzados novos) e será executada de conformidade com as tabelas anexas - Programa de Trabalho e Natureza da Despesa - que ficam fazendo parte integrante desta Lei."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica o Executivo Municipal autorizado, de acordo com o disposto nos artigos 72, 42 e 43 da Lei Federalnº4320, ?e 17 de março de 1964 e pela Constituição Federal do Brasil, a: I I I L ti    250 I.... ."
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "abrir, durante o exerctcio, créditos suplement~ res, como segue:"
+  },
+  {
+   "id": "art-3/inc-I/ali-a",
+   "pai": "art-3/inc-I",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "texto": "até o limite de 25% da des~esa total autorizada, reservada a mesma proporcional idade para a Camara Municipal;"
+  },
+  {
+   "id": "art-3/inc-I/ali-b",
+   "pai": "art-3/inc-I",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "texto": "para atender. reajustes com pessoal e encargos s~ 11 - realizar, em qualquer mês do exercicio,   operações de crédito por antecipação da R~ceita, até o limite de 25% da Receita prevista, e oferecer as garantias usuais necessárias; 111 - realizar operações de crédito para cobertura do \"déficit\" com entidades financeiras nacionais, até o limite de 15% da Receita prevista, e oferecer as garantias usuais necessárias."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor         em 12 de       janeiro"
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se    as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 8,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art52"
+    }
+   ]
+  }
+ }
+}

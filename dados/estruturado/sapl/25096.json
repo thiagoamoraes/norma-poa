@@ -1,0 +1,96 @@
+{
+ "idSapl": 25096,
+ "rotulo": "Lei municipal nº 6.521, de 21 de dezembro de 1989",
+ "sha256Origem": "20b90a1f9d27a702ec09c8904bec05e8f7cac2e8fa0d15049094329e94ba2d09",
+ "estruturadoEm": "2026-12-08T06:29:33.009Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Autoriza o Executivo Municipal a abrir créditos suplementares no valor de NCz$   1.100.000,00 e dá outras providências.",
+ "preambulo": "o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL    DE PORTO ALEGRE, 21 de dezem-\n:\n~fk:a.\n/S         ~~to.\nClóvis 11 enfritz da Silva,\nSecretário do Planejamento Municipal.\nRegistre-se   e publique-se.\nI Tarso Ge~\nLsecretário    do\nrespondendo.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado  a suplementar as dotações do orçamento vigente, que se tornaram insuficientes, até os limites mencionados, conforme segue: CÂMARA MUNICIPAL 0100 - 01201 - 3120.99   - Material de Consumo - Diversos •••••••••••.•    NCz$ 3132.99 - Outros Serviços e Encargos - Diversos ••••    NCz$ 4120.99 - Equipamentos e Material Permanente - Diversos ••..•..•••••..      NCz$   270.000,00 Total das Suplementações   •••...    NCz$ 1.100.000,00"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Servirá de recurso para a cobertura   dos créditos autorizados pelo artigo anterior, parte do excesso de a~ recadação apurado nos termos do § 32 do artigo 43 da Lei   Federal n2 4320, de 17 de março de 1964."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O Orçamento Plurianual de Investimentos para o triênio 1989/1991 passa a vigorar com a alteração de    que trata o artigo 12 desta Lei."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de    sua"
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se    as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.975,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art42"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art52"
+    }
+   ]
+  }
+ }
+}

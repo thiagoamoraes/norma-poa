@@ -1,0 +1,90 @@
+{
+ "idSapl": 25310,
+ "rotulo": "Lei municipal nº 6.602, de 07 de maio de 1990",
+ "sha256Origem": "6df4f3509d3cbc26cb697d88009ea21cdb33ac2f66869aaaca3a226a0ec17eea",
+ "estruturadoEm": "2026-12-08T06:29:32.968Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "oü61",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "CÂMARA        MUNICIPAL   DE PORTO     ALEGRE. lw.    Loureiro da Silva, 255 - Fone * 28-6055                                   PROC. n2 2862/89 RIO GRANDE DO SUL PLL     n2      167/89 Altera dispositivo       da Lei nº 5738, de 07 de janeiro de 1986, e dá outras prov·idências.",
+ "preambulo": "Faço saber, no uso das atribuições             que me obriga o §7º, do art. 77, da Lei Orgânica,       que a Câmara Municipal          manteve e eu promulgo a segui~ te Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "são introduzidas           as seguintes    alterações     à Lei número 5738, de 07 de janeiro de 1986:"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "acrescente-se       parágrafo     unico ao art. 3º, com         a   seguinte",
+   "blocoDeAlteracao": "\"Parágrafo       unico - Em se tratando de trabalhador            menor, a efetivaç~o do registro de que trata esse artigo fica condicionada                      ao que dispõe o §2º do art.. 405, da Consolidação              das Leis do Trabalho        - CLT.\""
+  },
+  {
+   "id": "art-1/inc-II",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "o art. 42 passa a ter a seguinte redação: \\ 111 - o art. 72 passa a ter a seguinte redação: v - acrescentem-se             os artigos 82,92,         10, 11, 12, 13, 14, 15,16 e 17, com as seguintes             redações: mento da prestação           de serviços,       cabendo a esse órg~o fiscalizador uma copia ao setor de informática                 da Policia Civil.\"",
+   "blocoDeAlteracao": "\"Art. 42     -   O t~unicipio designará       os logradouros     públicos           em\n\\.\nque será permitido       o exercicio         das atividades    referidas   nesta Lei, asseguy.\n~\\\nrados aqueles próximos           aos locais de eventos esportivos,          artisticos,      cultu\n\\                  rais, clyjCQ?, e religiosos.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se              as disposições        em contrário. Gabinete             da Presidência              da Câmara Muni,ipal                de Port~ Alegre,                    07 de maio de 1990.                                                                            / lA /I   '           \\ ,                        I VaJ'dir Fraga,\\ /( Regitslr~-1 .• e e publique-se: P?Sidente.                         I ;                                 I (=.J.,~Se rttario. i"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem",
+   "rotulo_nao_confere_com_a_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 4,
+   "cobertura": 0.248,
+   "blocosDeAlteracao": 12,
+   "lacunas": [
+    {
+     "tamanho": 2655,
+     "amostra": "111oart72passaateraseguinteredaçãoArt72Oguardadordeveiculosautomotoresatuaráemar"
+    }
+   ],
+   "naoLocalizados": [
+    "o art. 42 passa a ter a seguinte redação: \\ 111 - o art. 72 passa a ter a seguin"
+   ],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "esessenta60diasArt32"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "idSapl": 24138,
+ "rotulo": "Lei municipal nº 6.092, de 14 de janeiro de 1988",
+ "sha256Origem": "5cdc7cbbcdd1fade94997fe962ad7ea9a465c014ba1d6c77de06ef9a4c614bd1",
+ "estruturadoEm": "2026-12-08T06:29:33.801Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "“PROC LIVOIST",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "ME GP LEI Nº OIL. 1 PREFEITURA MUNICIPAL DE PORTO ALEGRE Altera dispositivos da Lei nº 4012, de 27 de agosto de 1975, e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 4t| de janei-\nro de 1988.\nGabriel Pauli Fadel,\nSecretário Municipal\níique-se.\ne Administração.\nValdir Fraga,\necretario do Governo Municipal. a\nPUBLICAÇÃO REPUBLICAÇÃO w | o\nA\n/AAF FONTE DATA PAG | FONTE DATA PAG PROCESSO à ja | RUBRICA\n0p4482,87.0 x )\nA CMA.MOD GM 29",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A Lei nº 4012, de 27 de agosto de 1975, alterada pelas Leis nºs 4272, de 31 de janeiro de 1977, nº 4398, de 29 de dezembro de 1977, e 5672, de O5 de dezemiro de 1985, pas sa a vigorar com a seguinte alteração:"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "O artigo 25 passa a vigorar coma seguinte redação:",
+   "blocoDeAlteracao": "\"Art. 25 - As inversões a que se refere o artigo an\nterior somente poderão ser feitas atendendo a planos atuarialmen-te elaborados e que tenham em vista:\nI - Rentabilidade compatível com os imperativos atuariais do Plano de Custeio;\nII - Garantia dos investimentos; e\nIII - Manutenção do poder aquisitivo dos capitais aplicados.\nParágrafo unico - As operações do Fundo se farão a\ntraves do Sistema Financeiro do Estado podendo, tambem, serem efe\ntuadas com instituições estatais.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.976,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

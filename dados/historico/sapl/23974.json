@@ -1,0 +1,1494 @@
+{
+ "geradoEm": "2026-12-08T06:29:36.522Z",
+ "idSapl": 23974,
+ "rotulo": "Lei municipal nº 5.994, de 25 de novembro de 1987",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 5994/1987@1987-11-25",
+   "data": "1987-11-25",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 5994/1987@2022-05-25",
+   "data": "2022-05-25",
+   "fonte": {
+    "idSapl": 43937,
+    "rotulo": "Lei Complementar municipal nº 942, de 25 de maio de 2022"
+   },
+   "comandosAplicados": 38
+  },
+  {
+   "indice": 2,
+   "id": "l 5994/1987@2023-04-24",
+   "data": "2023-04-24",
+   "fonte": {
+    "idSapl": 45955,
+    "rotulo": "Lei municipal nº 13.447, de 24 de abril de 2023"
+   },
+   "comandosAplicados": 2
+  },
+  {
+   "indice": 3,
+   "id": "l 5994/1987@2023-09-29",
+   "data": "2023-09-29",
+   "fonte": {
+    "idSapl": 47275,
+    "rotulo": "Lei Complementar municipal nº 987, de 29 de setembro de 2023"
+   },
+   "comandosAplicados": 8
+  },
+  {
+   "indice": 4,
+   "id": "l 5994/1987@2023-10-03",
+   "data": "2023-10-03",
+   "fonte": {
+    "idSapl": 47278,
+    "rotulo": "Lei Complementar municipal nº 988, de 03 de outubro de 2023"
+   },
+   "comandosAplicados": 3
+  },
+  {
+   "indice": 5,
+   "id": "l 5994/1987@2023-12-27",
+   "data": "2023-12-27",
+   "fonte": {
+    "idSapl": 47833,
+    "rotulo": "Lei Complementar municipal nº 1.001, de 27 de dezembro de 2023"
+   },
+   "comandosAplicados": 2
+  },
+  {
+   "indice": 6,
+   "id": "l 5994/1987@2024-05-10",
+   "data": "2024-05-10",
+   "fonte": {
+    "idSapl": 48437,
+    "rotulo": "Lei Complementar municipal nº 1.011, de 10 de maio de 2024"
+   },
+   "comandosAplicados": 4
+  },
+  {
+   "indice": 7,
+   "id": "l 5994/1987@2024-06-21",
+   "data": "2024-06-21",
+   "fonte": {
+    "idSapl": 48769,
+    "rotulo": "Lei Complementar municipal nº 1.014, de 21 de junho de 2024"
+   },
+   "comandosAplicados": 5
+  },
+  {
+   "indice": 8,
+   "id": "l 5994/1987@2026-09-10",
+   "data": "2026-09-10",
+   "fonte": {
+    "idSapl": 51735,
+    "rotulo": "Lei Complementar municipal nº 1.081, de 10 de setembro de 2026"
+   },
+   "comandosAplicados": 2
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica instituído        o Fundo Municipal parare~ tauração, reforma, manutenção e animação        do Mercado Público,  FUN- -MERCADO, de natureza contábil especial,        cuja aplicação se faz nos termos desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica reestruturado o Fundo Municipal para Restauração, Reforma e Manutenção do Patrimônio Imobiliário do Município de Porto Alegre (Fun-Patrimônio), de natureza contábil especial, cuja aplicação se faz nos termos desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O fundo é constituído: a) a totalidade dos valores arrecadados pela conces são do uso remunerado do Mercado Público de Porto Alegre; b) rendas,    juros e lucros resultantes          de aplicações c) doações,    legados e auxílios; d) outros valores    a ele destinados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O Fundo é constituído por:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "valores decorrentes das ações do Programa de Gestão do Patrimônio Imobiliário de Porto Alegre (PGPI);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "valores decorrentes da alienação de imóveis;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "valores decorrentes das outorgas fixas das permissões e concessões de uso onerosas de imóveis próprios municipais, exceto os valores que possuem destinação para outro fundo definido por lei específica;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-IV",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "contribuições e doações de entidades públicas e privadas;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-V",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "subvenções e auxílios de entidades de qualquer natureza;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-VI",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "recursos oriundos de convênios, contratos de repasse ou termos de cooperação;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-VII",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "rendimentos resultantes de suas aplicações financeiras; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-VIII",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "outros que lhe forem atribuídos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-IX",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "IX –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "valores decorrentes do rateio das despesas ordinárias e comuns pago pelos permissionários a título de condomínio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.447/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/inc-X",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "X –",
+   "estados": [
+    {
+     "desde": 8,
+     "texto": "receitas patrimoniais decorrentes de foro, laudêmio, remição e demais instrumentos vinculados ao regime de aforamento ou enfiteuse aplicáveis ao patrimônio imobiliário municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.081/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os recursos do Fundo se destinam:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Os recursos do Fundo se destinam a:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "à restauração e reforma do Mercado Público    na forma do plano aprovado pelo COMPAHC, obedecendo a seguinte    ordem de prioridades:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "obras e serviços de construção, ampliação e retrofit de imóveis próprios municipais da Administração Direta;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "obras e serviços de construção, ampliação e retrofit de imóveis próprios municipais da Administração Direta e Indireta;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 1.011/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I/ali-a",
+   "pai": "art-3/inc-I",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Sistema elétrico",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I/ali-b",
+   "pai": "art-3/inc-I",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Sistema de esgoto",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I/ali-c",
+   "pai": "art-3/inc-I",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Pavimentação",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I/ali-d",
+   "pai": "art-3/inc-I",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Paredes",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I/ali-e",
+   "pai": "art-3/inc-I",
+   "tipo": "alinea",
+   "rotulo": "e)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revestimentos",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I/ali-f",
+   "pai": "art-3/inc-I",
+   "tipo": "alinea",
+   "rotulo": "f)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esquadrias",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I/ali-g",
+   "pai": "art-3/inc-I",
+   "tipo": "alinea",
+   "rotulo": "g)",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Cobertura 11 - Manutenção 111 - Animação. I                  Art. 4º - Todos os valores consti tuti vos do Fundo se Irão recolhidos,    mensalmente, a estabelecimento bancário oficial,em I I                                                                              . . . . L                                                                                    .J P r.e:c:.   .d...c::::.~<- <e'). P L G,            ~=(a->. I. . . conta especial,       que só poderá   ser movimentada   nos termos desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "obras de revitalização do Centro Histórico de Porto Alegre;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "serviços de avaliação imobiliária, cuja origem da contratação esteja vinculada aos itens I e II deste artigo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "serviços de avaliação imobiliária, cuja origem da contratação esteja vinculada ao inc. I deste artigo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 1.011/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-IV",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "ações e programas de regularização fundiária de áreas caracterizadas como de interesse social;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-V",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "obras e serviços de reforma, manutenção, cercamento e calçamento de imóveis próprios municipais da administração direta;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "obras e serviços de reforma, manutenção, cercamento e calçamento de imóveis próprios municipais da Administração Direta e Indireta;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 1.011/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-VI",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "serviços de limpeza e capina dos terrenos próprios municipais;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-VII",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "projetos e execução de Planos de Prevenção e Proteção Contra Incêndio (PPCI) de imóveis próprios municipais da administração direta;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "projetos e execução de Planos de Prevenção e Proteção Contra Incêndio (PPCI) de imóveis próprios municipais da Administração Direta e Indireta;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 1.011/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-VIII",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "VIII –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "obras e serviços de manutenção e melhorias do Centro Histórico de Porto Alegre, bem como na aquisição e reparos de seu mobiliário urbano;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-IX",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "IX –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "despesas relacionadas à regularização registral de imóveis próprios municipais, emissão de anotações e registros de responsabilidade técnica vinculados a regularização registral, a laudos técnicos, a avaliação imobiliária, a fiscalização e a projetos de reforma e manutenção dos imóveis próprios municipais;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-X",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "X –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "projetos que objetivem o incremento das receitas patrimoniais modernização, informatização e racionalização da gestão do patrimônio imobiliário municipal; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    },
+    {
+     "desde": 8,
+     "texto": "projetos, ações e iniciativas voltados ao incremento das receitas patrimoniais, à modernização, à qualificação e à racionalização da gestão do patrimônio imobiliário municipal, incluindo cadastro patrimonial, gestão documental, geoinformação, regularização dominial, gestão registral e cartorial e demais ações correlatas necessárias à gestão do patrimônio imobiliário municipal; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 1.081/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-XI",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "XI –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "construção e manutenção de prédios pertencentes às áreas da assistência social e da saúde e de escolas municipais de educação infantil.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Para os fins desta Lei Complementar, considera-se retrofit a remodelação ou a atualização do imóvel próprio municipal ou de seus sistemas, por meio da incorporação de novas tecnologias e conceitos, visando à valorização do imóvel, à mudança de uso, ao aumento da vida útil e à eficiência operacional e energética.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "O ingresso dos recursos deverá ser efetivado mediante Guia de Pagamento, na qual deverá ser informado o código identificador do recolhimento da receita, de acordo com a natureza da transação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-3",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "A totalidade dos valores decorrentes das permissões e concessões onerosas de uso, que tenham por objeto exploração comercial de serviços no Mercado Público de Porto Alegre, deverá ser destinada exclusivamente para melhorias da infraestrutura, restauro, reformas e serviços de manutenção dessa mesma edificação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "A totalidade dos valores decorrentes das permissões, concessões onerosas de uso e condomínio, que tenham por objeto exploração comercial de serviços no Mercado Público de Porto Alegre, deverá ser destinada exclusivamente para melhorias da infraestrutura, restauro, reformas, serviços de manutenção e despesas correntes de custeio dessa mesma edificação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 988/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-3/inc-XII",
+   "pai": "art-3/par-3",
+   "tipo": "inciso",
+   "rotulo": "XII –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "cercamento de prédios públicos da Administração Indireta;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 988/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-4",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "A totalidade dos valores decorrentes do rateio das despesas ordinárias e comuns pago pelos permissionários a título de condomínio deverá ser destinada exclusivamente para pagamento das despesas correntes de custeio da mesma edificação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 13.447/2023"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 988/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os recursos do Fundo serão   administrados pelo Municipio, que ouvirá a Associação dos Locatários do Mercado Público, quando da previsão de sua aplicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Fundo fará, mensalmente, à Prefeitura prestação de contas da aplicação dos recursos e encaminhará, semestralmente, Relatório do seu movimento financeiro à apreciação da Câmara Municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Fundo não terá quadro próprio de empregados,       a qualquer titulo, nem despesas com a sua administração.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Os recursos do Fundo serão administrados por Comitê Gestor, o qual caberá deliberar sobre a aplicação dos valores arrecadados, integrado por 1 (um) representante titular e 1 (um) suplente dos seguintes órgãos:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-I",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Secretaria Municipal de Administração e Patrimônio (SMAP), que o presidirá;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-II",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Secretaria Municipal da Fazenda (SMF);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-III",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Secretaria Municipal de Planejamento e Assuntos Estratégicos (SMPAE);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-IV",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Gabinete do Prefeito (GP); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/inc-V",
+   "pai": "art-5",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Secretaria Municipal de Meio Ambiente, Urbanismo e Sustentabilidade (Smamus).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 942/2022"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Dentro de 30 (trinta) dias, a partir  da data de publicação desta Lei, o Prefeito Municipal baixará Decreto regulamentando a presente Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-B",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º-B",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Fica desvinculado o valor integral do superávit financeiro de 2022.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 987/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-C",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º-C",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "A partir do resultado financeiro de 2023, fica desvinculado o superávit financeiro do Fun-Patrimônio, apurado ao final de cada exercício, conforme segue:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 987/2023"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "A partir do resultado financeiro de 2025, fica desvinculado o superávit financeiro do Fun-Patrimônio, apurado ao final de cada exercício, conforme segue:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 1.001/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-C/inc-I",
+   "pai": "art-6-C",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "quando a execução financeira atingir 20% (vinte por cento) ou menos, será executada a desvinculação de 100% (cem por cento) do superávit financeiro do exercício; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 987/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-C/inc-II",
+   "pai": "art-6-C",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "quando a execução financeira atingir mais de 20% (vinte por cento), será executada a desvinculação de 50% (cinquenta por cento) do superávit financeiro do exercício.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 987/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-C/par-1",
+   "pai": "art-6-C",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Entende-se por superávit financeiro a diferença positiva entre o ativo financeiro e passivo financeiro, apurado no Balanço Patrimonial do exercício.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 987/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-C/par-2",
+   "pai": "art-6-C",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Entende-se por índice de execução financeira o total da despesa empenhada, dividido pelo total da receita arrecadada no exercício.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 987/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-C/par-3",
+   "pai": "art-6-C",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Compete à Contadoria-Geral do Município da Secretária Municipal da Fazenda (CTGM/SMF) apurar o índice de execução financeira.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 987/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-C/par-4",
+   "pai": "art-6-C",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "O superávit financeiro desvinculado da conta bancária específica deverá ser transferido para o Fundo de Reforma e Desenvolvimento Municipal (FRDM), do qual deverá ser direcionado exclusivamente para pagamento da dívida pública consolidada e para cobertura do déficit previdenciário do RPPS.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 987/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-C/par-5",
+   "pai": "art-6-C",
+   "tipo": "paragrafo",
+   "rotulo": "§ 5º",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "Do valor a ser transferido como superávit financeiro será abatido o valor referente aos projetos homologados pelo Prefeito e aos contratos vigentes, referentes a despesas de custeio do Mercado Público de Porto Alegre, que não se encontrem empenhados ao final do exercício.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.001/2023"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-D",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º-D",
+   "estados": [
+    {
+     "desde": 7,
+     "texto": "Fica autorizado o Executivo Municipal a desvincular o valor dos saldos financeiros existentes e contabilizados em cada fundo público, na competência de abril de 2024, exceto o saldo de valores referente ao vínculo 1208, fonte de recursos 1.759.208.001.1208, relacionado ao Mercado Público Central de Porto Alegre, para atendimento às necessidades relacionadas ao Decreto nº 22.647, de 2 de maio de 2024.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.014/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-D/par-1",
+   "pai": "art-6-D",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 7,
+     "texto": "Entende-se por saldo financeiro o valor da disponibilidade financeira, subtraídos os valores dos compromissos constantes no Sistema Integrado de Gestão Fiscal (Sigef), tais quais as despesas pré-empenhadas, empenhadas e restos a pagar.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.014/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-D/par-2",
+   "pai": "art-6-D",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 7,
+     "texto": "Compete à Contadoria-Geral do Município da Secretaria Municipal da Fazenda (CTGM/SMF) apurar o saldo financeiro.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.014/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-D/par-3",
+   "pai": "art-6-D",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 7,
+     "texto": "O valor desvinculado da conta bancária específica deverá ser transferido para o Tesouro Municipal (TM), em conta bancária a ser por ele determinada, o qual direcionará os valores ao atendimento das despesas relacionadas à calamidade.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.014/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6-D/par-4",
+   "pai": "art-6-D",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 7,
+     "texto": "Ficam excepcionalizados os recursos decorrentes de transferências do Governo Federal ou Estadual ou recebidos de outras pessoas de direito público ou privado com destinação específica prevista em lei, contrato, convênio e afins, salvo se forem aplicados na referida destinação, bem como os recursos oriundos dos Termos de Ajustamento de Conduta (TAC), condenações judiciais e transações penais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.014/2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua pu",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se     as disposições     em contrário.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 43937,
+    "rotulo": "Lei Complementar municipal nº 942, de 25 de maio de 2022"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 869, de 27 de dezembro de 2019\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"869\",\"ano\":\"2019\",\"chave\":\"lc 869/2019\"}, versão: l 5994/1987) | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | endereço \"parágrafo único do art. 5º\" não encontrado na versão atual — não há o que revogar | operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-10/inc-II",
+    "art-5/par-unico"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 47275,
+    "rotulo": "Lei Complementar municipal nº 987, de 29 de setembro de 2023"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 612, de 19 de fevereiro de 2009\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"612\",\"ano\":\"2009\",\"chave\":\"lc 612/2009\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 869, de 27 de dezembro de 2019\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"869\",\"ano\":\"2019\",\"chave\":\"lc 869/2019\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 869, de 2019\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"869\",\"ano\":\"2019\",\"chave\":\"lc 869/2019\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 869, de 2019\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"869\",\"ano\":\"2019\",\"chave\":\"lc 869/2019\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 869, de 2019\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"869\",\"ano\":\"2019\",\"chave\":\"lc 869/2019\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 869, de 2019\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"869\",\"ano\":\"2019\",\"chave\":\"lc 869/2019\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 21 de dezembro de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | endereço-pai \"art. 15\" não encontrado — não é possível inserir \"parágrafo único do art. 15\" | endereço-pai \"art. 15\" não encontrado — não é possível inserir \"parágrafo único do art. 15\" | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-15/inc-VIII",
+    "art-18-B",
+    "art-18-C",
+    "art-18-C/inc-I",
+    "art-18-C/inc-II",
+    "art-18-C/inc-III",
+    "art-18-C/par-1",
+    "art-18-C/par-2",
+    "art-18-C/par-3",
+    "art-18-C/par-4",
+    "art-6-A",
+    "art-9/par-unico/inc-VII",
+    "art-9-A",
+    "art-10/inc-II",
+    "art-10/inc-VI",
+    "art-10/inc-VII",
+    "art-3-B",
+    "art-3-C",
+    "art-3-C/inc-I",
+    "art-3-C/inc-II",
+    "art-3-C/inc-III",
+    "art-3-C/par-1",
+    "art-3-C/par-2",
+    "art-3-C/par-3",
+    "art-3-C/par-4",
+    "art-3-C/par-5",
+    "art-4/inc-V",
+    "art-15/par-unico",
+    "art-16"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 47833,
+    "rotulo": "Lei Complementar municipal nº 1.001, de 27 de dezembro de 2023"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 612, de 19 de fevereiro de 2009\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"612\",\"ano\":\"2009\",\"chave\":\"lc 612/2009\"}, versão: l 5994/1987)",
+   "enderecos": [
+    "art-6-A/par-unico"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 48437,
+    "rotulo": "Lei Complementar municipal nº 1.011, de 10 de maio de 2024"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 25 de maio de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 25 de maio de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 25 de maio de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987) | endereço \"inc. xii do art. 3º\" não encontrado na versão atual — não há o que revogar | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-3/par-unico",
+    "art-3/inc-II",
+    "art-3/par-2",
+    "art-7",
+    "art-12",
+    "art-14/inc-III",
+    "art-15/par-1",
+    "art-15/par-1/inc-I",
+    "art-15/par-1/inc-II",
+    "art-15/par-2",
+    "art-15/par-3",
+    "art-15/par-4",
+    "art-16",
+    "art-17/par-unico",
+    "art-33-A",
+    "art-33-A/par-1",
+    "art-33-A/par-2",
+    "art-3/inc-XII"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 48769,
+    "rotulo": "Lei Complementar municipal nº 1.014, de 21 de junho de 2024"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 21 de dezembro de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 21 de dezembro de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 21 de dezembro de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 21 de dezembro de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 4.235, de 21 de dezembro de 1976\",\"tipoAto\":\"LEI\",\"numero\":\"4235\",\"ano\":\"1976\",\"chave\":\"l 4235/1976\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.329, de 22 de dezembro de 2003\",\"tipoAto\":\"LEI\",\"numero\":\"9329\",\"ano\":\"2003\",\"chave\":\"l 9329/2003\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.329, de 22 de dezembro de 2003\",\"tipoAto\":\"LEI\",\"numero\":\"9329\",\"ano\":\"2003\",\"chave\":\"l 9329/2003\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.329, de 22 de dezembro de 2003\",\"tipoAto\":\"LEI\",\"numero\":\"9329\",\"ano\":\"2003\",\"chave\":\"l 9329/2003\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.329, de 22 de dezembro de 2003\",\"tipoAto\":\"LEI\",\"numero\":\"9329\",\"ano\":\"2003\",\"chave\":\"l 9329/2003\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.329, de 22 de dezembro de 2003\",\"tipoAto\":\"LEI\",\"numero\":\"9329\",\"ano\":\"2003\",\"chave\":\"l 9329/2003\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 5994/1987)",
+   "enderecos": [
+    "art-3-D",
+    "art-3-D/par-1",
+    "art-3-D/par-2",
+    "art-3-D/par-3",
+    "art-3-D/par-4",
+    "art-12-B",
+    "art-12-B/par-1",
+    "art-12-B/par-2",
+    "art-12-B/par-3",
+    "art-12-B/par-4",
+    "art-9-B",
+    "art-9-B/par-1",
+    "art-9-B/par-2",
+    "art-9-B/par-3",
+    "art-9-B/par-4",
+    "art-18-D",
+    "art-18-D/par-1",
+    "art-18-D/par-2",
+    "art-18-D/par-3",
+    "art-18-D/par-4"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 51735,
+    "rotulo": "Lei Complementar municipal nº 1.081, de 10 de setembro de 2026"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 942, de 2022\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"942\",\"ano\":\"2022\",\"chave\":\"lc 942/2022\"}, versão: l 5994/1987)",
+   "enderecos": [
+    "art-33-B"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-3/inc-I",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-3/inc-I/ali-a",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-3/inc-I/ali-b",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-3/inc-I/ali-c",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-3/inc-I/ali-d",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-3/inc-I/ali-e",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-3/inc-I/ali-f",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-3/inc-I/ali-g",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-7",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-3/inc-II",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-3/inc-III",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-3/inc-V",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-3/inc-VII",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-3/par-2",
+   "desde": "2024-05-10"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 48437,
+   "rotulo": "Lei Complementar municipal nº 1.011, de 10 de maio de 2024",
+   "data": "2024-05-10"
+  }
+ ]
+}

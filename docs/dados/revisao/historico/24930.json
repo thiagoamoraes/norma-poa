@@ -1,0 +1,607 @@
+{
+ "geradoEm": "2026-12-08T06:29:37.593Z",
+ "idSapl": 24930,
+ "rotulo": "Lei municipal nº 6.442, de 11 de setembro de 1989",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 6442/1989@1989-09-11",
+   "data": "1989-09-11",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 6442/1989@1995-07-04",
+   "data": "1995-07-04",
+   "fonte": {
+    "idSapl": 28112,
+    "rotulo": "Lei municipal nº 7.631, de 04 de julho de 1995"
+   },
+   "comandosAplicados": 15
+  },
+  {
+   "indice": 2,
+   "id": "l 6442/1989@2006-10-02",
+   "data": "2006-10-02",
+   "fonte": {
+    "idSapl": 34518,
+    "rotulo": "Lei municipal nº 10.060, de 02 de outubro de 2006"
+   },
+   "comandosAplicados": 8
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam isentos do pagamento das tarifas de transportecoletivo por ônibus, no Município de Porto Alegre, os excepcionais, cadastrados na APAE– Associação de Pais e Amigos dos Excepcionais de Porto Alegre, e seusacompanhantes e menores carentes”, matriculados ou vinculados à Fundação Estadualdo Bem-Estar do Menor – FEBEM, e ao Movimento Assistencial de Porto Alegre, MAPA.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Ficam isentos do pagamento das tarifas do transporte coletivo por ônibus, no Municipio de Porto Alegre, os deficientes    e seus acompanhantes,   cadastrados nas entidades representativas   ou assistenciais,  e menores necessitados,   matriculados ou vinculados a entidades assistenciais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "são considerados    deficientes,  para os efeitos desta Lei, as pessoas portadoras de deficiências      fisicas, mentais, auditivas e visuais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "são consideradas entidades representativas ou assistenciais   e por segmento as que seguem:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-3",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "É considerada entidade representativa      dos acompanhantes   de alunos deficientes de escolas regulares ou especiais, a ACPM/FEDERAÇÃO - Federação das Associações de Circulos de Pais e Mestres do Rio Grande do Sul.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-4",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "A FEBEM - Fundação Estadual do Bem-Estar do Menor é considerada entidade assistencial de menores necessitados, para efeitos desta Lei. L 099",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-5",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 5º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "o grau de deficiência que dará direito à isenção, mencionada no \"caput\", será definida pelo Poder Executivo, na regulamentação desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/ali-a",
+   "pai": "art-1",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "dos deficientes fisicos, a FREDEF - Federação Rio-grandense   de Entidades de Deficientes Fisicos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/ali-b",
+   "pai": "art-1",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "dos deficientes   mentais, a APAE/Porto    Alegre - Associação de Pais e Amigos dos Excepcionais de Porto Alegre;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/ali-c",
+   "pai": "art-1",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "dos deficientes auditivos, a FRAPADA - Federação Regional das Associações     dos Pais e Amigos dos Deficientes Auditivos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/ali-d",
+   "pai": "art-1",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "dos deficientes visuais, FREC - Federação Rio- -grandense de Entidades de Cegos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para efeitos do previsto no Art. 1º, os beneficiáriosdeverão se enquadrar nos seguintes critérios: a) excepcionais e acompanhantes – a APAE expedirá certidão comprovando estacondição; b) menores da FEBEM – a FEBEM expedirá atestado aos menores assistidosdiretamente pela entidade; c) menores do MAPA – o MAPA expedirá um atestado aos menores assistidosdiretamente pela entidade, em cursos ou atividades que ocupem o menor, pelo menos em umturno.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Para efeito do previsto no art. 1º, os beneficiários deverão enquadrar-se nos seguintes critérios:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Os beneficiários, mencionados nas alíneas \"a\" e \"b\", somente poderão beneficiar-se quando sua r~nda mensal própria não ultrapassar a 3 (três) salários minimos",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/ali-a",
+   "pai": "art-2",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "deficientes e acompanhantes - deverão estar cadastrados, comprovando a condição e a necessidade do acompanhante;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2/ali-b",
+   "pai": "art-2",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "menores necessitados - cadastrados os menores assistidos diretamente pela entidade assistencial, em curso ou atividade que ocupe o menor, pelo menos em um turno.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Município, através da Secretaria MunicipalTransportes – SMT, confeccionará e distribuirá, gratuitamente, aos beneficiários,através do setor próprio, carteiras de identificação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "a Secretaria Municipal dos Transportes poderá, medianteConvênio ou Protocolo de Intenção, delegar às entidades Beneficiárias (APAE/POA,MAPA, FEBEM) a atribuição de emitir as carteiras de identificação sem custo aointeressado.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "A Secretaria Municipal dos Transportes poderá, mediante convênio ou protocolo de intenção, delegar às entidades representativas ou assistenciais (FREDEF, APAE/Porto Alegre, FRAPADA, FREC, ACPM/FEDERAÇÃO e FEBEM) a atribuição de emitir as carteiras de identificação, sem custo aos interessados.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 7.631/1995"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Executivo Municipal regulamentará a presente Lei noprazo de 30 (trinta) dias a contar da data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "O Município, por meio de Setor próprio da Secretaria MunicipalTransportes (SMT), confeccionará e distribuirá, gratuitamente, carteiras deidentificação para os beneficiários.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.060/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-1",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "A SMT poderá, mediante convênio ou protocolo de intenção, delegaraatribuição de emitir as carteiras de identificação, sem custo aos interessados, àsentidades representativas ou assistenciais que seguem:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.060/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-1/inc-I",
+   "pai": "art-4/par-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Federação Riograndense de Entidades de Deficientes Físicos (FREDEF);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.060/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-1/inc-II",
+   "pai": "art-4/par-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Associação de Pais e Amigos dos Excepcionais de Porto Alegre (APAE/POA);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.060/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-1/inc-III",
+   "pai": "art-4/par-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Federação Riograndense de Entidades de e para Cegos (FREC);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.060/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-1/inc-IV",
+   "pai": "art-4/par-1",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Federação das Associações e Círculos de Pais e Mestres do Rio Grande doSul (ACPM/FEDERAÇÃO);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.060/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-1/inc-V",
+   "pai": "art-4/par-1",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Fundação de Atendimento Sócio-Educativo (FASE).",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.060/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-2",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Os deficientes físicos auditivos e visuais, desde que o primeiro atestadomédico apresentado comprove a irreversibilidade da deficiência, ficam isentos de novacomprovação para a renovação da carteira de identificação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.060/2006"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Revogam-se as disposições em contrário, mantidos osartigos da Lei nº 4454/78, de 19 de setembro de 1978.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 28112,
+    "rotulo": "Lei municipal nº 7.631, de 04 de julho de 1995"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei | operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 30880,
+    "rotulo": "Lei municipal nº 8.633, de 03 de novembro de 2000"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 7.631, de 4 de julho de 1995\",\"tipoAto\":\"LEI\",\"numero\":\"7631\",\"ano\":\"1995\",\"chave\":\"l 7631/1995\"}, versão: l 6442/1989)",
+   "enderecos": [
+    "art-2/par-unico"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 28572,
+    "rotulo": "Lei municipal nº 7.820, de 19 de julho de 1996"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-2",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-3/par-unico",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-1/par-1",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-1/par-2",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-1/par-3",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-1/par-4",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-1/par-5",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-1/ali-a",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-1/ali-b",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-1/ali-c",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-1/ali-d",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-2/par-unico",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-2/ali-a",
+   "desde": "1995-07-04"
+  },
+  {
+   "id": "art-2/ali-b",
+   "desde": "1995-07-04"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 28112,
+   "rotulo": "Lei municipal nº 7.631, de 04 de julho de 1995",
+   "data": "1995-07-04"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "idSapl": 23328,
+ "rotulo": "Lei municipal nº 5.722, de 27 de dezembro de 1985",
+ "sha256Origem": "7fc65bb47c40304c49f71b7cf14a0b4df21df442d2af8dfe5e0890c2d82aba57",
+ "estruturadoEm": "2026-12-08T06:29:34.346Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PIlOC.J19 2242/IS",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": ".1.8 JI9   'S/li Concede contribuição à Companhia Carris Porto-Alegrense e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal           aprovou     e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA   MUNICIPAL    DE PORTO ALEGRE,~~de          dezem-\n~:           ..Ferrara,\nSecretário    do Planejamento     Municipal •\n.' r-'';\n\"'V\"\n.'H~rm's Dutra,\nSecretário do Governo    Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Executivo Municipal autorizado  a dar contribuição à Companhia Carris Porto-Alegrense,  no valor  de Cr$ 600.000 (seiscentos mil cruzeiros), destinada a atender despe sas de assistência social prestada a seus funcionários.          -"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Orçamento Municipal       consignará, em 1986, dotação    necessária à execução desta Lei."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor em 1º de janeiro"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se      as disposições     em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.944,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

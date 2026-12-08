@@ -1,0 +1,111 @@
+{
+ "idSapl": 23654,
+ "rotulo": "Lei municipal nº 5.859, de 12 de janeiro de 1987",
+ "sha256Origem": "b5976e4cebf46eefd5cd1c97889ae5d2b153ddc322808a4fda1cdc13beeca597",
+ "estruturadoEm": "2026-12-08T06:29:34.197Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": ",~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "cabecalhoTexto": "3 r--- LEI        Nº       5",
+ "ementa": "~ó~ Autoriza doação de imóvel ao Grêmio Beneficente de Inativos da Brigada Militar e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara                    Municipal   aprovou   e eu san ciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Município                    autorizado a doar           ao Grêmio Beneficente de Inativos da Brigada                     Militar o imóvel a         seguir caracterizado: Um terreno de forma irregular, si tuado entre as Ave nidas Aureliano de Figueiredo Pinto e Getúlio Vargas e Rua Quatr~ Jacós, com as seguintes metragens e confrontações: Mede 31,00 metros de frente ao norte, no alinhame~ to da Av. Aureliano de Figueiredo Pinto, distando 30,00 metros da esquina com a Av. Getúlio Vargas, por 33,00 metros de frente a fun dos por um lado, a oeste, confrontando com propriedade do Municl= pio, e 28,00 metros pelo outro, a leste, entestando parte com pró prio municipal e parte com o prédio nº 9 da Av. Getúlio Vargas, te~ do, ao sul, 30,00 metros no alinhamento da Rua Quatro Jacós,   para onde também faz frente."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O imóvel descrito no artigo anterior,ava liado para efeitos fiscais em Cr$ 207.393.612 (duzentos e sete mi lhões, trezentos e noventa e três mil e seiscentos e doze cruzeiros) ou Cz$ 207.393,61 (duzentos e sete mil, trezentos e noventa e três cruzados e sessenta e um centavos), destina-se à construção de um prédio para instalação da sede social do Grêmio Beneficente de Inativos da Brigada Militar (GBI - BM)."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A donatária t~rá o prazo de 05 (cinco) anos a contar da assinatura da escritura pública de doação, para concluir a edificação do prédio e nele instalar os viços a que se destina."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Da escritura                   pública   de doação    constarão as cláusulas   de: .....         , .._._----.·l '.-.- t= 1-'111~11~:/\\1.1\\1} fON'.                  (lfdi\\ _,. .._ __     . I"
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "inalienabilidade, permitindo-se, contudo, seja dado em garantia para efeitos de financiamento de Órgão ou Empresa Pública, para construção de que trata o artigo anterior; 11 - reversão    ao patrimônio do Município com   todas as benfeitorias,  se ocorrer    quaisquer das seguintes hipóteses:"
+  },
+  {
+   "id": "art-3/inc-I/ali-a",
+   "pai": "art-3/inc-I",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "texto": "for dada destinação      diversa   ao imóvel;"
+  },
+  {
+   "id": "art-3/inc-I/ali-b",
+   "pai": "art-3/inc-I",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "texto": "for extinta   a donatária;    e"
+  },
+  {
+   "id": "art-3/inc-I/ali-c",
+   "pai": "art-3/inc-I",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "texto": "não for cumprido      o prazo de que trata o parágr~ fo único   do artigo anterior."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entra em vigor na data de sua p~"
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Revogam-se    as disposições   em contrário. PORTO ALEGRE,) ~      de j ane i- Dilma Vana Rousseff Linhares, Secretária Municipal da Fazenda. Valãir Fraga, Secretário do Governo     Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 10,
+   "cobertura": 0.977,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

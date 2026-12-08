@@ -1,0 +1,66 @@
+{
+ "idSapl": 23800,
+ "rotulo": "Lei municipal nº 5.915, de 07 de julho de 1987",
+ "sha256Origem": "e772d3675516982bc561659d09ed0eeed0691918ff4b013cc473a63cd2215a62",
+ "estruturadoEm": "2026-12-08T06:29:33.963Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "ivy",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE Pce. 83 [39 Cl /s9 | LEI Nº 59345 Denomina Praça Davi Malinski um logradouro público.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei: . Art. 1º - Fica denominada Praça Davi Malinski a atual Praça \"2\", do Loteamento Jardim Verde Ipanema, que esta circundada pela Rua Benjamim Moresco, lote 18 da quadra \"L\", divisa do loteamento (leste) e área destinada à Escola. Parágrafo único - As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Cirurgião-Dentista.",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta Lei entra em vigor na data de sua pu blicação."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se as disposições em contrário. 2 PREFEITURA MUNICIPAL DE PORÍO ALEGRE,Of de julho 13 4 EEN ENA hs dad Prefeito, de 1987. Wilton Araújo, Secretário Municipal de Obras e Viação. Registre- ee publique-se, sea o a rá Pad a rasa | . Secretario do Governo Municipal. /MEC FOBUICACAO REPUBLICAÇÃO us 5 o meme cem ngemaeem e am mon 0 [maq == mem gun enoOCECS Ti S. RATE! | DATA pÃG front DAMA PAG o a ja | MtmnICA J , D22930.87. X"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.984,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

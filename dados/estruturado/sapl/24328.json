@@ -1,0 +1,85 @@
+{
+ "idSapl": 24328,
+ "rotulo": "Lei municipal nº 6.159, de 22 de julho de 1988",
+ "sha256Origem": "c25eca266547482f2cf57c9a5eb051e5a06c89b168e0aa4ac16d98a16fd13a4c",
+ "estruturadoEm": "2026-12-08T06:29:33.660Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "_,",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "--------------------7Jf~----<-.-:-'_'\\~ .. -:tf9F:8 /7Jt7i------\\ (J L E    o f / ft     q_. 189 LEI Nº    W 5\"9' Autoriza o Executivo a alienar imóvel de propriedade do Municipio a SÉRGIO GERALDO JAEGER ROCHA e sua esposa LÚCIA BEATRIZ CULAU ROCHA e dá outras providências.",
+ "preambulo": "Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei: Art. lº - Fica o Executivo autorizado a proceder a venda, independente de licitação, a SÉRGIO GERALDO JAEGER ROCHA e sua mulher LÚCIA BEATRIZ CULAU ROCHA, pelo preço de Cz$ 89.676,53 (oitenta e nove mil, seiscentos e setenta e seis cruzados e cinqüenta e três centavos), equivalente        a 223,248 OTNs (duzentos   e vinte e três inteiros e duzentos e quarenta e oito milésimos          de Obrigaç~es do Tesouro Nacional) o imóvel pertencente ao Municipio, 'd a seguIr   escrl't o:                     I Um terreno, parte de um todo maior, no quarteirão formado pela Avenida Sertório e Ruas Bagdá e Joaquim Silveira, sl tuado no Bairro Sarandi da Cidade de Porto Alegre, abrangendo uma área de 37,00m2,    com frente, ao norte, para o -alinhamento da Avenida Sertório, onde mede 10,10m (dez metros e dez centimetros),di~ tante, mais ou menos, 55,00m (cinqüenta e cinco metros) da Rua B~ dá; a leste, mede 3,00m (três metros), limitando-se com o próprio municipal; ao sul, mede 10,00m (dez metros), limitando-se com im~ vel que é ou foi de Sérgio Geraldo Jaeger Rocha, e, a oeste, mede 4,40m (quatro metros e quarenta centímetros), limitando-se com prÉ prio municipal.",
+ "fecho": "PREFEITURA     MUNICIPAL   DE PORTO ALEGRE, -2~   de julho\nDilma Vana Rousseff Linhares,\nSecretária Municipal da Fazenda.\nRe \\stre-se         e publique-se.\n\\\n/       .   )~   \"   ~rr\nGenàldoNogueiraAda   Gama,\nsetretário do roverno Municipal.\n~\"--",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O valor mencionado no artigo 1º desta Lei será recolhido aos cofres públicos do Município, em moeda corren-te nacional, em doze prestações, sendo o valor de cada        prestação a importância que corresponde a 18,604 OTNs (dezoito inteiros          e seiscentos e quatro milésimos de Obrigações do Tesouro Nacional), devendo a primeira prestação ser paga no ato da assinatura da escritura, vencendo-se as demais no último dia útil dos onze         meses subseqüentes. 190"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Q - Adjeto ao contrato de compra e venda, s~ rá lançado pacto comissório para desfazimento do ajuste na hipót~ se de inadimplência, durante dez dias de qualquer das prestações."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Q - Dito imóvel será unificado junto ao Registro de Imóveis competente ao imóvel lindeiro de propriedade do comprador, formando um único lote, sob pena de desfazimento da ve~ da."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Q   -   Revogam-se   as disposições   em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.991,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art6"
+    }
+   ]
+  }
+ }
+}

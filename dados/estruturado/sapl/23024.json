@@ -1,0 +1,91 @@
+{
+ "idSapl": 23024,
+ "rotulo": "Lei municipal nº 5.568, de 02 de maio de 1985",
+ "sha256Origem": "55c3a725198876658744ded37825d465c7ba57b48c8127207c8832455e41b24d",
+ "estruturadoEm": "2026-12-08T06:29:34.375Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "P R O C,    ri () (' J o 9 / fi '1",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PLL         W\\       1 ('1/B'1 Concede                 gratificaçao              de insal~ bridade   aos                taqulgrafos              e d5    outras             providências.",
+ "preambulo": "Faço            saber,             no uso                  das             atribuições          que     me confere              o       § 50,       do art.                47,           da Lei       Orgãnica,                           que     a Cãmara         Municipal               aprovou        e eu promulgo                           a seguinte                   Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedida,    ~os                                                        termos do que faculta                            o artigo           115, VI, b, da Lei Complementar                                                           n! 10, de 22.03.74,                            ao funcionãrio                      da Câmara                 Municipal                           de Porto          Alegre,        detentor                  do cargo          de Taquigrafo,                            gratificação                               adicional       pelo       efetivo           exer-"
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "A gratificação                                              concedida          por     este       artigo            passa a integrar                   o vencimento                     do funcionário                               e será         calculada                      em 20%        (vinte            por        cento)            sobre               a remuneração                      mensal        do        taqulgrafo."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "r Servirã                     de ~ase                           para     o estabelecimento                    do      adiciona1           ora            concedido                o laudo                   pericial              emanado          de m6dico                credenciado                   junto         ã Secretaria                          de Segurança                     e Medicina            do        Trabalho        do Ministério                           do Trabalho."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A despesa                    decorrente                               desta        Lei I d    l!l'   li I) I d I, \"I)  () t· ç cJ 111 e f1 tá t' i 1\\ P r ü P r i il . A !'t..      3o - E s t a L e i e n t r a e 111 v i 9 o r n a d a t a d e S u il P U b 1 .i. caçao,           retroagindo     seus efeitos         a 19 de novembro            de 1984. Gabinete                    da Presid~ncia                               da Alegre,               02 de maio                    de     1985. Ill' 'I i 'i t. t' I' - ',(,-p-1)utJf _   ._                , •• \". f q ~e -..te : •• ••.•.,'M_••         •.   ., Valdi           r Fraga, Mc'J. 9 - 30.000 • 2/11.\\ /RSC .                                l\"? Secretãrio."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 4,
+   "cobertura": 0.972,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 19
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "§ 1º",
+     "naOrigem": "10"
+    },
+    {
+     "rotulo": "§ 2º",
+     "naOrigem": "20"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

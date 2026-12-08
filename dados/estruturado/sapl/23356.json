@@ -1,0 +1,62 @@
+{
+ "idSapl": 23356,
+ "rotulo": "Lei municipal nº 5.737, de 07 de janeiro de 1986",
+ "sha256Origem": "b34c7b5b79967c25b39caa27ffab729b15bcbdcf7f8a12176920d8cbc6c8662a",
+ "estruturadoEm": "2026-12-08T06:29:34.342Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Proc.n? 2070/85 à) BLL Nº 102/85 LEI Nº 533% Altera designação de via pública (de Estrada Juca Batista para Ave nida Juca Batista).",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, O% de janeiro de 1986.\nês\nPrefeito.\nWilton Araújo,\nSecretário Municipal de Obras e Viação.\nRegistre-se e publique-se,\nldir Fraga,\nSecretário do Governo Municipal.\n/ AN",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Passa a ser denominada Av. Juca Batista a atual Estrada Juca Batista."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua pu blicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário, especialmente a Lei nº 1554, de 29 de dezembro de 1955."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.918,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

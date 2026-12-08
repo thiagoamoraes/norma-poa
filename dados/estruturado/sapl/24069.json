@@ -1,0 +1,67 @@
+{
+ "idSapl": 24069,
+ "rotulo": "Lei municipal nº 6.046, de 28 de dezembro de 1987",
+ "sha256Origem": "8aa21e5c8023425a0d04b830696e663d1613fc83f3d1c1af0a46d7d6710d89fb",
+ "estruturadoEm": "2026-12-08T06:29:33.827Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "LEI    Nº      bül{ \\o",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Denomina Rua Saturnino Vanzelotti um logradouro público.",
+ "preambulo": "o PREFEITO MUNICIPAL  DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou                                                e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL                     DE PORTO ALEGRE, ~~ de dezem-\n/\n) Wilton Araújo,\nSecretário Municipal\nlique-se.\n/      aldir Fraga,\n~       I Secretário do\nI\nI\nI\nL\n..•\n.....• .....•\nPUBlICACAo                         REPUBlICACAo                         lU\nFONTE   I      DATA    IPAG    FONTE   I        DATA      IPAG\nPROCESSO                     RUBRICA\nI              I               I                  I      (51779.87.0            x",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Saturnino Vanzelotti a atual Travessa \"1\", localizada.no Loteamento Parque dos Mayas I, Bairro Rubem Berta."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas    conterão, abaixo do nome, os seguintes dizeres: Esportista e grande benemérito do Grêmio Foot-ball Porto-alegrense."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Le i entra em vigor na da ta de sua p~"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se                     as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.941,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

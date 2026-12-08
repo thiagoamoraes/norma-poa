@@ -1,0 +1,67 @@
+{
+ "idSapl": 24309,
+ "rotulo": "Lei municipal nº 6.147, de 11 de julho de 1988",
+ "sha256Origem": "4c53318ab0fbd25b84fbff83dc42483d4de4f8778dff420a948d3061347725a3",
+ "estruturadoEm": "2026-12-08T06:29:33.706Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "1~3",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Denomina Rua Francisco da Silva Brilhante um logradouro público.",
+ "preambulo": "Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei:",
+ "fecho": "PREFEITURA   MUNICIPAL     DE PORTO ALEGRE,        AA    de julho\nJoão Alberto Schaan,\nSecretário Municipal        de Obras e Viação.\nRegistre-se    e publique-se.\nGer~d~t11r~~Gama.\nsectrtario    do Boverno   Municipal.\n.   U\ni\nI, ,\nI:'\" I\"         \"'\\'       \"\nI      (27892.00.3   x",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Francisco da    Silva Brilhante a atual Rua \"B-N\" (0664), localizada no Loteamento Caste 10 Branco, Bairro Dona Teodora."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, os seguintes dizeres: Artista Plástico."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data   de sua"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se        as disposições      em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.944,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}
