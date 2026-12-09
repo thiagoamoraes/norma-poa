@@ -1,0 +1,68 @@
+{
+ "idSapl": 10463,
+ "rotulo": "Lei municipal nº 1.062, de 28 de julho de 1953",
+ "sha256Origem": "caebbe98a641f01533885dee8a8e7302d3cbcb42b7b957a0e1be0f35cc624bcc",
+ "estruturadoEm": "2026-12-09T07:56:45.790Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "1062",
+  "ano": "1953",
+  "data": "1953-07-28",
+  "epigrafe": "pu |",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "LEI Nº 1.062.",
+ "ementa": "22-30. X53 Na pd Denomins de Avenida De-AM Ed sembargador Helo Guímarães\" a uma a [ a Pd via pública.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PÔBTO ALEGRE, Faço saber que o Poder Legislativo decretou e eu sancio no a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A Avenida Ligação, em Belém Novo, passa a denominar-se \"Avenida à Desembargador Melo Guimarães\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entrara em vigor na gata de sua publicação, revogadas es úisposições em contrario. Prefeitura Municipal de pórto Aegre, 28 de julho de . 1953. ( ing? Ildo Meneghetti ) - PREFEITO, Diretoria: Geral Go Expediente e do Pessoal Por copia, confere +, VHL"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.974,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

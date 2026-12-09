@@ -1,0 +1,53 @@
+{
+ "idSapl": 8165,
+ "rotulo": "Lei municipal nº 9, de 14 de junho de 1937",
+ "sha256Origem": "3e52db5d9db42133507ac77eea4eda620c8987301470691ddb7e96a012a0af0a",
+ "estruturadoEm": "2026-12-09T07:56:45.911Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "1-",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "L E I      N g        91         DE    14    D E       J U N H O       D E       1927 , Da denominaçao .• a diversas vias publicas. Jayme da Costa Perej.ra, presidente                      da camara If.l1.lnici- ~                paâ de Porto Alegre, ·no uso das attribuições                         que lhe con:fê..• re a Lei Organíca,                Art. 34, § li; ~aço saber que a Camara Municipal                    decretou     e eu pr~ mulgo a seguinte L    E       I AL't. 12 - Ficam denominadas                   uAvenida Eurico Aquinott e Rua Benjamin Flôres\", respectivamente,                          as ruas sem nome,a prirLeiJ:'a    no ar.rabalde do Menino Deus, entre Barão do                            Cerro Largo e Miguel Coutof e a segunda entre ruas Coronel Carvalho e Gonçalo          Carvalho.",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam suhstituidas                    as denominações           das TU.as abaixo indicadas por: ftA.ven.ià.a Arnaldo BOhrer, ft a actual Av. Bello Hori .• z orrt e , \"Rua Jacintho           Gomes\"       á actual rua D. Thereza. \"Rua Zamenhof\"           á actual rua          12 de Setembro. \"Rua Cel. Neves\"             á actual     Av. da Gloria • .Art. 3g      -   Revogam-se         as disposições     em contrario. Camara Municipal             de Porto Alegre,         14 de     jlUlho      de ~.,   ...    1937. ~~ ~                       j- /' // ;;> ~ft~\"--<'                        -S .. SEC"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.992,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art22"
+    }
+   ]
+  }
+ }
+}

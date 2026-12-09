@@ -1,0 +1,75 @@
+{
+ "idSapl": 8083,
+ "rotulo": "Lei municipal nº 1, de 24 de março de 1936",
+ "sha256Origem": "472a162827d65a49933f2559d8cda589cc22fcd309600632f653baeeb6e0782a",
+ "estruturadoEm": "2026-12-09T07:56:45.974Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "-",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Dá novQ denoarl       D8Q90- . do Matto Grossol a Avonida que. a Estrada -~                                                    oom o nome 4e Bento Gonçalves, ,~ ~                                                     fJ\"traVessa o Parque FSIXTOu'P~. ~~                                                             a r-:.lO que 'tom eSM DC!ZMt • a Travessa V1c1;Qrla. 4,f             ) • J/ A                 p81 J~ :\"orto Al.~, da Costa Pereira,        Pr&n1darrte      4a Ca!Mra k\\m101- • - ,~.                                  Faz saber que • COOOft ~ieipal L     11    ~ A CaMrB lZ'.m101pa1 de Po.:\"tc AleGre, decreta e prcmulga cc'·.B~d~!·~'1doque c ncee        de bcn;,;ral J~tç          G0uçalvdjl. :!~C~lI'1l;)ri~c1.:Xll ::a       histo.r1a da revol~ção          t'arrou1l1lha       d~ ser    dadó a u:MVi. publica de 1mport8JJC1a urb~.                            de modo       • ser repetido           por .ata e pelu       T.1nduw:aa gu1IQÕes GOIaQ              ~l.e que e• de gncr a• l1bel'dade •• • Republlca,                 • ecns 1<1erancSo q ua cabe ao fl.\"Un101p 10 e 8\"t.1n:ular            o oUlto dne trad1Qoos farroup1.l.hu1 ccm!31(léraOOo que       á n~..l3l     :-'..s-::r:lda do iêat1:o   Grosso pela    i'JUB   1m:-;()rtalX)i~ de crande nrter1a            e por ter       sido continuarerrt e tr!'\"~1tada           ~1813   forças de Be;rtc GonQo.1vea. no decená,c da l.·C'.P\",ltlicn riO-i::.~an~C!lSe. e~a • 1n!1ca:;,a para r~ebar esse   GlcrloBO nOr::leJ co :ni'ie--andc que esaa uenOInnnçoo jÔ haVia oido cada a <.lr:C ovcr.!.du do Parque Iarro~pil!la, CO'   :J!1c::-anfloQ.uee.xi~te uma cutrc          rua oo:n o       [!j~ nome. entre as ruas luque ,~e ::;ax1oo (I Avtlt.:y. co naí, ;&nooo.que      e::: breve9 . <üac sera .   1na~~odo          B novo <ont e da Azent..a, cnde teve inicio a re'Vol:,u;ão de 1035. cc:-.a1derando, fi::~ente,            qae a travansa          denm1%)Nl. V1.o\"to:c1a,        entre o Qctual ~·~stradQãe i;~tto            Cro~;DO    e !'Wl ~'l..:lc1. do ':-c ~:ostro deve ter           ( noae auoatit\\:.1dc.         p<rr iC90 que ba ou- 'tI:l Via }::::.~;licQ cem essa '; mo::linoção. usando das aTtribuiQões        que lhe confere     a Lei   argani o., D E C R E T • Art. lia - Hoa deneminada        \"Avenida Bento GonçaJ.ve8\" I a aotuaJ. Estrada      do Mat\"to GrossoJ                                               \" -   partindo",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "a -   i denominada ••Avenida Setembrina· do prolongamento da rua Repub11c~, atravessa a o Parque         • que Farroupilha,       na direcção 1'. I •• até ~ avenida        Oswa1&:t Aranha; #"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Pica dado o neme de wOno!re Pires-                  a aatual     Travessa Viotor1a)no Parthenons"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Q - Fica denaminada \"24 de Maio\" a actual                 :.u&. Bento Go~çalves.       entre Duque de Caxias e Avahy; Art. Si - Revogam-se as disposições          em oontrario. Mando portanto a todas as aü:toridades          a quem o 00- nhec1mento e a exeouQão da referida            Lei pertencer     qu.. a 0'UlIpram e :façam cumprir tão inteiramente como nella~ 8e oontem. Cp..n:araMml1cipal. de Porto Alegre J 24 de março                 de 1936. ';? ~~ 3e\"oretari o"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.992,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art38"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4"
+    }
+   ]
+  }
+ }
+}

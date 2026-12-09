@@ -1,0 +1,40 @@
+{
+ "idSapl": 9102,
+ "rotulo": "Lei municipal nº 16, de 29 de novembro de 1947",
+ "sha256Origem": "a3bd71e934195ab718ed8698b10e7402f06a540ceb2399ef48cac9010fd78071",
+ "estruturadoEm": "2026-12-09T07:56:45.849Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Le",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Le Le",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_artigos",
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 0,
+   "dispositivos": 0,
+   "cobertura": 0.667,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

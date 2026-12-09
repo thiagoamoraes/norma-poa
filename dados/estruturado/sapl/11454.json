@@ -1,0 +1,104 @@
+{
+ "idSapl": 11454,
+ "rotulo": "Lei municipal nº 1.651, de 09 de outubro de 1956",
+ "sha256Origem": "7d9a34c121335f053d4620368e9b2ef5b4136eba0a1bff4d5a0a13259fddc1d5",
+ "estruturadoEm": "2026-12-09T07:56:45.592Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "'Py   cc. Cf.:tbt;f-.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "\"?u.-     e,gU;r LEI N'   U151, DE 9 DE OUTUBRO         DE 1956 Doa uma irea ao. Esporte Clube Internacional, para construçl.o de EstAdio.",
+ "preambulo": "o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço sabEr que o Poder Leg1slativo decretou e eu sanciono a seguinte Lei: Art. I' - E' doada ao Esporte Clube Internacionál de Pôrto Ale· gr~, uma irea a ser conquistada ao Rio Guaiba, dentro do plano de .têrro da futura Avenida Beira Rio, no ponto terminal da mesma, a. qual estA projetada para construçl.o de uma praça .de esportes, com uma superflcie aproximada de sete hectares, forma triangular, limi- . tando-se, dé um lado, numa extensl.o de mais 011 menos quinhentos metros, com o futuro prolongamento da Avenida Borges de Medeiros, de ~tro lado, numa linha de mais ou menos trezentos e cinquenta me· tros, com a futura Avenida Beira Rio e, por outro lado, nUJJlalinha de mais ou menos trezentos metros, com um. rua projetada, que unirá. às duas avenidaa acima mencionadas.",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "' - A .•.. referida irea destinar-se-i à construçA.ode um estAdio desportivo para o clube donàtirio, que não poderi utilizi-Ia para ~utro fim. Pe.râgrafo fmico - O clube donatário se obriga a iniciar as obras do atêrro dentro de 2 '(dois) anos, e as do estAdiodentro do ano seguin-te, constados os prllSoSa partir da vigência desta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "' - Deverá. a entidade donatirJa promover o atêrro da irea doada, sem ônus para o MuJiiclpio, e os serviços obedecerlo ao plano traçado no projeto da Avenida Beira Rio."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "' - A entidade donatAria se obriga a construir, na área doada um prédio destinado a um Grupo Escolar, com capacidade mlnima para duzentos alunos, entregando-o para uso do Municipio."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "' - O :M:uniclpiopoderi usar o estAdia da entidade donatâria, a ser construido na área doada, para uso de festividades clvicas-ou compEtições desportivas de seu patroclnio, 011 a,inda para funcionamento de aulas de educação fisica e cultural, sempre que os horários não -coincidiremcom os da utilização normal por parte do cluQe."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "' - No caso da entidade donatAria não utilizar a irea doada para os fins previstos nesta Lei, reverterá. a mesma à propriedade do Municlpio, sem ônus para êste."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "' - Esta ,Lei entrará. em vigor na data de' ~ua publicação, revogadas as disposições em contririo. Prefeitura Municipal 'de PôrtoAlegre,   9   de, outubro de 1956. Leonel BrIzola Prefeito"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 6,
+   "dispositivos": 6,
+   "cobertura": 0.982,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art5"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art6"
+    }
+   ]
+  }
+ }
+}

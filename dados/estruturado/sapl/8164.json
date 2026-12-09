@@ -1,0 +1,141 @@
+{
+ "idSapl": 8164,
+ "rotulo": "Lei municipal nº 8, de 11 de junho de 1937",
+ "sha256Origem": "7073e7078b4277ed96dfb0dd789baea19afd61c8c69319ae7f3806759cbf6589",
+ "estruturadoEm": "2026-12-09T07:56:45.916Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "LEI         N2   8   DE 1:,:1 DE JU1THO'DE 1937",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Modifica diversos artigos da Lei n'2 286 J de 5 de março de 1936 (Lei Org~ica). Jayme da Costa Pereira, presidente da Camara Municipal de Porto Alegre, no uso das attribuições que lhe confere a Lei Organica, Art. 342, § lS, faço saber que a Camara Municipal de • cretou e eu promulgo a seguinte ~ L   E       I",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Ficam modificados, como a seguir se especif1 ca, as disposições da Lei Organica, a seguir enumerados: ,Art. 22~ - Os vereadores perceberão um subsidio que será fixado na ultima reunião ordinaria              de cada legislatura. § lQ - Este subsidio será dividido em duas              partes: uma fixa, a titulo de ajudo.de             custo;e a ou tra variavel por sessão a que o vereador compar~ cero"
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "~ - No caso de convocação de supplente               para - substituiçao temporaria de vereador, percebera~ o supplente convocado apenas a              parte 'variavel do subsidio, salvo si este funccionar por               período superior a metade da reu..\"1.ião ordinar:ia, em             que lhe assistirá direi to a 50J~ dOL ajudo- de custo J c!!, bendo ao substituido os restantes 50%."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "~"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "Patrocinar causas contra o Municipio."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Será tambem convocado o supplente res pectivo, sempre que o vereador COIDmUlÜCar que se • acha impossibilitado de comparecer a mais              de 15 ..• sessoes consecutivas, ~- ou a reuniao extraordina~ ria convo cada ,"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "A Caroara Municipal mediante requeri-                         2 mento de uma terça parte ,pelo menos J de seus mem - bros, podera, crear commissoes de inquerito                   sobre factos determinados."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "d) - fixar os subsdi.dios de seus aiernbros e do Pr! -           f'eito."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "~ - I           § lQ - supprimir."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "• 12g - Todo funccicnario municipal que              completar vinte e cinco annos de serviço publico, terá direito a uma gratificação especial de 25%                      sobre seus vencimentos, desde que, pelo menos, vinte armos sejam de serviço municipal. Essa gratific~ - çao que,em lei ordinaria Podera 7 , ser íraccicnad~ proporcionalmente ao tempo de serviço municipal ,                                         J ficara incorporada aos vencimentos para todos os ef'feitos, inclusive os de aposentadoria."
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "texto": "Na concessão de serviços do municipio, contractos de obras e em outros casos que                     a   Lei , determinar, sera sempre observado o regime da con currenci a pu bl ica • Disposições Transitorias - Art. 2R - , § um.co - A Caroara votara por lei especial a                     :fi- xação do subsidio aos vereadores da primeira                      legislatura."
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "texto": "~ .•Revogam-se as disposições em contrario. Oamar a Munãc í.pa I de Porto Alegre, 11 ne junho 1937. ~\",,~A._(~ ••...                 ~--=   ;:;;:,;. ~ SECRETARIO"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "paragrafo_numerado_sem_irmao"
+  ],
+  "metricas": {
+   "artigos": 9,
+   "dispositivos": 11,
+   "cobertura": 0.96,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art18"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": ""
+    },
+    {
+     "rotulo": "I –",
+     "naOrigem": "Art25IV"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art292"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art302"
+    }
+   ]
+  }
+ }
+}

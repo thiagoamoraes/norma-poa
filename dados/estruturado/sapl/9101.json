@@ -1,0 +1,40 @@
+{
+ "idSapl": 9101,
+ "rotulo": "Lei municipal nº 15, de 29 de novembro de 1947",
+ "sha256Origem": "d512d6917eaf258d075eb2a6a8b3905c6a8cac6364e19d97fd2108465d96b49c",
+ "estruturadoEm": "2026-12-09T07:56:45.850Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Le",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Le Le",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_artigos",
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 0,
+   "dispositivos": 0,
+   "cobertura": 0.667,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

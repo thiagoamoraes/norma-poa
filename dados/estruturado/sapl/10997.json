@@ -1,0 +1,81 @@
+{
+ "idSapl": 10997,
+ "rotulo": "Lei municipal nº 1.429, de 15 de julho de 1955",
+ "sha256Origem": "a9bb7ead63d5bd79a7f2dc9f9b42d228ec8cabcff4deb8bd22794fad52bd2d97",
+ "estruturadoEm": "2026-12-09T07:56:45.621Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "1429",
+  "ano": "1955",
+  "data": "1955-07-15",
+  "epigrafe": "mr — dz —",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": null,
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "º Esta Lei entrará em vigor na data de sua publicacão, revogadas as disposições em contrário. Prefeitura Municipal de Pôrto Alegre, 15 de julho de 1955. Manoe! Vargas , Prefeito. LEI Nº 1.429 Denomina uma via pública ESTRADA CAMPO NOVO e declara seu leito bem público municipal de uso comum. O PREFEITO MUNICIPAL DE PÓRTO ALEGRE. Faço saber quo o Poder Legislativo decretou e eu sanciono a seguinte Lei: É Art, 1º —— É denominada «Estrada Campo Novo» à via pública, À com cêrca de 13,00m (treze metros) de largura, existente, há mais de 60 anos, no lccal conhecido como Aberta dos Morros. a qual co- - meça na Estrada de Belém Novo, estendendo-se na direção nordeste. mais ou menos paralelamente à Estrada Cristiano Kraemer e a noroeste desta."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "É declarado bem público de uso comum o Izito da via pública mencionada no artigo anterior."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "º — Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Prefeitura Municipal de Pôrto Alegre, 15 de julho de 1955. y Manoel Vargas | Prefeito. aus LEI N.º 1.430 [, . Dã denominação a via pública. O PREFEITO MUNICIPAL DE PÓRTO ALEGRE. É] Faço saber que o Poder Legislativo decrztou ec eu sanciono a seguinte Lei:"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "º — É denominada «Avenida Luiz Manoel Gonzaga» a atual Avenida Piratini, entre as Ruas Dr. Nilo Peçanha e Guaporé, no E! bairro de Petrópolis."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.98,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "mrdzArt2"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art1"
+    }
+   ]
+  }
+ }
+}

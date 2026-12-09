@@ -1,0 +1,63 @@
+{
+ "idSapl": 9188,
+ "rotulo": "Lei municipal nº 92, de 04 de agosto de 1948",
+ "sha256Origem": "14799a88d3b6f2213291b2d588d4b366118233d806767b0655ccbe57ef11728a",
+ "estruturadoEm": "2026-12-09T07:56:45.844Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "92",
+  "ano": "1948",
+  "data": "1948-08-04",
+  "epigrafe": "LEI N° 92",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dá denominação a vias públicas.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PÔRTO ALEGRE. Façosaber que o Poder Legislativo decretou e eu sanciono a seguinte lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A via pública que tem início na Avenida Brasil e se prolonga atétérmino da Avenida Aimoré, nos bairros de São João e Passo da Areia, que inclueparte da rua Benjamim Constant, Estrada do Passo da Areia até a sua a embocadurada Avenida Aimoré, e esta última Avenida em toda a sua extensão, passa adenominar-se Avenida Assis Brasil."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A via pública que nasce no entroncamento da atual estrada do Passo daAreia com a Avenida Aimoré e embocadura da rua Visconde de Pelotas, chamada deEstrada do Passo da Areia, até encontrar a Estrada da Pedreira, passa adenominar-se Avenida Tapiaçú."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entrará em vigor na data de sua publicação, revogadas asdisposições em contrário. Prefeitura Municipal de Pôrto Alegre, 4 de agôsto de 1948. (a) Eng.° Ildo Meneguetti Prefeito"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.976,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

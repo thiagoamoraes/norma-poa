@@ -1,15 +1,15 @@
 # Estruturação — relatório
 
-Gerado em 2026-12-09T06:29:47.196Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
+Gerado em 2026-12-09T07:56:46.325Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
 
 Uma norma só é **aceita** quando passa em todas as conferências: cabeçalho igual ao do catálogo (número, data, tipo), artigos numerados sem salto, rótulos iguais aos do texto de origem, nenhum texto fora da árvore, fecho presente. O resto vai para **revisar**, com o motivo.
 
-Textos baixados: 8321 · com texto extraído e estruturados: 8283
+Textos baixados: 8393 · com texto extraído e estruturados: 8350
 
 | Situação | Normas | % |
 |---|---|---|
-| aceita | 6397 | 77.2% |
-| revisar | 1886 | 22.8% |
+| aceita | 6402 | 76.7% |
+| revisar | 1948 | 23.3% |
 
 ## Por época (corte: sanção da LC 611, 03/02/2009)
 
@@ -17,8 +17,8 @@ Antes do corte a técnica legislativa era outra: falhas de compilação são esp
 
 | Época | Aceitas | A revisar | Taxa de aceitação |
 |---|---|---|---|
-| recente | 4197 | 313 | 93.1% |
-| antiga | 2200 | 1573 | 58.3% |
+| recente | 4197 | 314 | 93% |
+| antiga | 2205 | 1634 | 57.4% |
 
 ## Revisão humana
 
@@ -26,12 +26,12 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Situação | Recentes | Antigas | Total |
 |---|---|---|---|
-| aceita motor | 4197 | 2200 | 6397 |
+| aceita motor | 4197 | 2205 | 6402 |
 | aceita humano | 0 | 0 | 0 |
 | corrigida | 0 | 0 | 0 |
 | defeito de fonte | 0 | 0 | 0 |
 | encaminhada | 0 | 0 | 0 |
-| pendente | 313 | 1573 | 1886 |
+| pendente | 314 | 1634 | 1948 |
 | desatualizada | 0 | 0 | 0 |
 
 
@@ -43,11 +43,11 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 | `fecho_com_texto_demais` | 88 |
 | `rotulo_nao_confere_com_a_origem` | 83 |
 | `data_diverge_do_catalogo` | 47 |
-| `cabecalho_nao_reconhecido` | 36 |
-| `sem_fecho` | 36 |
+| `cabecalho_nao_reconhecido` | 37 |
+| `sem_fecho` | 37 |
 | `promulgacao_parcial` | 21 |
+| `sem_artigos` | 17 |
 | `tabela_no_corpo` | 17 |
-| `sem_artigos` | 16 |
 | `bloco_sem_fechamento_de_aspas` | 15 |
 | `endereco_repetido` | 10 |
 | `bloco_de_alteracao_sem_dono` | 9 |
@@ -64,19 +64,19 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Motivo | Normas | % do total |
 |---|---|---|
-| `cabecalho_nao_reconhecido` | 1156 | 14% |
-| `rotulo_nao_confere_com_a_origem` | 988 | 11.9% |
-| `sem_fecho` | 662 | 8% |
-| `fecho_com_texto_demais` | 407 | 4.9% |
-| `tabela_no_corpo` | 192 | 2.3% |
-| `sem_artigos` | 175 | 2.1% |
-| `trecho_nao_localizado_na_origem` | 128 | 1.5% |
-| `texto_fora_da_arvore` | 112 | 1.4% |
-| `bloco_de_alteracao_sem_dono` | 100 | 1.2% |
+| `cabecalho_nao_reconhecido` | 1199 | 14.4% |
+| `rotulo_nao_confere_com_a_origem` | 1011 | 12.1% |
+| `sem_fecho` | 720 | 8.6% |
+| `fecho_com_texto_demais` | 410 | 4.9% |
+| `sem_artigos` | 207 | 2.5% |
+| `tabela_no_corpo` | 196 | 2.3% |
+| `trecho_nao_localizado_na_origem` | 132 | 1.6% |
+| `texto_fora_da_arvore` | 115 | 1.4% |
+| `bloco_de_alteracao_sem_dono` | 103 | 1.2% |
 | `data_diverge_do_catalogo` | 76 | 0.9% |
 | `bloco_sem_fechamento_de_aspas` | 38 | 0.5% |
 | `promulgacao_parcial` | 38 | 0.5% |
-| `rotulo_embutido_no_texto` | 25 | 0.3% |
+| `rotulo_embutido_no_texto` | 27 | 0.3% |
 | `endereco_repetido` | 17 | 0.2% |
 | `numero_diverge_do_catalogo` | 14 | 0.2% |
 | `alteracao_sem_aspas_nao_delimitada` | 11 | 0.1% |
@@ -91,6 +91,13 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - `1` = `41598`
 - `3528` = `42474`
 - `4820` = `43067`
+- `7693` = `44366`
+- `8079` = `8080`
+- `8080` = `8079`
+- `9101` = `9103`, `9102`
+- `9102` = `9103`, `9101`
+- `9103` = `9102`, `9101`
+- `10335` = `33953`, `33952`, `33935`, `33911`, `33910`
 - `11660` = `11675`
 - `11675` = `11660`
 - `18218` = `19746`
@@ -128,12 +135,12 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - `33814` = `33945`, `33816`, `33815`
 - `33815` = `33945`, `33816`, `33814`
 - `33816` = `33945`, `33815`, `33814`
-- `33910` = `33953`, `33952`, `33935`, `33911`
-- `33911` = `33953`, `33952`, `33935`, `33910`
-- `33935` = `33953`, `33952`, `33911`, `33910`
+- `33910` = `33953`, `33952`, `33935`, `33911`, `10335`
+- `33911` = `33953`, `33952`, `33935`, `33910`, `10335`
+- `33935` = `33953`, `33952`, `33911`, `33910`, `10335`
 - `33945` = `33816`, `33815`, `33814`
-- `33952` = `33953`, `33935`, `33911`, `33910`
-- `33953` = `33952`, `33935`, `33911`, `33910`
+- `33952` = `33953`, `33935`, `33911`, `33910`, `10335`
+- `33953` = `33952`, `33935`, `33911`, `33910`, `10335`
 - `34136` = `33244`, `36914`, `36188`, `31822`, `26624`, `19675`
 - `36188` = `33244`, `36914`, `31822`, `34136`, `26624`, `19675`
 - `36914` = `33244`, `36188`, `31822`, `34136`, `26624`, `19675`
@@ -162,6 +169,7 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - `43595` = `42987`
 - `43808` = `43809`
 - `43809` = `43808`
+- `44366` = `7693`
 - `45243` = `45261`
 - `45261` = `45243`
 - `47858` = `47859`
@@ -174,13 +182,13 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 | Aviso | Normas | % do total |
 |---|---|---|
 | `tem_anexo` | 998 | 12% |
-| `cabecalho_fora_do_padrao` | 819 | 9.9% |
+| `cabecalho_fora_do_padrao` | 841 | 10.1% |
 | `anexo_preservado_nao_interpretado` | 557 | 6.7% |
-| `texto_de_ocr` | 457 | 5.5% |
+| `texto_de_ocr` | 476 | 5.7% |
 | `anexo_grafico_nao_lido` | 440 | 5.3% |
 | `revogacao_nao_interpretada` | 73 | 0.9% |
-| `dispositivo_muito_longo` | 63 | 0.8% |
-| `paragrafo_numerado_sem_irmao` | 40 | 0.5% |
+| `dispositivo_muito_longo` | 66 | 0.8% |
+| `paragrafo_numerado_sem_irmao` | 42 | 0.5% |
 | `possivel_dispositivo_embutido` | 34 | 0.4% |
 
 ## Fila de revisão — recentes (prioridade; só pendentes e desatualizadas)
@@ -498,10 +506,11 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - Lei municipal nº 10.622, de 18 de fevereiro de 2009 (`35990`): fecho_com_texto_demais
 - Lei municipal nº 10.621, de 18 de fevereiro de 2009 (`35989`): fecho_com_texto_demais
 - Lei municipal nº 10.620, de 18 de fevereiro de 2009 (`35988`): fecho_com_texto_demais
+- Lei municipal nº 12.112, de 22 de setembro de 2016 (`40844`): cabecalho_nao_reconhecido, sem_artigos, sem_fecho
 
 ## Fila de revisão — antigas (antes da LC 611; revisão humana esperada)
 
-Mostrando 300 de 1573.
+Mostrando 300 de 1634.
 
 - Lei Orgânica nº 1, de 03 de abril de 1990 (`25277`): cabecalho_nao_reconhecido, tipo_sem_suporte, sem_fecho, rotulo_nao_confere_com_a_origem
 - Lei Orgânica nº 1, de 15 de dezembro de 1970 (`16471`): cabecalho_nao_reconhecido, tipo_sem_suporte, fecho_com_texto_demais, trecho_nao_localizado_na_origem, rotulo_nao_confere_com_a_origem, bloco_de_alteracao_sem_dono

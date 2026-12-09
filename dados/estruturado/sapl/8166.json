@@ -1,0 +1,53 @@
+{
+ "idSapl": 8166,
+ "rotulo": "Lei municipal nº 10, de 17 de junho de 1937",
+ "sha256Origem": "1aee1444ea9fc4219b31a8c6587a1fb6c16b30ece996ae7279c8a6dbdab43861",
+ "estruturadoEm": "2026-12-09T07:56:45.907Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "e",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "L E I       N~     101.      D E         17    DE        JU        N H O       DE        1937 Fixa o subsidio dos vereadores na actual leeislatura. JayrJ.e    da Costa. Pereira,            Presidente           da Ca.mara Llurli- cLpal de Porto         Alegre,       no uso das attri.buições                 que lhe        conf~ -   re a Lei Organica,",
+ "preambulo": "Faço saber",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": ")     § 1~; que a CS.maraI!lunici~)éü decretou                    e     eu promulgo a s egu Lrrt e L    E     I Art. l~ - Fica fixado, a partir                         da presente          r eun ao inclusive, í                       em tres        contos    de reis , para - cada r-eum ao or-- dinaJ:'j.'::ie reSl)ectiva         prorogação,       a ajuda de custo,               e em cem , mil reis, - por s es sao , de cada reuniac -       ordinaria,      o subsidio dos vereadores         da Camar-a Mum c.í.pal,           dePorto          Alegre • .Art.     zs - Fica aberto             o credito          necessario      par a at teilder   as despezas            decorrentes       desta        lei,   pela    Tabella       Unica \"Oarnar a Municipal tt do orçamento em vigor. 13.,.1~t. 3~    - Revogam-fle as disposições                     em coütrario. Mando , por+antc , a todas                 as autoridades           a      quem o - ccnhe caraen+c \"e a execuçao da referida                         Lei pertencer,          que        a cumpram e façam cumprir tão inteiramente                               come,nel18 se          con-A 't em , Camar-a       Nlunicipal de Porto                Alegre,    17 de       junho      de 1937."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.993,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art34"
+    }
+   ]
+  }
+ }
+}

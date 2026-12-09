@@ -1,0 +1,64 @@
+{
+ "idSapl": 8159,
+ "rotulo": "Lei municipal nº 6, de 18 de maio de 1937",
+ "sha256Origem": "19db58d40e4fd0335b0bef18710b93652921e0b63fb417727615df95dc20e8bc",
+ "estruturadoEm": "2026-12-09T07:56:45.928Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "L E I",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "•       _\" li'· ·L __   .' 6    ,DElB                   llB     ~ M AI      O         DE.1m Denomin.:a tfilerte Gastio Santas\" e Hort&M1mie:1pal.. Jal\"Ble da Oosta :pereirn.                       Presidente                    da a~nwra lfj!..t.ni- cipal de l\"orto Alegre;",
+ "preambulo": "Faço saber        que a Camara MUlÜciV$ú dec;ce\"tGu                                                e eu p~ mulgo, no uso das attribuições                                          que me confere o Art. 34, ~ 11 -           da Lei Organica,                     li   seguinte l!,_ .. ..;;;;,E_...;;;.I A Camara linmicipal de Porto                              3~egre, .~~: ~onsicierand() que G nome do f'ir1acle                                     engenheiro                    Gastá. de Almeida Santos.                        director da Direc'to:ri.a de ::?raças e J~dill. àa Prefeitura,                     tem seu nome vinoulado                             ãepooa                de remodelação por que vem atravessando                                 a c:idadedesde                     a administração                                do ino! vidavel            Intendente             Ocrtavio Rocha; , eonsidera..'Yldo que e preito de justiça homenage.ard o                                                                • memori~l do saudea. etel.laberador                                          de g0verno do Municipio; , considerando,            ainda\" que o Rort6 Municipal. e                                                       ebra     a que G~~nJ1;ãcs.rtos84 iedi.oou CGm grande d88,\"e10. no uso das attri buiçõeà que lhe ccnrere a Lei OréSaniea, D    E            C           R     E   r           Â",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado ftHorto Gastão SantosR o herto municipal                    si'tn.ado     á esquina das rt~S Cabo Roeha e Azeru1.a. Art •• 2la - Es-sa denominaçae - sera., ma'1tida                       mesmo no                    easo de ser         aqu.el1e proprio                   municipal                 transformado                    ein logradouro                         pu- blieo."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "g - Revoga.-a\",sl!                    as disposições                      em cemtrario. C~a      Municipalde Perto Alegre, 18 de lI'~_d.                                                                 193'7. ~V' :::;:---\"\" --;:::....~~- P-~/ //\"'. <> f2..--..{/<-~.,IL-...... '-                   .. __ .__                   I ~E                                         .1'/ ~~~::::::'\\ ?                                   sRmlll'ARlO"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.988,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art18"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3"
+    }
+   ]
+  }
+ }
+}

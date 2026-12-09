@@ -1,0 +1,54 @@
+{
+ "idSapl": 11078,
+ "rotulo": "Lei municipal nº 1.487, de 10 de novembro de 1955",
+ "sha256Origem": "5f6b02c25371feffeb6e1df122ea558a8c930c7f85f8a75d594ce8c330df67d4",
+ "estruturadoEm": "2026-12-09T07:56:45.619Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "1487",
+  "ano": "1955",
+  "data": "1955-11-10",
+  "epigrafe": "Lei nº 1487",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Aprova o Projeto de Urbanização da Avenida Beira-Rio.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que o Poder Legislativo decretou e eu sanciono a seguinte Lei:",
+ "fecho": "Prefeitura Municipal de Porto Alegre, 10 de novembro de 1955.\nMartim Aranha\nPrefeito",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "É aprovado o projeto de urbanização e loteamento da área a seracrescida à atual Praia de Belas resultante do aterro do Rio Guaíba paraconstrução da futura Avenida Beira-Rio, conforme plantas e traçados que ficamfazendo parte integrante desta lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entrará em vigor na data de sua publicação, revogadas asdisposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.962,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

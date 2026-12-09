@@ -1,0 +1,71 @@
+{
+ "idSapl": 8110,
+ "rotulo": "Lei municipal nº 3, de 09 de outubro de 1936",
+ "sha256Origem": "dcd03b8f613a075cc9513c8fb4bf83826674bca48f19fdd898f29c9be5e92c0b",
+ "estruturadoEm": "2026-12-09T07:56:45.951Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "ORIGJY;·,L U0 PüüCEêbO             591    - A. Kr.:.ign~1<:                                        -",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": ".\"     l, E I        N g      3,    D E       9       D E      O II   T U B R    O   TI E   1       9 3 6 .             O                                                                                 - ~A                                                          Referenda a Lei ng 2, de 6 de Jul///'                                                   lho de 1936~ rectificando,em par- ......   'f>,\"                                                           te, a relaçao publicada com ames ma Lei. ~~r 1   ;/ o doutor Man oe.L José Pereira Filho, vice-presidente ,no exercicio da Presidencia da Camara Municipal de Porto Alegre; I - -   )",
+ "preambulo": "Faço saber que a Caroara decretou, e eu promulgo,no uso das attribuições que me confere o Art. 34, § 19, da Lei Organica, a seguinte L       E    I",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica approvada a Lei ng 2, de                        6 de Julho de 1936,       decretada pela Commissão Permanente)                     com a rect1ficação           do .Artigo seguinte."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "g - A relação publicada com a Lei ng 2, da                               qual faz parte integrante, fica modificada, para que as ruas,                                      abaixo descriptas, passem a ter as denominações a segut,r indicadas: nUA     PEDRO        LESSA,             á rua Augusto Severo, entre Ouro Pre t o e Avaré. 3.Uj\\. RCDRFiUES             ALVES)     á rua Primavera, entre Sant\" AP..na e Principeo RUA     CAJVLP0;3     S1\\LLES,          ao trecho da rua Fabricio Pillar,                      entre J Paulino Chaves e Ignacio Vasconcellos. !i'DA   F AlUA       SANTOS,            á rua Simeão Rosa, entre Av. Protasio v' Alves e rua Artigas~ RUA     JOÃO        ABBOTT,             á Avenida Felizardo, entre Av.                Jaguary e Protasio Alves. RUA     TOBI~S        BARRETO,          á rua Octavio Rocha, entre Av.Hento Gonçalves e rua F'raeb. , RUA         BA1\"TISTA    XAVIER,        a Av. Sexta, entre Av. Bento Gonçalves e v' rua 12. RUA PRINCEZA            IZABEL,         á rua Joaquim Nabuco, entre Nilo Peçanha e J. GertUl'll.                                               :; ~ ~U ,                                                    , ..~ RUA ANTONIO C~LOS         LOPES, a rua Preferida) paralella a Tua Cuya bã. I -   ~/ EU ~   IvIENI DE     SÃ,         ã rua Erechim, caltinuação da rua Sin                                   - va1 Sa1danha. , RUA SENADOR        VERGUEIRO,    a rua P. Chaves que parte da                             rua P. Porto. , RUA     TI_~~IEL JOB,            a Av. PiratL~y) entre Av. Alegrete e Arroio da Rocha. , RUA MARqpEZ        DE OLINDA,    a rua Cachoeira, entre Sinval Saldanha e 80 Magdalena. RUA OCTAVIAIW OLIVEIRA,          ao trecho de rua no f ím da Armando Barbedo, na Tristeza."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrario. Mando, portanto, a todas as autoridades a quem o conhecimento e a execução da referida Lei pertencer, que a                                     cumpram e façam cumprir tão inteiramente como nella se contem. Camara Municipal dePorto                      Alegee, 9 de outubro              de 1936. ;;) ,0-\"( ,~ D\\) '--\"'Q/LVVL c/~//V '\\ ~ VICE-Pl1ESID:'NTI~ E~~;-' . ?    ~ /~~~d\"\"'---~~-~\" ./ ,,-,-::, .:»:r; __    '\"SII1:"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.975,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art32"
+    }
+   ]
+  }
+ }
+}

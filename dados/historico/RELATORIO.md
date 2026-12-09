@@ -1,14 +1,14 @@
 # Histórico — relatório
 
-Gerado em 2026-12-09T06:30:05.594Z por `ingestao/gerar-historico.mjs`. Não editar à mão.
+Gerado em 2026-12-09T07:57:05.542Z por `ingestao/gerar-historico.mjs`. Não editar à mão.
 
 Vínculos lidos: 26223 · pares (lei, alteradora) propostos pelas ementas: 1693 · leis com alteradoras conhecidas ou candidatas: 1194
 
 | Situação | Leis |
 |---|---|
 | histórico apurado, todas as alteradoras aplicadas | 192 |
-| histórico apurado, mas incompleto (alguma alteradora não aplicada por inteiro) | 516 |
-| ainda sem o texto da lei-base | 486 |
+| histórico apurado, mas incompleto (alguma alteradora não aplicada por inteiro) | 533 |
+| ainda sem o texto da lei-base | 469 |
 | erro do leitor | 0 |
 
 Leis revogadas por inteiro, segundo os vínculos da fonte: 1560
@@ -17,18 +17,14 @@ Vínculos com norma fora do catálogo do escopo (decretos, por exemplo): 600 · 
 
 ## Aguardando o texto da lei-base
 
-Mostrando 200 de 486.
+Mostrando 200 de 469.
 
 - Lei municipal-Intendência nº 17, de 17 de dezembro de 1895
 - Lei municipal-Intendência nº 69, de 28 de dezembro de 1925
 - Lei municipal-Intendência nº 126, de 22 de dezembro de 1926
-- Lei municipal nº 286, de 05 de março de 1936
 - Lei municipal nº 328, de 25 de novembro de 1936
-- Lei municipal nº 362, de 28 de junho de 1937
 - Lei municipal nº 23, de 08 de março de 1939
 - Lei municipal nº 14, de 28 de novembro de 1947
-- Lei municipal nº 16, de 29 de novembro de 1947
-- Lei municipal nº 21, de 03 de dezembro de 1947
 - Lei municipal nº 34, de 31 de dezembro de 1947
 - Lei municipal nº 51, de 03 de maio de 1948
 - Lei municipal nº 60, de 13 de maio de 1948
@@ -43,7 +39,6 @@ Mostrando 200 de 486.
 - Lei municipal nº 76, de 28 de junho de 1948
 - Lei municipal nº 81, de 17 de julho de 1948
 - Lei municipal nº 87, de 26 de julho de 1948
-- Lei municipal nº 92, de 04 de agosto de 1948
 - Lei municipal nº 95, de 07 de agosto de 1948
 - Lei municipal nº 99, de 18 de agosto de 1948
 - Lei municipal nº 119, de 30 de setembro de 1948
@@ -74,7 +69,6 @@ Mostrando 200 de 486.
 - Lei municipal nº 352, de 12 de dezembro de 1949
 - Lei municipal nº 369, de 20 de dezembro de 1949
 - Lei municipal nº 379, de 24 de dezembro de 1949
-- Lei municipal nº 383, de 03 de março de 1950
 - Lei municipal nº 407, de 14 de junho de 1950
 - Lei municipal nº 420, de 05 de julho de 1950
 - Lei municipal nº 499, de 27 de novembro de 1950
@@ -88,13 +82,10 @@ Mostrando 200 de 486.
 - Lei municipal nº 667, de 21 de setembro de 1951
 - Lei municipal nº 674, de 27 de setembro de 1951
 - Lei municipal nº 680, de 03 de outubro de 1951
-- Lei municipal nº 689, de 11 de outubro de 1951
-- Lei municipal nº 691, de 15 de outubro de 1951
 - Lei municipal nº 695, de 16 de outubro de 1951
 - Lei municipal nº 705, de 31 de outubro de 1951
 - Lei municipal nº 731, de 26 de novembro de 1951
 - Lei municipal nº 740, de 28 de novembro de 1951
-- Lei municipal nº 743, de 29 de novembro de 1951
 - Lei municipal nº 750, de 30 de novembro de 1951
 - Lei municipal nº 756, de 01 de dezembro de 1951
 - Lei municipal nº 790, de 26 de dezembro de 1951
@@ -102,17 +93,14 @@ Mostrando 200 de 486.
 - Lei municipal nº 795, de 26 de dezembro de 1951
 - Lei municipal nº 799, de 27 de dezembro de 1951
 - Lei municipal nº 804, de 28 de dezembro de 1951
-- Lei municipal nº 810, de 28 de dezembro de 1951
 - Lei municipal nº 811, de 28 de dezembro de 1951
 - Lei municipal nº 818, de 04 de janeiro de 1952
 - Lei municipal nº 838, de 26 de junho de 1952
-- Lei municipal nº 840, de 26 de junho de 1952
 - Lei municipal nº 882, de 04 de setembro de 1952
 - Lei municipal nº 904, de 20 de setembro de 1952
 - Lei municipal nº 927, de 29 de outubro de 1952
 - Lei municipal nº 928, de 29 de outubro de 1952
 - Lei municipal nº 982, de 18 de dezembro de 1952
-- Lei municipal nº 986, de 22 de dezembro de 1952
 - Lei municipal nº 1.022, de 30 de dezembro de 1952
 - Lei municipal nº 1.023, de 30 de dezembro de 1952
 - Lei municipal nº 1.033, de 22 de janeiro de 1953
@@ -136,7 +124,6 @@ Mostrando 200 de 486.
 - Lei municipal nº 1.348, de 25 de novembro de 1954
 - Lei municipal nº 1.352, de 29 de novembro de 1954
 - Lei municipal nº 1.384, de 31 de dezembro de 1954
-- Lei municipal nº 1.413, de 11 de junho de 1955
 - Lei municipal nº 1.415, de 14 de junho de 1955
 - Lei municipal nº 1.426, de 12 de julho de 1955
 - Lei municipal nº 1.436, de 20 de julho de 1955
@@ -144,15 +131,11 @@ Mostrando 200 de 486.
 - Lei municipal nº 1.494, de 28 de novembro de 1955
 - Lei municipal nº 1.499, de 28 de novembro de 1955
 - Lei municipal nº 1.510, de 29 de novembro de 1955
-- Lei municipal nº 1.516, de 02 de dezembro de 1955
 - Lei municipal nº 1.534, de 22 de dezembro de 1955
 - Lei municipal nº 1.566, de 31 de dezembro de 1955
-- Lei municipal nº 1.621, de 17 de julho de 1956
 - Lei municipal nº 1.631, de 01 de setembro de 1956
 - Lei municipal nº 1.638, de 10 de setembro de 1956
-- Lei municipal nº 1.651, de 09 de outubro de 1956
 - Lei municipal nº 1.653, de 18 de outubro de 1956
-- Lei municipal nº 1.657, de 13 de novembro de 1956
 - Lei municipal nº 1.671, de 10 de dezembro de 1956
 - Lei municipal nº 1.683, de 23 de dezembro de 1956
 - Lei municipal nº 1.684, de 23 de dezembro de 1956
@@ -219,3 +202,20 @@ Mostrando 200 de 486.
 - Lei municipal nº 3.216, de 06 de dezembro de 1968
 - Lei municipal nº 3.224, de 11 de dezembro de 1968
 - Lei municipal nº 3.253, de 27 de dezembro de 1968
+- Lei municipal nº 3.259, de 30 de abril de 1969
+- Lei municipal nº 3.276, de 23 de junho de 1969
+- Lei municipal nº 3.282, de 10 de julho de 1969
+- Lei municipal nº 3.283, de 10 de julho de 1969
+- Lei municipal nº 3.299, de 10 de setembro de 1969
+- Lei municipal nº 3.312, de 29 de setembro de 1969
+- Lei municipal nº 3.315, de 09 de outubro de 1969
+- Lei municipal nº 3.317, de 13 de outubro de 1969
+- Lei municipal nº 3.318, de 14 de outubro de 1969
+- Lei municipal nº 3.351, de 16 de dezembro de 1969
+- Lei municipal nº 3.352, de 16 de dezembro de 1969
+- Lei municipal nº 3.363, de 02 de janeiro de 1970
+- Lei municipal nº 3.367, de 14 de abril de 1970
+- Lei municipal nº 3.372, de 30 de abril de 1970
+- Lei municipal nº 3.394, de 17 de junho de 1970
+- Lei municipal nº 3.415, de 27 de agosto de 1970
+- Lei municipal nº 3.443, de 24 de novembro de 1970
