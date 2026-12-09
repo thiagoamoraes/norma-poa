@@ -1,0 +1,68 @@
+{
+ "idSapl": 17758,
+ "rotulo": "Lei municipal nº 3.925, de 31 de outubro de 1974",
+ "sha256Origem": "ac21fe6d737ca5924c66ed6cac73e681bd18a7b7840a52680e8650f868d21319",
+ "estruturadoEm": "2026-12-09T06:29:45.155Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "3925",
+  "ano": "1974",
+  "data": "1974-10-31",
+  "epigrafe": "LEI Nº 3925",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Denomina Rua Fernando Souto da Silva uma viapública.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Leir:",
+ "fecho": "Prefeitura Municipal de Porto Alegre, 31 de outubro de 1974.\nTelmo Thompson Flores\nPrefeito\nPlínio Oliveira Almeida\nSecretário Municipal de Obras e Viação\nRegistre-se e publique-se.\nRoberto Geraldo Coelho Silva\nSecretário do Governo Municipal",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "É denominada Rua FERNANDO SOUTO DA SILVA a atural Rua H, daVila Protásio Alves."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome, osseguintes dizeres: DESENHISTA ARQUITETÔNICO E EVANGELISTA."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.937,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

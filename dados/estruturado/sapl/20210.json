@@ -1,0 +1,57 @@
+{
+ "idSapl": 20210,
+ "rotulo": "Lei municipal nº 4.579, de 05 de julho de 1979",
+ "sha256Origem": "bdf1f3fb0df174ca4bfc1a97b56414f532472999d0475bb248e09912a2def5ac",
+ "estruturadoEm": "2026-12-09T06:29:44.882Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": ";;,-.,;",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": ". ' PREFEITURA      MUNICIPAL         DE PORTO     AlEGHE                 1>ROC.      018/79 .!           SECRETARIA    DO    GOVERNO    MUNICIPAL E.L.E. 03/79 Autoriza a doaç~o de im6vel  ao Departamento Municipal de Aguae Es gotas    D[\\1Al;~. _o",
+ "preambulo": "Faço        saber que a Câmara              Municipal        aprovou               e eu sanciono    a seguinte           Lei:",
+ "fecho": "PREFEITURA         MUNICIPAL    DE PORTO      ALEGRE\nPROC.           018/79\nSECRETARIA    DO    GOVERNO    MUNICIPAL\nP.L.E. N9 03/79\nsua publicação.\nArt.      49 - Revogam-se          as disposiç6es              em      contrã\ní\\;   'v \\ /-, ~\\\n\"   ---~./\nSacias   Villela,\nJoão Antônio            Dib,\nSecretário          Municipal     de Obras        e Viação.\nJaime Oscar           Silva Ungaretti,\nSecretário       Municipal     da Fazenda.\nRegistre-se        ~ publique-se\n(,7iJ) //1 (\nRoberto   Eduardo         Xavier,\nSecretário     do Governo            Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Municipio                 autorizado         i:l    doa:cao Departamento       Municipal        de Âgua e Esgotos                - Dh~E o im6vel                       de sua propriedade           localizado          no Bairro Medianeira              e no            qU2rte~ rão formado    pelas Huas Águas MortCl;o,Mar:,LE?ta! Feliz~u:.·c1o Farias e Tijuca,    a seguir descrito: Um terreno,              de forma retangular,              com ~rcCl                  de 2 l.179,0240m                 (hum mil, cento e setenta                      e       nove metros         quadrados        e duzentos            e quarenta           ccntlme tros quadrados),                que mede,         ao sul, 3e,2ürn                   (tri~ ta e oito metros                e vinte e oito              centimctros), onde        faz frente         ao alinham(mto            da Eua J\\guaSi\\'br tas, por 30,BOm               (trinta metros            e oitenta                 centI metros)         de extensZlo da frente                  aos fU!1c1o:;,             onde, ao norte,          tem a mesma           largura       da frente              e      en testa com imóvel que é ou foi de Dona                                  Senhori por um lado, a leste, com o alinhamento                                    da Rua Marieta        e, pelo outro,              a oeste,       com im6vel que é ou foi de Affonso                Rodrigues        de Farias              e     sua mulher,        dona Célia Porto de Farias. Art..   29 -     O irnóve]        dCE;crito!lC'      arti(jo       1(;)         o;cra utilizado     pelo Departamento                  Municipal       de ÂgU2 e Ssgotos                       para a ampliação        do sist.ema de abastecimento                     de ác;ua."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.996,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 7,
+    "ate": 37
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "geradoEm": "2026-12-09T06:29:49.360Z",
+ "idSapl": 18593,
+ "rotulo": "Lei municipal nº 4.162, de 17 de setembro de 1976",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 4162/1976@1976-09-17",
+   "data": "1976-09-17",
+   "fonte": null
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "' - A permissão a que se refere esta Lei é estrit~ aente condicionada ao efetivo funcionamento do serviço de tele-rádio-táxi, descrito no J I' doart. 19 desta Lei, aplicando-se~ em tudo o mais que couber, o disposto na Lei 3.518. de 26.07. ' 1971.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A tarifa obedecida para este serviço t será a mesma da Lei 3.518, de 26.07.1971, acrescida de 10\\. para cobrir o extra imobilizado e operacional para as 24 horas do dia.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "' - Em primeira etapa, o serviço funcionará com n~ mero de verculas no mrnimo igual a 2\\ do número de táxis em op~ ração, fixados pelo arte 29 da Lei 3.518, de 26.07.1971.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "' - A presente Lei terá regulamentação própria, a ser baixada pelo,nrgão Executivo, no praz9 de 90 (noventa) diase após sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "' - Esta Lei entra em vigor na data de sua public~",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "' - Revogam-se as disposições em contrário. GABINETE   DA CXrttARA ~nJNICIPAL     DE PORTO ALEGRE,   BM 17 DE SE TBMBRO DB 1976. JOSa CESAR DE MESQUITA Presidente Registre-se e publique-se: Carlos Pessoa de Brum l' Secretário",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 23437,
+    "rotulo": "Lei municipal nº 5.766, de 11 de julho de 1986"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-2/par-unico"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 39081,
+    "rotulo": "Lei municipal nº 11.486, de 24 de outubro de 2013"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "endereço \"parágrafo único do art. 2º\" não encontrado na versão atual — não há o que revogar",
+   "enderecos": [
+    "art-2/par-unico"
+   ]
+  }
+ ],
+ "aConferir": []
+}

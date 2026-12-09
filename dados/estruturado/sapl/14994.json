@@ -1,0 +1,61 @@
+{
+ "idSapl": 14994,
+ "rotulo": "Lei municipal nº 2.916, de 20 de junho de 1966",
+ "sha256Origem": "cf1be1c8daa94adf3827d77c1876137f42fe89134d35777631130175723c1b9e",
+ "estruturadoEm": "2026-12-09T06:29:46.574Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  }
+ },
+ "ementa": "Concede aumento sobre os vencimentos e a representa!<8.o dos cargos de Secretarios Municipais. ~      0 PRESIDENTE       DA CAMARA MUNICIPAL            DE PORTO ALEGRE. Fa!<o saber, no uso das atribui!<oes que me confere 0 § 3. do art. 41 da Lei Organica, que 0 Poder Legislativo decretou e eu promulgo a seguinte Lei:",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "- :m concedido 0 aumento de 30% (trinta por cento) s<lbre os vencimentos e a representa.$8.o dos cargos de Secretarios Municipais. Paragrafo l1nico -  0 percentual do aumento a que se refere 0 artigo progredira ainda no exercicio de 1966, ern tr~s parcelas sucessivas sObre os valores basicos de 1· de janeiro do corrente ana e na seguinte escala: mais 5% (cinco por cento) a partir de 1. de abril; mais 5% (cinco por cento) a partir de 1· de jUlho; e, mais 6% (seis por cento) a partir de 1· de outubro."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "· - As despesas decorrentes do artigo   1. correr8.o pelas dotac;oes especificas do orc;amento ern vigor."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "· - Esta Lei entrara ern vigor a partir de sua publicalt8.o. retroagindo seus efeitos a partir de 1. de janeiro do corrente ano, revogadas as disposic;oes ern contrario. Gabinete da Presid~ncia da Camara   Municipal de Porto Alegre, 20 de junho de 1966. Aloisio FUho Presidente"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.987,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

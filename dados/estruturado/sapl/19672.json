@@ -1,0 +1,59 @@
+{
+ "idSapl": 19672,
+ "rotulo": "Lei municipal nº 4.453, de 18 de setembro de 1978",
+ "sha256Origem": "46fa420532d64cf8bf1e637ae92600bcf013ff105cb982cbc29ec91b1ed06817",
+ "estruturadoEm": "2026-12-09T06:29:44.889Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "4453",
+  "ano": "1978",
+  "data": "1978-09-18",
+  "epigrafe": "LEI Nº 4453, de 18 de setembro de 1978.",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera a Lei nº 3033, de 30 de junho de 1967, alterada3550, de 26 de outubro de 1971, que fixa feriados municipais.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 18 de setembro de 1978.\nGuilherme Socias Villela,\nPrefeito.\nRegistre-se e publique-se.\nOly Érico da Costa Fachin,\nSecretário do Governo Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O artigo 1º da Lei nº 3033, de 30 de junho de 1967, com a redação dadapela Lei nº 3550, de 26 de outubro de 1971, fica com a seguinte redação:",
+   "blocoDeAlteracao": "\"Art. 1º - Ficam sendo os seguintes feriados religiosos no Município de PortoAlegre:\na) fixo: 2 de fevereiro, consagrado a Nossa Senhora dos Navegantes; 2 de novembro,consagrado aos mortos;\nb) móveis: Sexta-feira da Paixão; Corpus Christi.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor em 01 de janeiro de 1979."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.94,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

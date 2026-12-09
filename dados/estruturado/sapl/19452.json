@@ -1,0 +1,63 @@
+{
+ "idSapl": 19452,
+ "rotulo": "Lei municipal nº 4.404, de 05 de janeiro de 1978",
+ "sha256Origem": "346a8e3a96d55e0015d3fe7ec2b5287b1908d689949e6407ef7cfaef4e3f9a38",
+ "estruturadoEm": "2026-12-09T06:29:44.899Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "RIO GRANDE DO SUL 0002 Proc. n9 954/77 P.L.L.n9      36/77 Declara    de utilidade p6blica   a Associaç~o     de Ce gos do Rio Grande        do Sul - A.C.E.R.G.S.",
+ "preambulo": "Faço saber que a Câmara Municipal             aprovou     e eu sanciono   a seguinte      Lei:",
+ "fecho": "PREFEITURA      MUNICIPAL    DE PORTO ALEGRE,        5 de janeiro de 1978.\nGuilherme     Socias    Villela\nPrefeito\nÁttila    sá d'Oliveira\nSecretário     Municipal   de Educação      e Cultura\nRegistre-se    e publique-se\nOly ~rico da Costa Fachin\nSecretário    do Governo     Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "~ declarada          de utilidade     pública,nos termos   da Lei n9 2926, de 12 de julho de 1966, a Associaç~o de Cegos do Rio Grande        do Sul - A.C.E.R.G.S.,         com sede e foro nesta Cidade."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vlgor na data                 de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.933,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

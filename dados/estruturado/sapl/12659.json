@@ -1,0 +1,54 @@
+{
+ "idSapl": 12659,
+ "rotulo": "Lei municipal nº 2.033, de 11 de dezembro de 1959",
+ "sha256Origem": "fe0ed0be7d3ac8ca2b8641360f8756ad6139dae6b881a8dafe2f0473d960228d",
+ "estruturadoEm": "2026-12-09T06:29:47.052Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Da denornina<;ao de JESUS DE . NAZARE a urn logradouro publico. Fa<;o saber que 0 Poder Legislativo decretou e eu sanciono a seguinte Lei:",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "\" - E denorninada \"PRAgA JESUS DE NAZARE\" 0 logradouro lovalizado no bairro Vila Born Jesus, entre as rua sJeFusalern, Alexandre Herculano, da Fonte e Santa Isabel."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "\" - Esta lei entrara em vigor na data de sua publica<;ao, revogadas as disposi<;6es em contrario. Tristiio Sucupira Viana Prefeito"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.977,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

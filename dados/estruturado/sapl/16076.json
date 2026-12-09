@@ -1,0 +1,104 @@
+{
+ "idSapl": 16076,
+ "rotulo": "Lei municipal nº 3.330, de 11 de novembro de 1969",
+ "sha256Origem": "28bd0d711141028fbc87df8a0465bc74f0539b3630f0000bf084cefac2f88386",
+ "estruturadoEm": "2026-12-09T06:29:45.814Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "~:",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "1.0    t 47b/69 nil n2 67/69 Agtoriza       0 recebimento,   por doa-Qao , da firma AGROLEI SERVIQOS-DTDAeJ de abrigos met4licos para passa6eiros e daout~s provideE ciaso o MtDBIm M•• mxp.u; DBP&Mo AIm\" ~    saber ea- a C_ra Jlwdo1pa1 apr.... • •• ••• oloao• _ita.     IAd.I",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "~ 0 Municipio autorlzadc areceber, por 0 doa9so da firma Agrolei Servi90s Ltda., sob as condi90es ~ diante fixadas, 500 (quinhentos) abri:goa me~a.l·lcos, para B. ••   0   sm!rios do. :transporte~ .Q'~eti v.()eo 0"
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "A cOlooaQao dos abr1gos sera fe1ta pela d£ adora nos locais que forem 1ndicados pela Secretarla Municipal doe Transportes, de aorte que todos estejam colocados no prazo maximo de 36 (trinta e sels) meses e na razao de 10 (dez) unidades mfnimas par mesQ"
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "A manutengao\" conservaQao, remo9a~quando determinada pele S.M.T., correrao aexpenaas da firma do~ dora, fixado 0 prazo de 8 (oito) anos para a execuQ80     de tats enoargosl>"
+  },
+  {
+   "id": "art-1/par-3",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "texto": "Q - 0 fornecimento de energi~s quando houver .... reds de iluminaqao p~blica no local, sera de responsabilidade do donatario~ Arto 29 - Durante   0 prazo    a que se refere      0 § 29- do artigo anterior, a doadora poder~ oolooar propaganda e~ meroial nos abr1goa deadost nas suas faces laterais, fica~ do as oabeceiras deatinadas a indica90es dasl1nhas               de on~ bus e 1tinerarios dos mesmos•. Art~ 3Q - 0 prazo definido no § 22 do Arto 199 s~ ra contado a partir de data desta Lei, com periodo de ca - rencla de 60 (sessenta) d1as~"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "g - Eata Lei antra em vigor na data da sua publlca9   aoo"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "51 - Revogam-se as dispos1.90es        em ~~nt..I'f!rio\" PnfIeltwa \"'olpal tiePOrto A1epe, 11le...-bM                    te 1969. ~1wo ••••       _     IloNa IWt'e1te"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 6,
+   "cobertura": 0.985,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "§ 1º",
+     "naOrigem": "12"
+    },
+    {
+     "rotulo": "§ 2º",
+     "naOrigem": "22"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art4"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art0"
+    }
+   ]
+  }
+ }
+}

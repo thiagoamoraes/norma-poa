@@ -1,0 +1,53 @@
+{
+ "idSapl": 13930,
+ "rotulo": "Lei municipal nº 2.600, de 31 de outubro de 1963",
+ "sha256Origem": "3fc7f731015594993b5fe6f55fc6cc250f5fa5598eab8d9870ffa9a51ffe2e4c",
+ "estruturadoEm": "2026-12-09T06:29:46.759Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "224",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PROCESSO NO   ~92163 PoL.LEg.   NQ 3/~t~, D~ aum 1ogrQdouro pUbli- 00   a denom1na~oo de PR~~A DO JArtO. o PREFEITO UUNICIP.AL DE PORTO ALEGRE. Fa~.o saber que 0 Poder Legislativo          decretou e eu sanciono a se guinte Ia 1 I Art.      It denordnada npRAc;a DO Ji\\P1{Q\" R atual 10 '-                                                    Pra<;fJ Sa-- turnino de Brito, no Bairro Boa ~1sta.",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Q ....Esta   Lei entrara     em vigor       na data da sua pub11·.. cQgao, revogndas      as disposi~5es em contrario~ Prete1tura    Municipal de Porto negra, 31 de outubro de 1963. ,         . Jose Loureiro da. S11va .\" Prete1to"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.982,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2"
+    }
+   ]
+  }
+ }
+}

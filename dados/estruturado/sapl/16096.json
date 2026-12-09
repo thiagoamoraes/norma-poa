@@ -1,0 +1,89 @@
+{
+ "idSapl": 16096,
+ "rotulo": "Lei municipal nº 3.337, de 09 de dezembro de 1969",
+ "sha256Origem": "5db381c552a0fe9cd8ba7c60c4c355c79499d795a3b9ed7dd4a985d59666bdb7",
+ "estruturadoEm": "2026-12-09T06:29:45.792Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Orqa a Rece1ta e tiX8 a De speS8 do MUnicipio para 0 exercicio de 1970",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "o PRBJB1!O M1IIICIPAL l)JI PORto AT.1IJBB J'A~ WID Q1JBA c1MAu MlBICIPAL APBOVOU.B BU SABCIOBO A SBGODfB L1II~",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A Receltado ...   MUnicipio pars 0 exercic10 de 1970, e orQada em N~ 118 866~414JOO (can '                                                                   _ .. e dezoito mi1hoes oitocentos e sessenta e seis mil quatTocentos e Quatorze cruzeiros novos), e sera errecedada de conformidade com a leg1.s1sQio v1gente obedecendo a seguinte ClsssiflcBQao gerel: 1   'l'rlbutar18 ••••••••••••••••••••••••••••••••••••••                                                                      42. 981.000;00 a. Pntrimonisl     •••••••••••••••••••••••                           '... • • • • •.• • • •.• • •                                216. 000', 00 3. Xndustrit!l ••.••••••••••••••••••••••••••             2. 980..001,00                  ·0........ 4 'l'rftnsferencles Correntes ••••••••••••••••••••••..• 63. 379.000,00 5·. Recei tHe D1ve?saa •••••••••••           0   •   •   1. 383. •   • --r··--411~ •   • .-~.-_.....,.-- •   • 00•   •   •   •   •   •   •   •   •   •   • 1. OpereQoes ~e Credito •••••••••••••• ~•••••••••••••                                                                                   1,00 2. Al1eDBQ~o oe Bens Koveis e Zmoveis ••.•••••••••••                                                                             200.001,00 '\" ,. Tr~neferencias      de Capitel      •••••••••••••••••••••••                                                               2. 627.000,00 .     -~ '2. 827. 002 00 J --            - ._.._-- ••••••••••••.••••••••••••••••• .'fOTAL .GBRAL DA RlCEITA"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A Deepsea     e fixada em Hers 118.B66,414,00 (canto e dezo1to milhoes, oitocentos e ssent& e sels 1111. Quatrocentos e quatorze cruzeiros  noV'os) e sera :real1z8da de eonf'onddade CC:,1l108 quadros d-as PBOC. N9 499/69 PLE   59   69/69 dota,<oes por tTnidedes OJ:'~Bmentar1as ane:xos. que floam fazendo              p!irbe integr&.nte   deste   Lei."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica 0 Prefeito 9utorizado, de conformidade com os art1gos 19, 42 e ~, de Lei Federal n9 4320/64,    a:; ~0         I - Abr1r Cr8ditos SUpl.ezentares ate       0   limite      de 10)$ (dez por cento) da Despese Tot~l Autorlz! II ··Reali~&;-   em qualquel\" mE;s do exerc!e.1o fineneeiro,           operaqoes   de cred1to par antecipar;:ao    de rece1ta   pera 8tender n insuficieneia de Caixa."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Este Lei en.tnrs em vigor em 1Q de Janeiro de 1910."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "~ - Revog~m-Be as dleposlQ5es em contrario• .,,;     ._.\" Preteltal'&   Mualclpal   de POrto Alegre, 9 4e 4ezembro Se 1969. 'e1llO !hoIIp8OJ1 I'lorea Pretelto"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 5,
+   "cobertura": 0.939,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art49"
+    }
+   ]
+  }
+ }
+}

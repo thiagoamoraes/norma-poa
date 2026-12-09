@@ -1,0 +1,64 @@
+{
+ "idSapl": 15938,
+ "rotulo": "Lei municipal nº 3.272, de 11 de junho de 1969",
+ "sha256Origem": "e89d06cfcefa173550e5d236dae48f7c4b0b6ed401a5bfa24c63a8ebebe6cdf5",
+ "estruturadoEm": "2026-12-09T06:29:45.844Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Di a denom1n49ao de \"Dr.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "1\\.1be11:0 ,.lhorUl\\i\" a. Utnn vi npUb~1elt.•. Fa~osaher que a Camara r!Un!ci~l aprovou e en san - clo~o tt,seguintc t.e11 . ~   .19 _. f denOlldnada Dr. 1J;..cm·.~oi\\LUERTINI a P.ua               9 do lote8lJ19nt:o Pal'qUQ sio gebasuio,           desde & RualS,         de MeSt:1O lOUlamen1:o,   atll 0 seu fbn. ...                       .~",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A place de rua oont.ora 98 segu1ntes dize - . res:   \"QlWnicoe Indus1:rial prOC]rOssista,·"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "1':s1::& Lei en1:ra em vig-or na da'ta da sua publlca~()\"; Art.. 49 - ReYoqmn-se as dlsposi~s               em cont.rarl0. Prefe! t.ur. MuniCipal de POrto AlO9J:e, 11 de junhode a~~ Telrno Th . P1!njt)Olivelra Almeida S6c:l'f!t:Ir!c!tinlC1ral··· ~.-. (Ie Ob:tas·· e .V:!.2it;ao ."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.939,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art20"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "idSapl": 14293,
+ "rotulo": "Lei municipal nº 2.714, de 06 de agosto de 1964",
+ "sha256Origem": "0c6d33051d9bbdc7f0afd9fb400b0bd06e1046a52214d3dbef9831bd26ede080",
+ "estruturadoEm": "2026-12-09T06:29:46.736Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "2714",
+  "ano": "1964",
+  "data": "1964-08-06",
+  "epigrafe": "LEI Nº 2.714.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera os artigos 2º e 4º da Lei15/4/1957, que estabelece obrigatoriedade de declaração de bens.",
+ "preambulo": "O PREFEITOMUNICIPAL DE PORTO ALEGRE. Faço saber que o Poder Legislativo decretou e eu sanciono a seguinte Lei:",
+ "fecho": "Prefeitura Municipal de Porto Alegre, 6 de agosto de 1964.\nCélio Marques Fernandes\nPrefeito",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Os artigos 2º e 4º da Lei nº 1.727, de 15 de abril de 1957, passama ter as seguintes redações:"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Prefeito, o Vice-Prefeito, os Secretários Municipais, os Diretores deAutarquias e de empresas, subordinadas ao Município ou das quais o Município tenhacontrole acionário, bem como os servidores que sejam responsáveis, individualmente ou emcolegiado, pela fiscalização, controle orçamentário ou arrecadação de dinheiros evalores públicos, ficam obrigados a apresentar a relação completa e detalhada,inclusive procedência, dos bens e valores que constituam patrimônio privado de cada um,se solteiros, e dos cônjuges, se casados."
+  },
+  {
+   "id": "art-2/par-1",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "O registro será obrigatoriamente atualizado, com declaração expressa,sempre que o servidor haja adquirido novos bens no exercício do cargo ou função, oudestes se afastar, dando o Prefeito, de tudo, inteiro conhecimento à Câmara Municipal."
+  },
+  {
+   "id": "art-2/par-2",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Sempre que for declarado o fim e for este idôneo, não poderá sernegada certidão, a quem requerê-la, de uma ou de quantas declarações registradasexistam no livro competente da Câmara Municipal ou do Executivo."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Aos vereadores, aos funcionários da Câmara Municipal e aos demaisservidores municipais é facultativa a declaração de bens."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entrará em vigor na data de sua publicação, revogadas asdisposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.975,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4º"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art2º"
+    }
+   ]
+  }
+ }
+}

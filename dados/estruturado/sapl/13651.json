@@ -1,0 +1,64 @@
+{
+ "idSapl": 13651,
+ "rotulo": "Lei municipal nº 2.493, de 28 de dezembro de 1962",
+ "sha256Origem": "20de9fbf55fcafc87dc8d0370f1b56b11eeda1a015262a33e5607c1e1dd50106",
+ "estruturadoEm": "2026-12-09T06:29:46.777Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "2493",
+  "ano": "1962",
+  "data": "1962-12-28",
+  "epigrafe": "LEI Nº 2493",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Altera a Lei 743, de 29 de novembro de 1951, queestabelece a obrigatoriedade de seguro contra acidentes causados porveículos de transporte coletivo.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que o Poder Legislativo decretou e eu sanciono a seguinte Lei:",
+ "fecho": "Prefeitura Municipal de Porto Alegre, 28 de dezembro de 1962.\nJosé Loureiro da Silva\nPrefeito\nDantos Prates Leal\nResp. p/Secretaria Mun. dos Transportes\nRegistre-se e publique-se.\nAlmir Accorsi\nResp. p/Secretaria do GovernoMunicipal",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Os parágrafos únicos dos artigos 1º e 3º da Lei nº 743, de 29 denovembro de 1951, passam a vigorar com a seguinte redação:",
+   "blocoDeAlteracao": "\"Art. 1º -\n\"Parágrafo único - O contrato de seguro deverá prever as seguintes indenizações:\na) por morte ou invalideztotal...................................................................... Cr$500.000,00\nb) por incapacidade temporária ou parcial, assistência médica ehospitalar....Cr$ 100.000,00\nc) por dano àscoisas...................................................................................Cr$ 200.000,00\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As disposições da Lei nº 743, de 29 de novembro de 1951, e as destalei, terão aplicação imediata aos casos ocorrentes, considerando-se faltagravesua não execução."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entrará em vigor na data de sua publicação, revogadas asdisposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.7,
+   "blocosDeAlteracao": 2,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

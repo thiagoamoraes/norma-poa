@@ -1,0 +1,93 @@
+{
+ "idSapl": 11655,
+ "rotulo": "Lei municipal nº 1.727, de 15 de abril de 1957",
+ "sha256Origem": "3d15bddaaaa5e7e1604a9d36b11d1645a28c5546be9c90194d0ba30612da3570",
+ "estruturadoEm": "2026-12-09T06:29:47.143Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "1727",
+  "ano": "1957",
+  "data": "1957-04-15",
+  "epigrafe": "LEI Nº 1.727, de 15 de abril de 1957.",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  }
+ },
+ "ementa": "Revoga a Lei 1.227, de 31-12-53,obrigatoriedade de declaração de bens.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso dasatribuições que lhe confere o artigo 42, § 1º da Lei Orgânica, faz saber que estadecrta e promulga a seguinte Lei:",
+ "fecho": "Câmara Municipal de Porto Alegre, 15 de abril de 1957.\nAdaury Pinto Filippi\nPresidente",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "É revogada a Lei 1.227, de 31 de dezembro de 1953."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "É instituída a obrigação do Prefeito Municipal, do Vice-Prefeito, dosSecretários Municipais e dos Diretores de autarquias e empresas subordinadas àPrefeitura Municipal, de, no prazo de 30 (trinta) dias a contar da respectiva posse,apresentarem relação completa e detalhada dos bens que constituem seu patrimônioprivado pessoal ou, no caso de comunhão de bens, do casal."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "A declaração datada e assinada, será apresentada ao ConselhoMunicipal deServiço Público ou, enquanto este não estiver organizado, à Secretaria Municipal deAdministração, e ficará arquivada, depois de transcrita num livro especialpara tal fim."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Os servidores municipais não referidos no art. 2º poderão,facultativamente, fazer declaração de bens em qualquer época."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "A falta do cumprimento desta lei, no prazo previsto no art. 2º, importa naanulação da posse no cargo."
+  },
+  {
+   "id": "art-5/par-unico",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Igual penalidade caberá no caso de falsidade da declaração."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Esta lei entrará em vigor na data de sua publicação, decorrendo, damesma, o prazo de 30 dias para que a cumpram os atuais ocupantes dos cargos referidos noart. 2º."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 7,
+   "dispositivos": 8,
+   "cobertura": 0.941,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

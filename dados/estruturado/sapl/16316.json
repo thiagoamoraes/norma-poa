@@ -1,0 +1,53 @@
+{
+ "idSapl": 16316,
+ "rotulo": "Lei municipal nº 3.410, de 10 de julho de 1970",
+ "sha256Origem": "af917cf383e2aaab1f6e330a06bb0f2e4e8aace50cb64d933231b3467fe1e56b",
+ "estruturadoEm": "2026-12-09T06:29:45.734Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "65",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PROC.    nO   Z76/70 PoLoEe   nO    'ZT170 n:. 0 nome de Prq~a A.RLINDO n p~SQm\\LINI     a um logr~douro , publicoe o PREFBITO    ~1mnCIPAL      'DE peRTO ALEGRE. t\\ Fa~o saber que a CaMara ~unic1pal aprovou e eu sanciono a seguinte Lei:",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "! denominAda \"Pr~9a Ar1indo PASqUR11ni\" .              .             H a praQa existente no qu~rtelrao formado peles rU8S Casem1 ro de Abreu, Coronel Bordini, Castro A.1ves e Quintino Be- \"            . caiuvR. PARl\\GR\"FO O'NlCO - .~splacas denom1n~tivas· . conterBC\\ , abaixo do nome, os segulntes dlzeres: \"Jornalist~ GAucho- . - 1911/1964\"0 ~rt. ZO - EstA Lei entr~ em vigor na datR d~ sua •• publicA9~o. •..          , ~rt. 30 - Revogqm-se ~s dlsposlQoes em contrArl0. A                • Prefei tura '1unicipal de Porto Alegre, 10 de. julho 1e 1970. Telm.o Tho~pson Flores Prer'eito"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.987,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art10"
+    }
+   ]
+  }
+ }
+}

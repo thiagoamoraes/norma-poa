@@ -1,0 +1,63 @@
+{
+ "idSapl": 17764,
+ "rotulo": "Lei municipal nº 3.928, de 04 de novembro de 1974",
+ "sha256Origem": "972fec748a2b1031b8c0f77f196f298b98add02fdcb524151b9ea5bf9778c4d7",
+ "estruturadoEm": "2026-12-09T06:29:45.154Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "208",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~'ROCo    nQ   958/74Q ?t.E.nQ         46/74. E~tende vantagens d~ le~ nQ 3J55~ de 19 de de~embro de u969~ ao~ Prot~radOFe$ da~ Autar= q~ias MYnic~pafso .0 PR!:F~tTO MUNtCtPA.L \"DE PORTO AlEGREo f'4ÇO'~A8'ER    QU'   Â   CiJAAAA ~IÇ.FtAL        APRl>VOU E EU 8Aí\\!COONO A?to 19 - r ~cre!cfd~ ~o ve~ctmento ou prowe\" te dOI Procurndores das Autarqutas Municipafs  a tvos nu tn~ttYat dos, a parceia B que se refere o art1qo SQ, da L~1 n9 3355. de 19 de de!embro de ]959~ nos t~rmos da refer~da                        lei.",
+ "preambulo": null,
+ "fecho": "PREFEITURA       MuNICIPAL     DE PORTO ALEGRE,       4 I'E NOYEMBRO DE 1974\nT ELUO TNOUP80N fLORES\nPREFEITO\nANTENOR Ia. BRUII\nSECRETÁRIO     MUNICIPAL     DA FAZENDA\nREGISTRE-SE E PUSLIQUE-SE\nROBER10 GERALDO CoELHO SILVA\nSECRET~R60 DO GoVERNO MUNICIPAL",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Q - A despesa decorrente desta lei correr ri por conta de dotaçio orçamentirfR nr5nrfa do Orç~mento vfqente."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Q - Est~ lei entra em vt~or                         na data da lU! publicação~   ratrvagi~dü     os seus efeitos             ao di~ 19 de dezembro                de u969. Arte 40 -Rev            qam-se as dtspostçffes em contririo."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.985,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3"
+    }
+   ]
+  }
+ }
+}

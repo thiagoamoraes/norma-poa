@@ -1,0 +1,69 @@
+{
+ "idSapl": 18471,
+ "rotulo": "Lei municipal nº 4.139, de 09 de julho de 1976",
+ "sha256Origem": "1845af9ed9c39235b461ea5af537f5cb0d2b1b6f39b7486e1f5f20e9cce508ff",
+ "estruturadoEm": "2026-12-09T06:29:45.021Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "052",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": ".   PROC~ 203/76 P\"J: •• Eo     5/76 Altera       o artigo          19 da Lei n9 3607, de 27 de dezembro de1971t criando o Conselho Hunicipal do Pa-· tr!mônio HistõricoeCultural.",
+ "preambulo": "Faço saber que.                        Câmara Municipal        aprovou e eu sancio-no. ·••guinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterado              o artigo      19 da Lei n9 3607, de 27 de' dezembro       de 1971, com o~créscimo                   de um 1n<::1soVIII                e um §89 com as seguintes redações,respeotivamente: aVIrI - Consé1.ho t'lunicipal do Patrimônio                                lIlstórioo          e"
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O ConE;,elhoHu..~lclpa1do Pa·trimônl0, Histórico                                 e Cultural       será órgão de assGssôramento e cola.boração com a Adrninis-' ;tração Municipal em todos QS assuntos relacionados com o patrimônio histórico e cultural, cab,erido-lhe opinar sobre a inclusão de bens no patrimônio, fa2:er suge'stões, dar parecer em pedidos para demo1!. - çoes e qualquer          outro   aspecto      .                 ~ sobre bens imoveis     -           - emoveis         que     ten~am signif.1cação histór1cae                      cultural     !lara o l'tunicípio.\" 29 - O Exedutivo, dentro de noventa (90) dias CO~ Art. .                  \"<' _ \" ~ J: ••'~' tados da data desta Lei,expádira        Decret.o disci91inando as atrJ.bu!, ções,' organização,         cOMpOsição a funcionamento do Conselho ~,lunici - ;   :, ,.'   •••••          ' .••• \"-~-<~ ,         '\".- pai do Patrimonio          IIistoriao e cultural, o qual se instalara dentro de quinze       (15) dias a contar                da vigênoia     elo resnectivo               Decretoe PROC~ 203;76 :P..L~E.   5/16 Guilherme Socias Vil1ela Prefeito Carlos Verfssimo de Al~elda Amara1 Secretirio do Planejamento Municipal ~ttila si d'011veira Secretãrio Municipal de Educação e Cultura 01y ~r1co da Costa Fachim Secretirio do Governo Municipal"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 2,
+   "cobertura": 0.991,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 30
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "89"
+    }
+   ]
+  }
+ }
+}

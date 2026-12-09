@@ -1,0 +1,91 @@
+{
+ "idSapl": 16797,
+ "rotulo": "Lei municipal nº 3.574, de 02 de dezembro de 1971",
+ "sha256Origem": "f1e8448fd34d7234a685c992ec1a36364d49c8cd3a59f7d02ea1f6cb668ffc3b",
+ "estruturadoEm": "2026-12-09T06:29:45.670Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL    DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "RIO GRANDE DO SUL PROC. n9 542/71 P.L.E.n9      25/71 Inclui no elenco    das Receitas do Departamento       Municipal    de Habita9ao a rubrica    opera90es    de Credito,     autoriza a abertura       de creditos     adicionms e da outras providencias. Fa90 saber que a Camara          Municipal    aprovou e sanciono    a seguinte     Lei:",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica inclu!da       no elenco    das Recei tas d:> Departamento     Municipal    de Habita9ao       a rubrica    Opera90es           de Credito,    sob 0 seguinte        cOdigo:    2.2.0.00    - Pera90es     de Credito, no valor de Cr$ 3.070, 624,57              (tres milhoes,setenta            mil, seiscentos     e vinte e quatro       cruzeiros     e cinqdenta      e sete centavosl~ proveniente        de Contrato       de Emprestimo     realizado         corn o Banco Nacional        de Habita9ao,       nos terrnos do Inciso V, do Ar~ 39 e Inciso     IV, do Art. 10, da Lei n9 2.902, de 30 de dezernbo de 1965, destin ados a execu9ao             do projeto    Vila Nova     Restinga, I Etapa."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica autorizada .         a abertura de Credito Suplementar no Departamento Municipal de Habita9ao, no valor de Cr$ 3.070.624,57        (tres milhoes,       setenta mil, seiscentos             e vinte e quatro     cruzeiros       e cinqdenta    e sete centavos,        sob       a seguinte     classifica9ao    or9amentaria: 1.01 - 4.1.1.0     - Obras Publicas ••.••••••• ~•••Cr$ 3.070.624,57"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica, ainda autorizada              a abertura         de Creditos    Especiais     no valor de Cr$ 115.000,00           (cento e     quinze mil cruzeiros),        sob a seguinte       classifica9ao        or9amentaria: 1.01 - 3.2.4.2     - Juros de Emprestimos •••••••• Cr$                  65.000,00 1.01 - 4.3.1.2     - Arnortiza9ao de Emprestimo •••Cr$                  50.000,00"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Servira          de recurso para os encargos           d~ correntes     dos artigos    29 e 39, desta Lei, 0 valor da               Opera- 9ao de Credito     e redu9ao das dota90es           or9arnentarias a       seguir discriminadas: - 2 - CAMARA MUNICIPAL   DE PORTO ALEGRE RIO GRANDE DO SUL PROC. n9 542/71 P.L.E.n9 25/71 1.01 - 4.1.3.0 - Equipamentos e insta1a90es •••Cr$ 100.000,00 1.01 - 4.2.1.0 - Aquisi9ao de imoveis •••••.; •••Cr$   15.000,00 2.2.0.00 - Opera90es de Credito •••••••..Cr$3;070~~24,57 Cr$3.185,624,54 Te1mo Thompson Flores Prefeito"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.968,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 4,
+    "ate": 22
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art49"
+    }
+   ]
+  }
+ }
+}

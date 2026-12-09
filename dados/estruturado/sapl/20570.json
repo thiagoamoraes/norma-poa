@@ -1,0 +1,69 @@
+{
+ "idSapl": 20570,
+ "rotulo": "Lei municipal nº 4.666, de 06 de dezembro de 1979",
+ "sha256Origem": "697f083640d8f558ae363fcddf7b3230545d1a233738a913ce91cd508fdc8ed5",
+ "estruturadoEm": "2026-12-09T06:29:44.812Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "192",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PREFEITURA        MUNICIPAL    DE PORTO       ALEGRE SECRETARIA   DO    GOVERNO    MUNICIPAL P RQ C •   N e;>   8 7 1 / 79 P.L.E.Ne;>           34/79 Autoriza o DEMHAB a contratar emprestimo com o BNII, o Municipio a in tegrar, como interveniente,   o contrat~ a ser celebrado e da outras     providê~ cias.",
+ "preambulo": "Faço      saber que a C~mara           Municipal             aprovou         e eu sanciono       a seguinte           Lei:",
+ "fecho": "PREFEITURA           MUNICIPAL    DE PORTO      ALEGRE\nSECRETARIA      DO    GOVERNO    MUNICIPAL\n__-'_.~_c_:                                                                      PROC. N9 871/79\n.-\nP.L.E.N9           34/79\n~ ~- \"\nArt.      49 - Os Orçamentos            do Departamento                 Muni\ncipal de Habitação,                      a partir           de 1980, consignarão              dotações         ne\ncessárias                à cobertura           das obrigações         contratuais.\nArt.      59 - Fica o Municipio                autorizado          a inte\ngrar,       como interveniente,                     o contrato        objeto        da presente             Lei.\nParágrafo       Gnico      - A interveni~ncia                   a que     Se\nrefere                este artigo       terá por objeto            a obrigação           do Município~n\noferecer,                como garantia           subsidiária         do emprêstimo             a que se re\nfere o artigo                  19, para pagamento               do principal,            correção            mone\ntária,                juros,   taxas,       contratualmente           estabelecidos,                 o produto\nda quota-parte                  do Imposto          sobre Circulação               de Mercadoria~             nos\ntermos                da legislação         em vigor.\nArt.      69 - Esta Lei entra             em vigor         na data de\n\\ {\\Iv\\.. lV\\, .-'\\v'''l' iJ\\/I\nr:\n/\"\\/\\ \\ /I./~~\nl  'Guilherme\npr~'i'ito.\nSocias       Villela,           --\n'.\nCarlos      Alberto       do Amaral,\nSecretário         Municipal      de Administração.\nI'\n,r'O   ~--      - .••••,'.      /\nRegistre,-9€ e publique-se\nI\n~berto\nyz~<//1 L_     Éduardo Xavier,\nSecretário               do Governo           Municipal.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Departamento                     Municipal            de Habitação     - DEMHAB         - autorizado           a contratar          com o Banco Nacio nal de Habitação               BNH - e seus agentes               financeiros             um empre~ timo no valor         de 625,000 UPCs               (seiscentas      e vinte           e cinco mil Unidades     Padrão        de Capital},            equivalentes      a Cr$            243.812.500,00 (duzentos      e quarenta          e três milhões,         oitocentos               e doze mil           e quinhentos      cruzeiros)            no terceiro       trimestre          de 1979, pelo pr~ zo de 300      (trezentos)            meses,       com carência      de 18          (dezoito)           me ses, destinado         à complementação               de obras do Núcleo                 Iklbitacional da Vila     Restinga,         entre     as quais,       a obrigatoriedade                  da      insta lação do Centro            Mêdico      de urgência. Parãgrafo         único    - Além dos encargos,                     com     j~ ros, fica o Departamento                 Municipal       de Habitação               autorizado           a assumir     a responsabilidade                do pagamento        das despesas              acessória~ tais como correção             monetária,           comissões     bancárias            e demais         en cargos     financeiros         decorrentes           do empréstimo          de que trata                es ta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica o Departamento                     Municipal          de H~ bitação     autorizado         a abrir        créditos     adicionais              necessários           a aplicação      dos recursos            oriundos       da operação          de crédito             autori zada pelo artigo             19, bem como a atender               aos serviços                  de juro~ comissões      e demais        despesas        relacionadas         com a referida                 oper~ ção, no corrente             exercício. 198"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "fecho_com_texto_demais",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.994,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 15,
+    "ate": 34
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

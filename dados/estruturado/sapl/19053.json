@@ -1,0 +1,63 @@
+{
+ "idSapl": 19053,
+ "rotulo": "Lei municipal nº 4.289, de 15 de junho de 1977",
+ "sha256Origem": "81d6166267edbaee66f1ee6694812e36ab09e9d45f80311406933dbcb74b243e",
+ "estruturadoEm": "2026-12-09T06:29:44.933Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "045",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "PREFEITURA MUNICIPAL DE PORTO ALEGRE SECRETARIA D0 GOVERNO MUNICIPAL LEI e Coni I0le Setsr de Divuls:*) S:., 4 Pubhcado no D. Cicial de de                                                         Denomina Travessa Profes sor Eme terio Garcia Fern£ndez a atual Travessa Rio Grande.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovOu e eu sanciono a seguinte Lei: Art.    l9 -   É denominada Travessa           Professor Emet rio    Garcia Fernåndez a atual Travessa Rio Grande, que li ga a Rua Zeca Neto           à Av. Benno Mentz, localizada na Vila                       Ipi ranga. Par grafo      ünico   As placas       denominativas conterão, abaixo do nome, os seguintes dizeres: Professor m rito.",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE,1Gde\njunho de 1977.\nGuilherme Socias Villela,\nPrefeito.\nJorge Englert,                  Viação.\nSecretário Municipal de Obras e\nRegistreçse e publique-se\nFachin,\nOly £rico da Costa                 Municipal.\nSecret£rio do Governo\nProcesso n¹ 3251/77\n/ntp                                                    P.-CMA, Mod. GM-5 (ABNT, A-4) / 8.000 fls. /4.76",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta Lei entra em vigor na                  data de sua publicação."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se as disposiçoes em con tr£rio."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.984,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

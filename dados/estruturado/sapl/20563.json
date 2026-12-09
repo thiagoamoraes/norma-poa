@@ -1,0 +1,60 @@
+{
+ "idSapl": 20563,
+ "rotulo": "Lei municipal nº 4.662, de 05 de dezembro de 1979",
+ "sha256Origem": "009cdb6a977ccba82327bd3f2b2c6b08c5c5b2e17f5cb4353698b736c53d7499",
+ "estruturadoEm": "2026-12-09T06:29:44.854Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL      DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  }
+ },
+ "ementa": "RIO GRANDE DO SUL                                          PROC.      N9 899/79 PLL        N9     53/79 Denomina                  Av. Sargento                 M~ noel Raymundo                    Soares    uma              via pública.",
+ "preambulo": "o PRESIDENTE      DA CÂMARA      MUNICIPAL                    DE PORTO ALEGRE. Faço saber,      no uso das atribuições                        que me confere o § 59, do arte 47 da Lei Orgânica,              que a Câmara                    Municipal       aprovou e eu promulgo       a seguinte    Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada         Av. Sargento                   Manoel             Rayrnu~ do Soares     a atual Av. \"I\" do Loteamento                         Vila Brasília."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas       denominativas                     conterão, abaixo    do nome,    os seguintes       dizeres:    Mártir                  da resistência                     de rnocrática. GABINETE    DA PRESID~NCIA        DA CÂMARA                   MUNICIPAL    DE PORTO ALEGRE,    EM 05 DE DEZEMBRO       DE 1979. ~      ------- ~:::: '--'---~ ----,_. ~-,.\". .... •..... \",,' Cleorn Guatirn~ .. ..•....   --_.- .. « _-,-- - Presidente."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 2,
+   "cobertura": 0.914,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    }
+   ]
+  }
+ }
+}

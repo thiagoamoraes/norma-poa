@@ -1,0 +1,693 @@
+{
+ "geradoEm": "2026-12-09T06:29:48.618Z",
+ "idSapl": 17385,
+ "rotulo": "Lei municipal nº 3.790, de 05 de setembro de 1973",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 3790/1973@1973-09-05",
+   "data": "1973-09-05",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 3790/1973@1989-11-27",
+   "data": "1989-11-27",
+   "fonte": {
+    "idSapl": 25042,
+    "rotulo": "Lei municipal nº 6.502, de 27 de novembro de 1989"
+   },
+   "comandosAplicados": 4
+  },
+  {
+   "indice": 2,
+   "id": "l 3790/1973@1999-06-09",
+   "data": "1999-06-09",
+   "fonte": {
+    "idSapl": 29918,
+    "rotulo": "Lei municipal nº 8.316, de 09 de junho de 1999"
+   },
+   "comandosAplicados": 4
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A explora~io de servll;os de taxi.s subordina·ae a perm.tssao previa pelo ~1un1c!pl0 e se rege pelas normas cc:nt.id~s ,\" nest-a Lei ..",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Define-se como taxi 0 ve!culoautomotor       dest-J,na\"' do ao tranaporte  de pass agei ros , com re'tr1buiyao aferlda pc)r 1i1~1>(, ,~ de tax!metros dotados de totalizadores, de acordo com as espeeific~ <;Oes conti.das no Item 4.15 da Portar1a n9 64; de 16 de novembro da 1967, do Instituto    Naeional de Pesos e Medidas, atraves de tarifl'.i:l fixadas pelo MunicIpio.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os -taxirnetros                      nao atendem ao pr.~~s que at.ualmente crlto no paragrafo anter10r            deverao ser substit\\1idos; qUMdo 0 for o velculo ..",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "0 n6mero de taxis em operaQio no MunicIpio d~ Porto Alegre sera        fixado de tal         forma que 0 !ndice      de ocupC1-;:ao    t.ao sera s~perlor a 65% (sessenta e cinco par cento)                   0 Paragrafo Onlco - Para maior exatrdao na Obten9ao dest~ !ndice f fica    expressamente prolb1da            a mudanc;a de turno de t.rabalJH) nos taxis ~ durante       0 per!odo      de maior DlOvirnento.,",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Somente poderao trafegar tixis com menos de 5 (cinco)   anos de fabrica9ao.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Poderão integrar a frota de táxis de Por to Alegre veiculos com, no máximo, 15 (quinze) anos de idade,    a contar do seu primeiro emplacamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 6.502/1989"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1   º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "O veiculo usado para o transporte de passage.!, ros, na categoria táxi especial, terá como vida ~til 10 (dez)                                                       anos, a contar do seu primeiro emplacamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 6.502/1989"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "Os veiculos de que trata a presente                                                Lei deve - rao ter os seguintes prazos de vistorias:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 6.502/1989"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2/inc-I",
+   "pai": "art-3/par-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 1,
+     "texto": "O a 5 anos: 180 dias 11 - 5 a 10 anos: 90 dias 111 - 13 a 15 anos: 30 dias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 6.502/1989"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A permissao                para novos velculos        devera   cJ.>l\"f.dea • cer aos sequlntes cri        t.e ri os : a-50'      (cinquenta par cento) para empresas t b - 50% (ctnquenta por c~nto) para motoristas profisgif nais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-1",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "! vedado aos revendedores autcrizD.dos de concorrerem     como empresas .•",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-2",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "g facultado ao motorista prof1ssional                   uutont~!o ~ registrar-se como empresa individual .. canto) de suas frotas com ve!culos de 4 (quatro) portas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-3",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As cooperativas        que se orqanizarem        e que atende·~ rem ao disposto nesta Lei, serio consideradas empresas .. Art. S9 - Nas esta~Oes rodoviarias e ferroviarias e                  no aeroport.o .federal, as proporc;Oes devem ser de 70% (setenta   POl\" (~fl~ to) de carras dE!'quatro (4) portas e 30t (tr:f.nta .por cent.o) de car'- ros de duas portas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Uo caso de 0 nGmero       de pretendentes       it penn1ssao ser superior ao niimero de vefculos a ser incluido,               sera obedeci do 0 seguinte crit:erio de prioridade: a) - para empresas - 0 capital   realizado, 0 nUrnero de - veIculos,  0 equlparnento, as condiQaes de inst;ala _. 90es e oficinas, nlimero de veIculos e t:ra.dj.~a() !Jt) transports   de pass8qelros. b) - para motoristas profiss1ona1s - mediante classificaQao para aferi~ao de eficlen~~a profissional e de cond.190es soclo-econom1css        .atraves    de lnve5ti~(~ Q80 a ser prooedida POT. entidade universitaris               ou especlalizada  e sob a responsabl11dade da Inesma,cE~ jo trabalho final sera   apreciado por uma comiEmao nomeada pelo Prefeitct,      da qual part!clparao        n':prs'\" sentantes dos s1nd!~atos 11gados ao ramo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-1",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Na aplic&crao do disposto na letra \"b\" deste ~rti go, em 1qualdade de ~di~Oes,' rencia sobre 08 demais. 0 motorista . sind1calizado t.e:t\"a pref~",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-2",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Nos dois    casos,    havendo Du.me!:ode c&\"ldidat.cs SU~ per10r ao de V8qaB, em lqualdade          de condiQOes,   a permissao      sera. da~' da apes sortel0 publico .. a)    No caso de empresa, por efelto        de S\\lcessaol'    fusao .~ ou 111corporac;io; b) - No caso de motorista profissional autorlOlnO; por a-\" feito de dlreito hereditario, na forma da Lei Clv.tt c) - Caso de viiiva ou herdeiro       wU'1or, com llu-f;ori zaqao judicial a pessoa f!sica ou jur!dica h&bilitada jun~o a Secretar1a Municipal des TYmlSporteB~",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-3",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ouando a transferenc1a de proprledade de ve!culo '~   beneficia   manor, a permissao continuara  ate a maioridade, podendo 0 \"Y mesmo tomar-sa      permissionario,   atendidas as demals exigencias           le - 60 PROC~ N9 603/13 PLJ.J   N9   25/73 gais, ou sa incapaz, desde que comprovada essa condi~aoo",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-4",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": ",.- Nos casas previstos        n.o paragrafo     anterior    para        fi celro;     0    contrato devidamente formalizado devera ser levado a regis= tro ne Secretaria           Municipal de 'l'ransportes. §. 39 - ! vedado is empresas que transferlram                placas atrR ves de incorpors<;Oes, part.iciparem            de novas permissOes .. ~t. 89 - A empresa       e ~dado confiar 0 veicul0 a moto~is tas que nao tenham com a mesma vinculo                empregat!cl0,       atendendo      ao Qll.1O prescreve        a 1.9i81aQ80 do trabalho       e da prevld8neia        social.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A inObservancia        do que pres creve         0 artigo     ante rior,    implicara        na CasS8Q80 da permissao ..",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Na regulamenta<;io da presents lei,                  dever.a cons tar     a oportunidade e a forma de implanta'7ao de tacOqrafo                   ou aparelho similar        na frota    em opera9ao ..",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-2",
+   "pai": "art-7",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Nos casos previstos no parágrafo anterior, para menor, e na alínea\"c\" deste artigo, para viúva e igualmente ao permissionário queestejacadastrado como tal na Secretaria Municipal dos Transportes (SMT) há pelomenos doisanos, tenha mais de 65 anos de idade ou seja impedido de dirigir em razãode problemasfísicos ou psíquicos, devidamente comprovados por laudo médico, será permitido dar oveículo em arrendamento a terceiro, atendidas as seguintes condições:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.316/1999"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-2/inc-I",
+   "pai": "art-7/par-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "os impedimentos supra devem ser de caráter permanente;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.316/1999"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-2/inc-II",
+   "pai": "art-7/par-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "o arrendamento referido somente poderá ocorrer se o arrendatário for motoristacadastrado na Secretaria Municipal dos Transportes;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.316/1999"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/par-2/inc-III",
+   "pai": "art-7/par-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "o contrato será formalizado entre o permissionário e o arrendatário, napresença do Sindicato da categoria, e será procedido o registro do mesmo junto àSecretaria Municipal dos Transportes;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 8.316/1999"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Atendida a leg1s1aQao federal sobre tarifas, - mantera 0 Municipio sistema de controle das altera90es de custo,dem~fi da de passagei.ros e sit.u8Qao da frota, objet...1vando manter atuali:l:a - das as mesmas e perfeitamente adequadas e bem remuneradas a presta~ao de serviQos. 12 - Na fisealiza«;ao dos serv190s de taxis, 0 [~iul'd'\" Art. clpl0 podera impor proqressivamente as seguintea penalidades: a) - Multa gradual de 1/10 (um decimo) do salario mInima a 1 (um) salaI.'io   Idnimo regional;· b) - suspensao     de 5 (cinco) a 15 (quinze) d!~s; c)      cancelamen~oda permissao.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/par-1",
+   "pai": "art-8",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "s multas serio impostas polo Secretario apos     a fluencia do prazo de 10 (dez) dias para defesa do infrator, deacordo com a gravidade da falta             considerada    grave a que importer         eI!t r' 81 PROC. N9      6r.':'A./~1\"\" ,.,..,  .,j PLL    N'9      25/7.3 reicldencj ;;,especl:fica ..",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/par-2",
+   "pai": "art-8",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Das multas cabera recurso escrito ao titular da s~ cretaria    Mu:ni«;:ipal de '1'ranspor'tes, e denegado por este If ao Prefei t.o -, Municipal •. am ins'tanc1a       final ..",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "13 -sao exeluidu,      como empresas com capacita~ao                pa~:;,.) atua:t no servi<;o de transportes em taxis, as empresas que dertenhali'l. \" permissio ou concessao para explorer 0 transporte colet! vo em onlbut:;\" Art.. lil. - A frota        de taxis do MunicIpio      tara cor pad:eonj..:~ zada pelQ:.Secretarla         Municipal de Transport.es    ..",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/par-unico",
+   "pai": "art-9",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os atuais ~is              poderao manter a cor desde que & pintura          esteja   em boas cond190es, ate a subst;it.u!<;ao                     df) V8iculoo' Art.. 15 - ! facul t.ado 110 motorist.s          proflssional       auton,oXIH'j\" conflar sau verculo          a terceiro     desde que at.end~ a legislac;ac             tr.abi'11h:~; ta e de prevldencla          social\" Art... 16 - 0 4xecui;1vo requlamentara 0 que for necessaTio~' &0   cumprlmento desta Lei, no prazo de 30 (i:rin1:a) dias. Art\",      1T - Esta Le:f. 8ntra em v1qor    na data de sua publi~~;-;'~' Art. .. 18 - Revogam-se as- lei6                  . 3518, de 26/7/1971          (!    3593\",d'i:~ 20/12/1971 e as demais dlsposi90es em contririo. Protei tea lbdctpal de Porto Alegre, 5 ct. aetembro de ~.111lOThOmpSOD      PlOl'eS Pretelto Hello Ooata t.fe1n. #I 8eC!'8tarto liIantcfpal i08 !ranapo!\"tes",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 18730,
+    "rotulo": "Lei municipal nº 4.187, de 26 de novembro de 1976"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": [
+    "art-2",
+    "art-59"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 19437,
+    "rotulo": "Lei municipal nº 4.387, de 29 de dezembro de 1977"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": [
+    "art-79"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 21515,
+    "rotulo": "Lei municipal nº 4.933, de 14 de julho de 1981"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": [
+    "art-79"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 23736,
+    "rotulo": "Lei municipal nº 5.887, de 30 de abril de 1987"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 25042,
+    "rotulo": "Lei municipal nº 6.502, de 27 de novembro de 1989"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"revoke_lei\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 26891,
+    "rotulo": "Lei municipal nº 7.235, de 20 de janeiro de 1993"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 31452,
+    "rotulo": "Lei municipal nº 8.768, de 01 de outubro de 2001"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "endereço-pai \"art. 12\" não encontrado — não é possível inserir \"§ 2º do art. 12\"",
+   "enderecos": [
+    "art-12/par-2"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 35357,
+    "rotulo": "Lei municipal nº 10.377, de 01 de fevereiro de 2008"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei | endereço \"parágrafo único do art. 11\" não encontrado na versão atual — não há o que revogar | endereço \"§ 1º do art. 15\" não encontrado na versão atual — não há o que revogar | endereço \"§ 2º do art. 15\" não encontrado na versão atual — não há o que revogar | endereço \"§ 3º do art. 15\" não encontrado na versão atual — não há o que revogar | endereço \"art. 17\" não encontrado na versão atual — não há o que revogar",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 17963,
+    "rotulo": "Lei municipal nº 3.984, de 03 de maio de 1975"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 18028,
+    "rotulo": "Lei municipal nº 4.002, de 10 de julho de 1975"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 18588,
+    "rotulo": "Lei municipal nº 4.160, de 10 de setembro de 1976"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 19044,
+    "rotulo": "Lei municipal nº 4.288, de 13 de junho de 1977"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 20243,
+    "rotulo": "Lei municipal nº 4.583, de 19 de julho de 1979"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 23375,
+    "rotulo": "Lei municipal nº 5.754, de 13 de janeiro de 1986"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 24895,
+    "rotulo": "Lei municipal nº 6.432, de 04 de agosto de 1989"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 27460,
+    "rotulo": "Lei municipal nº 7.401, de 06 de janeiro de 1994"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 29658,
+    "rotulo": "Lei municipal nº 8.240, de 07 de dezembro de 1998"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-2",
+   "desde": "1976-11-26"
+  },
+  {
+   "id": "art-3",
+   "desde": "1989-11-27"
+  },
+  {
+   "id": "art-3/par-1",
+   "desde": "1989-11-27"
+  },
+  {
+   "id": "art-3/par-2",
+   "desde": "1989-11-27"
+  },
+  {
+   "id": "art-3/par-2/inc-I",
+   "desde": "1989-11-27"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 25042,
+   "rotulo": "Lei municipal nº 6.502, de 27 de novembro de 1989",
+   "data": "1989-11-27"
+  }
+ ]
+}

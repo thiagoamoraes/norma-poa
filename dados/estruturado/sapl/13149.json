@@ -1,0 +1,55 @@
+{
+ "idSapl": 13149,
+ "rotulo": "Lei municipal nº 2.200, de 08 de maio de 1961",
+ "sha256Origem": "b5b11feb65b681a791da7b0a24cffb0036cf02c312e529b06553fd36be2ca64a",
+ "estruturadoEm": "2026-12-09T06:29:46.870Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "2200",
+  "ano": "1961",
+  "data": "1961-05-08",
+  "epigrafe": "LEI Nº 2.200",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dá nova redação ao artigo 1º da Lei nº 2.142.",
+ "preambulo": "O PREFEITOMUNICIPAL DE PORTO ALEGRE. Faço saberque o Poder Legislativo decretou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 8 de maio de 1961.\nManoel BragaGastal\nVice-Prefeito, no exercíciocargo de Prefeito\nWalter Haetinger\nSecretário Municipal de Obras eViação",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "artigo 1º da Lei nº 2.142, de 29 de novembro de 1960, passa a ter a seguinteredação:",
+   "blocoDeAlteracao": "\"Art. 1º - Édenominada \"Estrada Antônio Severino\" a via pública conhecida como Beco doRincão, que nasce na Estrada Baltazar de Oliveira Garcia, na altura da EstradaJoão F. Jardim e se estende até encontrar o Arroio do Feijó, de acordo complanta anexa, que fica fazendo parte integrante desta Lei\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições emcontrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.972,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

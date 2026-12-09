@@ -1,0 +1,64 @@
+{
+ "idSapl": 15000,
+ "rotulo": "Lei municipal nº 2.918, de 21 de junho de 1966",
+ "sha256Origem": "b6b265c6ba4bfb36bf28c012a2c396fd3adb0b98533de11bc251ffc5a562bb28",
+ "estruturadoEm": "2026-12-09T06:29:46.571Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": ",       Autorlza 0 Executivo MunlcJ.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "'pal a abrlr credl tos especia1s no,' mont!nte de Cr$ 13.000~ooq-(tre~- milhoel de cru.zelros) e ds. Qutras--. proVidenalas. ,            I ,0 PREFElroMUNICIFiiL         DE PORTO'ALEGRE. Fugo saber que ()P:nie·r tegislatl va decretoll '8 no a seguinte Lei: , \\    ,- Art. lQ ~_Flca 0 Exe1utlvoMuniclpa1 autorlzadoa    abriri. credltos especlalsno montant~t deCrS 13.000.000. trttze milhQes....·· de cruzeiros) na seguinte Unit,ade Orc;amentuia, no corrente exe%/ c!clo', 7.00 !'\" S.M.O\"V. 7.06 .•. DIV~S10DEEDIFlCAyOES 1.06.2 - SE910 'DECONSTRU~(jE CONSERVAQIO DE PR6PRIO~ .'        4.1.'.1. -,- ~:aqU1nas, Motores fa':' 11.pare1hoS                      •••••••••             .--..    '.000.000 \\ h..1.hoo. - l4$,tenal Permanente •• \"                                           10.000.000 '.             '",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Q - 0 recurso             tat necessario 80' atendimen quese                                ,                             , to dill deSl>6SaS   autorlzadas 11810 a.r.t~goanterior, provemde re\": _. dU9ao    na dotagao orc;amentS'.rla clHs'slfleada _sob 0' codlgo local' •• 7'.06.2 e gel\"al porob~eto 4.1.1.J - Prossegu1mento e conc1usaode obras, no total: de Cr$ 13.000.000 (treze m1~oes de cruzet ~ ros) .•                            .                                                                ,"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Q ~: EstaI,e'1 entrara emv1gor na data de sua pu..- , ,b11cac;a.o,revogadas as d1sposlc;oesemc~ntrarioo' Pretei tura Muhit~ipal de' Porto· Alegre t 21 de junho \"Cello, Marque. F.rnandes .      -          .            ...                    _. Pref'e1to -. .'-'            , Abl0 Herve ~         . -.       .'                     -. ecr.tarlo·Mun1clpa~ da Fazenda"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.965,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3"
+    }
+   ]
+  }
+ }
+}

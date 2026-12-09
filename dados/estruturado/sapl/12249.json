@@ -1,0 +1,54 @@
+{
+ "idSapl": 12249,
+ "rotulo": "Lei municipal nº 1.881, de 08 de outubro de 1958",
+ "sha256Origem": "3a983ac8c9aa7cbe8b2aa1341e13df44793e8e2d41572f645fd35e78196a6640",
+ "estruturadoEm": "2026-12-09T06:29:47.108Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Da a denomina~ao de Rua «Atanasio Belmonte» Ia uma via pubIicz.. Fa~ saber que d Poder IAgislativo decI1etoUe eu sanciono a seguinte Lei:",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "0 - :E denominada «Rua Atanasio Belmonte» a 'atual «R:ua D» do Ioteamento «Parque Industrial Pesso da Areia», perpendicular it Avenida plfnio Brasil Milanoe ao Arroio Passo da Areia."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "0 - Esta Lei entrara ,em vigor na data de sua publi,:, ca~ao, revogadas as disposi~Oes,em contrario. pre!eituta   Municipal de' Porto Alegre, 8 de outubrd de 1958. Tristao Sucupira ViaDa Vice-Pref1eito em exercicio"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.981,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

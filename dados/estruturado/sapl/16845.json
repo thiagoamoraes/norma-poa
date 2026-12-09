@@ -1,0 +1,55 @@
+{
+ "idSapl": 16845,
+ "rotulo": "Lei municipal nº 3.599, de 23 de dezembro de 1971",
+ "sha256Origem": "1b866d80af4615f5b45227055c786413613650f0e0680ba7ce39465c1bb17f0d",
+ "estruturadoEm": "2026-12-09T06:29:45.590Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC. 1012/7] |",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PULL gh/70.. LEI Me 3.59 | Imís Luz a uma via públ Lea \"O PREPEISO MUNICIPAL DE PÓRTO ALEGRE,",
+ "preambulo": "Faço saber que a Câmara Municipal aprovou o eu sensióno a seguinte Leis | | Art. 19 - É dado o nome de Ruá Luís Luz a atual Yu. G do Parque Industrial Passo D'areia, Bairro Passo da Areia. | Parégraro único - As places denominativas conterio abaixo. do nome, os seguintes dizeres: Vereador e Advogado húmani é rios ora o - a",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta Les entra em vigor na data da sua qu dblicação. : hrt. 30 - Revogam-se, as disposições em em contrário. Prefeitura Huntoipal de Porte Alegre, 23 de desenbre de 1971. Folmo Thempsen Flores Prefeito"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

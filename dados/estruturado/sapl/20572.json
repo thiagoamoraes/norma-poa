@@ -1,0 +1,64 @@
+{
+ "idSapl": 20572,
+ "rotulo": "Lei municipal nº 4.668, de 07 de dezembro de 1979",
+ "sha256Origem": "9e1d35268aa63fd1ce34ec48b4e4458af0d8720795a80ac2ee81518c9de85e9d",
+ "estruturadoEm": "2026-12-09T06:29:44.805Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CÂMARA       J\"     ,,,lICIPAL DE PORTO AU ...~í:",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "••• RIO GRANDE DO SUL                                                 PROC. N9 1076/79 PLL   N9 0059/79 Concede        o Titulo    de Cidadão de Porto Alegre                 ao Cardeal         Dom Pau 10 Evaristo                Arns.",
+ "preambulo": "Faço saber, no uso das atribuições                                que me         confere o § 29, do art. 47 da Lei Orgânica,                                        que a Câmara            Municipal aprovou            e eu promulgo                    a seguinte          Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica concedido                          o titulo     de Cidadão                 de Porto Alegre           ao Cardeal               Dom Paulo Evaristo                  Arns, nos              ter mos das Leis n9s 1.534, de 22 de dezembro                                         de 1955 e 1.969, de 23 de julho de 1959."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de                                             sua publicação. GABINETE        DA PRESIDt:NCIA DA CÂMARA                      MUNICIPAL                DE POR TO ALEGRE,           EM 07 DE DEZEMBRO                      DE 1979. -=c\\ ;~:.....~,. .-~ .c~ ..:..c.=::;o\",~...•.         ~-=.~==-- ------.- .. Cleom Guatimozim, ~ ;_-:::::::::::> Presidente. puq1ique-se: / ~Jl~l' Rubem Thome,1A.-) 19 Secretário. /rnm Mod. 9 • 90000   • 6/76 • SAUT 540"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.942,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "idSapl": 16100,
+ "rotulo": "Lei municipal nº 3.341, de 09 de dezembro de 1969",
+ "sha256Origem": "3044fcdd3bfc8693d012a1de3ef031a294a9a9de9943f4c6222cfa1521f651ce",
+ "estruturadoEm": "2026-12-09T06:29:45.781Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "179",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PROCo     nQ 563/69 J?Lc.:m. ng '77/69 EleV§ sUbvenQao conced1daa Asso o18.9aO dos Funcion4r1os Munici pais de,,'Porto Alegre para - - -- = NCIt3240000,OO e d4 outras provtdencias. (Lei l40,de 1\" 12048) 0 o PBBIBitO gICIPAL DB· P6Rm AIBGBB..· -. PaCJo saber que.    CamaralfuDic1palaprOYOU •• eu saacl0n0 a ael\\dDte lela         ,'. .   .                     -        ~ Art\" 19 - E elevada., a partir            de 1970\" e.subvengB.o oonoedj,da pela Lei n9 30215, de 6 de dezembro de 1968,1 AJ! 8001&98.0dos Funcion!1r1os Municipals de Porto Alegre. para. Nr43240000,OO (trezentos e vinte e quatro m11 cruzeiro. n,g, vos)'o",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A despesa deoorrente do disposto no art,!. go anterior·oorrera.-A ,                                   .- conte. dp cota9ao orc;a.mentaria espec! flca. - Art •• 3' - Esta Lei entra. em vigor na. data de. publioa9s.oo ,Art. 49 - Revogam-se -..            -,., em-..... asdisposigoes ~..              contrarioc ~eltura     MaDic1pal de pOrto Alesret ,9 de d8SeJllb.rO' ae 191i9. ..                    - t'e1l1O!hompson Flores Pretelto"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.988,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "idSapl": 16801,
+ "rotulo": "Lei municipal nº 3.578, de 02 de dezembro de 1971",
+ "sha256Origem": "dd5e2d3189843846d8e8a8813fd9ff31036bc9b90590f11854d4f6721c9b5142",
+ "estruturadoEm": "2026-12-09T06:29:45.660Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "cu e Ff F ?",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "cabecalhoTexto": "LEI 28",
+ "ementa": "3,578 o PRE PIB + Dê os nomes de João Ribeiro de Barros e luiz Del f£no a duas vias públicas do Bairro Espírito Santo. “O PREPEITO MUNICIPAL DE PÓRTO ALRGRE. o | Faço saber que a Câmara Mmfcipal aprovou e eu sancicno a seguinte Lets",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "É denominada Rua João Ribeiro de Barros Rua D, localizada no Bairro Espíritto Sento, |"
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, 8 baixo do nome, os seguintes dizeres: Exímio aviador brasileiro, : Art, 2º - É denominada Rus Iniz Delfino a Rus E, lote, lizada no: Bairro, Espírito Santo, Parágrafo úntco - As placas denominativas conterão, baixo do nome, os seguintes dizeres: Médico - e escritor brasiletro."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data da sua publicação. |"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário. Prefeitura Municipal de Pórto Alegre, 2 de desenbro de 1971. Telmo Thowpson Flores Prefeito /lage"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.949,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art49"
+    }
+   ]
+  }
+ }
+}

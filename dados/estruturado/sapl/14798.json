@@ -1,0 +1,59 @@
+{
+ "idSapl": 14798,
+ "rotulo": "Lei municipal nº 2.852, de 09 de novembro de 1965",
+ "sha256Origem": "7ccf1a0d80951e3d584ad7eb20a768655a78bca07f3be98434dd1e302bab4682",
+ "estruturadoEm": "2026-12-09T06:29:46.695Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "2852",
+  "ano": "1965",
+  "data": "1965-11-09",
+  "epigrafe": "LEI Nº 2.852, de 09 de novembro de 1965.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Altera as Leis nºs. 1.727, de 15-4-1957, e2.714, de 6-8-64 que dispõe sobre declaração de bens.",
+ "preambulo": "O PREFEITOMUNICIPAL DE PORTO ALEGRE. Faço saber que o Poder Legislativo decretou e eu sanciono a seguinte Lei:",
+ "fecho": "Prefeitura Municipal de Porto Alegre, 9 de novembro de 1965.\nCélio Marques Fernandes\nPrefeito",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "São acrescentados os seguintes parágrafos ao artigo 2º da Lei15 de abril de 1957, alterado pela Lei nº 2.714 de 6 de agosto de 1964.",
+   "blocoDeAlteracao": "\"§ 3º - O cumprimento desta Lei sreá condição indispensável à posse noscargos e funções eletivas e administrativas especificadas neste artigo, nos termos doartigo 240 e parágrafos da Constituição do Estado.\n§ 4º - O Prefeito entregará ao Presidente da Câmara Municipal, no ato da posse,cópia autenticada da relação dos bens e valores que constituirem seu patrimônio.Idêntica providência deverá ser cumprida pelo Vice-Prefeito, por ocasião do juramentoque preceder sua primeira assunção ao cargo de Prefeito, eventual ou definitiva.\n§ 5º - O Prefeito remeterá à Câmara Municipal, no dia seguinte aoposse, cópia das declarações de bens dos seus auxiliares de confiança e dos servidoresmunicipais referidos no artigo e que por ele tenham sido nomeados ou designados pararesponder por funções ou cargos mencionados; e tomará, a seu tempo, igualprovidênciano caso de nomeação ou substituição posterior.\""
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "É revogado o artigo 4º da Lei nº 1.727, de 15 de abrilde 1957,alterado pela Lei nº 2.714, de 6 de agosto de 1964 ."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entrará em vigor na data de sua publicação, revogadas asdisposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.966,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

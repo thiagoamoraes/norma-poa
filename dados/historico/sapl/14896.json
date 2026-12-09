@@ -1,0 +1,83 @@
+{
+ "geradoEm": "2026-12-09T06:29:48.009Z",
+ "idSapl": 14896,
+ "rotulo": "Lei municipal nº 2.902, de 30 de dezembro de 1965",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 2902/1965@1965-12-30",
+   "data": "1965-12-30",
+   "fonte": null
+  }
+ ],
+ "dispositivos": [],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 15166,
+    "rotulo": "Lei municipal nº 2.979, de 09 de dezembro de 1966"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 42993,
+    "rotulo": "Lei municipal nº 12.801, de 15 de janeiro de 2021"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "artigo-base \"art. 1º\" não encontrado — não é possível posicionar \"art. 1º\" | endereço-pai \"art. 1º\" não encontrado — não é possível inserir \"§ 3º do art. 1º\" | endereço-pai \"art. 1º\" não encontrado — não é possível inserir \"§ 4º do art. 1º\" | endereço-pai \"art. 3º\" não encontrado — não é possível inserir \"inc. i do art. 3º\" | endereço-pai \"art. 3º\" não encontrado — não é possível inserir \"inc. iii do art. 3º\" | endereço-pai \"art. 3º\" não encontrado — não é possível inserir \"inc. viii do art. 3º\" | endereço-pai \"art. 4º\" não encontrado — não é possível inserir \"inc. i do art. 4º\" | endereço-pai \"inc. i do art. 4º\" não encontrado — não é possível inserir \"al. g) do inc. i do art. 4º\" | endereço-pai \"inc. i do art. 4º\" não encontrado — não é possível inserir \"al. h) do inc. i do art. 4º\" | endereço-pai \"art. 4º\" não encontrado — não é possível inserir \"parágrafo único do art. 4º\" | endereço-pai \"art. 5º\" não encontrado — não é possível inserir \"§ 6º do art. 5º\" | endereço-pai \"art. 7º\" não encontrado — não é possível inserir \"inc. ii do art. 7º\" | endereço-pai \"art. 7º\" não encontrado — não é possível inserir \"inc. iii do art. 7º\" | endereço-pai \"art. 8º\" não encontrado — não é possível inserir \"inc. ii do art. 8º\" | artigo-base \"art. 11º\" não encontrado — não é possível posicionar \"art. 11\" | operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-1",
+    "art-3",
+    "art-4",
+    "art-5/par-6",
+    "art-7",
+    "art-8",
+    "art-11",
+    "art-4/inc-I"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 43567,
+    "rotulo": "Lei municipal nº 12.941, de 23 de dezembro de 2021"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.309, de 28 de dezembro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6309\",\"ano\":\"1988\",\"chave\":\"l 6309/1988\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.309, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6309\",\"ano\":\"1988\",\"chave\":\"l 6309/1988\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.309, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6309\",\"ano\":\"1988\",\"chave\":\"l 6309/1988\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.309, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6309\",\"ano\":\"1988\",\"chave\":\"l 6309/1988\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.309, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6309\",\"ano\":\"1988\",\"chave\":\"l 6309/1988\"}, versão: l 2902/1965) | endereço-pai \"art. 1º\" não encontrado — não é possível inserir \"§ 5º do art. 1º\"",
+   "enderecos": [
+    "art-72-A",
+    "art-72-B",
+    "art-72-C",
+    "art-1"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 49739,
+    "rotulo": "Lei Complementar municipal nº 1.037, de 02 de fevereiro de 2025"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.005, de 2024\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1005\",\"ano\":\"2024\",\"chave\":\"lc 1005/2024\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.005, de 2024\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1005\",\"ano\":\"2024\",\"chave\":\"lc 1005/2024\"}, versão: l 2902/1965) | artigo-base \"art. 1º\" não encontrado — não é possível posicionar \"art. 1º\" | endereço-pai \"art. 3º\" não encontrado — não é possível inserir \"inc. i do art. 3º\" | endereço-pai \"art. 3º\" não encontrado — não é possível inserir \"inc. iii do art. 3º\" | endereço-pai \"art. 3º\" não encontrado — não é possível inserir \"inc. viii do art. 3º\" | endereço-pai \"parágrafo único do art. 4º\" não encontrado — não é possível inserir \"inc. i do parágrafo único do art. 4º\" | endereço-pai \"art. 4º\" não encontrado — não é possível inserir \"parágrafo único do art. 4º\" | endereço-pai \"art. 5º\" não encontrado — não é possível inserir \"§ 6º do art. 5º\" | endereço-pai \"art. 7º\" não encontrado — não é possível inserir \"inc. iii do art. 7º\" | endereço-pai \"art. 8º\" não encontrado — não é possível inserir \"inc. ii do art. 8º\" | operação \"indeterminado\" não gera alteração na árvore desta lei | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.405, de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11405\",\"ano\":\"2012\",\"chave\":\"l 11405/2012\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.405, de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11405\",\"ano\":\"2012\",\"chave\":\"l 11405/2012\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.405, de 2012\",\"tipoAto\":\"LEI\",\"numero\":\"11405\",\"ano\":\"2012\",\"chave\":\"l 11405/2012\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 11.979, de 22 de dezembro de 2015\",\"tipoAto\":\"LEI\",\"numero\":\"11979\",\"ano\":\"2015\",\"chave\":\"l 11979/2015\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.033, de 21 de janeiro de 2025\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1033\",\"ano\":\"2025\",\"chave\":\"lc 1033/2025\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.033, de 21 de janeiro de 2025\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1033\",\"ano\":\"2025\",\"chave\":\"lc 1033/2025\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.033, de 21 de janeiro de 2025\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1033\",\"ano\":\"2025\",\"chave\":\"lc 1033/2025\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.033, de 21 de janeiro de 2025\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1033\",\"ano\":\"2025\",\"chave\":\"lc 1033/2025\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.033, de 21 de janeiro de 2025\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1033\",\"ano\":\"2025\",\"chave\":\"lc 1033/2025\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.033, de 2025\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1033\",\"ano\":\"2025\",\"chave\":\"lc 1033/2025\"}, versão: l 2902/1965) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 1.033, de 2025\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"1033\",\"ano\":\"2025\",\"chave\":\"lc 1033/2025\"}, versão: l 2902/1965) | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | endereço \"§ 4º do art. 1º\" não encontrado na versão atual — não há o que revogar | endereço \"§ 5º do art. 1º\" não encontrado na versão atual — não há o que revogar | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | operação \"revoke_lei\" não gera alteração na árvore desta lei | operação \"revoke_lei\" não gera alteração na árvore desta lei | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | operação \"revoke_lei\" não gera alteração na árvore desta lei | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-1",
+    "art-11/par-2",
+    "art-6/par-unico",
+    "art-3",
+    "art-4/par-unico",
+    "art-5/par-6",
+    "art-7/inc-III",
+    "art-8/inc-II",
+    "art-2",
+    "art-6/inc-I",
+    "art-16/par-2",
+    "art-9",
+    "art-18",
+    "art-43/par-1"
+   ]
+  }
+ ],
+ "aConferir": []
+}

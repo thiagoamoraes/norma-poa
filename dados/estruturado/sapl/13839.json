@@ -1,0 +1,67 @@
+{
+ "idSapl": 13839,
+ "rotulo": "Lei municipal nº 2.552, de 19 de agosto de 1963",
+ "sha256Origem": "d73bf909dacaaf04cbfa6792ad09ae854dd9a7fbda52098c5ed2817aac088990",
+ "estruturadoEm": "2026-12-09T06:29:46.769Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "_,       Art. 1.0 -   Da a denomina~ao de \"AFONSO FERREIRA BRIN·",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": ";:00\" a via publica conhecida como Rua «K», entre as ruas ,<Db >~>    \"C», no loteamento de Henrique Zatz, no Bairro dos Navegantes. ),  Art. 2.° - Esta Lei entrara em vigor na data de sua pUbli- \"cacao, revogadas as disposi~6es em contrario. Jose Loureiro da Silva Prefeito Da a urn logradouro publico a denomina~ao de \"ISABEL, A CAT6LICA\".",
+ "preambulo": "o PREFEITO MUNICIPAL DE PORTO ALEGRE. :ra~o saber que   0   Poder Legislativo decretou e eu sanciono a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "0 - E denominado «ISABEL, A CAT6LICA» (A Mae da America), 0 Recanto Paisagistico situadJ no entroncamento da Avenida Bento Gon~alves com a Rua Ten. Alpoim."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "°:-- Esta Lei entrara em vigor na data de sua pUblica~ao, revogadas as disposi~oes em contrario. Jose Loureiro da Silva Prefeito Fa~o saber que    0   Poder Legislativo decretou e eu sanciono a seguinte Lei:"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "0 -   Sao concedidas pensoes anuais pagaveis em parcl;las mensais ta,s viuvas de ex'-servidores munLcipais ,abaixo-relacionadas, conforme determinam as leis n.os 1.510 de 29-11-1955 e 2.295, de 28-11-1961:"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.939,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art1"
+    }
+   ]
+  }
+ }
+}

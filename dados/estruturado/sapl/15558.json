@@ -1,0 +1,60 @@
+{
+ "idSapl": 15558,
+ "rotulo": "Lei municipal nº 3.131, de 03 de maio de 1968",
+ "sha256Origem": "a961727a8444ea57c46e4159c2b12b3176e2b15ca0430eab84ab6bbf42bc9609",
+ "estruturadoEm": "2026-12-09T06:29:46.318Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "J;d 0 1lQ~       de NGWlLu.roiDdo",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~ra1 VI;lu a ~                 via pdblica • •   -   .'   '0' o z.'. w'~l;cO L.Ufil-.;1PAL            ,J,)..:.   l'O.l.dO aW:.\"liE. I~t;o suber que a Oamar& -.micipa1 a.,proVOll e 8U saneionel a s8(Juinte Lei:",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "t denoza114ada Ii dUB Gume1\"0 indo ,;iara1 va\" a atual     'i{.us.lJlt, idue inie1a na •. \"1U& Jhrbedo, J:3e.irro_nino J)eus, e 3e~\\a ~           norte. 1larae;ra.fo dnico - As plaoas conterio,        a.~1xo do no- ~            -    .. Iilet os aegu.i.,ntea ci.izeres: \"Caudilho ...dogr.a.ndenae, &Orto    na. 117 ta   em 1894 It •"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "~ - d:ista laei entZ'a. •••• vi.gor                        .Da    data cia sua .£ill 0110&9;0 •. Art. )2 - ..uavo~-se                    as ~1a'po8i\"o;;Js ~               oontrario. 1\\.re1'vitura ~ioi,pal                  de ?O~lO Alfitgr8,               3 de .rr.a1o- ~dsea 4beiro ~o ~rLiO o ~~o~pa~              as Cb~        8 Vta~lo"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.937,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    }
+   ]
+  }
+ }
+}

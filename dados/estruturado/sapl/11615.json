@@ -1,0 +1,88 @@
+{
+ "idSapl": 11615,
+ "rotulo": "Lei municipal nº 1.720, de 12 de março de 1957",
+ "sha256Origem": "692002ca63a3af93faa7b4fcaa446e2458270975dc08e4ed81e80bf22ff0d375",
+ "estruturadoEm": "2026-12-09T06:29:47.168Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "LEI Nº 1.320, DE 1% DE MARÇO DE 1957",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera destinação de bem público, autorizá comodato e dá outras providências.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que o Poder Legislativo decretou e eu sanciono a se guinte Lei: Ar. 1º — E' retirado, aos seguintes trechos de vias públicas, o caráter de bem público de uso comum, passando os mesmos serem considerados como bens públicos de uso patrimonial: Rua Dona Teodora — na extensão de 142,00 m (cento e quarenta e dois metros), a contar do ângulo formado com a Rua Várzea do Gravatal também conhecida por Rus. Augusto Severo; Rua 25 de Fevereiro — na extensão de 125,00 m (cento e vinte é cinco pa a contar da Rua Edó Chaves até a Rua Várzea do Rua Augusto Severo — no trecho compreendido entre a Rua Dona Teodora é o largo formado pela extensão da Rua 18 de Novembro e a parte restante da Rus Augusto Severo.",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "E' o Município autorizado a dar, mediante escritura, em comodato, à 8. A. Emprêsa Viação Adres Rio Grandense (VARIG), os imóveis referidos no artigo anterior, pelo prazo de 30 (trinta) anos, E a contar da data desta lei. Art: 3º — Para melhor uso do comodato, é o Executivo autorizado a permitir que = comodatáris execute, às suas expensas, independente- mento de quelguor ônus para os cofres públicos, a pavimentação dos seguintes trechos de vias públicas: Rua Dona Teodora — na extensão de 170,00 m (cento e setenta metros), a contar de Praça Eombeador: Rua Edú Chaves — na extensão de 288,00 m (duzentos e oitenta e oito metros), trecho compreendido entre as Ruas Dona Teodora e 18 de Novembro."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O comodato referido na presente lei terá vigência após o melhoramento de que trata o artigo anterior c & consequento entrega ao tráfego das mencionadas ruas. *"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O coómodante poderá suspender o uso é gõzo dos imóveis emprestedos, no caso de necessidade impreviáta e urgente, reconhecida pelo juiz."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entrará em vigor ná data de sun publicação, Vevogadas as disposições em contrário. Prefeitura Municipal de Pórto Alegre, 12 dé março de 1957. Econel Brizola Prefeito"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.973,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2º"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art4º"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art6º"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art6"
+    }
+   ]
+  }
+ }
+}

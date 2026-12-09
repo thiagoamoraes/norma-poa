@@ -1,0 +1,62 @@
+{
+ "idSapl": 16802,
+ "rotulo": "Lei municipal nº 3.579, de 02 de dezembro de 1971",
+ "sha256Origem": "138a6211f52d9c8d48318b294aa057cdf25d80ab4fdec018e7b910b145a8e5f0",
+ "estruturadoEm": "2026-12-09T06:29:45.659Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "o dRÉ",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "LEBI Ne 3579 ' PLE roma 1 a “Concede mIxÊ lio de Cr$ 100.000,00 à Federa ção dos Círeulos Operários do Rio Grande do Sul, e dá outras providências. O PREFEITO MONTOIPAL DE PÓRSO ALEGRE.",
+ "preambulo": "Faço saber que a Câmara Municipal apreveu e eu semolono a seguinte Leit |",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "É concedido, no exercício de 1972, um auxí z lto à Federação dos Círculos Operários do Rio Grande do Sul, no va lor dé Cr$ 100.000,00 (cem mil cruzeiros), para ser aplicado no pros seguimento da construção da Escola de Eletrônica, da Universidade do Trabalho: de Pôrto Alegre. Art, 29 - A despesa decorrente do disposto no artigo anterior correrá à conta de dotação orçamentária específica,"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data da sua pu o blicação. | Art, 49 - Revogam-se as aisposições em contrário, Prefeitura Municipal de Pêrto Alegre, 2 de desenbro de 1971, Telmo Thompson Flores Prefeito"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.979,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art5º"
+    }
+   ]
+  }
+ }
+}

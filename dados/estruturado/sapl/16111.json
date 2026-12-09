@@ -1,0 +1,58 @@
+{
+ "idSapl": 16111,
+ "rotulo": "Lei municipal nº 3.349, de 15 de dezembro de 1969",
+ "sha256Origem": "41666a8f5c093835569f1fb1ccea44e83a55515dfaa7c0621ddc6d391999dd3a",
+ "estruturadoEm": "2026-12-09T06:29:45.760Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Deolara de ut~lid~de pUbl~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "as. fJ,_AaaooiaQAoPorlo-Ale- .gifensede Cidadas\" o JIIB1P.IrlO-_HtIlICIPAL- ·1)B --P6Mo &Ja8B. Pa90 .aaber-,_ .C ••••           JNld.olpal    a.J)r0\\'01t •   eu aaaoloao.·~'te      let.                                     -',",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "~. dealarada de u~ilidadepQbl~~                    a Associa9io l?ot'to-AlegI'en~e de Cida.a.a.s,.soo~edade civil sem fin's luerati1.lioss; _cpmsede e foroneeta    Cid~de·\"O -Art. 22 ~ Eata Lei entra em vigor na data da sua publ1oa.gaoe ArtIII  39 - Revogam;\"s9 as ~iaposi90es.:e~ contrario .. 'PHtel •••• Jam.Spa]. a.    POrto-- Meare,    -15- tge a••           ;. 1969 .                                       \".-     - !e1mo~8OIl        -Plor•• P.!etelto"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.935,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 20
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    }
+   ]
+  }
+ }
+}

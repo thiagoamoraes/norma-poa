@@ -1,0 +1,87 @@
+{
+ "idSapl": 20557,
+ "rotulo": "Lei municipal nº 4.660, de 30 de novembro de 1979",
+ "sha256Origem": "3f950b3efc9219c9488aa046e21a878d07e289d89ecb50a60dc13e13aed96151",
+ "estruturadoEm": "2026-12-09T06:29:44.861Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "1r; 3",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "CÂMARA    MUNICIPAL          DE PORTO ALEGRE RIO GRANDE DO SUL Proc.          n9 744/79 PLL            n9       41/79 Denomina     Professor           Gaelzer um logradouro        público. o PRESIDENTE            DA CÂ~~RA    MUNICIPAL     DE PORTO ALEGRE.",
+ "preambulo": "Faço saber,            no uso das atribuições          que me confere                o     § 29, do art. 47 da Lei Orgânica,                     que a câmara       Municipal            aprovou        e eu promulgo             a seguinte      Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado            Professor     Gaelzer        o          Parque Esportivo       a ser implantado               no Bairro    da Tristeza,     situado               na Rua Armando    Barbedo,          s/n9."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas         denominativas     conterão,                 abaixo   do nome, os seguintes                   dizeres:    Pioneiro     da recreação               públ! ca no Municipio             de Porto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua public~"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se         as disposições        em contrário,               esp~ cialmente       o disposto             na Lei n9 4.154,      de 10 de setembro               de 1976. GABINETE           DA PRESID~NCIA      DA CÂ}~RA       MUNICIPAL        DE ALEGRE,     EM 30 de NOVEMBRO               DE 1979. /                                          \" , \"--\" '.   ...\"\" .. ()                                               Cleom Guatimozim, t .          I I                 I Presidente. / / I   J Registrr1se             e p~jque-se 1:-. Ziv6lvi' l~,·t I Rubem Thome, i 19 Secretário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.958,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 3,
+    "ate": 33
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

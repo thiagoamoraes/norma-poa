@@ -1,0 +1,64 @@
+{
+ "idSapl": 16093,
+ "rotulo": "Lei municipal nº 3.336, de 05 de dezembro de 1969",
+ "sha256Origem": "6efc99308e0874d239005f657c1d2a4f9577650439af66668d4185dcbd691ce5",
+ "estruturadoEm": "2026-12-09T06:29:45.795Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "173",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PROOn       un        541/69 P .•L\"L\"    nQ         34/69 Da nomes a d1versas ruas do Loteamento Parque K1..• Duano\", o PRBPBIIO... MtlfICIPAL DB •... ~            AI•••• _ .. ••  _bel- ,.                •• a C-.ra MUD1o:lpa1 aprorDa • \" ...,1080 a _a1Dte lei. - Art co Ii - Saa dados os seguintes              nomes 8,S rea··- pectiva.s   Vias pdblicas        do loteamento Parque Minuano: Magalhies        Calvc't a atual RuB. \"P\"; Lu1z Carnlg1ia        a a~ual Rue. HE-Pan1graf'o ttn1co - 40s plaCas denominadoras iaba.l xo do nome,. conterio, l~spec1;ivame.nte f os seguintes d1ze..· \"Mago.lh8es oalvet: Poeta e her6i farronpilhas\" \"Lutz Oamig11a: Comandante             naval farroup1lha\" .•",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta Lei entra. em vigor na data                       de. sua pub11C8.9aoo"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": ")9 -   Revogam-se~s dispos190es em con~~ Prete1tura Jlaldclpal 4e POrto Aleen,             5 a. a_eabro 4. 1969. 2e1llo ~8OD           Plares !          Prete1to"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.979,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art21"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art0"
+    }
+   ]
+  }
+ }
+}

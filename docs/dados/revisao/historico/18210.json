@@ -1,0 +1,193 @@
+{
+ "geradoEm": "2026-12-09T06:29:49.280Z",
+ "idSapl": 18210,
+ "rotulo": "Lei municipal nº 4.050, de 01 de dezembro de 1975",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 4050/1975@1975-12-01",
+   "data": "1975-12-01",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 4050/1975@2012-12-27",
+   "data": "2012-12-27",
+   "fonte": {
+    "idSapl": 38697,
+    "rotulo": "Lei municipal nº 11.396, de 27 de dezembro de 2012"
+   },
+   "comandosAplicados": 2
+  },
+  {
+   "indice": 2,
+   "id": "l 4050/1975@2017-08-30",
+   "data": "2017-08-30",
+   "fonte": {
+    "idSapl": 41342,
+    "rotulo": "Lei Complementar municipal nº 817, de 30 de agosto de 2017"
+   },
+   "comandosAplicados": 2
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "sio extintos          Q    Gabinete Munielpal d~naç~Q ~ p.lanGj~nto - GAP'r~J& - e o.Car90 de Chefe a ele eo~ de - Coar y.esponden~~1c~iado pela Lei n9 3.318, de 14 de outubro de 1969A Arte 49 - i criadô O Cargo de Secretizio Municipal                           na Secr3taria   do Plan$jam~ntoMu~iolpalo",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "Fica criada, no âmbito da Administração Centralizada (AC) do Município de Porto Alegre, a Secretaria Municipal de Urbanismo (Smurb).”",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.396/2012"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "sio cziados os se9Ui~te. Cargos em  Comi~ sio ~ FUnçõe~ G~at1f1~ad~sque pa~sam a inteqrar o qUadro   dos ce ~ FGp da L~i n9 3~862p d~ ~5 de março de 1974: 02              SUPERVISOR                          2.2.1.7 01              COORr.Hl::~lJ~J)OR                  202.2.6 06              GEP..'Et~TE rn;;.: PROJETOS         2..2.1.,6 04              T~C. J;>E PLA~\"'EJAIJJ!IDf!'O       2.2.2.5 01              ASSISTE~~E -------_._-------------_._----- I l~t. 69 .~A s0trutura           interna da Searet~~ia fixada po:r 1:•.to do E~li:eu:tivo~· Akt~ 79 - Asdasp~saB dêc~zrant.s da presente oor:~rão ã (jon.ta do Orçamento 'Vigente\" A~~. 89 -Esta Lei ~ntr& em vigor na data de sua p~ Art..   99 •.•.Revogam·-as as disposições          Gm contrário\"",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "A Smurb tem por finalidades básicas planejar, viabilizar, integrar e acompanhar a execução de políticas públicas municipais de desenvolvimento urbanístico envolvendo o controle do uso do solo, a viabilidade e impacto de obras e empreendimentos, a fiscalização da correta aplicação da legislação pertinente e outras questões vinculadas à gestão da evolução física sustentável do Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 11.396/2012"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 26997,
+    "rotulo": "Lei municipal nº 7.250, de 18 de maio de 1993"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": [
+    "art-72"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 38697,
+    "rotulo": "Lei municipal nº 11.396, de 27 de dezembro de 2012"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "artigo-base \"art. 4º\" não encontrado — não é possível posicionar \"art. 4º\" | endereço \"inc. ii do art. 2º\" não encontrado na versão atual — não há o que revogar | endereço \"inc. iii do art. 2º\" não encontrado na versão atual — não há o que revogar | endereço \"inc. v do art. 2º\" não encontrado na versão atual — não há o que revogar | endereço \"inc. vi do art. 2º\" não encontrado na versão atual — não há o que revogar | endereço \"inc. vii do art. 2º\" não encontrado na versão atual — não há o que revogar",
+   "enderecos": [
+    "art-4",
+    "art-2/inc-II",
+    "art-2/inc-III",
+    "art-2/inc-V",
+    "art-2/inc-VI",
+    "art-2/inc-VII"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 41098,
+    "rotulo": "Lei Complementar municipal nº 810, de 04 de janeiro de 2017"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.056, de 27 de dezembro de 2002\",\"tipoAto\":\"LEI\",\"numero\":\"9056\",\"ano\":\"2002\",\"chave\":\"l 9056/2002\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 1.516, de 2 de dezembro de 1955\",\"tipoAto\":\"LEI\",\"numero\":\"1516\",\"ano\":\"1955\",\"chave\":\"l 1516/1955\"}, versão: l 4050/1975) | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | endereço \"art. 4º\" não encontrado na versão atual — não há o que revogar | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-1",
+    "art-1-A",
+    "art-3",
+    "art-7",
+    "art-2"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 41342,
+    "rotulo": "Lei Complementar municipal nº 817, de 30 de agosto de 2017"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4050/1975) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 625, de 3 de julho de 2009\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"625\",\"ano\":\"2009\",\"chave\":\"lc 625/2009\"}, versão: l 4050/1975) | operação \"indeterminado\" não gera alteração na árvore desta lei | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-3/inc-I",
+    "art-3/inc-VIII",
+    "art-4/inc-I",
+    "art-4/inc-II/ali-e",
+    "art-4/inc-III/ali-f",
+    "art-4/inc-III/ali-g",
+    "art-4/inc-IV",
+    "art-4/inc-IV/ali-a",
+    "art-4/inc-IV/ali-b",
+    "art-4/inc-IV/ali-c",
+    "art-4/inc-IV/ali-d",
+    "art-4/inc-V/ali-a",
+    "art-4/inc-V/ali-c",
+    "art-4/inc-VI/ali-e",
+    "art-4/inc-VIII/ali-e",
+    "art-4/inc-IX/ali-d",
+    "art-4/par-4/inc-III/par-4/inc-III",
+    "art-1",
+    "art-2",
+    "art-8",
+    "art-9",
+    "art-21",
+    "art-3",
+    "art-4",
+    "art-6"
+   ]
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1",
+   "desde": "2017-01-04"
+  },
+  {
+   "id": "art-2",
+   "desde": "2017-01-04"
+  }
+ ]
+}

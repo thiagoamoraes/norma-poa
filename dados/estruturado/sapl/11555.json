@@ -1,0 +1,128 @@
+{
+ "idSapl": 11555,
+ "rotulo": "Lei municipal nº 1.699, de 31 de dezembro de 1956",
+ "sha256Origem": "b755ca62b6133335bbb943076f3fa624ed229b4a94569c4b72a13cce8ca02074",
+ "estruturadoEm": "2026-12-09T06:29:47.188Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "1699",
+  "ano": "1956",
+  "data": "1956-12-31",
+  "epigrafe": "LEI Nº 1.699, DE 31 DE DEZEMBRO DE 1956.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Dispõe sobre os vencimentos dos professores municipais, abrecrédito especial e dá outras providências.",
+ "preambulo": "O PREFEITOMUNICIPAL DE PORTO ALEGRE. Faço saberque o Poder Legislativo decretou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 31 de dezembro de 1956.\nLeonel Brizola\nPrefeito",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "vencimentos dos professores do Ginásio Municipal de Poro Alegre serão fixados emLei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Terão direito, ainda, os professores 1/40 (um quarenta avos) do padrão devencimentos, por aula excedente."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Noscasos de férias, ou licenças remuneradas, o cálculo do pagamento será baseado namédia percebida pelo professor no período decorrido do ano letivo em curso."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Antes do início de cada ano letivo, a Secretaria do Ginásio Municipaldistribuirá as turmas e organizará o horário escolar semanal, elaborando emseguida o mapa anual de pagamento, do qual deverão constar, em referênciaa cadaprofessor: a) o númerode aulas semanais; b) o númerode aulas mensais, calculado na base uniforme de 4 1/2 (quatro e meia) semanaspor mês; c) o padrãodo vencimento; d) o valorcorrespondente ao número de aulas excedentes, na forma do art. 2º; e) aimportância total do pagamento."
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "O mapade pagamento deverá ser visado pelo Secretário Municipal de Educação eAssistência e pelo diretor do Ginásio Municipal, sendo uma via arquivada noestabelecimento, outra remetida ao órgão encarregado do pagamento e uma terceiraao órgão encarregado do fichamento do pessoal."
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Operíodo de exames e de férias escolares será o que for fixado pela legislaçãofederal."
+  },
+  {
+   "id": "art-3/par-3",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "texto": "Quando, no decorrer do ano letivo, houver fundamentada necessidade deredistribuir as turmas ou reorganizar horário escolar, de tal forma que altere omapa anual de pagamentos, deverá a Secretaria do Ginásio Municipal elaborar umnovo mapa com as alterações havidas e seguindo normas contidas no presenteartigo."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "faltas não justificadas importarão em desconto proporcional, e que se tomará porbase o valor do pagamento por aula. Parágrafoúnico - A importância descontada do professor, na forma deste artigo, serácreditada ao que o substituir."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Fica o Poder Executivo autorizado a abrir créditos especiais até a importânciade Cr$ 120.000,00 (cento e vinte mil cruzeiros), à Secretaria Municipal deEducação e Assistência, sob a classificação de Código Geral 8-33-0."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Servirá de recurso ao crédito aberto pelo artigo anterior, cuja vigência ficaestendida até 31 de dezembro de 1957, a redução de igual parcela da Dot. 11-97,do Orçamento vigente."
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "casos omissos na presente lei serão regulados pelo Dec-Lei nº 251, de 28 deoutubro de 1942."
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "texto": "presente lei vigorará a partir de 1º de março do corrente ano, revogando-se asdisposições em contrário, em particular o parágrafo único do artigo 9º daLei1.149, de 1º de dezembro de 1953."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 8,
+   "dispositivos": 12,
+   "cobertura": 0.967,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "1º"
+    }
+   ]
+  }
+ }
+}

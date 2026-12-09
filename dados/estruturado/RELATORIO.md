@@ -1,15 +1,15 @@
 # Estruturação — relatório
 
-Gerado em 2026-12-08T09:19:02.557Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
+Gerado em 2026-12-09T06:29:47.196Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
 
 Uma norma só é **aceita** quando passa em todas as conferências: cabeçalho igual ao do catálogo (número, data, tipo), artigos numerados sem salto, rótulos iguais aos do texto de origem, nenhum texto fora da árvore, fecho presente. O resto vai para **revisar**, com o motivo.
 
-Textos baixados: 8022 · com texto extraído e estruturados: 7985
+Textos baixados: 8321 · com texto extraído e estruturados: 8283
 
 | Situação | Normas | % |
 |---|---|---|
-| aceita | 6389 | 80% |
-| revisar | 1596 | 20% |
+| aceita | 6397 | 77.2% |
+| revisar | 1886 | 22.8% |
 
 ## Por época (corte: sanção da LC 611, 03/02/2009)
 
@@ -18,7 +18,7 @@ Antes do corte a técnica legislativa era outra: falhas de compilação são esp
 | Época | Aceitas | A revisar | Taxa de aceitação |
 |---|---|---|---|
 | recente | 4197 | 313 | 93.1% |
-| antiga | 2192 | 1283 | 63.1% |
+| antiga | 2200 | 1573 | 58.3% |
 
 ## Revisão humana
 
@@ -26,12 +26,12 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Situação | Recentes | Antigas | Total |
 |---|---|---|---|
-| aceita motor | 4197 | 2192 | 6389 |
+| aceita motor | 4197 | 2200 | 6397 |
 | aceita humano | 0 | 0 | 0 |
 | corrigida | 0 | 0 | 0 |
 | defeito de fonte | 0 | 0 | 0 |
 | encaminhada | 0 | 0 | 0 |
-| pendente | 313 | 1283 | 1596 |
+| pendente | 313 | 1573 | 1886 |
 | desatualizada | 0 | 0 | 0 |
 
 
@@ -64,21 +64,21 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Motivo | Normas | % do total |
 |---|---|---|
-| `cabecalho_nao_reconhecido` | 885 | 11.1% |
-| `rotulo_nao_confere_com_a_origem` | 810 | 10.1% |
-| `sem_fecho` | 427 | 5.3% |
-| `fecho_com_texto_demais` | 380 | 4.8% |
-| `tabela_no_corpo` | 149 | 1.9% |
-| `trecho_nao_localizado_na_origem` | 109 | 1.4% |
-| `texto_fora_da_arvore` | 97 | 1.2% |
-| `bloco_de_alteracao_sem_dono` | 92 | 1.2% |
-| `sem_artigos` | 82 | 1% |
-| `data_diverge_do_catalogo` | 76 | 1% |
+| `cabecalho_nao_reconhecido` | 1156 | 14% |
+| `rotulo_nao_confere_com_a_origem` | 988 | 11.9% |
+| `sem_fecho` | 662 | 8% |
+| `fecho_com_texto_demais` | 407 | 4.9% |
+| `tabela_no_corpo` | 192 | 2.3% |
+| `sem_artigos` | 175 | 2.1% |
+| `trecho_nao_localizado_na_origem` | 128 | 1.5% |
+| `texto_fora_da_arvore` | 112 | 1.4% |
+| `bloco_de_alteracao_sem_dono` | 100 | 1.2% |
+| `data_diverge_do_catalogo` | 76 | 0.9% |
+| `bloco_sem_fechamento_de_aspas` | 38 | 0.5% |
 | `promulgacao_parcial` | 38 | 0.5% |
-| `bloco_sem_fechamento_de_aspas` | 37 | 0.5% |
-| `rotulo_embutido_no_texto` | 21 | 0.3% |
+| `rotulo_embutido_no_texto` | 25 | 0.3% |
 | `endereco_repetido` | 17 | 0.2% |
-| `numero_diverge_do_catalogo` | 13 | 0.2% |
+| `numero_diverge_do_catalogo` | 14 | 0.2% |
 | `alteracao_sem_aspas_nao_delimitada` | 11 | 0.1% |
 | `tipo_sem_suporte` | 8 | 0.1% |
 | `aspa_de_abertura_ausente` | 5 | 0.1% |
@@ -91,6 +91,8 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - `1` = `41598`
 - `3528` = `42474`
 - `4820` = `43067`
+- `11660` = `11675`
+- `11675` = `11660`
 - `18218` = `19746`
 - `18490` = `21857`, `19808`, `19667`, `19519`, `19021`, `18502`
 - `18502` = `21857`, `19808`, `19667`, `19519`, `19021`, `18490`
@@ -98,8 +100,11 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - `19330` = `29170`
 - `19519` = `21857`, `19808`, `19667`, `19021`, `18502`, `18490`
 - `19667` = `21857`, `19808`, `19519`, `19021`, `18502`, `18490`
+- `19675` = `33244`, `36914`, `36188`, `31822`, `34136`, `26624`
 - `19746` = `18218`
 - `19808` = `21857`, `19667`, `19519`, `19021`, `18502`, `18490`
+- `20569` = `20835`
+- `20835` = `20569`
 - `21857` = `19808`, `19667`, `19519`, `19021`, `18502`, `18490`
 - `23346` = `23347`
 - `23347` = `23346`
@@ -111,15 +116,15 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - `25626` = `25554`
 - `26196` = `26363`
 - `26363` = `26196`
-- `26624` = `33244`, `36914`, `36188`, `31822`, `34136`
+- `26624` = `33244`, `36914`, `36188`, `31822`, `34136`, `19675`
 - `29170` = `19330`
 - `30971` = `31030`, `30973`
 - `30973` = `31030`, `30971`
 - `31030` = `30973`, `30971`
-- `31822` = `33244`, `36914`, `36188`, `34136`, `26624`
+- `31822` = `33244`, `36914`, `36188`, `34136`, `26624`, `19675`
 - `32299` = `32300`
 - `32300` = `32299`
-- `33244` = `36914`, `36188`, `31822`, `34136`, `26624`
+- `33244` = `36914`, `36188`, `31822`, `34136`, `26624`, `19675`
 - `33814` = `33945`, `33816`, `33815`
 - `33815` = `33945`, `33816`, `33814`
 - `33816` = `33945`, `33815`, `33814`
@@ -129,9 +134,9 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - `33945` = `33816`, `33815`, `33814`
 - `33952` = `33953`, `33935`, `33911`, `33910`
 - `33953` = `33952`, `33935`, `33911`, `33910`
-- `34136` = `33244`, `36914`, `36188`, `31822`, `26624`
-- `36188` = `33244`, `36914`, `31822`, `34136`, `26624`
-- `36914` = `33244`, `36188`, `31822`, `34136`, `26624`
+- `34136` = `33244`, `36914`, `36188`, `31822`, `26624`, `19675`
+- `36188` = `33244`, `36914`, `31822`, `34136`, `26624`, `19675`
+- `36914` = `33244`, `36188`, `31822`, `34136`, `26624`, `19675`
 - `39468` = `39472`
 - `39472` = `39468`
 - `39836` = `40476`
@@ -168,15 +173,15 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 
 | Aviso | Normas | % do total |
 |---|---|---|
-| `tem_anexo` | 997 | 12.5% |
-| `cabecalho_fora_do_padrao` | 799 | 10% |
-| `anexo_preservado_nao_interpretado` | 556 | 7% |
-| `anexo_grafico_nao_lido` | 440 | 5.5% |
-| `texto_de_ocr` | 367 | 4.6% |
+| `tem_anexo` | 998 | 12% |
+| `cabecalho_fora_do_padrao` | 819 | 9.9% |
+| `anexo_preservado_nao_interpretado` | 557 | 6.7% |
+| `texto_de_ocr` | 457 | 5.5% |
+| `anexo_grafico_nao_lido` | 440 | 5.3% |
 | `revogacao_nao_interpretada` | 73 | 0.9% |
-| `dispositivo_muito_longo` | 52 | 0.7% |
-| `paragrafo_numerado_sem_irmao` | 34 | 0.4% |
-| `possivel_dispositivo_embutido` | 32 | 0.4% |
+| `dispositivo_muito_longo` | 63 | 0.8% |
+| `paragrafo_numerado_sem_irmao` | 40 | 0.5% |
+| `possivel_dispositivo_embutido` | 34 | 0.4% |
 
 ## Fila de revisão — recentes (prioridade; só pendentes e desatualizadas)
 
@@ -496,7 +501,7 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 
 ## Fila de revisão — antigas (antes da LC 611; revisão humana esperada)
 
-Mostrando 300 de 1283.
+Mostrando 300 de 1573.
 
 - Lei Orgânica nº 1, de 03 de abril de 1990 (`25277`): cabecalho_nao_reconhecido, tipo_sem_suporte, sem_fecho, rotulo_nao_confere_com_a_origem
 - Lei Orgânica nº 1, de 15 de dezembro de 1970 (`16471`): cabecalho_nao_reconhecido, tipo_sem_suporte, fecho_com_texto_demais, trecho_nao_localizado_na_origem, rotulo_nao_confere_com_a_origem, bloco_de_alteracao_sem_dono

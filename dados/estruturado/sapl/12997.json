@@ -1,0 +1,84 @@
+{
+ "idSapl": 12997,
+ "rotulo": "Lei municipal nº 2.132, de 18 de novembro de 1960",
+ "sha256Origem": "682cf1678142e34726b0e76b3d19f67b899751dd6cc55e4fb9d67466f3e3cf5b",
+ "estruturadoEm": "2026-12-09T06:29:46.882Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Autoriza a venda de 24 onibus integrantes da Unidade 3 da Secretaria Municipal dos Transportes, peQas, acess6rios, instalaQoes e benfeitorias e da outras providencias. FaQo saber que 0 Poder Legislativo decretou e eu sanciono a seguinte Lei:",
+ "preambulo": null,
+ "fecho": "Prefeitura Municipal de Porto Alegre, 18 de novembro de 1.960.\nJose Loureiro cia Silva\nPrefeito",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "° -E 0 Poder Executivo autorizado a promover a venda de 24 'onibus usados, integrantes da Unidade 3 da Secretaria Municipal dos Transportes, bem como, das respectivas peQas e acess6rios, instalaQoes e benfeitorias existentes no referido im6vel."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Os bens objetos desta autorizaQao e sua resp2ctiva avaliaQao sao os constantes de relaQao anexas, que ficam fazen do parte integrante da presente Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "° - A venda sera procedida mediante concorrencia publica, fixados como preQos minimos os constantes das relaQoes anexas e 0 prazo de pagamento nao podera exceder de 24 (vinte e quatro) meses, em parcelas mensais."
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Para efeito de pagamento a vista, sera abonado urn desconto de 20% sobre os valores da oferta do proponente."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "° - Esta Lei entrara em vigor na data de sua pUblica~ao, revogadas as disposiQaes em contrario."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 5,
+   "cobertura": 0.959,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    },
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "idSapl": 13457,
+ "rotulo": "Lei municipal nº 2.379, de 28 de junho de 1962",
+ "sha256Origem": "5a19be03928ffcecc9ad202ebc7197bb9a95aa0ad44f4ee695d14d2b2b525237",
+ "estruturadoEm": "2026-12-09T06:29:46.778Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "o PREFEITO MtmICIPit.L DB PORTO ALrXUtE.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "F890 saber quo 0 PodorLeclslntlva              d'3I1'l!'GtoU   e au senclono a, socumto Lei. '.   ,'~~' postos da l1cenc;o. parn propaganda e de 1nd4ntrlns; e prof,i ••.. i~ '~ s8es. corrospondente acs oxcrcfclos de 1958 0 1959 e 1ncJ:%~ dante sabra a oflc1na de con ~;ar-:osdo ca19tKloS ut.tuada l -it #                                                                           ~ .l\\von1dn Coara nO It.95.                                           ,;\" '#                                                \":~ ,",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Eeta. Lol entra:rn' ,omvigor na data de - ,\" 'sua publlco;lo. rovogadas as dlsposl<;Oes em oont.z'bl0.1~, Prote1tura r'fun1c1pol do l'3rto Alegre,          $/ de Jose# Lou:reuo da SUva Profolto"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "trecho_nao_localizado_na_origem",
+   "rotulo_nao_confere_com_a_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.26,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [
+    "F890 saber quo 0 PodorLeclslntlva              d'3I1'l!'GtoU   e au senclono a, "
+   ],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "n1dnCoaranOIt95Art20"
+    }
+   ]
+  }
+ }
+}

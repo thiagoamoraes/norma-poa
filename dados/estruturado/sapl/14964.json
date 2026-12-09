@@ -1,0 +1,93 @@
+{
+ "idSapl": 14964,
+ "rotulo": "Lei municipal nº 2.909, de 11 de maio de 1966",
+ "sha256Origem": "aceea6af021a5adccc08053028f25fbf80e237dc5fc539296b6cf81ea5d63a7f",
+ "estruturadoEm": "2026-12-09T06:29:46.590Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": null,
+ "preambulo": null,
+ "fecho": "Prefeitura   Municipal de Porto Alegre, 27 de abril de 1966.                Vila Inga.\nArt. 2. -  As placas respectivas constara.o os dizeres seguintes:\nCello Marques Fernandes           «Rua Padre Leo Seibel - Sacerdote que serviu na Vila Inga».\nPrefeito\nArt 30 _ Esta Lei entrara em vigor na data de sua publica~ao,\nMoses Ribeiro do Carmo\nSecretario Municipal de           revogad~s as disposi!toes em contrario.\nObras e Via!tlio                  Prefeitura   Municipal de Porto    Alegre, 25 de maio de 1966.\ncello Marques Fernandes\nPrefeito\nMoses Ribeiro do Carmo\nSecretario Municipal de\nObras e Via!tlio\nDa a urna via publica       0   nome\nde Octacilio J. Dias.\nF&!to saber que   0   Poder Legislativo   decretou   e eu sanciono a se-                                               Autoriza dO&!tliode im6vel, em\nguinte Lei:                                                                                                            pagamento, a Mauricio Keniger.\nArt. 1° - li: denominada Rua Octacilio J. Dias a atual         Travessa\n4 cia Vila Inga.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "_ As placas respectivas terao os dizeres seguintes:          «Rua b) Urn terreno, situado nos fundos do predio no 837 da Avenida             OctacUio J. Dias -  Filantropo porto-alegrense». Protasio Alves, a 60mOO do alinhamento da dita Avenida, medindo 12m37 de frente ao norte, por 50mOO de extensao da frente ao fundo,                 Art. 3. - Esta Lei entrara em. vigor na data de sua publica!tlio, dividindo-se, por urn lado, a oeste, com im6vel acima descrito; en-             revogadas as disposi!toes em contrarlOs. testando nos fundos, ao suI, com im6vel que e ou foi de Anapio Ferreira Porto.                                                                        Prefeitura   Municipal de Porto   Alegre, 11 de maio de 1966."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "0 comodato sera por prazo indeterminado, devendo 0                                                          Cello Marques Fernandes im6vel, bem como todas as constru!toes, instala!toes, benfeitorias e aces-                                                            Prefeito s6rios nine realizados, reverter ao patrimonio do Municipio, assim que ~ste vier necessitar do mesmo, para a constru!tao de uma futura pra-                                                          Moses Ribeiro do Carmo !ta, conforme esta previsto no Plano Diretor.                                                                                 Secretario Municipal de Obras e Via!tao"
+  },
+  {
+   "id": "art-2/par-unico",
+   "pai": "art-2",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "No caso do Municipio necessitar do im6vel, em qualquer tempo, para 0 fim previsto neste artigo ou por qualquer outro motivo ao seu inteiro arbitrio, notificara 0 comodatario com anteced~ncia de 6 (seis) meses, ap6s 0 que ocorrera a reversao do im6- vel de pleno direito, independentemente de qualquer outra notifica!tao judicial ou extra-judicial e sem onus para 0 Municipio, nlio assistindo                                                   Da a uma via publica       0   nome a comodataria direito a qualquer reclama!tao, repara!tao ou indeniza!tlio                                             de Padre Leo Seibel. em decorr~ncia da reversao em causa."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Dar-se-a, ainda, a reverslio, se 0 im6vel vier a ter uti-            o PREFEITO       MUNICIPAL      DE PORTO ALEGRE. lidade diversa da fixada por esta Lei ou dissolver-se a sociedade comodataria.                                                                          Fa!to saber que   0   Poder Legislativo   decretou   e eu sanciono a seguinte Lei:"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Esta Lei entrara em vigor na data de sua publica!tao, revogadas as disposi!toes em contrario.                                             Art. 1. _    :m denominada   Rua Padre Leo Seibel, a Travessa        2 cia"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "fecho_com_texto_demais",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.985,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art20"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art20"
+    },
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "Paragrafounico"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art30"
+    }
+   ]
+  }
+ }
+}

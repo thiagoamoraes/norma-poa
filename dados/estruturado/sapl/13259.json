@@ -1,0 +1,54 @@
+{
+ "idSapl": 13259,
+ "rotulo": "Lei municipal nº 2.270, de 20 de outubro de 1961",
+ "sha256Origem": "2fcb8f29a62412bdcacccfddbfd59363b2da2f6618fca1ed53392494b169f2b5",
+ "estruturadoEm": "2026-12-09T06:29:46.863Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "2270",
+  "ano": "1961",
+  "data": "1961-10-20",
+  "epigrafe": "LEI Nº 2270",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dá a uma via pública a denominação deAvenida Ganzo.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que o Poder Legislativo decretou e eu sanciono a seguinte Lei:",
+ "fecho": "Prefeitura Municipal de Porto Alegre, 20 de outubro de 1961.\nJosé Loureiro da Silva\nPrefeito",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "É dado o nome de \"Avenida Ganzo\" à via pública situada nobairro Menino Deus, entre a Avenida Bastian e a Rua Visconde do Herval, começando àAvenida Getúlio Vargas e a terminar no prolongamento do novo bairro da Praia de Belas."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entrará em vigor na data de sua publicação, revogadas asdisposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

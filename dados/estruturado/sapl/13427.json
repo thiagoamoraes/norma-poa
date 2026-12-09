@@ -1,0 +1,53 @@
+{
+ "idSapl": 13427,
+ "rotulo": "Lei municipal nº 2.366, de 22 de maio de 1962",
+ "sha256Origem": "4a578e107477ec4352960aec22110b40009b08d6df4cc1821c5f367fef95727b",
+ "estruturadoEm": "2026-12-09T06:29:46.780Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": ".   .\"              '-",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "~;L£./r/~ Altern 0 artlgo '31t ~a Lei   nO   2.31Z, de 15.12.19~1. Fac;o saber quE,'0 PoderLegls1ativo                  decretou        e eu sanclono a segutnte Lol. ,",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "~ prorrogado, POI' ()(l (~esscnta) dlas, 0 • prazo. estaboleeldo palo ut. '31 da LelnQ Z.312, de 15 ·de de~bro de l.C)f,l • .Art.              entrnrti em,v1ftol' un data 20-- i~sta Lel                                                  da SU3. pUbllcac;ao, revo~adas·as dlSpOS1~Oesem contr~10. PrefolturQ. ~-b\\lclpal de POrto \"loe;re,.I-ldo                   ma10 ,         ~'anoel ih-aga Gastal . . Vlce-Pretelto, no exeretcl0 do cargo de Prctelto &iuardo Martins Oonqalves Netto    \" f\\ Dlretorz:o     partam(mto ftlm. de kua e !;sgotos . .Reeet-:~~<    e    ~ lque-~.        . 'd1n:b:~~~- -- Resp. plBecreto.rla do Governo '''fUniclpal"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.989,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art10"
+    }
+   ]
+  }
+ }
+}

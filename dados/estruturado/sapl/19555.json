@@ -1,0 +1,70 @@
+{
+ "idSapl": 19555,
+ "rotulo": "Lei municipal nº 4.418, de 13 de junho de 1978",
+ "sha256Origem": "9431fdce86036553be37b768de0208a0d11cdaa171543098bb6ac98ac1794094",
+ "estruturadoEm": "2026-12-09T06:29:44.897Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "4418",
+  "ano": "1978",
+  "data": "1978-06-13",
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE 102 5)",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  },
+  "fonte": "catalogo"
+ },
+ "cabecalhoTexto": "RIO GRANDE DO SUL LEI Nº 4418",
+ "ementa": "Proc. nº 215/78 P.L.L.nº 9/78 Denomina Rua Luiz Otávio uma via pública.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Camara Municipal aprovou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de junho de 1978.\nGuilherme Socias Villela\nPrefeito\nJoão Antônio Dib\nSecretário Municipal de Obras e Viação.\nRegistre-se e publique-se\nOly Érico da Costa Fachin\nSecretário do Governo Municipal.\nProcesso nº 17462/78\nMMS .\nme",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominada Rua Luiz Otávio a atual Rua '\"32', localizada no Loteamento Rincão da Cancela, no Bairro Belem Velho."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas con- terão, abaixo do nome, os seguintes dizeres: Poeta brasileiro."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Revogam-se as disposições em contrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao",
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 4,
+   "cobertura": 0.911,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

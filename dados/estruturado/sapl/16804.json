@@ -1,0 +1,86 @@
+{
+ "idSapl": 16804,
+ "rotulo": "Lei municipal nº 3.581, de 02 de dezembro de 1971",
+ "sha256Origem": "64d814429ecb294529e644c68294f3c6fb5a24d7e3cee2e9440e22f1fe2c1962",
+ "estruturadoEm": "2026-12-09T06:29:45.654Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": ".          Diep&     sobr'f.'J",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "o Seguro de Vida Colet1vo de ~~io _nos       1lU111cipais#1nc1usl'V'e            1nat1\":' vos. .u..... eanolGllO o PBDJIIm ;.... .' Fate. \"\"eI' ~ a aegul:ateW. lIJIIaIPAL »JI . .•••• ~ a      aa..- _d,.:l •••••• _ Art.. 19 ...0 M&m1c:!p10 p!\"CIIOTera 1101 taqio PL'\"8. are.! lizaqao .de nOvo contrato tleSeguro de V1c!& ell Gmpo, levando. ell .CO!! ta, ps.ra O' julga.ntento J as propostu que of'ereqaa aelbores garGR-ii1as e eondiqaes -.is f'avorave~s. quanto ao plamo e 80S pre.t.os                                                                                        0    .",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "t 0 KunS.c:!p10 obrigado a manter 0 segu.ro 8e~~ ..~ _~..? L..,.... ... .       ..                      A   .   J                                                                  . A de v~d& obr1ptOrto~tetoda.                    •. Vida do 8e~ado. . ,II..,                ; -\", • _ ••. '   • •. .' \",•...•. - .,.--- -, .,..•.••. ,..•. - .. \" .     •••• e.,Ed•.~~ •... ~ne1onal.· ·meSllO,·qtte ··tmha sldo aposentacloo                                         .            ."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "•• 0 prazo mnSIlO do D&vO COll.trato                                           de   segu.:ro de vids.'·Coleti vo devore. ~ser de 10 (de,;')                                                                        &!lOa.                   . Par8grato Unico .• 110retter1do contrato. dever' cons .•. tar as clausulas que PCSSUl garmtlr rea3ustes temporano8 dos val.§. . res. segura.dos I sEapre de COJIUIl·ac8rdo eIltre as partes contratantea .."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "9- 0 nOvo contrato . de Sep.ro de Vida Cole'tivo .                                                          . tera ~01\\K)base m!n1u1.tl. a 8egttinte tabela de Y&lSres: Venc1!1lentaJ ate'O-r$ 500.00 ~••..•..••••••                                                    crt 1.•000,00 Vencimentos de 'Cr$ 501,00 ate Cr$ ••..                                                     0 1.000,00 •••••... ; •••••••••• ,••'•..••••-••• '. e crt 2.()()()'j··OO' Vencblentos de crt 1,,001.00 eta diante                 '.000,,00                               C~. •••       ~.e:t\"'=:' .PNN.t.a Jllldd.,al                                               «."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "B.eY9.1m •••se &8 dtsposlq5es ...':·:·.~\"'r·;~....••:..~ •.•..• :.~:   \"'<It   ••••   ,   .~:' ' ' '-    •••     ; !elM -..            ••   n.e•• '\"tel\"",
+   "blocoDeAlteracao": "\"$\"A1epre': ~ 4. 4•••••••\n•\nell   eontr4r:t9.~~._\n1971.\n.. ,\n\""
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "trecho_nao_localizado_na_origem",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.934,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [
+    "B.eY9.1m •••se &8 dtsposlq5es ...':·:·.~\"'r·;~....••:..~ •.•..• :.~:   \"'<It   •"
+   ],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art39"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art14"
+    }
+   ]
+  }
+ }
+}

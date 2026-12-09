@@ -1,0 +1,55 @@
+{
+ "idSapl": 14973,
+ "rotulo": "Lei municipal nº 2.910, de 23 de maio de 1966",
+ "sha256Origem": "509ab5b274ba91af4a9f2fd32d66b92a7d93d1f0abc0ff5b19928546016d45da",
+ "estruturadoEm": "2026-12-09T06:29:46.588Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "pro feto Ss CPO",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Dá a uma via pública o nome de * Pedro Léo Seiba. | y",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO A iGnRo Feço saber que o Poda: Legislativo decretou e ou senciono a seguinte Leis o o = Arte 1º = É denoninci: » Pa Paáre Léo Seíbol, a. Provessa 2 cia Vila Ingá. | o “ Art 20 - As placas rospecbivas contarão os dizes res ceguiíntes \"Rua Padre Lêo Sato — oorioto que serviue : na vila Ingá\",",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta Les entrara em “igor na data de - sua publicação, revogadas as disp gh tçõe «m sontrárioo | Prefeitura Munícipel ds Porto. “esssosdfão maio - de 1.966 sra a Mar ques e C ad Prefe us o Moces Rrbe. o do Carmo Sebretário Hurcerpol de Obras e Viaç"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.965,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art3º"
+    }
+   ]
+  }
+ }
+}

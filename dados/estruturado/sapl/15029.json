@@ -1,0 +1,75 @@
+{
+ "idSapl": 15029,
+ "rotulo": "Lei municipal nº 2.928, de 15 de julho de 1966",
+ "sha256Origem": "ef06a219aad7490952e14fdc8d92ef43e754985a1bdfcc1d04ffeaaa9099ae74",
+ "estruturadoEm": "2026-12-09T06:29:46.547Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Fayo sab~r q~ 0 Poder Legislativo. decr~tou",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "e eu sanciono a seguinte LeI:",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "_ Passa a vigorar com a se.guinte re. - da9CJo 0 nrttgo. 19 do Let ng 1.901, de 11 de dezp.nbro • de 1••9581 -&rt. 7g _ 0 aux/Zio        OU   a BUbve~ao devera • Ber requertdo ao Pre/eite <!entro do primeiro quadrtme.,. . tre de cada ano."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "11_ 0 pediclo devera ser Instru,(da cow: os 1.    ' seguantes do~umentos. a) urn exeJ'!2plar £108 P.8tatut~,       da ent idad.e/ oj relatortoe       bala\"f0 do u(ltimo exerclcio~. quando   Be tratar   de QUX 1 to      ou   subve7190e '.  supert,or a rn 100.000 (cem mil cruzeiros),     . oj relatorto ~Ircunstanclado dos servi9~s ,. prestad08 q. coletivtdade    relativos aq uJ. time eXIJ1rc.cIO,-espec1fLcando     0 emprego - dt;lJ,lJux 1tfl.••. 01£ sUbvengoes recebidos, quaJ:! do estes nao ultrapassarem @ 100.000 (ellm mIl crUZel,.oB); 4) Ind 'capao do dest ino rpe pretends dar ao· bene!f.,c fOI e) re!erencia ao registro preuisto no arttgo go. § ag - Tratando-se d~ premloe. sera observa. do 0 que dlspuBer a legisla9ao especial.- I"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "eo Seta LeI ~ntrara ~rn vigor na               data de sua publ    tca~ao, revogadas     as disposlr;oes       em contra. rio. Pre/ettura     llu:nlclpal de Porto 111egr~,/           §\"de JUlho de 1.966. .q£?~~ ~Aia,.                  usa l'~rnandelJ Pr~/etto"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.949,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art10"
+    },
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "1"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art211"
+    }
+   ]
+  }
+ }
+}

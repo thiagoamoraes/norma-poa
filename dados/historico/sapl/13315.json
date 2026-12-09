@@ -1,0 +1,3077 @@
+{
+ "geradoEm": "2026-12-09T06:29:47.878Z",
+ "idSapl": 13315,
+ "rotulo": "Lei municipal nº 2.312, de 15 de dezembro de 1961",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 2312/1961@1961-12-15",
+   "data": "1961-12-15",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 2312/1961@1999-05-27",
+   "data": "1999-05-27",
+   "fonte": {
+    "idSapl": 29889,
+    "rotulo": "Lei municipal nº 8.303, de 27 de maio de 1999"
+   },
+   "comandosAplicados": 1
+  },
+  {
+   "indice": 2,
+   "id": "l 2312/1961@2007-09-24",
+   "data": "2007-09-24",
+   "fonte": {
+    "idSapl": 35080,
+    "rotulo": "Lei municipal nº 10.256, de 24 de setembro de 2007"
+   },
+   "comandosAplicados": 16
+  },
+  {
+   "indice": 3,
+   "id": "l 2312/1961@2008-09-19",
+   "data": "2008-09-19",
+   "fonte": {
+    "idSapl": 35750,
+    "rotulo": "Lei municipal nº 10.538, de 19 de setembro de 2008"
+   },
+   "comandosAplicados": 35
+  },
+  {
+   "indice": 4,
+   "id": "l 2312/1961@2019-01-24",
+   "data": "2019-01-24",
+   "fonte": {
+    "idSapl": 41958,
+    "rotulo": "Lei municipal nº 12.504, de 24 de janeiro de 2019"
+   },
+   "comandosAplicados": 20
+  },
+  {
+   "indice": 5,
+   "id": "l 2312/1961@2021-12-23",
+   "data": "2021-12-23",
+   "fonte": {
+    "idSapl": 43565,
+    "rotulo": "Lei municipal nº 12.939, de 23 de dezembro de 2021"
+   },
+   "comandosAplicados": 7
+  },
+  {
+   "indice": 6,
+   "id": "l 2312/1961@2025-02-06",
+   "data": "2025-02-06",
+   "fonte": {
+    "idSapl": 49768,
+    "rotulo": "Lei municipal nº 14.194, de 06 de fevereiro de 2025"
+   },
+   "comandosAplicados": 34
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "É criado o Departamento Municipal de Água eEsgotos– DMAE – entidade autárquica, com sede e foro no Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "O Departamento Municipal de Água e Esgotos (DMAE) fica autorizado a atuar também na manutenção, na conservação, na contratação e na execução de obras e serviços, expansão, desenvolvimento e operação do Sistema de Esgotos Pluviais, de Drenagem e de Proteção contra Cheias do Município de Porto Alegre, sem prejuízo de suas competências estabelecidas no caput do art. 3º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O DMAE tem autonomia administrativa, financeira econtábil, além de personalidade jurídica própria, e funciona dentro dos limites quelhe são traçados por esta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Compete ao DMAE: a) planejar, executar e fiscalizar todas as atividades concernentes à construção,melhoramento, ampliação, exploração e conservação dos serviços de água e esgoto; b) administrar seus bens, efetuar desapropriações mediante prévia declaração deutilidade pública e alienar materiais inutilizados ou inaproveitáveis através deconcorrência pública; c) defender os cursos de água do Município contra poluição; d) exercer quaisquer outras atividades compatíveis com as leis e tendentes aodesenvolvimento dos sistemas de esgoto e abastecimento de água.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 4,
+     "texto": "Compete ao DMAE:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.504/2019"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "Compete ao DMAE:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.939/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "planejar, executar e fiscalizar todas as atividades concernentes à construção, melhoramento, ampliação, exploração e conservação dos serviços de água e esgoto;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "formular, planejar, executar, coordenar e fiscalizar todas as atividades concernentes à construção, melhoramento, ampliação, exploração e conservação dos serviços e sistemas de água e esgotos cloacal e pluvial;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.939/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "administrar seus bens, efetuar desapropriações mediante prévia declaração de utilidade pública e alienar materiais inutilizados ou inaproveitáveis através de concorrência pública;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "elaborar o Plano Geral do Sistema de Esgotos Pluviais, ajustando-o ao plano de proteção de Porto Alegre contra enchentes;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.939/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-III",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "defender os cursos de água do Município contra poluição; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "estabelecer a programação e prioridades na execução de planos e projetos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.939/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-IV",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "exercer quaisquer outras atividades compatíveis com as leis e tendentes ao desenvolvimento dos sistemas de esgoto e abastecimento de água.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    },
+    {
+     "desde": 5,
+     "texto": "administrar seus bens, efetuar desapropriações mediante prévia declaração de utilidade pública e alienar materiais inutilizados ou inaproveitáveis através de concorrência pública;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 12.939/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "Fica o DMAE autorizado a inclusive:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1/inc-I",
+   "pai": "art-3/par-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "atuar de modo a garantir procedimentos de melhoria e gestão operacional das atividades objeto deste instrumento, realizando as ações necessárias, definindo prioridades e otimizando a utilização dos recursos, bens e serviços disponíveis;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1/inc-II",
+   "pai": "art-3/par-1",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "gerir, operar, manter, conservar e recuperar o sistema e seus componentes, inclusive com relação a todas as funções e seções da Divisão de Obras e Projetos do Departamento de Esgotos Pluviais (DEP), observada a limitação prevista no parágrafo único do art. 3º-A desta Lei;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1/inc-III",
+   "pai": "art-3/par-1",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "executar direta ou indiretamente estudos, projetos, obras e serviços, objetivando a melhoria e o adequado funcionamento dos serviços, bem como o pleno atendimento dos usuários, observados seus limites técnicos e financeiros;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "Compete ao DMAE, exceto quando houver a delegação pelo Município dos respectivos serviços:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1/inc-IV",
+   "pai": "art-3/par-1",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "equacionar e solucionar eventuais problemas no funcionamento dos serviços, de acordo com o regulamento dos serviços;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1/inc-V",
+   "pai": "art-3/par-1",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "adotar tecnologia adequada e empregar materiais, equipamentos, instalações e métodos operativos que garantam a prestação de serviço adequado ao atendimento dos usuários;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1/inc-VI",
+   "pai": "art-3/par-1",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "atuar de forma compartilhada com o Município, propondo ações de planejamento, expansão e melhoria, bem como normas e políticas públicas; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1/inc-VII",
+   "pai": "art-3/par-1",
+   "tipo": "inciso",
+   "rotulo": "VII –",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "exercer quaisquer outras atividades correlatas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "No caso da contratação e execução das obras, a autorização de que trata o § 1º deste artigo somente atingirá as obras a serem contratadas a partir da celebração do convênio referido no art. 3-C desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-V",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "defender os cursos de água do Município contra poluição; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.939/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/inc-VI",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 5,
+     "texto": "exercer quaisquer outras atividades compatíveis com as leis e tendentes ao desenvolvimento dos sistemas de abastecimento de água e esgotos cloacal e pluvial.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.939/2021"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-A",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º-A",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "Fica o DMAE autorizado a reter e utilizar o valor decorrente da tarifa de esgoto de que trata o art. 2º da Lei Complementar nº 206, de 28 de dezembro de 1989, para aplicação exclusiva no cumprimento do disposto no parágrafo único do art. 1º desta Lei, exceto para realização das obras de expansão e desenvolvimento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-A/par-unico",
+   "pai": "art-3-A",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "A atuação de que trata o § 1º do art. 3º desta Lei está limitada ao valor total da tarifa de esgoto retida na forma do caput deste artigo, no caso de manutenção, conservação, contratação e execução de serviços necessários à expansão, ao desenvolvimento e à operação do Sistema de Esgotos Pluviais, de Drenagem e de Proteção contra Cheias do Município de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-B",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º-B",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "A atuação de que trata o § 1º do art. 3º desta Lei, no caso de contratação e execução de obras necessárias à expansão, ao desenvolvimento e à operação do Sistema de Esgotos Pluviais, de Drenagem e de Proteção contra Cheias do Município de Porto Alegre, fica condicionada ao repasse dos valores correspondentes pelo Município ao DMAE.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-C",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º-C",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "Serão estabelecidas em convênio, a ser firmado entre o DMAE e o Município de Porto Alegre, as condições de atuação do DMAE autorizadas pelo § 1º do art. 3º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3-D",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º-D",
+   "estados": [
+    {
+     "desde": 4,
+     "texto": "Fica o DMAE autorizado a figurar como parte, mediante aditamento, nos convênios, contratos e outros acordos já firmados pelo Município, vinculados às suas novas competências fixadas no § 1º do art. 3º desta Lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 12.504/2019"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Constituem o DMAE os seguintes órgãos:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Conselho Deliberativo, órgão colegiado, integrado pelo DiretorDepartamento, que é seu presidente nato, e pelos representantes de cada uma das seguintesentidades: - Sociedade de Engenharia do Rio Grande do Sul; - Sociedade de Economia do Rio Grande do Sul; - Sociedade de Higiene do Rio Grande do Sul; - Centro das Indústrias do Rio Grande do Sul; - Instituto da Ordem os Advogados do Rio Grande do Sul; - Universidade do Rio Grande do Sul; - Associação Riograndense de Imprensa; - Sindicatos dos Trabalhadores de Porto Alegre.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "Conselho Deliberativo, órgão colegiado, integrado pelo Diretor- -Geral doDepartamento, que é seu Presidente nato, e pelos representantes de cada uma das seguintesentidades:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "Conselho Deliberativo, órgão colegiado, integrado pelo Diretor-Geral doDepartamento, que é seu Presidente nato, e por:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "Conselho Consultivo, órgão colegiado de controle social, integrado pelo Diretor-Presidente do DMAE, que é seu Presidente nato, e por:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-a",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Sociedade de Engenharia do Rio Grande do Sul;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante da Sociedade de Engenharia do Rio Grande do Sul (SERGS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "Diretor-Executivo;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-b",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Sociedade de Economia do Rio Grande do Sul;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante da Sociedade de Economia do Rio Grande do Sul (SOCECON",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "9 (nove) representantes do Poder Executivo do Município, designados por ato do Prefeito Municipal, sendo indicados ao menos: (SMPG); Sustentabilidade (Smamus); (SMOI); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-b/item-1",
+   "pai": "art-4/inc-I/ali-b",
+   "tipo": "item",
+   "rotulo": "1.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "1 (um) representante do Gabinete do Prefeito (GP);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-b/item-2",
+   "pai": "art-4/inc-I/ali-b",
+   "tipo": "item",
+   "rotulo": "2.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "1 (um) representante da Procuradoria-Geral do Município (PGM);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-b/item-3",
+   "pai": "art-4/inc-I/ali-b",
+   "tipo": "item",
+   "rotulo": "3.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "1 (um) representante da Secretaria Municipal da Fazenda (SMF);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-b/item-4",
+   "pai": "art-4/inc-I/ali-b",
+   "tipo": "item",
+   "rotulo": "4.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "1 (um) representante da Secretaria Municipal de Planejamento e Gestão",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-b/item-5",
+   "pai": "art-4/inc-I/ali-b",
+   "tipo": "item",
+   "rotulo": "5.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "1 (um) representante da Secretaria Municipal do Meio Ambiente, Urbanismo e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-b/item-6",
+   "pai": "art-4/inc-I/ali-b",
+   "tipo": "item",
+   "rotulo": "6.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "1 (um) indicado da Secretaria Municipal de Parcerias (SMP); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-b/item-7",
+   "pai": "art-4/inc-I/ali-b",
+   "tipo": "item",
+   "rotulo": "7.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "1 (um) representante da Secretaria Municipal de Obras e Infraestrutura",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-c",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Associação Médica do Rio Grande do Sul;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante da Associação Brasileira de Engenharia Sanitária e Ambiental –Seção Rio Grande do Sul (ABES – RS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "9 (nove) representantes da Sociedade Civil indicados pelas seguintes instituições:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-c/item-1",
+   "pai": "art-4/inc-I/ali-c",
+   "tipo": "item",
+   "rotulo": "1.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "Conselho Regional de Engenharia e Agronomia do Rio Grande do Sul (CREA-RS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-c/item-2",
+   "pai": "art-4/inc-I/ali-c",
+   "tipo": "item",
+   "rotulo": "2.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "Ordem dos Advogados do Brasil – Seccional Rio Grande do Sul (OAB-RS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-c/item-3",
+   "pai": "art-4/inc-I/ali-c",
+   "tipo": "item",
+   "rotulo": "3.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "Associação Brasileira de Engenharia Sanitária – Secção RS (ABES-RS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-c/item-4",
+   "pai": "art-4/inc-I/ali-c",
+   "tipo": "item",
+   "rotulo": "4.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "Associação Comercial de Porto Alegre (ACPA);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-c/item-5",
+   "pai": "art-4/inc-I/ali-c",
+   "tipo": "item",
+   "rotulo": "5.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "Centro das Indústrias do Rio Grande do Sul (CIERGS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-c/item-6",
+   "pai": "art-4/inc-I/ali-c",
+   "tipo": "item",
+   "rotulo": "6.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "Universidade Federal do Rio Grande do Sul (UFRGS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-c/item-7",
+   "pai": "art-4/inc-I/ali-c",
+   "tipo": "item",
+   "rotulo": "7.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "Fórum das Regiões do Orçamento Participativo (FROP);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-c/item-8",
+   "pai": "art-4/inc-I/ali-c",
+   "tipo": "item",
+   "rotulo": "8.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "Sociedade de Engenharia do Estado do Rio Grande do Sul (SERGS); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-c/item-9",
+   "pai": "art-4/inc-I/ali-c",
+   "tipo": "item",
+   "rotulo": "9.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "Conselho Regional dos Corretores de Imóveis (CRECI-RS); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-d",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Centro das Indústrias do Rio Grande do Sul;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante do Centro das Indústrias do Estado do Rio Grande do Sul (CIERGS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-e",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "e)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Instituto dos Advogados do Rio Grande do Sul;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante do Instituto dos Advogados do Rio Grande do Sul (IARGS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-f",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "f)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Universidade Federal do Rio Grande do Sul;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante da Universidade Federal do Rio Grande do Sul (UFRGS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-g",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "g)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Associação Rio-Grandense de Imprensa;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante da Associação Riograndense de Imprensa (ARI);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-h",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "h)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Associação Comercial de Porto Alegre;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante da Associação Comercial de Porto Alegre (ACPA);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-i",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "i)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "União das Associações de Moradores de Porto Alegre;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante da União das Associações de Moradores de Porto Alegre(UAMPA);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-j",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "j)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Departamento Intersindical de Estudos Econômicos, Sociais e Estatísticos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante do Departamento Intersindical de Estatística e EstudosSocioeconômicos (DIEESE);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-k",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "k)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Sindicato dos Municipários de Porto Alegre;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante do Sindicato dos Municipários de Porto Alegre (SIMPA);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-l",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "l)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Associação Gaúcha de Proteção ao Ambiente Natural;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante das entidades em defesa do meio ambiente do Rio Grandeindicado pela Assembléia Permanente de Entidades em Defesa do Meio Ambiente do Rio Grandedo Sul (APEDEMA – RS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-m",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "m)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Sindicato dos Empresários de Compra, Venda, Locação e Administraçãode ImóveisResidenciais e Comerciais do Estado do Rio Grande do Sul; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante do Sindicato Intermunicipal das Empresas de Compra, Venda, Locação eAdministração de Imóveis e dos Condomínios Residenciais e Comerciais no Estado do RioGrande do Sul (SECOVI – RS); e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-I/ali-n",
+   "pai": "art-4/inc-I",
+   "tipo": "alinea",
+   "rotulo": "n)",
+   "estados": [
+    {
+     "desde": 2,
+     "texto": "Conselho Regional de Engenharia, Arquitetura e Agronomia do Rio Grande do Sul –CREA-RS.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "representante do Conselho Regional de Engenharia, Arquitetura e Agronomia do RioGrande do Sul (CREA – RS);",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-II",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Diretoria Geral, órgão executivo dirigido por um Diretor Geral;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "Diretoria-Geral, órgão executivo dirigido por um Diretor-Presidente, auxiliado pelo Diretor-Executivo, que o substituirá em suas ausências;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/inc-III",
+   "pai": "art-4",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Delegação de Controle, órgão fiscal integrado pelos representantes dasSecretarias Municipais de Administração e da Fazenda e pelo Assessor-Economista doPrefeito Municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "A indicação dos demais membros referida na al. b do inc. I deste artigo poderá recair sobre pessoas não integrantes da Administração Pública Municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os membros efetivos e respectivos suplentesdo ConselhoDeliberativo, representantes de entidades, serão indicados em listas tríplices enomeados pelo Prefeito.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-1",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O mandato dos membros representantes de entidades é de três anos, devendo umterço se renovar anualmente e admitindo-se a recondução.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "O mandato dos membros representantes de entidades é de 3 (três) anos, admitindo-se a recondução.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-2",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A renovação, nos dois primeiros anos, será procedida na forma disposta noRegulamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-3",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Conselho se reunirá com o quorum mínimo de sete, ordinariamente duas vezespor mês e, extraordinariamente, quando convocado, na forma do Regulamento,seus membros à percepção de gratificação por sessão a que comparecerem, até omáximo de cinco por mês.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 2,
+     "texto": "O Conselho se reunirá com o quórum mínimo de 9 (nove) Conselheiros, quandoconvocado na forma do Regimento, fazendo jus seus membros à percepção de gratificaçãopor sessão a que comparecerem, até o máximo de cinco por mês.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.256/2007"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "O Conselho se reunirá, quando convocado na forma do Regimento, commínimo de conselheiros em número imediatamente superior à metade dos seusmembros queestiverem no exercício regular de suas funções, fazendo jus seus integrantes àpercepção de gratificação por sessão a que comparecerem, até o máximo de 5por mês.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-4",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As decisões do Conselho serão tomadas por maioria, cabendo ao Presidentesomente o voto de desempate.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-5",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "No impedimento do Diretor Geral ou do seu substituto legal, presidirá oConselho seu membro mais idoso.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 6º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Para fins de renovação por Terços, prevista no § 1º deste artigo,osMembros do Conselho Deliberativo ficam assim agrupados:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-I",
+   "pai": "art-5/par-6",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Primeiro Terço:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-I/ali-a",
+   "pai": "art-5/par-6/inc-I",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "ABES – RS;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-I/ali-b",
+   "pai": "art-5/par-6/inc-I",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "IARGS;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-I/ali-c",
+   "pai": "art-5/par-6/inc-I",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "SIMPA; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-I/ali-d",
+   "pai": "art-5/par-6/inc-I",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "SECOVI – RS;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-II",
+   "pai": "art-5/par-6",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Segundo Terço:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-II/ali-a",
+   "pai": "art-5/par-6/inc-II",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "SERGS;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-II/ali-b",
+   "pai": "art-5/par-6/inc-II",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "ACPA;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-II/ali-c",
+   "pai": "art-5/par-6/inc-II",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "ARI;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-II/ali-d",
+   "pai": "art-5/par-6/inc-II",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "CREA – RS; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-II/ali-e",
+   "pai": "art-5/par-6/inc-II",
+   "tipo": "alinea",
+   "rotulo": "e)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "representante das entidades em defesa do meio ambiente do Rio Grande",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-III",
+   "pai": "art-5/par-6",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Terceiro Terço:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-III/ali-a",
+   "pai": "art-5/par-6/inc-III",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "UFRGS;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-III/ali-b",
+   "pai": "art-5/par-6/inc-III",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "SOCECON – RS;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-III/ali-c",
+   "pai": "art-5/par-6/inc-III",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "CIERGS;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-III/ali-d",
+   "pai": "art-5/par-6/inc-III",
+   "tipo": "alinea",
+   "rotulo": "d)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "DIEESE; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-6/inc-III/ali-e",
+   "pai": "art-5/par-6/inc-III",
+   "tipo": "alinea",
+   "rotulo": "e)",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "UAMPA.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5/par-7",
+   "pai": "art-5",
+   "tipo": "paragrafo",
+   "rotulo": "§ 7º",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "Nos casos de ingresso de nova entidade na composição do Conselho,prevista noinc. I do art. 4º desta Lei, e de substituição de representantes, o prazodo mandatodeverá coincidir com o mandato dos representantes das demais entidades integrantes dorespectivo Terço.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 10.538/2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O cargo de Diretor Geral é de nomeação e demissão doPrefeito, devendo a escolha do titular recair em engenheiro, civil ou sanitarista.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "O Cargo de Diretor-Geral é de livre nomeação e demissãoPrefeito, devendo a escolha do titular recair em profissional de nível superior.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 8.303/1999"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "Os Cargos de Diretor-Presidente e de Diretor-Executivo são de livre nomeação e demissão do Prefeito, devendo a escolha do titular recair em profissional de nível superior.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Compete ao Conselho Deliberativo: a) aprovar planos de obras, proposta orçamentárias, operações financeiras,concorrências públicas e administrativas, convênios, tabelas de tarifas econtratos– exceto os relativos a pessoal; b) opinar sobre desapropriações, alienações e permutas, bem como os projetos de leique envolvam interesses do Departamento; c) elaborar e aprovar seu Regimento Interno; d) exercer as demais atribuições que lhe são inerentes e fixadas no Regulamento; e) aprovar a política geral de pessoal, que lhe será submetida pelo Diretor Geral.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "Compete ao Conselho Consultivo:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/ali-a",
+   "pai": "art-7",
+   "tipo": "alinea",
+   "rotulo": "a)",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "opinar, quando convocado, sobre planos de obras, proposta orçamentária, operações financeiras, concorrências públicas e administrativas, convênios, tabelas de tarifas e contratos;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/ali-b",
+   "pai": "art-7",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "opinar, quando convocado, sobre desapropriação, alienações e permutas, bem como projetos de lei que envolvam interesses do Departamento;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/ali-e",
+   "pai": "art-7",
+   "tipo": "alinea",
+   "rotulo": "e)",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "opinar, quando convocado, sobre a política geral de pessoal, quando submetida pelo Diretor-Presidente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Compete à Diretoria Geral: a) administrar o Departamento, na forma estabelecida em leis e regulamentos; b) elaborar e submeter ao Conselho Deliberativo os planos gerais e programas anuais deobras, a proposta orçamentária, operações financeiras e tabelas de tarifas; c) submeter ao Conselho Deliberativo os assuntos que a este são afetos; d) representar, por seu titular, o Departamento em Juízo; e) executar as deliberações do Conselho Deliberativo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/ali-b",
+   "pai": "art-8",
+   "tipo": "alinea",
+   "rotulo": "b)",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "elaborar a proposta orçamentária e financeira da autarquia;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/ali-c",
+   "pai": "art-8",
+   "tipo": "alinea",
+   "rotulo": "c)",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "elaborar as tabelas tarifárias e apreciar os planos gerais e anuais de obras, a serem submetidos ao órgão regulador;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-8/ali-e",
+   "pai": "art-8",
+   "tipo": "alinea",
+   "rotulo": "e)",
+   "estados": [
+    {
+     "desde": 6,
+     "texto": "dar início aos processos administrativos sancionadores dos delegatários e contratados do serviço público, na forma estabelecida em lei.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Compete à Delegação de Controle: a) exercer a fiscalização sobre a administração financeira e contábil,podendopara esse fim a qualquer momento determinar perícias, examinar a escrituração erespectiva documentação; b) dar parecer sobre os balancetes mensais e as prestações de contas anuais; c) atender às consultas que lhe forem submetidas pelos demais órgãos doDepartamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-9/inc-I",
+   "pai": "art-9",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "DA RECEITA E DOS SERVIÇOS",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-10",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 10.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A receita do DMAE é constituída: a) do produto dos tributos, tarifas e demais retribuições relativas aossua competência; b) dos créditos abertos em seu favor; c) do produto de operações de crédito; d) de subvenções; e) de outras rendas eventuais.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-11",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 11.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Da receita ordinária do Departamento serão aplicadosanualmente, no mínimo, vinte e cinco por cento (25%) em investimentos, compreendidanestes a aquisição de hidrômetros em montante não inferior a sessenta porcento (60%)da receita de excesso de água.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-12",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 12.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As taxas dos serviços de água e esgotoincidem sobreas unidades prediais e territoriais localizadas à margem das vias e logradouros servidospelas respectivas redes, mesmo que não as utilizem.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 13.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para fins de cálculo e lançamento da Taxa do Serviço deÁgua são estabelecidas duas cotas:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13/inc-I",
+   "pai": "art-13",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Proporcional, com base no Valor Venal dos imóveis, assim comoé definido naLei nº 1657, de 13 de novembro de 1956;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13/inc-II",
+   "pai": "art-13",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Variável, com base no consumo.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13/par-1",
+   "pai": "art-13",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A cota Proporcional será calculada na razão de 0,25 sobre o valor venal dosimóveis que tenham o serviço à sua disposição.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13/par-2",
+   "pai": "art-13",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A quota Variável será lançada de acordo com o consumo e calculada emfunção do custo operacional do Serviço, considerando-se na composição do preço,segundo a participação percentual, cada um dos seguintes elementos: a) mão-de-obra, salários e vencimentos; b) reagentes químicos; c) energia elétrica; d) combustíveis e lubrificantes; e) conservação e manutenção.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-13/par-3",
+   "pai": "art-13",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Todas as economias abastecidas pela rede de água pagarão a cotacorrespondente a um consumo mensal mínimo de vinte metros cúbicos, cobrando-se comoexcesso a parte do consumo que ultrapassar trinta metros cúbicos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 14.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O excesso de consumo de água será cobrado com base novolume verificado de conformidade com o critério seguinte:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14/inc-I",
+   "pai": "art-14",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Consumo de 31 a 50m3 – 1,2 vezes o preço unitário",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14/inc-II",
+   "pai": "art-14",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Consumo de 51 a 100m3 – 1,4 vezes o preço unitário",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14/inc-III",
+   "pai": "art-14",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Consumo de 101 a 250m3 – 1,6 vezes o preço unitário",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14/inc-IV",
+   "pai": "art-14",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Consumo de 251 a 500m3 – 1,8 vezes o preço unitário",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14/inc-V",
+   "pai": "art-14",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Consumo de 501 a 1000m3 – 2,0 vezes o preço unitário",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-14/inc-VI",
+   "pai": "art-14",
+   "tipo": "inciso",
+   "rotulo": "VI –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Consumo de mais de 1000m3 – 3,0 vezes o preço unitário",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-15",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 15.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para fins de cálculo e lançamento da Taxa de Serviçode Esgoto cloacal são estabelecidas duas cotas:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-15/inc-I",
+   "pai": "art-15",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Proporcional, com base no valor venal dos imóveis assim como éLei nº 1657, de 13-11-1956;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-15/inc-II",
+   "pai": "art-15",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Variável, com base no escoamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-15/par-1",
+   "pai": "art-15",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A cota proporcional será calculada na razão de 0,15% sobre o valor venal dosimóveis que tenham o serviço à sua disposição.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-15/par-2",
+   "pai": "art-15",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A cota Variável será lançada de acordo com o volume de esgoto escoado ecalculada em função do custo operacional do serviço, considerando-se na composição dopreço, segundo a participação percentual, cada um dos seguintes elementos: a) mão-de-obra, salários e vencimentos; b) energia elétrica; c) combustível e lubrificantes; d) conservação e manutenção.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-15/par-3",
+   "pai": "art-15",
+   "tipo": "paragrafo",
+   "rotulo": "§ 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Todas as economias ligadas à rede de esgoto cloacal pagarão a cota Variávelequivalente ao escoamento mensal mínimo de quinze metros cúbicos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-16",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 16.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os preços unitários do metro cúbico para o cálculodas cotas Variáveis das taxas dos Serviços de Água e Esgoto, após aprovados peloConselho Deliberativo, serão decretados pelo Prefeito.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-17",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 17.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Quando se tratar de lançamento das taxas, em razão denovas canalizações de distribuição de água ou de novos coletores de esgotofar-se-ão lançamentos aditivos a partir do trigésimo dia da data da publicação doedital de aviso.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-18",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 18.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O lançamento das taxas será feito em nome de quemestiver inscrito o imóvel no Cadastro Fiscal da Prefeitura.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-19",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 19.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Regulamento disporá sobre a forma decobrança dastaxas quando se tratar de próprio municipal locado, cedido gratuitamente ou não, oucompromissado para venda.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-20",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 20.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A qualquer tempo poderão ser efetivadosomitidos por qualquer motivo nas épocas próprias, promovidos lançamentos aditivos,retificadas falhas de lançamentos existentes bem como feitos lançamentos substitutivos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-21",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 21.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O lançamento e a arrecadação das taxase serviçosprevistos nesta Lei serão procedidos pela Secretaria Municipal da Fazenda,possível, juntamente com os impostos Predial e Territorial.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-22",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 22.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O produto da arrecadação prevista no artigo anteriorserá diariamente recolhido, sob responsabilidade funcional, a conta bancária àdisposição do DMAE.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-23",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 23.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Para os efeitos de arrecadação das Taxas dosServiços de Água e Esgoto adotam-se as normas estabelecidas no CalendárioFiscal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-23/par-1",
+   "pai": "art-23",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A falta de pagamento dos valores lançados, relativos ao excessode consumo deágua, resultará no acréscimo dos ônus previstos, ficando, ainda, os responsáveissujeitos à suspensão imediata dos serviços.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-23/par-2",
+   "pai": "art-23",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Desejando o responsável nos casos de suspensão dos serviços continuarusando os mesmos, ficará sujeito, além do pagamento de seu débito, ainda aoressarcimento das despesas de religação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-24",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 24.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os valores resultantes da execução de serviçoscomplementares à implantação das redes, serão lançados e arrecadados sob os seguintestítulos:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-24/inc-I",
+   "pai": "art-24",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Serviço de Ligação de Água;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-24/inc-II",
+   "pai": "art-24",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Serviço de Ligação de Esgoto;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-24/inc-III",
+   "pai": "art-24",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Serviço de Instalações Domiciliárias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-25",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 25.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O ressarcimento das despesas de fiscalizaçãoprestados a terceiros por instaladores de água e esgotos será feito através delançamento e da arrecadação da Cota de Fiscalização de Instalações Domiciliárias.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-26",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 26.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As tarifas para cobrança dos serviços previstos nosartigos 24 e 25 serão fixadas pelo Conselho Deliberativo e decretadas pelo",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-27",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 27.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A emissão de guias e contas destinadasà cobrançadas taxas e dos serviços prestados nesta Lei é sujeita à Taxa de Expediente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-28",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 28.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "São isentas de pagamento:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-28/inc-I",
+   "pai": "art-28",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "das taxas dos serviços de água e esgoto as sedes dos poderes Legislativo,Executivo e Judiciário;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-28/inc-II",
+   "pai": "art-28",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "da cota proporcional dos serviços de água e de esgoto as entidadesreferidas na Lei nº 1807, de 9 de dezembro de 1957, obedecidas as normas nela fixadas.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-28/par-unico",
+   "pai": "art-28",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As entidades enquadradas no item II pagarão excesso deconsumo de água pelo preço mínimo estabelecido na respectiva tabela.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-28/par-unico/inc-I",
+   "pai": "art-28/par-unico",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-29",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 29.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Constituirão o patrimônio do DMAE todosmóveis e imóveis, atualmente utilizados pela Secretaria Municipal de Águae Saneamento.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-30",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 30.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O arrolamento, tombamento e contabilização dosvalores e bens mencionados no artigo anterior serão precedidos por uma Comissão Especialintegrada por um representante do Secretário Municipal de Administração, um doSecretário Municipal da Fazenda e um do Departamento Municipal de Água e Esgoto,designados pelo Prefeito, que lhes fixará o prazo para a conclusão do trabalho.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-31",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 31.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O lançamento e a arrecadação das cotas variáveis de águae esgoto serão procedidos, no exercício de 1962, com base nos preços unitáriosseguintes:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-31/inc-I",
+   "pai": "art-31",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "m3 – de água fornecida – Cr$ 5,00",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-31/inc-II",
+   "pai": "art-31",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "m3 esgotado – Cr$ 4,00",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-32",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 32.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As tarifas que vigorarão no exercício de 1962, paraos serviços complementares e para a cota de fiscalização de instalaçõesdomiciliárias, serão as fixadas pela Lei nº 2035, de 11 de dezembro de 1959.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-33",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 33.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A execução dos serviços relativos á implantaçãode esgoto pluvial continuará sujeita à Taxa de Ressarcimento, devendo a respectivareceita ser entregue ao DMAE quando este os realizar.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-34",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 34.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "São extintos a Secretaria Municipal deÁgua eSaneamento e o cargo de Secretário Municipal a ela correspondente.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-34/par-unico",
+   "pai": "art-34",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Os órgãos componentes da Secretaria Municipal deSaneamento extinta por esta lei, passam a integrar o DMAE na forma que este o estabelecerao estruturar e organizar seus serviço administrativos e técnicos.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-35",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 35.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "É criado o cargo de Diretor Geral do DMAE, comvencimentos e representação iguais aos de Secretário do Município.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 6,
+     "texto": "Fica criado o cargo de Diretor-Presidente do DMAE, com vencimentos e representação iguais aos de Secretário do Município.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei nº 14.194/2025"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-36",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 36.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "São mantidos para os atuais funcionários doMunicípio a serviço da Secretaria extinta, transferidos para o DMAE, todosvantagens assegurados pela legislação municipal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-37",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 37.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "No prazo de 120 (cento e vinte) dias daLei, deverá ser decretada a estrutura do DMAE e encaminhado ao Poder Legislativo projetode lei provendo sobre a extinção e criação de cargos e funções e dispondosobre aorganização do pessoal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-38",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 38.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "o DMAE enviará proposta orçamentária àCâmaraMunicipal até o dia 30 de setembro de cada exercício, aplicando-se-lhe emtodos os seustermos, o artigo 56 da Lei Orgânica.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-38/par-unico",
+   "pai": "art-38",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "A prestação de contas será apresentada até o diamarço obedecendo-se em tudo ao que dispõe o art. 19 da Lei Orgânica.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-39",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 39.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "O Prefeito deverá remeter à Câmara Municipal aproposta orçamentária do DMAE para o exercício de 1962 até o dia 10 de dezembro docorrente ano.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-40",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 40.",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entrará em vigor em 1º de janeiro de 1962,revogadas as disposições em contrário e, especialmente, as contidas nas Leis nº 1657,de 13.11.1956 e 1669, de 7.12.1956, relativas ao esgoto clocal.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 17328,
+    "rotulo": "Lei municipal nº 3.780, de 17 de julho de 1973"
+   },
+   "motivo": "comando_nao_reconhecido",
+   "detalhe": "nenhum comando de alteração foi extraído do texto desta norma",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 43565,
+    "rotulo": "Lei municipal nº 12.939, de 23 de dezembro de 2021"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "já existe artigo com o rótulo de \"art. 3-a\" — insert_node não pode criar um segundo; se a intenção era dar nova redação, o endereço na alteradora não foi reconhecido como o do artigo existente | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.203, de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6203\",\"ano\":\"1988\",\"chave\":\"l 6203/1988\"}, versão: l 2312/1961) | operação \"indeterminado\" não gera alteração na árvore desta lei | operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-3-A",
+    "art-21"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 49768,
+    "rotulo": "Lei municipal nº 14.194, de 06 de fevereiro de 2025"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "endereço-pai \"§ 1º do inc. iii do § 1º do art. 3º\" não encontrado — não é possível inserir \"inc. iii do § 1º do inc. iii do § 1º do art. 3º\" | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.203, de 3 de outubro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6203\",\"ano\":\"1988\",\"chave\":\"l 6203/1988\"}, versão: l 2312/1961) | operação \"indeterminado\" não gera alteração na árvore desta lei | operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": [
+    "art-3/par-1/inc-III/par-1/inc-III",
+    "art-35/par-4"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 28548,
+    "rotulo": "Lei municipal nº 7.811, de 02 de julho de 1996"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-3",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-21",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/inc-I",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/inc-II",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/inc-III",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/inc-IV",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/par-1",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/par-1/inc-I",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/par-1/inc-II",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/par-1/inc-III",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/par-1/inc-IV",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/par-1/inc-V",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/par-1/inc-VI",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/par-1/inc-VII",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/par-2",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3-A",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3-A/par-unico",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/inc-V",
+   "desde": "2021-12-23"
+  },
+  {
+   "id": "art-3/inc-VI",
+   "desde": "2021-12-23"
+  }
+ ],
+ "aplicadasARevisar": [
+  {
+   "idSapl": 43565,
+   "rotulo": "Lei municipal nº 12.939, de 23 de dezembro de 2021",
+   "data": "2021-12-23"
+  }
+ ]
+}

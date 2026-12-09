@@ -1,0 +1,51 @@
+{
+ "idSapl": 18824,
+ "rotulo": "Lei municipal nº 4.237, de 21 de dezembro de 1976",
+ "sha256Origem": "864437eaf120697ec1f9af1db31d3fd6cc827717ff89032da574f477c79f3695",
+ "estruturadoEm": "2026-12-09T06:29:44.952Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC. 1105/76",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "P.L.B. 67/76 A1t.era o.artigo 57       deLe!         n9 3.863, de 25 de março ae 1.974, que di~ põe sobre Sistema de Clusificação                  de Cargos e Funções do D~M.A.B.",
+ "preambulo": "o PREFEITO MUNICIPAL    DE PORTO ALEGRE. Faço saber que a Cimara Municipal aprovou e .u .aftc1~ no a seguinte Lei; Art.. 19 - o arti90 n9 51 da Lei n9 39863, de                 25        de mar90 de 1.974, pusa a t.er a seguinte redaçãol Parágrafo iftioo - O valor ora fixado .eri reajustado d. acordo oca os percentua18 de aumento ss~abelecido8 em Lei .. Ar~.• 29 - Bsta Lei entra em viqor na 4a1:a 4e eua publicação,    retroaglndo seu•• feit.os a par1:ir de 19 de janeiro de 1.97-'. Arte 39 - Revogam-se     as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE. 21 de dezem            e bro de 19760 Guilher.e Socias Vill.1. Prefeito   . Carlos Alberto do Amaral Secretirio Municipal de Administração Registre-se e publique-se 011 Erico da Costa Fach1n Secretário do Governo Municipalo",
+ "fecho": null,
+ "dispositivos": [],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_artigos",
+   "sem_fecho",
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem",
+   "bloco_de_alteracao_sem_dono"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 0,
+   "dispositivos": 0,
+   "cobertura": 0.125,
+   "blocosDeAlteracao": 1,
+   "lacunas": [
+    {
+     "tamanho": 725,
+     "amostra": "oPREFEITOMUNICIPALDEPORTOALEGREFaçosaberqueaCimaraMunicipalaprovoueuaftc1noasegu",
+     "noFim": true
+    }
+   ],
+   "naoLocalizados": [
+    "o PREFEITO MUNICIPAL    DE PORTO ALEGRE. Faço saber que a Cimara Municipal aprov"
+   ],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "idSapl": 19440,
+ "rotulo": "Lei municipal nº 4.398, de 29 de dezembro de 1977",
+ "sha256Origem": "49fa882fa6c1472bd8e275bd795efc690607be362233d8c775c98c684cf272b9",
+ "estruturadoEm": "2026-12-09T06:29:44.909Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CÂMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "RIO GRANDE DO SUL Proc. n9 1058177 P.L.E.n9     103/77 Altera    as Leis n9s       ... 4.012/75     e 4.272/77      relativas ao Fundo de Previd~ncia da C~mara Municipal          de Porto Alegre.",
+ "preambulo": "Faço saber que a C~mara Municipal           aprovou     e     eu sanClono      a seguinte       Lei:",
+ "fecho": "PREFEITURA       MUNICIPAL    DE PORTO ALEGRE,                           29 de     de\nzembro    de 1977.\nGuilherme         Soclas                   Villela\nPrefeito\nCarlos Alberto      do Amaral\nSécretário      Municipal     de Administração",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "O artigo    69 da Lei n9 4.012,          de 27 de agosto     de 1975, passa        a vigorar    com as seguintes       alterações: a) contribuiç~o     compuls6ria     dos Vereadores            no valor de 9% (nove por cento)           do total          dos subsídios,     descontado    em folha de pagamento; b) contribuiç~o     da Câmara     Municipal,    correspondente a 9% (nove por cento)            do total previ~ to na alínea     superior; c) contribuiç~o     do aposentado,        na raz~o    de     9% (nove por cento)      do valor do benefício\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O \"caput\"    do artigo       89 da Lei n?       o,. 4.012,    de 27 de agosto        de 1975, passa      a vigorar      com a segui~ te redaç~o: Oo~~r 'IliIoa'   • .-    __   \" Proc. n9 1058/77 P.L.E.n9                        103/77",
+   "blocoDeAlteracao": "\"Art. 89 - A aposentadoria,         por tempo de contri\nbuição,      consistirâ      em uma renda mensal       vitalícia,     de valor\nproporcional         ao tempo de mandato      exercido    pelo associado,              a\nrazao de 1/24 por ano, fixado de acordo                 com os câlculos          atu~\nriais aprovados         pelo Conselho,      em que serâ levada        em consid~\nraçao    B   m~dia    dos subsídios     perclJidos     pelos    Vereadores        nos\núltimos      12 (doze) meses\"."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "O artigo      89 da Lei n9 4.012,                            de 27 de agosto    de 1975, passa a ter o seguinte             parágrafo:"
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O associado      eleito     para outro mandato                          eletivo,    excluída    a vereança,     terá sustado       o pagamento                       de sua aposentadoria       enquanto    estiver   exercendo     o mandato                     para          o qual foi eleito\"."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "O parágrafo          29 do artigo                11, da                 Lei n9 4.012,    de 27 de agosto       de 1975, inclu!do        pelo artigo                        39 da Lei n9 4.272, de 31 de janeiro             de 1977, passa a vigorar com a seguinte       redação:"
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O s6cio que, na qualidade              de suplente,v~ nha a ser convocado       para o exercício        da vereança                   e que se aposente    após a data de vigência         da presente      Lei, terá seu be nefício    suspenso    enquanto    durar a convocação         e, se o deseja~ poderá    continuar    contribuindo,      na forma das letras                             lIalle Ilbll do artigo    69, para posterior        recálculo      do valor de sua apo - sentadoria\"."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "O \"caputll do artigo          27 da Lei                                n9 4.012, de 27 de agosto          de 1975, passa a vigorar                        com a segui~ te redação,     suprimidas      as alíneas     lIalle IIb\". IIArt. 27 - Os Vereador~s          que integravam                          a Câmara Municipal,       na data da criação        do Fundo,    terão acrescidos 4 (quatro) anos, como se de contribuição                houvesse                      sido,         ao tempo de vereança desempenhadoll."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "tabela_no_corpo",
+   "trecho_nao_localizado_na_origem",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 7,
+   "cobertura": 0.918,
+   "blocosDeAlteracao": 1,
+   "tabelaNoCorpo": {
+    "linhas": 4,
+    "ate": 76
+   },
+   "lacunas": [],
+   "naoLocalizados": [
+    "O \"caput\"    do artigo       89 da Lei n?       o,. 4.012,    de 27 de agosto   "
+   ],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "05877PLEn910377Art39"
+    },
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "59"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art49"
+    },
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "29"
+    }
+   ]
+  }
+ }
+}

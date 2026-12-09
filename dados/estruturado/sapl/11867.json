@@ -1,0 +1,56 @@
+{
+ "idSapl": 11867,
+ "rotulo": "Lei municipal nº 1.793, de 22 de outubro de 1957",
+ "sha256Origem": "735b0354ef6b26203b2dbf3e2d668110addc50eace1ee60be1bc5cc043c520e3",
+ "estruturadoEm": "2026-12-09T06:29:47.133Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "1793",
+  "ano": "1957",
+  "data": "1957-10-22",
+  "epigrafe": "Lei nº 1793",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Estabelece a averbação dos contratos de promessa de compravenda.",
+ "preambulo": "O PRESIDENTE DA CÂMARA MUNICIPAL DE PÔRTO ALEGRE, nodas atribuições que lhe confere o artigo 42, § 5º da Lei Orgânica, faz saber queestá decreta e promulga a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Os contratos de promessa de compra e vendaimóveis, devidamente averbados no Cartório de Registro de Imóveis poderãoser,também averbados no cadastro imobiliário da Prefeitura, de sorte a constarnome do promitente comprador."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entrará em vigor na data de suapublicação, revogadas as disposições em contrário. Câmara Municipal de Pôrto Alegre, 22 de outubro de 1957. Adaury Pinto Filippi Presidente"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "sem_fecho"
+  ],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.965,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

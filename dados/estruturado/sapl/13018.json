@@ -1,0 +1,54 @@
+{
+ "idSapl": 13018,
+ "rotulo": "Lei municipal nº 2.142, de 29 de novembro de 1960",
+ "sha256Origem": "0c51930d7ea685754760e605784b668c1a590c6494ef5f698840d5e5c719dfa2",
+ "estruturadoEm": "2026-12-09T06:29:46.873Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "2142",
+  "ano": "1960",
+  "data": "1960-11-29",
+  "epigrafe": "LEI Nº 2.142",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  },
+  "fonte": "catalogo"
+ },
+ "ementa": "Dá denominação a via pública.",
+ "preambulo": "O PREFEITOMUNICIPAL DE PORTO ALEGRE. Faço saberque o Poder Legislativo decretou e eu sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de novembro de 1960.\nJosé Loureiroda Silva\nPrefeito\nWalter Haetinger\nSecretário Municipal de Obras e Viação\nRegistre-se e publique-se.\nJosé S. Sanseverino\nSecretário do Governo Municipal",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "denominada \"Estrada Antônio Severino\" a via pública conhecida como Beco doRincão, que nasce na Estrada Baltazar de Oliveira Garcia, na altura da EstradaJoão F. Jardim, e, numa extensão de 656 metros, corre em direção norte-sulentestar com imóvel de terceiros."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições emcontrário."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [
+   "cabecalho_fora_do_padrao"
+  ],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.969,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

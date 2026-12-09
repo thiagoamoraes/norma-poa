@@ -1,0 +1,54 @@
+{
+ "idSapl": 12083,
+ "rotulo": "Lei municipal nº 1.848, de 13 de junho de 1958",
+ "sha256Origem": "a62a10ca0b0dc4645c9cee40e7ec018cc7b197746e49b688d0c11a64e482f092",
+ "estruturadoEm": "2026-12-09T06:29:47.119Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "ementa": "Altera denominat;;aode via publica,. . () PREFEITO MUNICIPAL DE PORTO.ALEGRE . - Fa~o saber que 0 Poder L~gislativ;o decretou ,e eu ,sanciono a seguinte Lei:                     I                 .",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "0 -E\" alterada a atual denominaQao da Rua eeL Aparicio Borges palla Avenida Cel. Aparicio Borges."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "° - Esta lei 'entraraem vigor nadata   de sua publicat;;ao, revogadas as disposiQ5es em icoritrario. Prefeltura   Municipal ,de Porto Alegre, 13 de junho de 1958. Leone) Brizola Prefeito"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.977,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "geradoEm": "2026-12-09T06:29:49.455Z",
+ "idSapl": 18822,
+ "rotulo": "Lei municipal nº 4.235, de 21 de dezembro de 1976",
+ "baseConferida": false,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 4235/1976@1976-12-21",
+   "data": "1976-12-21",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 4235/1976@2017-08-30",
+   "data": "2017-08-30",
+   "fonte": {
+    "idSapl": 41342,
+    "rotulo": "Lei Complementar municipal nº 817, de 30 de agosto de 2017"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Pica o E:l:ecut:l.vo Municipal aut.orlzado li abrir,   emqualquer mis do _.raício    d$ 1.917 t os crédi'tos a41010- Dai. naco$sérios à instalação'e funcionamento da Secretaria crl~ da por est.a. Lei, com recursos provCJnieni:as.da. reduçio de dot!!- ÇÕ8S conslqnaclu no Orçament.odo mesmoexercIoio. Ar1:. 79 - Esta Lei en'tra em vigor a 10 d,gj melro de Axt:.· ,89 - Revogam-s.     as disposições   em cont:r=ãrio.. , r.. ·/SL 'W, PREFEITURA MUNICIPAL DE PORTO AlEGREo          21 de dezembro Guilherme Soc1as ~il1ela Prefeito Carlo1 Alberto do Amaral - S~cretãr10Mun1cipal de Administraçio Carlos VerTssinlo de AlmG1da          Amaral·   Secretário do Planejamento Mun1cipal~",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei Complementar nº 817/2017"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 25399,
+    "rotulo": "Lei municipal nº 6.628, de 04 de julho de 1990"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  },
+  {
+   "alteradora": {
+    "idSapl": 41098,
+    "rotulo": "Lei Complementar municipal nº 810, de 04 de janeiro de 2017"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.056, de 27 de dezembro de 2002\",\"tipoAto\":\"LEI\",\"numero\":\"9056\",\"ano\":\"2002\",\"chave\":\"l 9056/2002\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 1.516, de 2 de dezembro de 1955\",\"tipoAto\":\"LEI\",\"numero\":\"1516\",\"ano\":\"1955\",\"chave\":\"l 1516/1955\"}, versão: l 4235/1976) | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | endereço \"art. 6º\" não encontrado na versão atual — não há o que revogar | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-1",
+    "art-1-A",
+    "art-3",
+    "art-7",
+    "art-2"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 41342,
+    "rotulo": "Lei Complementar municipal nº 817, de 30 de agosto de 2017"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 4 de janeiro de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 810, de 2017\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"810\",\"ano\":\"2017\",\"chave\":\"lc 810/2017\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 625, de 3 de julho de 2009\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"625\",\"ano\":\"2009\",\"chave\":\"lc 625/2009\"}, versão: l 4235/1976) | operação \"indeterminado\" não gera alteração na árvore desta lei | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | endereço \"art. 2º\" não encontrado na versão atual — não há o que revogar | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-3/inc-I",
+    "art-3/inc-VIII",
+    "art-4/inc-I",
+    "art-4/inc-II/ali-e",
+    "art-4/inc-III/ali-f",
+    "art-4/inc-III/ali-g",
+    "art-4/inc-IV",
+    "art-4/inc-IV/ali-a",
+    "art-4/inc-IV/ali-b",
+    "art-4/inc-IV/ali-c",
+    "art-4/inc-IV/ali-d",
+    "art-4/inc-V/ali-a",
+    "art-4/inc-V/ali-c",
+    "art-4/inc-VI/ali-e",
+    "art-4/inc-VIII/ali-e",
+    "art-4/inc-IX/ali-d",
+    "art-4/par-4/inc-III/par-4/inc-III",
+    "art-1",
+    "art-2",
+    "art-8",
+    "art-9",
+    "art-21",
+    "art-3",
+    "art-4",
+    "art-6"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 47275,
+    "rotulo": "Lei Complementar municipal nº 987, de 29 de setembro de 2023"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 612, de 19 de fevereiro de 2009\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"612\",\"ano\":\"2009\",\"chave\":\"lc 612/2009\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 869, de 27 de dezembro de 2019\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"869\",\"ano\":\"2019\",\"chave\":\"lc 869/2019\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 869, de 2019\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"869\",\"ano\":\"2019\",\"chave\":\"lc 869/2019\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 869, de 2019\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"869\",\"ano\":\"2019\",\"chave\":\"lc 869/2019\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 869, de 2019\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"869\",\"ano\":\"2019\",\"chave\":\"lc 869/2019\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 869, de 2019\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"869\",\"ano\":\"2019\",\"chave\":\"lc 869/2019\"}, versão: l 4235/1976) | artigo-base \"art. 3º\" não encontrado — não é possível posicionar \"art. 3º-b\" | artigo-base \"art. 3º\" não encontrado — não é possível posicionar \"art. 3º-c\" | endereço-pai \"art. 3º-c\" não encontrado — não é possível inserir \"inc. i do art. 3º-c\" | endereço-pai \"art. 3º-c\" não encontrado — não é possível inserir \"inc. ii do art. 3º-c\" | endereço-pai \"art. 3º-c\" não encontrado — não é possível inserir \"inc. iii do art. 3º-c\" | endereço-pai \"art. 3º-c\" não encontrado — não é possível inserir \"§ 1º do art. 3º-c\" | endereço-pai \"art. 3º-c\" não encontrado — não é possível inserir \"§ 2º do art. 3º-c\" | endereço-pai \"art. 3º-c\" não encontrado — não é possível inserir \"§ 3º do art. 3º-c\" | endereço-pai \"art. 3º-c\" não encontrado — não é possível inserir \"§ 4º do art. 3º-c\" | endereço-pai \"art. 3º-c\" não encontrado — não é possível inserir \"§ 5º do art. 3º-c\" | endereço-pai \"art. 4º\" não encontrado — não é possível inserir \"inc. v do art. 4º\" | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 25 de novembro de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | endereço-pai \"art. 15\" não encontrado — não é possível inserir \"parágrafo único do art. 15\" | endereço-pai \"art. 15\" não encontrado — não é possível inserir \"parágrafo único do art. 15\" | comando de revogação aponta pra lei-alvo diferente da versão recebendo o patch",
+   "enderecos": [
+    "art-15/inc-VIII",
+    "art-18-B",
+    "art-18-C",
+    "art-6-A",
+    "art-9/par-unico",
+    "art-9-A",
+    "art-10",
+    "art-3-B",
+    "art-3-C",
+    "art-4/inc-V",
+    "art-6-B",
+    "art-6-C",
+    "art-15/par-unico",
+    "art-43/par-1",
+    "art-16"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 48769,
+    "rotulo": "Lei Complementar municipal nº 1.014, de 21 de junho de 2024"
+   },
+   "motivo": "comando_recusado",
+   "detalhe": "artigo-base \"art. 3º\" não encontrado — não é possível posicionar \"art. 3º-d\" | endereço-pai \"art. 3º-d\" não encontrado — não é possível inserir \"§ 1º do art. 3º-d\" | endereço-pai \"art. 3º-d\" não encontrado — não é possível inserir \"§ 2º do art. 3º-d\" | endereço-pai \"art. 3º-d\" não encontrado — não é possível inserir \"§ 3º do art. 3º-d\" | endereço-pai \"art. 3º-d\" não encontrado — não é possível inserir \"§ 4º do art. 3º-d\" | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 25 de novembro de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 25 de novembro de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 25 de novembro de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 25 de novembro de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 5.994, de 25 de novembro de 1987\",\"tipoAto\":\"LEI\",\"numero\":\"5994\",\"ano\":\"1987\",\"chave\":\"l 5994/1987\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 6.099, de 3 de fevereiro de 1988\",\"tipoAto\":\"LEI\",\"numero\":\"6099\",\"ano\":\"1988\",\"chave\":\"l 6099/1988\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.329, de 22 de dezembro de 2003\",\"tipoAto\":\"LEI\",\"numero\":\"9329\",\"ano\":\"2003\",\"chave\":\"l 9329/2003\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.329, de 22 de dezembro de 2003\",\"tipoAto\":\"LEI\",\"numero\":\"9329\",\"ano\":\"2003\",\"chave\":\"l 9329/2003\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.329, de 22 de dezembro de 2003\",\"tipoAto\":\"LEI\",\"numero\":\"9329\",\"ano\":\"2003\",\"chave\":\"l 9329/2003\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.329, de 22 de dezembro de 2003\",\"tipoAto\":\"LEI\",\"numero\":\"9329\",\"ano\":\"2003\",\"chave\":\"l 9329/2003\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei nº 9.329, de 22 de dezembro de 2003\",\"tipoAto\":\"LEI\",\"numero\":\"9329\",\"ano\":\"2003\",\"chave\":\"l 9329/2003\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976) | comando aponta pra lei-alvo diferente da versão recebendo o patch (comando: {\"raw\":\"Lei Complementar nº 563, de 30 de janeiro de 2007\",\"tipoAto\":\"LEI COMPLEMENTAR\",\"numero\":\"563\",\"ano\":\"2007\",\"chave\":\"lc 563/2007\"}, versão: l 4235/1976)",
+   "enderecos": [
+    "art-3-D",
+    "art-6-D",
+    "art-12-B",
+    "art-9-B",
+    "art-18-D",
+    "art-43/par-1"
+   ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 29708,
+    "rotulo": "Lei municipal nº 8.267, de 29 de dezembro de 1998"
+   },
+   "motivo": "texto_indisponivel",
+   "detalhe": "o texto desta alteradora ainda não foi baixado ou extraído",
+   "enderecos": []
+  }
+ ],
+ "aConferir": [
+  {
+   "id": "art-1",
+   "desde": "2017-01-04"
+  }
+ ]
+}

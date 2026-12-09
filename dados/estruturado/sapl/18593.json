@@ -1,0 +1,104 @@
+{
+ "idSapl": 18593,
+ "rotulo": "Lei municipal nº 4.162, de 17 de setembro de 1976",
+ "sha256Origem": "8251c5b29437f177499608c8df8bcc0ab7ee5f4b967d1ecdf48eb09f0ea36287",
+ "estruturadoEm": "2026-12-09T06:29:45.012Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "07B",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PRac. NO 435/76 PLL •   :~9 16176 Autoriaa o funcionamento do viço de tele-râdio-táXi. ·s.~",
+ "preambulo": "Faço saber. no uso das atribuições que me confere o :1 59. do Art. 47 da Lei Orgânica. que a câmara ~tunicipal aprovou e eu promulgo a seguinte Lei: Art. l' - a  o Município autorizado a permitir que a em - presa, com capital integra1izado. independentemente do que dis põem os arts. 2', 4' e 5' da Lei 3.518, de 26.07.1971. opere • com veículos automotores de aluguel equipados com te1e-râdio. S l' - Bntende-se por tele-rádio. para os fins desta Leio o sistema de telecomunicações permanente entre os usuários e os velculos automotores, através da uma estação central dotada de rádio-emissora de ondas curtas. 5 2' -Para os fins desta Lei. a estação central ~a em - presa permissionãria serã dotada do número de linhas telefÕni - cas necessãrias, segundo os Indicas técniéos exigtveis em regulamento próprio. S 3' - O serviço previsto nesta Lei somente poderá   ser executado atravês de veiculos dotados de 4 (quatro) portas. S 4' - O serviço funcionará obrigatoriamente durante to do o dia e toda a noite. - I 5' - A empresa permissionãria do serviço de tele~rãdio -táxi somente poderá prestâ-lo mediante chamadas telefônicas. I 6' - A empresa permissionâria manterâ registro de   to das as chamadas telefônicas, com horário de chamada. de atendi-   - mento, endereço, número do telefone e demais elementos que forem exigidos pela Fiscalização. PROC. N' 435/76 PLL • N' 16/76 § 7' - Poderá, excepcionalmente, um rádio-táxi apanhar • passageiros sem chamada telefônica. uma vez que dito táxi,    no momento, venha vazio e não tenha pedido da torre, devendo,no en tanto, imediatamente comunicar ã torre o local do embarque, o - qual não pode estar a menos de três quadras de qualquer    ponto de táxi.",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "' - A permissão a que se refere esta Lei é estrit~ aente condicionada ao efetivo funcionamento do serviço de tele-rádio-táxi, descrito no J I' doart. 19 desta Lei, aplicando-se~ em tudo o mais que couber, o disposto na Lei 3.518. de 26.07. ' 1971."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A tarifa obedecida para este serviço t será a mesma da Lei 3.518, de 26.07.1971, acrescida de 10\\. para cobrir o extra imobilizado e operacional para as 24 horas do dia."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "' - Em primeira etapa, o serviço funcionará com n~ mero de verculas no mrnimo igual a 2\\ do número de táxis em op~ ração, fixados pelo arte 29 da Lei 3.518, de 26.07.1971."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "' - A presente Lei terá regulamentação própria, a ser baixada pelo,nrgão Executivo, no praz9 de 90 (noventa) diase após sua publicação."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "' - Esta Lei entra em vigor na data de sua public~"
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "' - Revogam-se as disposições em contrário. GABINETE   DA CXrttARA ~nJNICIPAL     DE PORTO ALEGRE,   BM 17 DE SE TBMBRO DB 1976. JOSa CESAR DE MESQUITA Presidente Registre-se e publique-se: Carlos Pessoa de Brum l' Secretário"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 6,
+   "cobertura": 0.983,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art2"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art3"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art4"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art5"
+    },
+    {
+     "rotulo": "Art. 5º",
+     "naOrigem": "Art6"
+    }
+   ]
+  }
+ }
+}

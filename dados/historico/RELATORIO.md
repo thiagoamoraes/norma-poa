@@ -1,14 +1,14 @@
 # Histórico — relatório
 
-Gerado em 2026-12-08T09:19:12.802Z por `ingestao/gerar-historico.mjs`. Não editar à mão.
+Gerado em 2026-12-09T06:30:05.594Z por `ingestao/gerar-historico.mjs`. Não editar à mão.
 
 Vínculos lidos: 26223 · pares (lei, alteradora) propostos pelas ementas: 1693 · leis com alteradoras conhecidas ou candidatas: 1194
 
 | Situação | Leis |
 |---|---|
-| histórico apurado, todas as alteradoras aplicadas | 191 |
-| histórico apurado, mas incompleto (alguma alteradora não aplicada por inteiro) | 441 |
-| ainda sem o texto da lei-base | 562 |
+| histórico apurado, todas as alteradoras aplicadas | 192 |
+| histórico apurado, mas incompleto (alguma alteradora não aplicada por inteiro) | 516 |
+| ainda sem o texto da lei-base | 486 |
 | erro do leitor | 0 |
 
 Leis revogadas por inteiro, segundo os vínculos da fonte: 1560
@@ -17,7 +17,7 @@ Vínculos com norma fora do catálogo do escopo (decretos, por exemplo): 600 · 
 
 ## Aguardando o texto da lei-base
 
-Mostrando 200 de 562.
+Mostrando 200 de 486.
 
 - Lei municipal-Intendência nº 17, de 17 de dezembro de 1895
 - Lei municipal-Intendência nº 69, de 28 de dezembro de 1925
@@ -159,10 +159,6 @@ Mostrando 200 de 562.
 - Lei municipal nº 1.685, de 23 de dezembro de 1956
 - Lei municipal nº 1.687, de 23 de dezembro de 1956
 - Lei municipal nº 1.689, de 26 de dezembro de 1956
-- Lei municipal nº 1.720, de 12 de março de 1957
-- Lei municipal nº 1.722, de 04 de abril de 1957
-- Lei municipal nº 1.727, de 15 de abril de 1957
-- Lei municipal nº 1.731, de 08 de maio de 1957
 - Lei municipal nº 1.754, de 03 de julho de 1957
 - Lei municipal nº 1.762, de 23 de julho de 1957
 - Lei municipal nº 1.764, de 24 de julho de 1957
@@ -170,7 +166,6 @@ Mostrando 200 de 562.
 - Lei municipal nº 1.775, de 20 de agosto de 1957
 - Lei municipal nº 1.777, de 09 de setembro de 1957
 - Lei municipal nº 1.799, de 25 de novembro de 1957
-- Lei municipal nº 1.803, de 09 de dezembro de 1957
 - Lei municipal nº 1.805, de 09 de dezembro de 1957
 - Lei municipal nº 1.807, de 09 de dezembro de 1957
 - Lei municipal nº 1.810, de 09 de dezembro de 1957
@@ -187,35 +182,40 @@ Mostrando 200 de 562.
 - Lei municipal nº 1.936, de 02 de janeiro de 1959
 - Lei municipal nº 1.943, de 05 de maio de 1959
 - Lei municipal nº 1.959, de 26 de junho de 1959
-- Lei municipal nº 1.966, de 14 de julho de 1959
 - Lei municipal nº 1.967, de 14 de julho de 1959
 - Lei municipal nº 1.988, de 17 de setembro de 1959
-- Lei municipal nº 2.022, de 07 de dezembro de 1959
 - Lei municipal nº 2.035, de 11 de dezembro de 1959
-- Lei municipal nº 2.046, de 30 de dezembro de 1959
-- Lei municipal nº 2.047, de 30 de dezembro de 1959
-- Lei municipal nº 2.292, de 28 de novembro de 1961
-- Lei municipal nº 2.312, de 15 de dezembro de 1961
 - Lei municipal nº 2.325, de 22 de dezembro de 1961
 - Lei municipal nº 2.326, de 22 de dezembro de 1961
-- Lei municipal nº 2.330, de 29 de dezembro de 1961
 - Lei municipal nº 2.337, de 29 de dezembro de 1961
 - Lei municipal nº 2.450, de 19 de novembro de 1962
 - Lei municipal nº 2.629, de 06 de dezembro de 1963
 - Lei municipal nº 2.631, de 06 de dezembro de 1963
 - Lei municipal nº 2.658, de 14 de dezembro de 1963
 - Lei municipal nº 2.661, de 16 de dezembro de 1963
-- Lei municipal nº 2.662, de 18 de dezembro de 1963
 - Lei municipal nº 2.692, de 26 de dezembro de 1963
-- Lei municipal nº 2.777, de 19 de dezembro de 1964
 - Lei municipal nº 2.800, de 30 de janeiro de 1965
 - Lei municipal nº 2.824, de 14 de julho de 1965
-- Lei municipal nº 2.835, de 10 de setembro de 1965
 - Lei municipal nº 2.842, de 19 de outubro de 1965
 - Lei municipal nº 2.843, de 22 de outubro de 1965
 - Lei municipal nº 2.857, de 30 de novembro de 1965
 - Lei municipal nº 2.874, de 10 de dezembro de 1965
-- Lei municipal nº 2.901, de 30 de dezembro de 1965
-- Lei municipal nº 2.902, de 30 de dezembro de 1965
-- Lei municipal nº 2.904, de 30 de dezembro de 1965
-- Lei municipal nº 2.905, de 30 de dezembro de 1965
+- Lei municipal nº 2.949, de 18 de outubro de 1966
+- Lei municipal nº 2.970, de 28 de novembro de 1966
+- Lei municipal nº 2.982, de 14 de dezembro de 1966
+- Lei municipal nº 3.048, de 12 de setembro de 1967
+- Lei municipal nº 3.069, de 23 de novembro de 1967
+- Lei municipal nº 3.073, de 29 de novembro de 1967
+- Lei municipal nº 3.079, de 04 de dezembro de 1967
+- Lei municipal nº 3.096, de 15 de dezembro de 1967
+- Lei municipal nº 3.123, de 23 de dezembro de 1967
+- Lei municipal nº 3.126, de 02 de janeiro de 1968
+- Lei municipal nº 3.144, de 17 de junho de 1968
+- Lei municipal nº 3.172, de 27 de setembro de 1968
+- Lei municipal nº 3.186, de 24 de outubro de 1968
+- Lei municipal nº 3.192, de 26 de outubro de 1968
+- Lei municipal nº 3.209, de 25 de novembro de 1968
+- Lei municipal nº 3.215, de 06 de dezembro de 1968
+- Lei municipal nº 3.216, de 06 de dezembro de 1968
+- Lei municipal nº 3.224, de 11 de dezembro de 1968
+- Lei municipal nº 3.253, de 27 de dezembro de 1968

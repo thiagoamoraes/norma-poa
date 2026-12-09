@@ -1,0 +1,80 @@
+{
+ "idSapl": 19437,
+ "rotulo": "Lei municipal nº 4.387, de 29 de dezembro de 1977",
+ "sha256Origem": "e006cf8700d8b77dd47271e096b65769683e1d7aab6af3762c058742f027c937",
+ "estruturadoEm": "2026-12-09T06:29:44.913Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "RIO GRANDEDO Sf LEI N9 4387                          Proc. n9 837/77 P.L.L.n9  32/77 Dá nova redação ao art. 79 da Lei n9 3790, de 5.9.7~ alterado pela Lei n9 4160,de 10.9.76 (transferência da p~ missão de serviços de táxis>.",
+ "preambulo": "Faço saber, no uso das. atribuições que me confere o § 59, do art. 47 da Lei Orgânica, que a câmara Municipal aprovou e eu promulgo a seguinte Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Dê-se ao art. 79 da Lei n9 3790, de 5.9.73, alterado pela Lei n9 4160, de 10.9.76, a seguinte redação: ·'Art. 79 - A transferência   da permissão   some.nte será possível: a) No caso de. empresa parcial ou totalmente,quan do beneficiar os motoristas profissionais devidamente credenciados junto iSebretaria    Municipal dos Transportes, pelo período de noventa dias a partir da publicação desta Lei,~ posteriormente, aos demais motoristas profissionaisdevidamente   credenciados pela S.M.T.; b) No caso de motoriS1a profissional autônomo, en tre si, desde que devidamente cadastrado    ':na S.M.T., e com permissão desta,.e por efeito hereditário, na forma da lei civil; c) No caso de viúva ou herdeiro menor, com autorização judicial, a motoristas autônomos  devidamente credenciados junto à Secretaria Municipal dos Transportes; Proc. n9 837/77 P.L.L.n9         32/77"
+  },
+  {
+   "id": "art-1/par-1",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "Quando    a transferência       de propriedade           deveículo   beneficiar      menor,    a permissão       continuará    atêa      maiori dade, podendo        ele se tornar    permissionário,          atendidas     as     demais exigências        legais;    se incapaz,       desde que comprovada          essa condição."
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Nos casos previstos          no parágrafo        anterior, para menor,   e na letra c) do artigo,               para viúva,     será permiti do dar o veículo        em arrendamento          a terceiro,    e o contrato,        d~ vidamente   formalizado,         deverá   ser levado a registro         na Secretaria Municipal        dos Transportes     fI. GABINETE    DA CÂMARA MUNICIPAL          DE PORTO ALEGRE,           29 de de~embro   de 1977. Carlos     Pessoa    de Brum Presidente Registre-se     e publique-se Cleom Guatimozim 19 Secretário"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 3,
+   "cobertura": 0.975,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 6,
+    "ate": 53
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "§ 1º",
+     "naOrigem": "19"
+    },
+    {
+     "rotulo": "§ 2º",
+     "naOrigem": "29"
+    }
+   ]
+  }
+ }
+}

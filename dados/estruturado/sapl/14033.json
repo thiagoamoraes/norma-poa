@@ -1,0 +1,75 @@
+{
+ "idSapl": 14033,
+ "rotulo": "Lei municipal nº 2.687, de 24 de dezembro de 1963",
+ "sha256Origem": "08eb965f12cfa11bae49092e7a4ed6200876b8ad21ffb4693e1fe9ff91163375",
+ "estruturadoEm": "2026-12-09T06:29:46.747Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Dii a denominac;ao de Deputado",
+  "proveniencia": {
+   "promulgadoPor": "PRESIDENTE_CAMARA",
+   "motivoProvavel": "promulgacao_propria"
+  }
+ },
+ "ementa": "Ruy Ramos a Belvedere     situado no Morro de Santa Tereza.",
+ "preambulo": "o PRESIDENTE       DA CAMARA MUNICIPAL DE P6RTO A· LEGRE. Fac;o saber, no uso das atribuic;oes que me confere 0 § 5.° do",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": ", da Lei Organica, que 0 Poder Legislativo decretou e eu promulgo a seguinte Lei:"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "0 - E dada a denominac;ao de «DEPUTADO RUY RA· MOS» ao Belvedere localizado na parte fronteira a Televisao Piratini, no Morro de Santa Teresa."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "° - Esta Lei entrarii em vigor na data de sua pubU· ca<;1io,revogadas as disposic;oes em contriirio. Gabinete da presidi:mcia da Camara Municipal de Porto Alegre, 24 de dezernbro de 1963. Joao Lucio Marques Presidente"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.926,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art41"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art1"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art2"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "idSapl": 16101,
+ "rotulo": "Lei municipal nº 3.342, de 09 de dezembro de 1969",
+ "sha256Origem": "93242b026ebd643c7b10550826a9cce98e2d8a683bde3bd215dfd08fac0f906e",
+ "estruturadoEm": "2026-12-09T06:29:45.779Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Eleva~\\.llr.re!l9a.o concedida ...~                        A.a.",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "sociagaQ     d~~     Funoiondrios .~~ c1pa1~ de }?(lrto Alegre \"para. NQ$816~OOO,OO e daoutras·prO~ .-v1denCie.a ~ (.A.rto146 da Lei Or gan;911G IJet n9 16751 de 14.14~ .() PRUlftO. MUlfICIPAL DB P&Mo ...A.I.SU:. .'            -          -A         -;~.   -   -         -                      .   . F•••.        be       que a Cea.raJ(ija1c1pal. apM'I'O\" •••                                 aaa-OiQJlO   a88Cfd.Dte 1811 Artol~        - E elevada,         a partiI.· de 1970, a sUbvengB.o ooncadidt!pela. Lein9              J.216, de 6 de dezembro de 1968,.A. AJ! soeiaqao dos, Func1onarios Municipa1s de Porto Alegre') .:pal\"a Nert816~OOO,OO(oitooentos e dezesse1s mil oruzeiros novos)c Artc 29 -A despesa d~oorrente do di~ostonoar~~ go anterior corre1~ a conta de dota9ao or~amen~ar1a aapec1 fica.•",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Esta Lei en'tra em v:;'gor na. data da au.:. ,~ pUblicaqaOe"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "!tevogam-se as. d1apoaigoes .em oolltrario.,. -. -- ~~tura       Mta!clpal4e POrto .Alepe., 9 de·                     \".\"\"0 \"\"\"           . .' de 1969. .       .,'   .. ~el:ao1'Ilompscm nor •• ....z.             P.re1\"e1to"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.944,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art32"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art49"
+    }
+   ]
+  }
+ }
+}

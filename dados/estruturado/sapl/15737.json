@@ -1,0 +1,64 @@
+{
+ "idSapl": 15737,
+ "rotulo": "Lei municipal nº 3.200, de 11 de novembro de 1968",
+ "sha256Origem": "5500807d99f279ff15ab1f63e67ecd51772cae4b3d74094fbf1dfec61084a30c",
+ "estruturadoEm": "2026-12-09T06:29:46.301Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": null,
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Da 0 nome de \"Dr.. Adair gu.eil'edo\" a um logradouro. Pago saber. Do usa daB atribuic;oes que me conferre 0 §.:~ 39,   do arto 41. de. Lei Organica, que 0 Feder LegisJ.a\"tivo decre--' t?u e eu promu.lgo      a s8guinte   Leis",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "9 - ;g denominado    \"Dro Adair Figueiredo\",            0   largo existente     a Ru.aVioente da. Fontoura,          frente   ao predio n9 1888. Para(grafo ..mico - As placas          con:terao,   abaixo do nome , 08 segutntes       dizeres: \"Medico e Escritor - 1907/1965\"."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se as disposiQoea am contrarioo Ge.b1nete da Presidencia       de. Camara Municipal. de Porto legre,    II do novembro de 1968. Jose Al.o1sio Filho Presidente AntOnio. Jorse Achutt1 1t Secre~rio 8etor de Div..-\"s· ContrOl.e        -   8m« Per c6pia, confers ' A 11- J~~          : ••••••• __      ~_   0 _. ,-~ ."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.983,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art3"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art39"
+    }
+   ]
+  }
+ }
+}

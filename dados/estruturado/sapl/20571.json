@@ -1,0 +1,109 @@
+{
+ "idSapl": 20571,
+ "rotulo": "Lei municipal nº 4.667, de 06 de dezembro de 1979",
+ "sha256Origem": "d579b2bbd9e87e08863295f578c07276ca7c64042e5af0e9b256c7c011beae91",
+ "estruturadoEm": "2026-12-09T06:29:44.808Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA         MUNICIPAL     DE PORTO       ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": ".~~                           SECRETARIA    DO    GOVERNO     MUNICIPAL ~-   --;                -_~C-.'_';'.                                                               PROC. N9 1178/79 _.-             ,',-C P.L.E.N9   81/79 '~\".,;\" Autoriza o DEMHAB a con tratar empréstimo com o BNH, o Munic.-[piõ· a integrar, como interveniente, o contra to a ser celebrado e dã outras provid~~ cias",
+ "preambulo": "Faço     saber que a Câmara              Municipal        aprovou    e eu sanciono                   a seguinte            Lei:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica o Departamento              Municipal           de Habitação                  - DEMHAB          - autorizado            a contratar       com o Banco           Nacic nal de Habitação                        - BNH - e seus agentes                   financeiros      um      empré~ timo no valor                        de 348.245        UPCs         (trezentas    e quarenta      e oitorrQl, duzentas                 e quarenta           e cinco Unidades               Padrão    de Capital),           equl valentes                 a Cr$ 149.327.456,00                       (cento e quarenta      e nove mill,Õ2S, trezentos                  e vinte e sete mil, quatrocentos                           e cinqüenta        e    seis cruzeiros)                   no quarto          trimestre           de 1979, pelo prazo           de     até 300 (trezentos)                   meses,         com car~ncia            de 18    (dezoito) meses,           destina do a obras                   de urbanização              da Vila Nossa           Senhora   de Fátima,            in cluindo-se                   os serviços            e equipamentos            comunitários,        ficando        o brigatória                   a construção              de escola        de 19 (primeiro)          grau e         de creche."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "Além      dos encargos,       ccm juros,           fica o Departamento                        Municipal         de Habitação          autorizado     a assumir            a responsabilidade                           do pagamento         das demais        despesas        acessórias, tais corno correção                          monetária,         comissões        bancá.rias e demais             en cargos                  financeiros          decorrentes            do empréstimo       de que trata esta Lei."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Fica o Departamento              Municipal           de Habitação                   autorizado          a abrir creditos              adicionais     necessários           ã 1.95 v·                                                                                           2 aplicação     dos recursos       oriundos     da operaçao           de crédito      autori zada pelo art.        19, bem como a atender        aos serviços             de juros, comissões     e demais    despesas     relacionadas       com a referida                oper~ ção, no corrente        exercício."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Os Orçamentos          do Departamento               ~~ nicipal     de Habitação,       a partir    de 1980, consignarão                  dotações necessárias        à cobertura    das obrigações        contratuais."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Fica o MunicIpio              autorizado         a in tegrar,     como    interveniente,     o contrato       objeto        da presente Lei."
+  },
+  {
+   "id": "art-4/par-unico",
+   "pai": "art-4",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A interveniência                a        que se refere     este    artigo     terá por objeto    a obrigação              do        Munici pio em oferecer,        como garantia        subsidiária       do empréstimo                  a que se refere        o artigo     19, para pagamento         do principal,                  cor reção monetária,        juros,     taxas,    contratualmente           estabelecidos, o produto     da quota-parte        do Imposto    sobre Circulação                de Merca rias, nos termos        da legislação        em vigor. PREFEITURA        HUNICIPAL    DE POETO ALEGEE, \"                  de (. ,'\\ /\\ \\ . li '... Gu~er~e             Sacias    Villela, Prefeito. Carlos     Alberto    do Amaral, ._____-- _\"\"'/             Secretário        Municipal    de Administração               . .~egis;:Jile.~ ~ublique-se . R'aberi~r:~L[{Jxavier, Secretário    do Governo        Municipal."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 6,
+   "cobertura": 0.967,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 11,
+    "ate": 35
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Parágrafo único.",
+     "naOrigem": "29"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art49"
+    }
+   ]
+  }
+ }
+}

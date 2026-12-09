@@ -1,0 +1,129 @@
+{
+ "idSapl": 19441,
+ "rotulo": "Lei municipal nº 4.399, de 30 de dezembro de 1977",
+ "sha256Origem": "5bd98138ca548a9918fe388cc4a7ee331fecab397012617b3f4c2b5615d069b1",
+ "estruturadoEm": "2026-12-09T06:29:44.905Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CÂMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "RIO GRANDE DO SUL oo...., '\"\" n ..,tI .~   -- •••.. '!\" Proc. n'? 983/77 P.L.E.n9                      88/77 Dispõe   sobre a regularização     de obras            em arrua               - mentos     irregulares               ou clandestinos,    que venham                    a     ser reconhecidos      como logradouros públicos      e dá outras                     p~ vidências.",
+ "preambulo": "Faço saber que a Câmara Municipal              aprovou                    e eu sanciono     a seguinte    Lei:",
+ "fecho": "PREFEITURA    MUNICIPAL       DE PORTO ALEGRE,    30 de      de\nzembro de 1977.\nJorge Englert\nSecretârio     Municipal     de Obras e Viação\nRegistre-se     e publique-se\nOly ~rico da Costa Fachin\nSecretário     do Governo     Municipal",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A juízo do Município           serão cadastrados os arruamentos        irregulares     ou clandestinos,            comprovadamente     consagrados    pelo uso, e que, por suas condições                           mínimas de serviço     de urbanização        puderem    ser recebidos               como 10 gradouros     públicos."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "As disposições        desta Lei não impedirao que o Município         faça uso de nedidas       administrativas                         e judiciais     cabíveis    para o ressarcimento        de despesas               decor         - rentes     da complementação      dos ser~iços      de urbanização                     dos ar ruamentos."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Recebidos    como logradouros               públicos os arruamentos      irregulares     e clandestinos,       os proprietários, titulares     de domínio     útil, ou devidamente        titulados,                    de lotes ou terrenos         nas areas com frente       para os logradouros,s~ bre os quais tenham        construído    pr~dios     em situação               irregu        - lar 'ou clandestina,       ou efetuado    reformas     sem a devida                    aprovação,    terão o prazo de 120 (cento e vinte)              dias para solicitarem    a regularização,      desde que obedeçam         às seguintes normativas:"
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "Atendam     os pr~dios       ao zoneamento           de uso do Plano Diretor;"
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "Sejam as edificações           constituídas               de          uma só economia; Proc. n9 983/77 P.L.E.n9      88/77"
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "texto": "A Secretaria     Municipal     de Obras e Viação, em face do requerimento        devidamente      instruido,    expedir~      Carta de Habitação       ao interessado."
+  },
+  {
+   "id": "art-3/par-2",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "Para os devidos       efeitos,   a Secretaria       M~ nicipal   de Obras e Viaçâo dar~ publicidade             ao reconhecimento de arruamentos       irregulares     ou clandestinos     como logradouros p~blicos,    mediante     editais,    em que se marcar~      o prazo        para apresentação     dos pedidos    de regularização        das obras."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Os propriet~rios,        titulares   de domI - nio ~til, ou devidamente           titulados   que não requererem       o bene fício instituIdo        pela presente     Lei, ficarão     sujeitos    às    penalidades    legais."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data                 de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "tabela_no_corpo",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 9,
+   "cobertura": 0.967,
+   "blocosDeAlteracao": 0,
+   "tabelaNoCorpo": {
+    "linhas": 4,
+    "ate": 41
+   },
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    },
+    {
+     "rotulo": "Art. 3º",
+     "naOrigem": "Art39"
+    },
+    {
+     "rotulo": "§ 1º",
+     "naOrigem": "19"
+    },
+    {
+     "rotulo": "§ 2º",
+     "naOrigem": "29"
+    }
+   ]
+  }
+ }
+}

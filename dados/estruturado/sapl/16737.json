@@ -1,0 +1,64 @@
+{
+ "idSapl": 16737,
+ "rotulo": "Lei municipal nº 3.543, de 14 de outubro de 1971",
+ "sha256Origem": "5368b54782bb5fb518cc29ecd734f5e0b3daad3b72b312a3c9a2a211dce0c3e8",
+ "estruturadoEm": "2026-12-09T06:29:45.690Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "CAMARA MUNICIPAL DE PORTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "RIO GRANDE DO SUL PROC. 524/71 P.L.L. 47/71 D! 0 nome de Largo Dr.      Jose Faibes Lubianca a um logradouro    publico, FaQo saber que a Camara Municipal aprovou e eu saa ciono a seguinte Lei: ~                   Art. 12 - t denominado   Largo Dr. Jose Faibes Lubianca   0 logradouro   publico localizado na Av. Osvaldo Aranha, esquina com a Av. Jose Bonifacio,      fronteiro   a. Igreja do Divino Es pirito Santo.",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "As placas denominativas      conterao, abaixo do nome, os seguintes dizeres: Ilustre medico criminalista."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Revogam-se   as disposiQoes    em contrario • PREFEITURA . MUNICIPAL DE roRTO ALEGRE, 14 de outubro Telmo Thompson Flores Prefeito"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.926,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art22"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art42"
+    }
+   ]
+  }
+ }
+}

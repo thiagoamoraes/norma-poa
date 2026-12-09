@@ -1,0 +1,64 @@
+{
+ "idSapl": 15200,
+ "rotulo": "Lei municipal nº 3.000, de 20 de dezembro de 1966",
+ "sha256Origem": "f85e248358158a8e1726d2c581094b33575d014a66b4e28ff72bd247e8c64421",
+ "estruturadoEm": "2026-12-09T06:29:46.539Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "'rp; wa :   3()I) tJ",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Au~or1_ reoeb to de iudve1 em do&9io •. Pago saber que a. cimara Mtm:t~lpeJ.. apro~f'Ou ~ 0\".1 aan-· ciono a eeguinte 1e1.",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "10 Prefe1'to a.uto?'J,zaoo . a reOebtlJ.\" .    emUoa-C;;S~eJ'O~c:!pio       de POrto .Alegre, .cia Soeieda.d~ de Terr$%1Oa Ba~ rio Ipa..'4'lemetLim:1ta.aa. 0 1m6vel a saguir   deecx'1t.o[; . •U£!l!ImllDO looalizadO a1:l1' Ipa.n6!r~fi ~1i~~bdo 12 ~.O{jm( l%? me roobos)de  frente a suaOS9't,i. n~ aJj.\"~':._.eento @aRuS Conselhe11'O XaVier' as~Coa'ta,lQ&t par, di~tanc1a60- 6,3,ooa (seseenta e tr'oeme-troa) dm~qm.»a. ds Rt1a 1 pen__ , mecUndodo f'ren'te a f'u.ndo, PJr umlaoota SJ!: doeste 150.OCm (C~lnt-o e o1nqi:t.elt,i,i& ~tl\"Oe) fla diviq ..•. com ts:rreno quQ e Oll 1'01 de Ea.u.~c BiaccM 0 d1v1- _ din&t--ee pele outre ~\"      a nor43u'tefi po:, tmJa linha \" quebrada -oom.poets,·'de 3 (jrG.a) i<~GSlc:om :i~~OOm ('.:. cento e trtnta metros)t 8.00111 {o,..to m$~a} ~ 20 ~ J (Vi,:,te .mG'h\"oa) f reapectivam~n~~tl M diV1sm_ com 'te:r- '. rGDoa da doadoraf cODGexvande fi\\ largum cla 12tOOtfl ( doGS m.otxooe) atl lEAFOf'un41dad~ de lJO,OOm (cantO e tr1D'ta _~e)t         onae aJar8S0:, ~       20fOOm {vints me-' 'troe), largura quo coneeNa. mte 0 fUf!do~ a !l@rdes _. te,   oJlde 41v1de COin..terr-eno19   de, ~·a.dt'n{p"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Bata le1 otm 9m v1~r f,t& data, 4e sue. m. bl1eaQao f) 1\"iW\"Opdae as 4ispoelgoee em contrdr1o ~ ,~ Prefe'~tara amicipal          de FOrt1o.nagr9~          da36mbro·"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.981,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art12"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "idSapl": 16475,
+ "rotulo": "Lei municipal nº 3.462, de 16 de dezembro de 1970",
+ "sha256Origem": "ec3253c07137a0a53d63141952585bc4d6238adedd0720f920ae3bd554f3240d",
+ "estruturadoEm": "2026-12-09T06:29:45.694Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "l~O",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "PROC. 591/10 PLE - 68/'10 Autnr1za 0 DMAE a receher I em doac;:ao, da Urbanlzadora Serraz,a. Ltda. urns faixa de terra a Rua \"B\" da ~111aMargarita. a PRBl'EIfO         MOJICIPAL DB POft'lO AmGRB. Pat;o saber que a Camara.. Mam1c1pal de POrto Alegre ~ apro-VOQ e eu   sanciono a segu1nte Lei' Art.' 19 - e 0 Departamento Municipal de !gua e Esqotos da Prefeitura Mllnicipal de Porto Alegre autorizado a rec~ ber, em doaQao, d21 Urban1zadora Serrana Ltda .., 0 !movel a segulr deser:t to ~ o TERRENOOOilsti tu!do            de parte   do lat.e n9 3, da quadra I 91tuaC'1t) na Rua ilB\" do loteamel1to denominado Qc...'hacaraMa.r-garitar, distando sessent.a e 01 to metros I e cinqaenta centfme~ros (6S,SQm> da esqu1na da Rua - \"1/' r- eOI\\!a.s ~egUintes metJ:aqens e confronta~Oes:     a Este de frante, a 1Etua \"'0\", rnede tres m.etros (3,oom), I eo Ncrtsq de fren-te aos fundos, mede dezesset:e        metros e nOVf3n.ta centfmetros (17r90m),6 fazendo d1visa com 0 todo malor., do lote 3, de propriedade dos doa- ({ores,; ao SuI; de fren1:e aos fundos mede dezoieo metros e quarenta oen~Imetros (18~4Om), fazendo divisa (} lOb! 4, de propriedade ('~om                                     dos doa~ores 1 a oeste   , 1105fundos made trea; metres e quatro cent!metros /1 (3,04m)? fazel'ldo divisa com propriedade do Conjunto Residencial Sahara.",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "A area a sar doada deve servlr para de passagsm   na. linha         ~:dutora de agua. Art... 49 - Re'\\i'oga.'n-se as dispos1~oos em.contrario .. Pref'e1tura Municipal de Porto Alegre, 16 de duembro de 1970. Telmo ThompSOD Florea Preteito"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.994,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art29"
+    }
+   ]
+  }
+ }
+}

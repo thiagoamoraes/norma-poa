@@ -1,0 +1,62 @@
+{
+ "idSapl": 16843,
+ "rotulo": "Lei municipal nº 3.597, de 22 de dezembro de 1971",
+ "sha256Origem": "7943646c3bbb51932c8f8718cd27d77175b6ab826429a6888fc57bb1c15f0c7c",
+ "estruturadoEm": "2026-12-09T06:29:45.594Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "i::P'l~r.1\"J",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "..••• V'cJo 10\"'ltS', -     • 'f /°71 PIlE               67/11 . 'Autoriza           0        De 'parta.m.~to·Mt.micipa.ltIe,{gua e E~gotos a :reeeber,   em' doaqao,'M      COURHASA ~ Ctmtttroc;ao, Urbanizaqao,   Hab1taqao s/& - uma fabade       terra no Jardim do Sa.l gO      com suas benfei toriaa •.:                                                      -~ o PBIl'II!O 1IJUCIPAL DB*10                                    AJ:BQD. Ca..,. JlUrdet,alapNYOU •• \" ftto .,..         •.• a .-.I.. a aeca1ft- lAt, ~.                                       . \" .' da Pre1\"eitura. ..'                    A.",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "~ 0 DePa~tamento Municipal de Agua e Esgotos de,Poi·to Alegre autol-:tzado a. recebe1\"!J Municipal .                                                     ti'::m doa~o~  de.. COURHASA •• Constrtl~..e:O, Urbani.za<:~oJ Habitaf\\$Ro S/A$!                                                                  (, tmOve1 a segui? descri~o: •   •                                              .iI\"   •••   - '1'EBREJI)~'conStltd\"do de pa.rte do Late i'9 1~6 d&-'-::-~ \"~.~~~:~,,,·tnf                     .~    .. dra 9, do lote~~to                    denomina;do                   ,~Ta,!\"d:f.mdo Salso,           C     (j      X12 as seguintes metragens e con£rontaco~~: ao Nortes de f\"l\"ente a. Rna 9\" med~onze metros ~ SIS'cents. cent!metr.',,8~' .                          .'                                     J        •. '. (11, 7Om); a SUdeste; ; 'os fundos, me:de onze metros (1)11',} \" fazendo d1visacom c) restante    db Lote n9 11; eo OeS1j~i' ..          de :f'ren~    tundos; mede dezoi to metros' (18m), fa:z (\"::~ EtOS do d1v1sa com parte do Lote 10; a Leete, de :e'r.ente F.tO,-' ,tundos.mede eator~~ metros (14m)~ fazendo diviaa                                                         60m l.ote nt 12. .                    . A~t. 29 ~ Juntamente                  com 0 ter1\"'ano                   I   sera reeebido . tAm ·Hi' •••••~rl0   e -rUp~'t.1'V'U~·~.d:torfu~·                                           ··tnclublt1o;se az ,Itr-o- . pr1a.1i 'rides dt 8.gua e 'eagOtospi\\lv1ais.                                            . Al.•t. '9   •••Eiita Leientrt\\                          (m vigor na dttt-a., da. sUa, pub 11 . .:a. ... , •. eaQiio.'· . &is d1spoS:i.~oes em                     ~ontra~t'io ~ PNtettaa \"-lolpa1 ••                             J4no AleCM.22 4. a••••••                                        4. 1971. ~1M \"...,..                           1'1••••• ~1.",
+   "blocoDeAlteracao": "\" Art. 49 - Revoga:lIl-se.\n.   \""
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "texto_fora_da_arvore",
+   "trecho_nao_localizado_na_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.256,
+   "blocosDeAlteracao": 1,
+   "lacunas": [
+    {
+     "tamanho": 677,
+     "amostra": "Art190DePatamentoMunicipaldeAguaeEsgotosdePoitoAlegreautoltzadoarecebe1JMunicipa"
+    },
+    {
+     "tamanho": 59,
+     "amostra": "isd1spoSioesemontratioPNtettaalolpa1J4noAleCM224a419711M111",
+     "noFim": true
+    }
+   ],
+   "naoLocalizados": [
+    "~ 0 DePa~tamento Municipal de Agua e Esgotos de,Poi·to Alegre autol-:tzado a. re"
+   ],
+   "rotulosDivergentes": []
+  }
+ }
+}

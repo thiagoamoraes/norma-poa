@@ -1,0 +1,62 @@
+{
+ "idSapl": 18024,
+ "rotulo": "Lei municipal nº 3.998, de 08 de julho de 1975",
+ "sha256Origem": "205d2502214b403b0e53515999007a91d89bc8c94c4c9f8ddd1a216c7dced4ae",
+ "estruturadoEm": "2026-12-09T06:29:45.147Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Proc. 362/75",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Pm         6/75 LEI   Ii   õ9ge Autoriza o O.pa ••t••••'o MUAic1pa' de X••a e Ela0tos • ••eceb•••• _ doacloa 111OY81 da Co.panbta •• In4••trt.. e• ••ats. Ob••a. e Terras. localT lado na Estrada .Iltlll\" di 01lve1r. O.reta.",
+ "preambulo": "o PREFEITO MUNICIPAL DE PORTO ALEGllo Faço saber qu•• Ci••••a Municipal           apro-YOu • eu 'Inctono a segu1ate Let:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "!o   Depart•••nto lunteip.l de I,••• Esgoto. auto ••izado a recebe ••••• doação. da Cil. \\ 4. Indiltrta. Gerais, Obrls e Térrl •• o imõ•• l descrito no parágrafo 190 ü                   § 19 -     UM TERRENO coastttutdo do lote aO 2 (dois). da quadra -Na. do 10te •••• to dano.t ••do ·V'la Passo da Mangueira-.      caix.d'água.     casa d. boMbas •   d. - .ats benfeitorta.    e ·hast.'ações      sobre O mesMOe.tst,!, teso e que tem as seguintes .etrageas • confrontaçõe.: ao sul mede 10,30. (dez •• tros e trfnta c•• tl••trol).                 ~ se tt.tta coa o altnba ••nto da Estrada Baltazar de 011 vet •.•• G~n\"cta& ao norte •••• 10.00 (dez 8etros) e •• 11 - .1t& com imõvel que i ou fot da ctao de Indistrta. S. ••at•• Obras e Tarrasa a leste mede 27.22. (vinte e ••te         - .etrol e viRte • dots centt •• tros) e s. dtvide com t~ vel que 'tambi. i ou foi da Ctao de Industrias Gerafs, O bras Q T••••••••com i.óvel de qu•• ,•• bia .e dfYide •           - 08.te onde mede 30.1Gm (trinta •• tros , dez cen\".~~ Proc. 362/75 PLE         6/75"
+  },
+  {
+   "id": "art-1/par-2",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "§ 2º",
+   "texto": "' - O ta&v.l'.scrito 80 § 10 e.ti 11 cal1a.do 80 Bairro '••'0 da \"aa••e1~a e no quartetrle fe,..do pela Rue EngÔ João Luder1tl. R.a Engt S4dt ca. - tro. Avo Engg Frede~fco Oaha. e Estr.da B.,tazar de 01i vai ••• Sarei •• ·                                              - Arto 2' ~ E.ta Lei entra •• vt90r ta de sua publicaçio. •• da - Arto 30 - Reyogam-se as dflposições             •• PrGfeitura Muntclp.' de Porto Alegre.           t7J' ele .julho de 1915.· ;       .       .'      .( , ~.'Vv\\ 't'lA.t' i'() V\\f \\ 1\\/\\1I ~ C      GUilherme Soefas V111.1. Prefeito •. . Artur Paulo Araijo Zaftel1a Secreti~10 Mun'cfpal de Admfntstraçio e publique-se tu                ' 01~ Ir co 41 Costa Fachta ~ Seer. rio do Governo Municipal 'roco aO 7847/69-0MAE /jbc.'."
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [
+   "paragrafo_numerado_sem_irmao"
+  ],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 2,
+   "cobertura": 0.988,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    }
+   ]
+  }
+ }
+}

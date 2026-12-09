@@ -1,0 +1,53 @@
+{
+ "idSapl": 14832,
+ "rotulo": "Lei municipal nº 2.864, de 09 de dezembro de 1965",
+ "sha256Origem": "83bfc742bc5841c1ce34b577710efb334d3d2cbef8ab056e46ad94b278f9458f",
+ "estruturadoEm": "2026-12-09T06:29:46.684Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROO$,SSO   ••   553/65",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "Po L. to    .A    53/65     106 o PRBB1DEN'lE DA clHARA MUNICIPAL DE POR'lO ALEGRE. Faqo 8sbe1't no 11SO das at1\"1buigoes que me conte. ~ § 3. do art. bl, da Le1 Orgamea, que 0 Pod. Legislatlvo d-tetou- • au promullO a aep1nte Lei:                                  '",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "•• 0 •.AFt1SO 11 da Lei nO 2.134 de 19 denov8lbro de 10960 passa a t. a .ega1ntm recl&9aot ••.Arto 11 •.•S•••. pem1tld.n a d1V1_ _ zonas ate11d14ae - \"por e18Vad.U,       em pr8:l:Los que possuam JDa1s de _ (1) - tlelwadoFt • \"Par&cr~atoUnleo - 'Os eCl1de1oa que po.-,-      mat. de dols -(2). elt!Vadorea, em func1onalllente, .• (1), pe10 1D8D08,d.l , . ttv•• t,.,. parada em tlJdOS 08 Pav1mentoa.- ~    , A'rt.   ao - Ests Ll!i en~•• a emv1~_       data deaua publ,l c&9ao, revogadasaa d1spordg8es em contre:rl0o Gabiliete da Pres14_~la da c8rDaft !tm1c1pa1de P6rto A1s gre, 9 de dezembro de 1965;"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.97,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    }
+   ]
+  }
+ }
+}

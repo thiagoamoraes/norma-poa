@@ -1,0 +1,53 @@
+{
+ "idSapl": 13064,
+ "rotulo": "Lei municipal nº 2.163, de 20 de dezembro de 1960",
+ "sha256Origem": "6d9eee3733600b75c0a3152cebdede4620db3448d12b5fd0d54590eb814892ab",
+ "estruturadoEm": "2026-12-09T06:29:46.872Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Pro1be a cessio, transfer'ncla ou dOS9aO de drea perte~",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "oente aoJard1m Bot4n1co Munioipal \"Saint Hilaire\" ~ , P090 saber que 0 Poder Legislst1vo deo~etoue eu aan- 0101'1o a •• SU1Jlte Le11~ ..",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fiaa pro1b1d,0 a ceasao, tra.nsfer~ncie\"ou doe. 010 •• Cl'tU'lquel\"~ tituio e qualquerque aeja u· dimensao, d.G ttrca tntegraDte 40 .Jar41m Bot~1oo Municipa.l \"sa1t Hilaire\" 0 61tua- 40hO' Passo ,do Sabao, Estrada de V1amao, e oriado pela Lei n9 '16,   de 29 de rioftmbrO       de 1.947.             .'             (-.'            ' Par~grafo~1co - Nao ser~,ta.mb~m,perm1t1daedlf1c~ 980 alsuma dentrQ dae terrae do Jard1m BotAn1co refer1do,    que .aloa~3a.m do e6tr1 to '1nterfese d@ste e para obmpl~mentar {m.BS 9stolaeoee ..   deot1nadae aoconfOrto .   -   ..\"   dos.viaitantes\" \"    ,    ' fl~t. 22 - ~6ta Lei entrar~ em Vizor. na data de sua PB                       1 b11c8?lo. revogadas 8&d1avos190ee eM contrdrio. Prefe1tU%\"a Municipal          de rOrto AlP-ere,       ottJ de   dezeP.l- ~o de 1.~60. Joe' Loureiro an Silva l'refe1to Walter Haetinger Secret4rio Mun1c.de Obrae e V1agao"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 1,
+   "dispositivos": 1,
+   "cobertura": 0.933,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    }
+   ]
+  }
+ }
+}

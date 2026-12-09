@@ -1,0 +1,87 @@
+{
+ "idSapl": 16099,
+ "rotulo": "Lei municipal nº 3.340, de 09 de dezembro de 1969",
+ "sha256Origem": "487a5ad472adb677e65a6278397d5c5a615e5615743c76466bc43068bad12776",
+ "estruturadoEm": "2026-12-09T06:29:45.783Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PREFEITURA MUNIGIPAL DE PÓRTO ALEGRE",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "11 ne 3340 Altera as Leis 2.521/63 e 2,7159/64 e dá outras providencias (elevação do teto das contribuições ao Montepio e complementação do valor das pensões a viúvas de servidores).",
+ "preambulo": "O PREFEITO MUNICIPAL DZ PÔRTO ALEGRE, Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte leis:",
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "São introduzidas as seguintes alterações nas leis nºs 2.521, de 7 de junho de 1963 e 2.759, de 5 de dezem —- bro de 1964:"
+  },
+  {
+   "id": "art-1/inc-I",
+   "pai": "art-1",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "O artigo 4º da Lei nº 2.521, passa a ter a seguinte redação: |",
+   "blocoDeAlteracao": "\"Art. 4º - O funcionário ou aposentado contribuirá para o Montepio, mediante desconto em fo\nlha, com 1/30 (um trinta avos) do vencimento ,\nremuneração ou provento, não superior a dez -\nvêzes o valor do Salário Mínimo vigente em Pôr\nto Alegre, cabendo ao Município contribuição -\nde igual valor\",\nII - É acrescentado ao mesmo artigo, parágrafo único com a segúinte redação:\n\"Parágrafo único - Aplica-se o disposto nesteartigo às pessoas descritas no parágrafo único\ndo artigo 2º, enquanto forem detentoras dos -—\nrespectivos cargos, incidindo a contribuição -\nsêbre a remuneração ou subsídio\",\nIII - O artigo 2º da Lei nº 2,759, alterado pela Lei\nnº 3,313, de 30 de setembro de 1969, passa a\n) ter a seguinte redação:\nl\nA\nÉs\n|\nPREFEITURA MUNICIPAL DE PÓRTO ALEGRE\n2.\n\"Art, 2º = O Município completará as pensões\ndas viúvas de servidores, inscritos em Insti\ntutos de Previdência Social e no Montepio -\ndos Funcionários do Município de Pôrto Alegre,\naté o limite estabelecido no artigo 1º, quan\ndo a Ele inferiores\","
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Ag despesas decorrentes da aplicação - da presente Lei correrão à conta de dotação específica, do Orçamento,"
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Esta Lei entra em vigor em 1º de janei ro de 1970,"
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "Revogam-se as disposições em contrário. Prefeitura Municipal de Pôrto Alegre, Q) de dezembro de 1969, Muito ni Brum Secretário Municipal da Fazenda TT, Registre-se /"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "bloco_sem_fechamento_de_aspas"
+  ],
+  "avisos": [
+   "texto_de_ocr"
+  ],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 5,
+   "cobertura": 0.964,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [],
+   "fronteirasInferidas": [
+    {
+     "tipo": "sem_fechamento_de_aspas",
+     "linhaIni": 21,
+     "linhaFim": 59,
+     "confianca": "baixa"
+    }
+   ]
+  }
+ }
+}

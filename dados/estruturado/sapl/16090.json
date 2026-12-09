@@ -1,0 +1,64 @@
+{
+ "idSapl": 16090,
+ "rotulo": "Lei municipal nº 3.335, de 03 de dezembro de 1969",
+ "sha256Origem": "376fee7fc333724f567607f795ee57648afbe72af0e87b8045f3eca6a97092d8",
+ "estruturadoEm": "2026-12-09T06:29:45.797Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "PROC\"     nQ 565/69",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "P.LoEc    nR        79/69 Conce de aJn:llio        de NCt3100\"000 ~00 a Federagao dos C:(rculos Opera              e rioa do Rio Grande 00 Sul~ o PftEJEI!O    MUlf!CIPAL DB PORTO ALEGRE. J'aC}Osaber \"que a   Ca...ra M1m1a1pal aprovou e en             SaD- 010110   a aegu1r.tte le1.",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "E conoedido um auxflio               a. 1!'ederagao doe Ci}' eulos Operarios do Rio Grande do SuI, no valor de NCr$lOOJXO$X: (Oem mil cruzeiros novos) ~ para ear aplicado na construQB.o                          ,< de. llseo1a CieEletrOn1cs., ds. Univers1dade do Tr:..l.balho de :Por,\" to Alegre\" Art~ 2Q - A despsea decorrente do aux:(110 ooncedi· .. do pelo Art\" 19t correre. a. conta dB. dotaQaoorgamentarla de c6digo geml por objeto 08 0 ~ 4630300 e par programa 08~5v3 0 do Or<}amento para 1970 <>"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": ")2 - Esta Lei entra     em vigor      na data     de. sua. P,H blicagB.o., Artc 42 - Revogam-se as disposigoes ~ em--.,contrar~oo Pre~e1tura Murdcipal 4e PO?to Alegre, 3 de_.aezembro8e 1969. !elmo Thompson norea Pretelto"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 2,
+   "cobertura": 0.971,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art19"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art0"
+    }
+   ]
+  }
+ }
+}

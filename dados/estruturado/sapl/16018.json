@@ -1,0 +1,82 @@
+{
+ "idSapl": 16018,
+ "rotulo": "Lei municipal nº 3.305, de 17 de setembro de 1969",
+ "sha256Origem": "a509408030ef089eedd34a03e23e5319d13b55f23265c59278b040217dfceed3",
+ "estruturadoEm": "2026-12-09T06:29:45.819Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": null,
+  "numero": null,
+  "ano": null,
+  "data": null,
+  "epigrafe": "Dd den0Jdn39no a uD 10-",
+  "proveniencia": {
+   "promulgadoPor": null,
+   "motivoProvavel": "indeterminado"
+  }
+ },
+ "ementa": "sradoOro p,Thl1oo. o PJ.iE:li' ;~!rO IlImIOIPAIa' DB PORTO       ALEGBE. A                .                  . 1\"890 saber que a Oomm-Q f.bnloipal               apaovou, e finA 0O,D oiono a e\"l'7U1il'fiG Leil",
+ "preambulo": null,
+ "fecho": null,
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "~ 4ada a denommsgSo de .t]?ra96 Dr. ma,... SQl1UIfOJt\" ao l~ouro     ptb1100 ccmheo1do por ~\"8.9a 2019. oallzado M V11a El1GabGth. __      as ltuas Ll.do da .Oempos-o Pon~!U CalcSaeree. ' ~afo        'Onioo - As p1aoae oo.nteriio. nba1:o do n,2 mGs o~ eeau.:Lntes t11SertlS. ttt~d1oo humanltdrio e politicd'."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "A denom1nB98d 4eda no ar~o                   anterior os ••• tende-ae as R1la8 18 G 19. ad3aoenteo a 11l\"aga."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "D - Bate Lei 811tra emvigor nn dnta dB                       sua. ptlbl1oaoao."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": ":RGV06~e           as tJ1spos190es em oontrtb-10. Prefo1tura. rbn1o~pa1 a.pOrto AJ.GBre, If de setembro de 1969.                                               J P1W1o Oliveira             A1mo14a SeoretUi.o 1''bn101pal de Obras e V1aVlo"
+  }
+ ],
+ "verificacao": {
+  "situacao": "revisar",
+  "motivos": [
+   "cabecalho_nao_reconhecido",
+   "sem_fecho",
+   "rotulo_nao_confere_com_a_origem"
+  ],
+  "avisos": [],
+  "metricas": {
+   "artigos": 4,
+   "dispositivos": 4,
+   "cobertura": 0.938,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": [
+    {
+     "rotulo": "Art. 1º",
+     "naOrigem": "Art11"
+    },
+    {
+     "rotulo": "Art. 2º",
+     "naOrigem": "Art21"
+    },
+    {
+     "rotulo": "Art. 4º",
+     "naOrigem": "Art48"
+    }
+   ]
+  }
+ }
+}
