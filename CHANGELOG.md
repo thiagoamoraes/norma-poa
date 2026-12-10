@@ -1769,3 +1769,10 @@ Diagnóstico: em 01/12 os 4 gatilhos da sessão dispararam na hora, mas o classi
 - **Workflow (`coleta-diaria.yml`):** agendas nativas 22:05 (`5 1 * * *`) e 03:40 (`40 6 * * *`) de Brasília, além da antiga 04:17 UTC; o job `guarda` calcula `RECENTES_90MIN` e passa `parar`/`etapas` (a 2ª execução nativa roda só `textos`).
 - **Guarda (`guarda-horario.sh`):** janelas 01:00–03:00 UTC (completa, até 06:30) e 06:30–07:00 UTC (só textos, até 09:20); pula se houve disparo nos últimos 90 min. `teste_guarda_horario.sh` 8→15 asserções (as novas falham no código anterior).
 - **Permissão:** regra para o mantenedor adicionar (ROTEIRO 10-C). Sem ela os gatilhos da sessão seguem bloqueados; a agenda nativa cobre.
+
+## Rodada 65 — gatilhos só para o DOPA (10/12/2026)
+Decisão do mantenedor (10/12/2026): os gatilhos agendados da sessão passam a servir **só ao Diário Oficial (DOPA)**; a coleta do SAPL fica na agenda nativa do GitHub (22:05 e 03:40 de Brasília, com a guarda de horário).
+- **`ingestao/disparar-coleta.sh`:** modo novo `dopa` (aditivo): janela 14:00–16:00 de Brasília (depois da assinatura das edições, ~13:30), só `etapas=dopa`, 20 min; não dispara com execução em andamento nem com disparo há menos de 1 h.
+- **Gatilhos:** apagados os 4 do SAPL (22:02, 01:32, 03:36, 04:32); criado 1: "Leitura diária do DOPA", dias úteis, 14:17 de Brasília, preso a esta sessão. Ele roda a cópia do scratchpad (`disparar.sh`) **sem rebuscar `origin/main`**, porque o modo `dopa` ainda está só no ramo de trabalho; ao ir para a `main`, o comportamento é o mesmo.
+- **Teste:** `teste_disparar_coleta.sh` 25→31 (os de disparo e de parâmetros do modo `dopa` falham no código anterior, que responde "modo inválido"). `teste_parar_em.sh` inalterado.
+- **Cobertura do DOPA medida:** 69 edições, 10/11 a 09/12/2026, sem buraco em dia útil (20/11 é feriado); antes de 10/11 não foi lido (a API lista só 5 dias).

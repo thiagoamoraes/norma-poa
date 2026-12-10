@@ -11,6 +11,8 @@
 #   execucao2  03:36  só textos, até 06:20
 #   reserva1   01:32  só age se a execucao1 não aconteceu: coleta completa até 03:30
 #   reserva2   04:32  só age se a execucao2 não aconteceu: só textos até 06:20
+#   dopa       14:30  (decisão de 10/12/2026) só a etapa "dopa" (leitura dos cadernos do Diário Oficial,
+#                     ~1 min, servidor da Procempa); janela 14:00–16:00, depois da assinatura das edições (~13:30)
 # Nunca dispara fora da janela do modo, nem se já há execução em andamento ou na fila.
 #
 # Variáveis (só para teste): AGORA_EPOCH · GH (comando gh) · ESPERA (segundos antes de conferir; padrão 10)
@@ -29,7 +31,8 @@ case "$modo" in
   execucao2) ini=360; fim=510; etapas="textos"; minutos=200; parar="09:20" ;;  # 03:00–05:30 BRT
   reserva1)  ini=240; fim=360; etapas="";       minutos=130; parar="06:30" ;;  # 01:00–03:00 BRT
   reserva2)  ini=420; fim=510; etapas="textos"; minutos=120; parar="09:20" ;;  # 04:00–05:30 BRT
-  *) echo "modo inválido: '${modo}' (use execucao1, execucao2, reserva1 ou reserva2)"; exit 2 ;;
+  dopa)      ini=1020; fim=1140; etapas="dopa"; minutos=20; parar="21:00" ;;  # 14:00–16:00 BRT (decisão de 10/12/2026)
+  *) echo "modo inválido: '${modo}' (use execucao1, execucao2, reserva1, reserva2 ou dopa)"; exit 2 ;;
 esac
 
 lista=$($GH api "repos/$REPO/actions/workflows/$WF/runs?per_page=30" --jq '.workflow_runs[] | [.event,.status,.created_at] | @tsv') \
@@ -65,6 +68,9 @@ case "$modo" in
   reserva2)
     [ "$ativas" -gt 0 ] && nao "há execução em andamento ou na fila"
     [ "$desde_06" -gt 0 ] && nao "a segunda execução (03:36) aconteceu; a reserva não é necessária" ;;
+  dopa)
+    [ "$ativas" -gt 0 ] && nao "há execução em andamento ou na fila"
+    [ "$min_desde_ultima" -lt 60 ] && nao "já houve disparo há menos de 1 hora" ;;
 esac
 
 args=(-f ref=main -f "inputs[parar_em_utc]=$parar" -f "inputs[minutos]=$minutos")
