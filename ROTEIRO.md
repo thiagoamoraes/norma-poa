@@ -76,6 +76,25 @@ de `npm ci`.)
 
 ## 1. Afinar o leitor pelo relatório de estruturação  ← comece aqui
 
+### Passagem de sessão — estado em 10/12/2026 (leia ANTES da de 21/11)
+
+**Estado:** acervo EM DIA (5 critérios verdes em `dados/SITUACAO.md`); 6.402 aceitas / 1.948 a revisar; recentes 93% aceitas, antigas 57,4% (2.205 / 1.634). As noites 04→10/12 rodaram completas; com a fila zerada, a execução 1 termina em ~9 min e a 2 em ~1 min.
+
+**O que a sessão fez:** plano e execução da **amostragem das normas antigas** (decisão 71): 214 normas (144 a revisar + 70 aceitas), semente 20261210, 8 agentes de leitura. Arquivos: `PLANO-AMOSTRAGEM-ANTIGAS.md` (desenho, protocolo, prompt dos agentes) e `PLANO-AMOSTRAGEM-ANTIGAS-RESULTADO.md` (resultado **preliminar**, famílias de causa, o que foi reconferido). Os `resultado.jsonl` dos agentes ficaram só no scratchpad da sessão (efêmero): o que importa está no RESULTADO.
+
+**Pendências, em ordem (o mantenedor pediu: primeiro registrar e acertar os gatilhos do DOPA; depois o passo 1):**
+1. **Reconferência pessoal dos achados** (plano §6): 30 "leitura errada do motor", 17 "erro silencioso: sim" e 20% do restante com semente. Já reconferidos: timbre sem data abrindo o fecho (8 aceitas, 351 reprovadas), id 28507, contagens de OCR (ver CLAUDE.md, "Descobertas da amostragem").
+2. **Causa da perda de palavras nos HTML do SIREL:** precisa dos HTMLs brutos de uns 6 ids (Release `textos-brutos`, ou o mantenedor traz).
+3. **Perguntas ao mantenedor, por volume (regra 11):** fecho estrito para o timbre sem data · "- cr" na decisão 28 · OCR de "º"/romanos e "$" no lugar de "§" (frente à decisão 32) · LC 420 e LC 284 na decisão 57(2) · LC 7 (texto está num `.doc`) · as três decisões antigas ainda sem resposta (cópia "- cr"; fallback ao HTML do SIREL quando o PDF de anexo dá 404, 11 normas; artigos com sufixo "19-A" seguindo o rótulo escrito no histórico).
+4. Depois, **uma rodada de código por família**, cada uma com teste de texto real que falha no código antigo, bateria antes/depois e CHANGELOG. As decisões 61, 66, 67, 63, 64, 59, 68, 58 e 60 seguem na fila de implementação.
+
+**DOPA — cobertura medida em 10/12/2026 (`dados/dopa/edicoes.jsonl`):** 69 edições lidas, de 10/11 a 09/12/2026 (21 datas), sem buraco em dia útil exceto 20/11 (feriado). A API só lista 5 dias; **o que veio antes de 10/11 não foi lido** (backfill por `idEdicao` seria possível, mas é decisão do mantenedor). Resíduos que o DOPA mostra e o catálogo do SAPL não: **8 atos só no DOPA** (Resoluções 3.035–3.039 e de Mesa 675 e 678, Ordens de Serviço 20 e 21/2026) e **9 links do Executivo sem cabeçalho reconhecido** (edições 7889–7904: possível formato novo, alarme da descoberta). A edição do dia só entra na rodada seguinte (assinatura ~13:30 em Brasília; extras podem ser assinadas à tarde).
+
+**Lições práticas desta sessão:**
+- O gatilho agendado é preso a uma sessão; o `disparar.sh` fica em cópia no scratchpad dela (`<scratchpad>/disparar.sh`, de `origin/main:ingestao/disparar-coleta.sh`) e a regra de permissão para ele precisa estar liberada (lição de 01/12). Hook "unpushed commits" resolve-se com `git push -u origin <ramo>`.
+- Contagem enganosa custa caro: a "2.401 leis ordinárias" estava errada (tipo lido nulo); medir sempre contra o **catálogo** e conferir a soma dos estratos com o relatório.
+- Documento de OUTRO projeto enviado por engano (planilhas e PDF de orçamento) foi descartado por pedido do mantenedor; **nada derivado dele entra neste repositório**.
+
 ### Passagem de sessão — estado em 21/11/2026 (leia primeiro)
 
 **Tudo está na `main` (último commit: rodada 59).** Rodadas 31–59 documentadas no `CHANGELOG.md`; decisões 1–52 no `CLAUDE.md`; planos em `PLANO-*.md` (anexos: `PLANO-ANEXOS-ORDEM.md` consolida F0–F3; revogação: `PLANO-REVOGACAO-PLURAL*.md`; UX: `PLANO-UX-*.md`). Acervo: 1.109 normas estruturadas (750 aceitas, 359 a revisar; recentes ≈ 547 aceitas / 64 em revisão); `VERSAO_ESTRUTURADOR` 30.
