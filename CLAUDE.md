@@ -159,6 +159,8 @@ Valem como regra; mudar só com nova decisão dele. Cada uma tem teste com texto
 
 71. **Amostragem das normas antigas** (10/12/2026; `PLANO-AMOSTRAGEM-ANTIGAS.md`): amostra estratificada de **214 normas** (144 a revisar + 70 aceitas, para medir falso aceite), sorteio com semente fixa, **8 agentes só de leitura**; o que um agente afirma é insumo e a sessão principal reconfere todo achado de "leitura errada do motor", todo "erro silencioso" e 20% do restante. A amostra descobre famílias de causa; **não certifica taxa por estrato** e não muda código. Depois dela, as famílias são tratadas **por volume**, com as leis de peso em plano à parte. (10/12/2026)
 
+72. **DOPA: sem backfill; o objetivo é estar em dia com as normas novas** (10/12/2026): o que é anterior a 10/11/2026 já veio pelo catálogo do SAPL, então **não se baixa o histórico do DOPA** (a sonda mostrou que o download por `idEdicao` alcança edições até 2019, mas não é necessário). O DOPA é o **caminho mais rápido** para saber de norma nova; hoje ele serve só de conferência (`conferencia-dopa.mjs`: o que o DOPA publicou e o catálogo ainda não tem). **Gatilhos agendados da sessão passam a servir só ao DOPA** (1 por dia útil, 14:17 de Brasília, modo `dopa` do `disparar-coleta.sh`); o SAPL fica na agenda nativa. Usar o DOPA como porta de entrada do TEXTO (antes do SAPL) é desenho novo e só entra por plano (regra 12) e decisão dele. (10/12/2026)
+
 ## Descobertas da amostragem das antigas (10/12/2026) — fatos medidos, ainda sem regra nova
 
 Fonte: `PLANO-AMOSTRAGEM-ANTIGAS-RESULTADO.md` (preliminar). **Nada abaixo é decisão do mantenedor**; cada item vira pergunta (regra 11) antes de código. O que um agente afirma é insumo; só consta aqui o que a sessão principal reconferiu.
