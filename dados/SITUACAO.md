@@ -1,6 +1,6 @@
 # Situação do acervo
 
-Gerado em 2026-12-09T07:57:23.558Z por `ingestao/situacao.mjs`. Não editar à mão.
+Gerado em 2026-12-10T01:13:58.974Z por `ingestao/situacao.mjs`. Não editar à mão.
 
 **Estado: EM DIA**
 
@@ -26,18 +26,18 @@ Gerado em 2026-12-09T07:57:23.558Z por `ingestao/situacao.mjs`. Não editar à m
 - Estruturação: 6402 aceita(s), 1948 em revisão (76.7% de aceitação)
 - Histórico: 1194 lei(s) com alteradoras conhecidas; 192 completa(s), 533 incompleta(s), 469 aguardando o texto da lei-base
 - Diário Oficial: 0 ausente(s) do catálogo há mais de 7 dias; 8 ato(s) que só o Diário traz
-- Tamanho de `dados/` + `docs/`: 330 MB
+- Tamanho de `dados/` + `docs/`: 206 MB
 
 ## Últimas execuções da rotina
 
 | Quando (UTC) | Disparo | Duração | Erros | Etapas |
 |---|---|---|---|---|
+| 2026-12-10T01:13:58Z | workflow_dispatch | 9 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-09T07:57:23Z | workflow_dispatch | 79 min | 0 | textos: ok |
 | 2026-12-09T06:30:22Z | workflow_dispatch | 326 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-08T09:19:22Z | workflow_dispatch | 161 min | 0 | textos: ok |
 | 2026-12-08T06:30:03Z | workflow_dispatch | 326 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-07T09:19:04Z | workflow_dispatch | 161 min | 0 | textos: ok |
 | 2026-12-07T06:29:39Z | workflow_dispatch | 325 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
-| 2026-12-06T09:19:13Z | workflow_dispatch | 161 min | 0 | textos: ok |
 
 Relatórios de detalhe: `dados/catalogo/COBERTURA.md` · `dados/estruturado/RELATORIO.md` · `dados/historico/RELATORIO.md` · `dados/dopa/CONFERENCIA.md`.
