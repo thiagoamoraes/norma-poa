@@ -1,6 +1,6 @@
 # Situação do acervo
 
-Gerado em 2026-12-10T01:13:58.974Z por `ingestao/situacao.mjs`. Não editar à mão.
+Gerado em 2026-12-10T06:38:08.186Z por `ingestao/situacao.mjs`. Não editar à mão.
 
 **Estado: EM DIA**
 
@@ -32,12 +32,12 @@ Gerado em 2026-12-10T01:13:58.974Z por `ingestao/situacao.mjs`. Não editar à m
 
 | Quando (UTC) | Disparo | Duração | Erros | Etapas |
 |---|---|---|---|---|
+| 2026-12-10T06:38:08Z | workflow_dispatch | 0 min | 0 | textos: ok |
 | 2026-12-10T01:13:58Z | workflow_dispatch | 9 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-09T07:57:23Z | workflow_dispatch | 79 min | 0 | textos: ok |
 | 2026-12-09T06:30:22Z | workflow_dispatch | 326 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-08T09:19:22Z | workflow_dispatch | 161 min | 0 | textos: ok |
 | 2026-12-08T06:30:03Z | workflow_dispatch | 326 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-07T09:19:04Z | workflow_dispatch | 161 min | 0 | textos: ok |
-| 2026-12-07T06:29:39Z | workflow_dispatch | 325 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 
 Relatórios de detalhe: `dados/catalogo/COBERTURA.md` · `dados/estruturado/RELATORIO.md` · `dados/historico/RELATORIO.md` · `dados/dopa/CONFERENCIA.md`.
