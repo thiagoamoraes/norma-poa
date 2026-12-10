@@ -51,6 +51,14 @@ out=$(run reserva2 "$D 07:32:00" "$C1"); disparou; ok "reserva2 sem a execução
 out=$(run reserva2 "$D 07:32:00" $'workflow_dispatch\tcompleted\t2026-11-26T06:36:30Z\nworkflow_dispatch\tcompleted\t2026-11-26T01:02:30Z\n'); ! disparou; ok "reserva2 com a execução 2 já feita: não dispara" $?
 out=$(run reserva2 "$D 07:32:00" $'workflow_dispatch\tin_progress\t2026-11-26T06:36:30Z\n'); ! disparou; ok "reserva2 com execução em andamento: não dispara" $?
 
+# ── dopa (14:30 BRT = 17:30 UTC): só a etapa dopa, depois da assinatura das edições ──
+out=$(run dopa "$D 17:30:00" "$C1"); disparou; ok "dopa às 14:30 sem nada rodando: dispara" $?
+grep -q 'inputs\[etapas\]=dopa' "$tmp/log" && grep -q 'inputs\[minutos\]=20' "$tmp/log"; ok "dopa pede só a etapa dopa, 20 min" $?
+out=$(run dopa "$D 17:30:00" $'workflow_dispatch\tin_progress\t2026-11-26T17:00:00Z\n'); ! disparou; ok "dopa com execução em andamento: não dispara" $?
+out=$(run dopa "$D 17:30:00" $'workflow_dispatch\tcompleted\t2026-11-26T17:10:00Z\n'); ! disparou; ok "dopa com disparo há menos de 1 h: não dispara" $?
+out=$(run dopa "$D 01:02:00" "$FORA"); ! disparou; ok "dopa às 22:02 BRT (fora da janela do dia): não dispara" $?
+out=$(run dopa "$D 14:00:00" "$FORA"); ! disparou; ok "dopa às 11:00 BRT (antes da assinatura das edições): não dispara" $?
+
 # ── falhas e entradas inválidas ──
 out=$(FAKE_FALHA=1 run execucao1 "$D 01:02:00" "$FORA"); rc=$?; [ "$rc" = 1 ] && ! disparou; ok "se não consegue listar as execuções: erro (código 1) e nada é disparado" $?
 out=$(FAKE_RECUSA=1 run execucao1 "$D 01:02:00" "$FORA"); rc=$?; [ "$rc" = 1 ]; ok "se o GitHub recusa o disparo: erro (código 1), dito com clareza" $?
