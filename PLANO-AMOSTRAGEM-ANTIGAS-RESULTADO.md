@@ -18,6 +18,13 @@ Amostra de 214 normas anteriores a 03/02/2009 (144 a revisar + 70 aceitas), seme
 | 2 | **OCR "inciso |" (id 28507, LC 377/1996, aceita):** o motor emitiu `replace_text` no art. 38 inteiro. | `dados/historico/sapl/25559.json`: o estado de `art-38` desde a LC 377 é ".. \| - Murá-los ou cercá-los…", isto é, o caput foi trocado pelo texto do inciso I; `art-38/inc-I` ficou intacto. **Erro silencioso que chega ao texto vigente.** |
 | 3 | Famílias de rótulo mal lido, no acervo inteiro (não só antigas) | Medido por regex simples: "Art. lº/Iº/\|º" no início de linha: **64, todas a revisar**. "$ 1º"/"( 1º" no lugar de "§": **64 (9 aceitas)**. Ponto/vírgula solto antes de "Art.": **124 (5 aceitas)**. Glifo "®": **72 (41 aceitas)**. A regex de "Art. 19/29/39" ficou ruidosa (artigos 19/29/39 legítimos) e **não vale como medida**. |
 
+**Mais reconferidos (10/12/2026, tarde):**
+
+| # | Achado | Evidência independente |
+|---|---|---|
+| 4 | **Id 30818 (LC 458/2000, aceita): bloco de alteração fechado no 1º "(NR)" com a aspa ainda aberta.** | Texto: o art. 2º traz `“Art. 194 … devem ser; (NR)` seguido de `Parágrafo único. …”`; o art. 5º traz `§ 1º … § 2º … ...” (NR)`. Árvore estruturada: `art-2/par-unico` e `art-5/par-2` existem como dispositivos da PRÓPRIA alteradora (fantasmas); a inclusão do parágrafo único do art. 194 e o § 2º do art. 266 da LC 420 não viram comando. O glifo "®" (º do DOCX) também fica no texto. **Erro silencioso confirmado**, afeta lei-base (LC 420, de peso). |
+| 5 | **Histórico gerado sobre base que o estruturador não aceitou, sem aviso.** Caso 27526 (LC 317/1994): "Art. lº" foi engolido pelo preâmbulo; `art-4` da árvore é o Art. 5º original ("O proprietário que custear…"), e o histórico aplicou a LC 616/2009 (`replace_text` com o texto do Art. 4º novo) sobre ele. | `dados/historico/sapl/27526.json`: `baseConferida=false`, `aConferir` vazio. **Medido no acervo:** 109 históricos com mais de um estado por dispositivo estão sobre base "a revisar" (`baseConferida=false`); **32 deles sem `aConferir`** (ex.: 27526, 26526, 37422, 28799, 38364). Falta verificar se a consulta mostra aviso de base não conferida (decisão 57-3 prevê "a conferir" só para alteradora a revisar). |
+
 ## 3. Famílias de causa (insumo dos agentes; a reconferir antes de qualquer regra)
 
 | Família | Exemplos (ids) | Classe sugerida | Observação |
