@@ -1,15 +1,15 @@
 # Cobertura do catálogo (fonte: SAPL da PGM)
 
-Gerado em 2026-12-14T17:19:05.887Z por `ingestao/relatorio-cobertura.mjs`. Não editar à mão.
+Gerado em 2026-12-15T02:45:27.051Z por `ingestao/relatorio-cobertura.mjs`. Não editar à mão.
 
 ## Integridade da coleta
 
 | Tipo | Registros únicos | Total declarado pela API | Linhas repetidas | Coleta |
 |---|---|---|---|---|
-| Lei Orgânica | 8 | 8 | 0 | concluída |
+| Lei Orgânica | 8 | 8 | 1 | concluída |
 | Emenda à Lei Orgânica | 68 | 68 | 0 | concluída |
 | Lei ordinária | 15169 | 15169 | 3 | concluída |
-| Lei Complementar | 1094 | 1094 | 5 | concluída |
+| Lei Complementar | 1094 | 1094 | 6 | concluída |
 
 Se "registros únicos" ≠ "total declarado" numa coleta concluída, a base mudou durante a coleta: recolher de novo o tipo.
 
