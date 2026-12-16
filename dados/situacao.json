@@ -1,6 +1,6 @@
 {
- "geradoEm": "2026-12-15T17:19:41.135Z",
- "estado": "em_dia",
+ "geradoEm": "2026-12-16T02:43:11.732Z",
+ "estado": "em_carga",
  "alertas": [],
  "proximas": [
   "1948 norma(s) aguardam revisão da leitura automática (motivo mais frequente: `cabecalho_nao_reconhecido`, 1199): ROTEIRO.md, tarefa 1.",
@@ -25,8 +25,8 @@
   },
   {
    "nome": "Últimas 3 execuções sem erro",
-   "ok": true,
-   "detalhe": "0 com erro entre as últimas 3"
+   "ok": false,
+   "detalhe": "1 com erro entre as últimas 3"
   },
   {
    "nome": "Normas do Diário Oficial já presentes no catálogo (publicadas há mais de 7 dias)",
@@ -35,8 +35,8 @@
   }
  ],
  "ritmo": {
-  "baixados7": 371,
-  "mediaDia": 371,
+  "baixados7": 0,
+  "mediaDia": 0,
   "previsaoDias": null
  }
 }
