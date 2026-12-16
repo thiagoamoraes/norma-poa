@@ -1,6 +1,6 @@
 # Situação do acervo
 
-Gerado em 2026-12-16T02:43:11.732Z por `ingestao/situacao.mjs`. Não editar à mão.
+Gerado em 2026-12-16T17:19:47.531Z por `ingestao/situacao.mjs`. Não editar à mão.
 
 **Estado: EM CARGA**
 
@@ -32,12 +32,12 @@ Gerado em 2026-12-16T02:43:11.732Z por `ingestao/situacao.mjs`. Não editar à m
 
 | Quando (UTC) | Disparo | Duração | Erros | Etapas |
 |---|---|---|---|---|
+| 2026-12-16T17:19:47Z | workflow_dispatch | 1 min | 0 | dopa: ok |
 | 2026-12-16T02:43:11Z | schedule | 5 min | 1 | novidades: erro, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-15T17:19:40Z | workflow_dispatch | 1 min | 0 | dopa: ok |
 | 2026-12-15T02:46:01Z | schedule | 8 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-14T17:19:40Z | workflow_dispatch | 0 min | 0 | dopa: ok |
 | 2026-12-11T17:19:41Z | workflow_dispatch | 1 min | 0 | dopa: ok |
 | 2026-12-10T17:20:06Z | workflow_dispatch | 1 min | 0 | dopa: ok |
-| 2026-12-10T06:38:08Z | workflow_dispatch | 0 min | 0 | textos: ok |
 
 Relatórios de detalhe: `dados/catalogo/COBERTURA.md` · `dados/estruturado/RELATORIO.md` · `dados/historico/RELATORIO.md` · `dados/dopa/CONFERENCIA.md`.
