@@ -1,8 +1,8 @@
 # Conferência DOPA × catálogo
 
-Gerado em 2026-12-18T06:32:21.024Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
+Gerado em 2026-12-18T17:18:52.487Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
 
-Edições lidas: 92 · normas no catálogo: 29 · ausentes: 0 · atos que só o DOPA traz: 8
+Edições lidas: 94 · normas no catálogo: 29 · ausentes: 3 · atos que só o DOPA traz: 8
 
 ## Publicadas há mais de 7 dias e ausentes do catálogo
 
@@ -10,7 +10,11 @@ Nenhuma.
 
 ## Publicadas há pouco e ainda não catalogadas
 
-Nenhuma.
+| Norma | Publicada em | Republicação | Link |
+|---|---|---|---|
+| LEI Nº 14.720, DE 16 DE DEZEMBRO DE 2026. | 2026-12-18 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_ce_641115_1.pdf |
+| LEI Nº 14.719, DE 16 DE DEZEMBRO DE 2026. | 2026-12-18 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_ce_641117_1.pdf |
+| LEI Nº 14.721, DE 16 DE DEZEMBRO DE 2026. | 2026-12-18 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_ce_641121_1.pdf |
 
 ## Atos que só o DOPA traz (fora do catálogo do SAPL)
 
@@ -44,3 +48,7 @@ Nenhuma.
 - Edição 7908 (executivo, 14/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6270_ce_640335_1.pdf
 - Edição 7907 (executivo, 11/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6283_ce_640300_1.pdf
 - Edição 7911 (executivo, 17/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6273_ce_640967_1.pdf
+- Edição 7912 (legislativo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_cl_641446_3.pdf
+- Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_ce_641116_1.pdf
+- Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_ce_641258_1.pdf
+- Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_ce_641231_1.pdf
