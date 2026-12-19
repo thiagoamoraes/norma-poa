@@ -1,8 +1,8 @@
 # Conferência DOPA × catálogo
 
-Gerado em 2026-12-18T17:18:52.487Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
+Gerado em 2026-12-19T06:08:27.707Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
 
-Edições lidas: 94 · normas no catálogo: 29 · ausentes: 3 · atos que só o DOPA traz: 8
+Edições lidas: 95 · normas no catálogo: 29 · ausentes: 3 · atos que só o DOPA traz: 8
 
 ## Publicadas há mais de 7 dias e ausentes do catálogo
 
@@ -52,3 +52,6 @@ Nenhuma.
 - Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_ce_641116_1.pdf
 - Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_ce_641258_1.pdf
 - Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_ce_641231_1.pdf
+- Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6292_ce_641536_1.pdf
+- Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6292_ce_641536_2.pdf
+- Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6292_ce_641537_1.pdf
