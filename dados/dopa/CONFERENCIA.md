@@ -1,6 +1,6 @@
 # Conferência DOPA × catálogo
 
-Gerado em 2026-12-19T06:08:27.707Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
+Gerado em 2026-12-20T06:08:30.134Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
 
 Edições lidas: 95 · normas no catálogo: 29 · ausentes: 3 · atos que só o DOPA traz: 8
 
