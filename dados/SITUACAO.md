@@ -1,6 +1,6 @@
 # Situação do acervo
 
-Gerado em 2026-12-21T17:20:31.794Z por `ingestao/situacao.mjs`. Não editar à mão.
+Gerado em 2026-12-22T07:40:05.942Z por `ingestao/situacao.mjs`. Não editar à mão.
 
 **Estado: EM DIA**
 
@@ -22,8 +22,8 @@ Gerado em 2026-12-21T17:20:31.794Z por `ingestao/situacao.mjs`. Não editar à m
 
 ## Números
 
-- Fila de textos: 0 · situações dos arquivos já tratados: ok 8316 · texto_curto 47 · erro_definitivo 20 · ocr_sem_texto 20 · baixado 14 · formato_sem_extracao 9
-- Estruturação: 6415 aceita(s), 1948 em revisão (76.7% de aceitação)
+- Fila de textos: 0 · situações dos arquivos já tratados: ok 8319 · texto_curto 47 · erro_definitivo 20 · ocr_sem_texto 20 · baixado 14 · formato_sem_extracao 9
+- Estruturação: 6418 aceita(s), 1948 em revisão (76.7% de aceitação)
 - Histórico: 1196 lei(s) com alteradoras conhecidas; 193 completa(s), 534 incompleta(s), 469 aguardando o texto da lei-base
 - Diário Oficial: 0 ausente(s) do catálogo há mais de 7 dias; 8 ato(s) que só o Diário traz
 - Tamanho de `dados/` + `docs/`: 207 MB
@@ -32,12 +32,12 @@ Gerado em 2026-12-21T17:20:31.794Z por `ingestao/situacao.mjs`. Não editar à m
 
 | Quando (UTC) | Disparo | Duração | Erros | Etapas |
 |---|---|---|---|---|
+| 2026-12-22T07:40:05Z | schedule | 10 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-21T17:20:31Z | workflow_dispatch | 1 min | 0 | dopa: ok |
 | 2026-12-21T07:14:44Z | schedule | 8 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-20T06:12:27Z | schedule | 8 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-19T06:12:02Z | schedule | 7 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-18T17:19:49Z | workflow_dispatch | 1 min | 0 | dopa: ok |
 | 2026-12-18T06:39:20Z | schedule | 12 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
-| 2026-12-17T17:19:52Z | workflow_dispatch | 0 min | 0 | dopa: ok |
 
 Relatórios de detalhe: `dados/catalogo/COBERTURA.md` · `dados/estruturado/RELATORIO.md` · `dados/historico/RELATORIO.md` · `dados/dopa/CONFERENCIA.md`.
