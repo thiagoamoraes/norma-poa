@@ -1,0 +1,60 @@
+{
+ "idSapl": 52083,
+ "rotulo": "Lei municipal nº 14.715, de 14 de dezembro de 2026",
+ "sha256Origem": "f9e28fc797970c5f0ea3b1f1bf42cf13370f268091b7dea58ab0e9d84da35364",
+ "estruturadoEm": "2026-12-18T06:38:43.800Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "14715",
+  "ano": "2026",
+  "data": "2026-12-14",
+  "epigrafe": "PLE Nº 035/26",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "cabecalhoTexto": "LEI Nº 14.715, DE 14 DE DEZEMBRO DE 2026.",
+ "ementa": "Altera a ementa e revoga o art. 1º da Lei nº 14.430, de 22 de dezembro de 2025.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 14 de dezembro de 2026.\nSebastião Melo,\nPrefeito de Porto Alegre.\nRegistre-se e publique-se.\nJhonny Prado,\nProcurador-Geral do Município.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica alterada a ementa da Lei nº 14.430, de 22 de dezembro de 2025, conforme segue:",
+   "blocoDeAlteracao": "“Altera o art. 72-B, o caput e o § 1º do art. 72-C e revoga o art. 72-A da Lei nº\n6.309, de 28 de dezembro de 1988.” (NR)"
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Fica revogado o art. 1º da Lei nº 14.430, de 22 de dezembro de 2025."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 3,
+   "dispositivos": 3,
+   "cobertura": 0.962,
+   "blocosDeAlteracao": 1,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

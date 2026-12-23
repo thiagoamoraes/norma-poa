@@ -1,14 +1,14 @@
 # Estruturação — relatório
 
-Gerado em 2026-12-15T02:45:39.595Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
+Gerado em 2026-12-23T07:20:36.483Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
 
 Uma norma só é **aceita** quando passa em todas as conferências: cabeçalho igual ao do catálogo (número, data, tipo), artigos numerados sem salto, rótulos iguais aos do texto de origem, nenhum texto fora da árvore, fecho presente. O resto vai para **revisar**, com o motivo.
 
-Textos baixados: 8393 · com texto extraído e estruturados: 8350
+Textos baixados: 8418 · com texto extraído e estruturados: 8375
 
 | Situação | Normas | % |
 |---|---|---|
-| aceita | 6402 | 76.7% |
+| aceita | 6427 | 76.7% |
 | revisar | 1948 | 23.3% |
 
 ## Por época (corte: sanção da LC 611, 03/02/2009)
@@ -17,7 +17,7 @@ Antes do corte a técnica legislativa era outra: falhas de compilação são esp
 
 | Época | Aceitas | A revisar | Taxa de aceitação |
 |---|---|---|---|
-| recente | 4197 | 314 | 93% |
+| recente | 4222 | 314 | 93.1% |
 | antiga | 2205 | 1634 | 57.4% |
 
 ## Revisão humana
@@ -26,7 +26,7 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Situação | Recentes | Antigas | Total |
 |---|---|---|---|
-| aceita motor | 4197 | 2205 | 6402 |
+| aceita motor | 4222 | 2205 | 6427 |
 | aceita humano | 0 | 0 | 0 |
 | corrigida | 0 | 0 | 0 |
 | defeito de fonte | 0 | 0 | 0 |
@@ -64,7 +64,7 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Motivo | Normas | % do total |
 |---|---|---|
-| `cabecalho_nao_reconhecido` | 1199 | 14.4% |
+| `cabecalho_nao_reconhecido` | 1199 | 14.3% |
 | `rotulo_nao_confere_com_a_origem` | 1011 | 12.1% |
 | `sem_fecho` | 720 | 8.6% |
 | `fecho_com_texto_demais` | 410 | 4.9% |
@@ -181,11 +181,11 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 
 | Aviso | Normas | % do total |
 |---|---|---|
-| `tem_anexo` | 998 | 12% |
-| `cabecalho_fora_do_padrao` | 841 | 10.1% |
-| `anexo_preservado_nao_interpretado` | 557 | 6.7% |
+| `tem_anexo` | 1009 | 12% |
+| `cabecalho_fora_do_padrao` | 841 | 10% |
+| `anexo_preservado_nao_interpretado` | 558 | 6.7% |
 | `texto_de_ocr` | 476 | 5.7% |
-| `anexo_grafico_nao_lido` | 440 | 5.3% |
+| `anexo_grafico_nao_lido` | 450 | 5.4% |
 | `revogacao_nao_interpretada` | 73 | 0.9% |
 | `dispositivo_muito_longo` | 66 | 0.8% |
 | `paragrafo_numerado_sem_irmao` | 42 | 0.5% |

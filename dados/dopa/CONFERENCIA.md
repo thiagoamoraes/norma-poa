@@ -1,8 +1,8 @@
 # Conferência DOPA × catálogo
 
-Gerado em 2026-12-15T02:42:26.742Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
+Gerado em 2026-12-23T07:09:13.778Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
 
-Edições lidas: 82 · normas no catálogo: 21 · ausentes: 4 · atos que só o DOPA traz: 8
+Edições lidas: 104 · normas no catálogo: 41 · ausentes: 0 · atos que só o DOPA traz: 8
 
 ## Publicadas há mais de 7 dias e ausentes do catálogo
 
@@ -10,12 +10,7 @@ Nenhuma.
 
 ## Publicadas há pouco e ainda não catalogadas
 
-| Norma | Publicada em | Republicação | Link |
-|---|---|---|---|
-| LEI Nº 14.707, DE 11 DE DEZEMBRO DE 2026 | 2026-12-14 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6270_ce_640312_1.pdf |
-| LEI Nº 14.709, DE 11 DE DEZEMBRO DE 2026 | 2026-12-14 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6270_ce_640322_1.pdf |
-| LEI Nº 14.713, DE 11 DE DEZEMBRO DE 2026 | 2026-12-14 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6270_ce_640332_1.pdf |
-| LEI COMPLEMENTAR Nº 1.084, DE 14 DE DEZEMBRO DE 2026 | 2026-12-14 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6270_ce_640508_1.pdf |
+Nenhuma.
 
 ## Atos que só o DOPA traz (fora do catálogo do SAPL)
 
@@ -48,3 +43,13 @@ Nenhuma.
 - Edição 7908 (executivo, 14/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6270_ce_640330_1.pdf
 - Edição 7908 (executivo, 14/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6270_ce_640335_1.pdf
 - Edição 7907 (executivo, 11/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6283_ce_640300_1.pdf
+- Edição 7911 (executivo, 17/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6273_ce_640967_1.pdf
+- Edição 7912 (legislativo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_cl_641446_3.pdf
+- Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_ce_641116_1.pdf
+- Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_ce_641258_1.pdf
+- Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6274_ce_641231_1.pdf
+- Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6292_ce_641536_1.pdf
+- Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6292_ce_641536_2.pdf
+- Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6292_ce_641537_1.pdf
+- Edição 7913 (executivo, 21/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6277_ce_641702_2.pdf
+- Edição 7914 (executivo, 22/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6278_ce_641674_1.pdf

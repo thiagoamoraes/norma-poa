@@ -1,0 +1,143 @@
+{
+ "geradoEm": "2026-12-18T06:39:02.567Z",
+ "idSapl": 50788,
+ "rotulo": "Lei municipal nº 14.430, de 22 de dezembro de 2025",
+ "baseConferida": true,
+ "versoes": [
+  {
+   "indice": 0,
+   "id": "l 14430/2025@2025-12-22",
+   "data": "2025-12-22",
+   "fonte": null
+  },
+  {
+   "indice": 1,
+   "id": "l 14430/2025@2026-12-14",
+   "data": "2026-12-14",
+   "fonte": {
+    "idSapl": 52083,
+    "rotulo": "Lei municipal nº 14.715, de 14 de dezembro de 2026"
+   },
+   "comandosAplicados": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Ficam prorrogados até 31 de dezembro de 2026 os efeitos das gratificações referidas nos arts. 72-B e 72-C da Lei nº 6.309, de 28 de dezembro de 1988.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 1,
+     "texto": "(Revogado)",
+     "situacao": "revogado",
+     "origem": {
+      "operacao": "revoke_node",
+      "lei": "Lei nº 14.715/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica alterado o art. 72-B da Lei nº 6.309, de 1988, conforme segue: “Art. 72-B. Aos servidores lotados e em exercício no Departamento Municipal de Habitação (Demhab), em atividades precípuas às atribuições do Departamento, será devida gratificação relativa à produtividade e enquanto mantiverem as condições e os critérios a serem estabelecidos por decreto, equivalente, no seu valor máximo, a 60% (sessenta por cento) do vencimento base do cargo na referência “A”.” (NR)",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica alterado o caput e o § 1º do art. 72-C da Lei nº 6.309, de 1988, conforme segue: “Art. 72-C. O valor das gratificações referidas no art. 72-B desta Lei corresponderá ao percentual de alcance de metas de resultado, cujos critérios de aferição serão estabelecidos por decreto.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-3/par-1",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "§ 1º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "As gratificações referidas no caput deste artigo serão incorporadas aos proventos de aposentadoria dos servidores em atividade no Demhab, nos termos do art. 40, caput e § 1º, da Lei Complementar nº 478, de 2002, e alterações posteriores. .......................................................................................................................” (NR)",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Esta Lei entra em vigor na data de sua publicação.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "estados": [
+    {
+     "desde": 0,
+     "texto": "Fica revogado o art. 72-A da Lei nº 6.309, de 28 de dezembro de 1988.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "promulgacao_original"
+     }
+    }
+   ]
+  }
+ ],
+ "naoAplicadas": [
+  {
+   "alteradora": {
+    "idSapl": 52083,
+    "rotulo": "Lei municipal nº 14.715, de 14 de dezembro de 2026"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
+  }
+ ],
+ "aConferir": []
+}

@@ -1,0 +1,59 @@
+{
+ "idSapl": 52099,
+ "rotulo": "Lei municipal nº 14.729, de 18 de dezembro de 2026",
+ "sha256Origem": "1c97c2dfb7b030e2ad6a07899e4f6f640c8a8a2b2b1efc01c7f7c78438cb36b8",
+ "estruturadoEm": "2026-12-23T07:20:36.447Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "14729",
+  "ano": "2026",
+  "data": "2026-12-18",
+  "epigrafe": "PLL Nº 320/26",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "cabecalhoTexto": "LEI Nº 14.729, DE 18 DE DEZEMBRO DE 2026.",
+ "ementa": "Denomina Terminal Elio Brum Marques dos Santos o equipamento público localizado na Rua Cruzeiro do Sul, nº 403, no Bairro Tereza.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 18 de dezembro de 2026.\nSebastião Melo,\nPrefeito de Porto Alegre.\nRegistre-se e publique-se.\nJhonny Prado,\nProcurador-Geral do Município.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica denominado Terminal Elio Brum Marques dos Santos o equipamento público localizado na Rua Cruzeiro do Sul, nº 403, no Bairro Santa Tereza, com base na Lei Complementar nº 320, de 2 de maio de 1994."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "As placas denominativas conterão, abaixo do nome do equipamento público, os seguintes dizeres: Uso consagrado por moradores locais."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 2,
+   "dispositivos": 3,
+   "cobertura": 0.957,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

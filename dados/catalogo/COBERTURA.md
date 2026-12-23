@@ -1,6 +1,6 @@
 # Cobertura do catálogo (fonte: SAPL da PGM)
 
-Gerado em 2026-12-15T02:45:27.051Z por `ingestao/relatorio-cobertura.mjs`. Não editar à mão.
+Gerado em 2026-12-23T07:20:15.916Z por `ingestao/relatorio-cobertura.mjs`. Não editar à mão.
 
 ## Integridade da coleta
 
@@ -8,8 +8,8 @@ Gerado em 2026-12-15T02:45:27.051Z por `ingestao/relatorio-cobertura.mjs`. Não 
 |---|---|---|---|---|
 | Lei Orgânica | 8 | 8 | 1 | concluída |
 | Emenda à Lei Orgânica | 68 | 68 | 0 | concluída |
-| Lei ordinária | 15169 | 15169 | 3 | concluída |
-| Lei Complementar | 1094 | 1094 | 6 | concluída |
+| Lei ordinária | 15193 | 15193 | 6 | concluída |
+| Lei Complementar | 1095 | 1095 | 8 | concluída |
 
 Se "registros únicos" ≠ "total declarado" numa coleta concluída, a base mudou durante a coleta: recolher de novo o tipo.
 
@@ -75,14 +75,14 @@ Lacunas de numeração (por série):
 | 1990 | 1882 | 311 | 167 | 1404 | 75% |
 | 2000 | 2301 | 269 | 1995 | 37 | 2% |
 | 2010 | 1855 | 1625 | 211 | 19 | 1% |
-| 2020 | 2040 | 2023 | 5 | 12 | 1% |
-| **Total** | **15169** | **4981** | **2441** | **7747** | **51%** |
+| 2020 | 2064 | 2047 | 5 | 12 | 1% |
+| **Total** | **15193** | **5005** | **2441** | **7747** | **51%** |
 
-Formatos dos arquivos: pdf 3901 · html 2434 · docx 815 · ppt 246 · jpg 11 · doc 7 · htm 6 · odt 2
+Formatos dos arquivos: pdf 3925 · html 2434 · docx 815 · ppt 246 · jpg 11 · doc 7 · htm 6 · odt 2
 
 Lacunas de numeração (por série):
 
-- **Lei municipal** — 14795 registros, nº 1–14706; faltam 114: 6281, 6308, 6318, 6321, 6324–6325, 6327–6329, 6331–6332, 6387, 6632, 6793, 6800, 6861, 6940, 7199, 7201, 7332, 7364, 7384, 7715, 7747, 7912, 7921, 7936, 8103, 8405, 8450, 8588, 8631, 8693, 8715, 8909, 8919–8920, 8923, 8928–8929, 9047, 9058, 9190, 9216, 9218–9220, 9223, 9342, 9414, 9522–9551, 9633, 9662, 9679, 9769, 9793, 11010, 11191, 11790, 11954, 12225, 12326, 12328, 12396, 12600, 12631, 12689, 12826, 12889, 12958–12959, 13000, 13005–13006, 13038, 13097, 13206, 13262, 13390, 13408, 13727, 13928–13929, 14187, 14443; 194 número(s) repetido(s); não numéricos: 13.097, 12.959, 12.958, 12.246, 12.225, 3180A, 540B, 540A, 362A
+- **Lei municipal** — 14819 registros, nº 1–14730; faltam 114: 6281, 6308, 6318, 6321, 6324–6325, 6327–6329, 6331–6332, 6387, 6632, 6793, 6800, 6861, 6940, 7199, 7201, 7332, 7364, 7384, 7715, 7747, 7912, 7921, 7936, 8103, 8405, 8450, 8588, 8631, 8693, 8715, 8909, 8919–8920, 8923, 8928–8929, 9047, 9058, 9190, 9216, 9218–9220, 9223, 9342, 9414, 9522–9551, 9633, 9662, 9679, 9769, 9793, 11010, 11191, 11790, 11954, 12225, 12326, 12328, 12396, 12600, 12631, 12689, 12826, 12889, 12958–12959, 13000, 13005–13006, 13038, 13097, 13206, 13262, 13390, 13408, 13727, 13928–13929, 14187, 14443; 194 número(s) repetido(s); não numéricos: 13.097, 12.959, 12.958, 12.246, 12.225, 3180A, 540B, 540A, 362A
 - **Lei municipal-GP** — 1 registros, nº null–null; faltam 0; não numéricos: 12.811
 - **Lei municipal-Intendência** — 373 registros, nº 1–273; faltam 0; 94 número(s) repetido(s); não numéricos: 8.715, 8.693, 8.631, 8.588, 8.450, 8.405
 
@@ -96,14 +96,14 @@ Lacunas de numeração (por série):
 | 1990 | 238 | 159 | 33 | 46 | 19% |
 | 2000 | 189 | 167 | 22 | 0 | 0% |
 | 2010 | 235 | 226 | 4 | 5 | 2% |
-| 2020 | 211 | 206 | 0 | 5 | 2% |
-| **Total** | **1094** | **842** | **88** | **164** | **15%** |
+| 2020 | 212 | 207 | 0 | 5 | 2% |
+| **Total** | **1095** | **843** | **88** | **164** | **15%** |
 
-Formatos dos arquivos: pdf 558 · docx 274 · html 88 · ppt 3 · odt 2 · doc 2 · jpg 2
+Formatos dos arquivos: pdf 559 · docx 274 · html 88 · ppt 3 · odt 2 · doc 2 · jpg 2
 
 Lacunas de numeração (por série):
 
-- **Lei Complementar municipal** — 1091 registros, nº 1–1083; faltam 10: 310, 406, 488, 520, 526, 531, 538, 844, 863, 949; 17 número(s) repetido(s); não numéricos: 133b
+- **Lei Complementar municipal** — 1092 registros, nº 1–1084; faltam 10: 310, 406, 488, 520, 526, 531, 538, 844, 863, 949; 17 número(s) repetido(s); não numéricos: 133b
 - **Lei Complementar municipal-Intendência** — 3 registros, nº 473–475; faltam 0
 
 ## Normas sem texto no SAPL
