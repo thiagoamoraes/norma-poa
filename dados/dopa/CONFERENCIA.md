@@ -1,8 +1,8 @@
 # Conferência DOPA × catálogo
 
-Gerado em 2026-12-23T07:09:13.778Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
+Gerado em 2026-12-23T17:19:19.999Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
 
-Edições lidas: 104 · normas no catálogo: 41 · ausentes: 0 · atos que só o DOPA traz: 8
+Edições lidas: 106 · normas no catálogo: 41 · ausentes: 3 · atos que só o DOPA traz: 8
 
 ## Publicadas há mais de 7 dias e ausentes do catálogo
 
@@ -10,7 +10,11 @@ Nenhuma.
 
 ## Publicadas há pouco e ainda não catalogadas
 
-Nenhuma.
+| Norma | Publicada em | Republicação | Link |
+|---|---|---|---|
+| LEI Nº 14.731, DE 21 DE DEZEMBRO DE 2026. | 2026-12-23 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6279_ce_641788_1.pdf |
+| LEI Nº 14.733, DE 22 DE DEZEMBRO DE 2026. | 2026-12-23 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6279_ce_641987_1.pdf |
+| LEI Nº 14.732, DE 22 DE DEZEMBRO DE 2026. | 2026-12-23 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6279_ce_641990_1.pdf |
 
 ## Atos que só o DOPA traz (fora do catálogo do SAPL)
 
