@@ -1,0 +1,108 @@
+{
+ "idSapl": 52100,
+ "rotulo": "Lei municipal nº 14.730, de 18 de dezembro de 2026",
+ "sha256Origem": "5cc37f3d5b0b7f3f662d2560a5a68d4dc34ab4891475969ff10822035d3d0146",
+ "estruturadoEm": "2026-12-23T07:20:36.429Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "14730",
+  "ano": "2026",
+  "data": "2026-12-18",
+  "epigrafe": "PLL Nº 337/25",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "cabecalhoTexto": "LEI Nº 14.730, DE 18 DE DEZEMBRO DE 2026.",
+ "ementa": "Cria o Concurso de Redação Doe Órgãos, Salve Vidas, a ser realizado anualmente nas escolas da Rede Municipal de Ensino, tendo como público-alvo os alunos e as alunas dos anos finais do ensino fundamental.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 18 de dezembro de 2026.\nSebastião Melo,\nPrefeito de Porto Alegre.\nRegistre-se e publique-se.\nJhonny Prado,\nProcurador-Geral do Município.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica criado o Concurso de Redação Doe Órgãos, Salve Vidas, a ser realizado anualmente nas escolas da Rede Municipal de Ensino, tendo como público-alvo os alunos e as alunas dos anos finais do ensino fundamental."
+  },
+  {
+   "id": "art-1/par-unico",
+   "pai": "art-1",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "A participação dos estudantes no Concurso será voluntária e não terá impacto na avaliação escolar do aluno."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Concurso de Redação Doe Órgãos, Salve Vidas tem por objetivos:"
+  },
+  {
+   "id": "art-2/inc-I",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "despertar a atenção dos estudantes para a importância da doação de órgãos;"
+  },
+  {
+   "id": "art-2/inc-II",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "fomentar uma cultura pró-doação de órgãos; e"
+  },
+  {
+   "id": "art-2/inc-III",
+   "pai": "art-2",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "promover o debate sobre o tema nos ambientes familiar e escolar."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Os estudantes que obtiverem o primeiro, o segundo e o terceiro lugar no Concurso criado por esta Lei receberão diplomas indicando a respectiva classificação."
+  },
+  {
+   "id": "art-3/par-unico",
+   "pai": "art-3",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "O estudante que for o primeiro colocado receberá um troféu confeccionado com material reciclável."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "As redações dos estudantes participantes serão avaliadas por uma comissão julgadora indicada pela Secretaria Municipal de Educação."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 5,
+   "dispositivos": 10,
+   "cobertura": 0.951,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

@@ -1,14 +1,14 @@
 # Estruturação — relatório
 
-Gerado em 2026-12-22T17:19:05.077Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
+Gerado em 2026-12-23T07:20:36.483Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
 
 Uma norma só é **aceita** quando passa em todas as conferências: cabeçalho igual ao do catálogo (número, data, tipo), artigos numerados sem salto, rótulos iguais aos do texto de origem, nenhum texto fora da árvore, fecho presente. O resto vai para **revisar**, com o motivo.
 
-Textos baixados: 8409 · com texto extraído e estruturados: 8366
+Textos baixados: 8418 · com texto extraído e estruturados: 8375
 
 | Situação | Normas | % |
 |---|---|---|
-| aceita | 6418 | 76.7% |
+| aceita | 6427 | 76.7% |
 | revisar | 1948 | 23.3% |
 
 ## Por época (corte: sanção da LC 611, 03/02/2009)
@@ -17,7 +17,7 @@ Antes do corte a técnica legislativa era outra: falhas de compilação são esp
 
 | Época | Aceitas | A revisar | Taxa de aceitação |
 |---|---|---|---|
-| recente | 4213 | 314 | 93.1% |
+| recente | 4222 | 314 | 93.1% |
 | antiga | 2205 | 1634 | 57.4% |
 
 ## Revisão humana
@@ -26,7 +26,7 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Situação | Recentes | Antigas | Total |
 |---|---|---|---|
-| aceita motor | 4213 | 2205 | 6418 |
+| aceita motor | 4222 | 2205 | 6427 |
 | aceita humano | 0 | 0 | 0 |
 | corrigida | 0 | 0 | 0 |
 | defeito de fonte | 0 | 0 | 0 |
@@ -181,11 +181,11 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 
 | Aviso | Normas | % do total |
 |---|---|---|
-| `tem_anexo` | 1007 | 12% |
-| `cabecalho_fora_do_padrao` | 841 | 10.1% |
+| `tem_anexo` | 1009 | 12% |
+| `cabecalho_fora_do_padrao` | 841 | 10% |
 | `anexo_preservado_nao_interpretado` | 558 | 6.7% |
 | `texto_de_ocr` | 476 | 5.7% |
-| `anexo_grafico_nao_lido` | 448 | 5.4% |
+| `anexo_grafico_nao_lido` | 450 | 5.4% |
 | `revogacao_nao_interpretada` | 73 | 0.9% |
 | `dispositivo_muito_longo` | 66 | 0.8% |
 | `paragrafo_numerado_sem_irmao` | 42 | 0.5% |

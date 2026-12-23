@@ -1,8 +1,8 @@
 # Conferência DOPA × catálogo
 
-Gerado em 2026-12-22T17:18:53.408Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
+Gerado em 2026-12-23T07:09:13.778Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
 
-Edições lidas: 102 · normas no catálogo: 32 · ausentes: 9 · atos que só o DOPA traz: 8
+Edições lidas: 104 · normas no catálogo: 41 · ausentes: 0 · atos que só o DOPA traz: 8
 
 ## Publicadas há mais de 7 dias e ausentes do catálogo
 
@@ -10,17 +10,7 @@ Nenhuma.
 
 ## Publicadas há pouco e ainda não catalogadas
 
-| Norma | Publicada em | Republicação | Link |
-|---|---|---|---|
-| LEI Nº 14.726, DE 18 DE DEZEMBRO DE 2026 | 2026-12-21 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6277_ce_641412_1.pdf |
-| LEI Nº 14.725, DE 18 DE DEZEMBRO DE 2026. | 2026-12-21 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6277_ce_641416_1.pdf |
-| LEI Nº 14.728, DE 18 DE DEZEMBRO DE 2026. | 2026-12-21 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6277_ce_641418_1.pdf |
-| LEI Nº 14.723, DE 18 DE DEZEMBRO DE 2026. | 2026-12-21 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6277_ce_641437_1.pdf |
-| LEI Nº 14.729, DE 18 DE DEZEMBRO DE 2026. | 2026-12-21 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6277_ce_641439_1.pdf |
-| LEI Nº 14.724, DE 18 DE DEZEMBRO DE 2026. | 2026-12-21 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6277_ce_641442_1.pdf |
-| LEI Nº 14.722, DE 18 DE DEZEMBRO DE 2026. | 2026-12-21 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6277_ce_641450_1.pdf |
-| LEI Nº 14.727, DE 18 DE DEZEMBRO DE 2026. | 2026-12-21 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6277_ce_641458_1.pdf |
-| LEI Nº 14.730, DE 18 DE DEZEMBRO DE 2026. | 2026-12-21 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6277_ce_641461_1.pdf |
+Nenhuma.
 
 ## Atos que só o DOPA traz (fora do catálogo do SAPL)
 
