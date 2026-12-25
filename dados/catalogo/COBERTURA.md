@@ -1,6 +1,6 @@
 # Cobertura do catálogo (fonte: SAPL da PGM)
 
-Gerado em 2026-12-24T17:18:54.768Z por `ingestao/relatorio-cobertura.mjs`. Não editar à mão.
+Gerado em 2026-12-25T07:43:22.947Z por `ingestao/relatorio-cobertura.mjs`. Não editar à mão.
 
 ## Integridade da coleta
 
