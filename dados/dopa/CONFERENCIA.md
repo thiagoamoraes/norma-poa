@@ -1,8 +1,8 @@
 # Conferência DOPA × catálogo
 
-Gerado em 2026-12-28T08:01:14.651Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
+Gerado em 2026-12-28T17:21:05.530Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
 
-Edições lidas: 107 · normas no catálogo: 41 · ausentes: 3 · atos que só o DOPA traz: 8
+Edições lidas: 110 · normas no catálogo: 41 · ausentes: 12 · atos que só o DOPA traz: 8
 
 ## Publicadas há mais de 7 dias e ausentes do catálogo
 
@@ -15,6 +15,15 @@ Nenhuma.
 | LEI Nº 14.731, DE 21 DE DEZEMBRO DE 2026. | 2026-12-23 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6279_ce_641788_1.pdf |
 | LEI Nº 14.733, DE 22 DE DEZEMBRO DE 2026. | 2026-12-23 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6279_ce_641987_1.pdf |
 | LEI Nº 14.732, DE 22 DE DEZEMBRO DE 2026. | 2026-12-23 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6279_ce_641990_1.pdf |
+| LEI Nº 14.735, DE 23 DE DEZEMBRO DE 2026. | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642178_1.pdf |
+| LEI Nº 14.738, DE 23 DE DEZEMBRO DE 2026. | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642179_1.pdf |
+| LEI Nº 14.734, DE 23 DE DEZEMBRO DE 2026. | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642180_1.pdf |
+| LEI Nº 14.736, DE 23 DE DEZEMBRO DE 2026. | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642181_1.pdf |
+| LEI Nº 14.737, DE 23 DE DEZEMBRO DE 2026. | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642183_1.pdf |
+| LEI Nº 14.739, DE 23 DE DEZEMBRO DE 2026 | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642215_1.pdf |
+| LEI Nº 14.740, DE 23 DE DEZEMBRO DE 2026 | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642216_1.pdf |
+| LEI Nº 14.741, DE 23 DE DEZEMBRO DE 2026 | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642217_1.pdf |
+| LEI Nº 14.742, DE 23 DE DEZEMBRO DE 2026 | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642218_1.pdf |
 
 ## Atos que só o DOPA traz (fora do catálogo do SAPL)
 
