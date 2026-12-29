@@ -1,0 +1,144 @@
+{
+ "idSapl": 52105,
+ "rotulo": "Lei municipal nº 14.732, de 22 de dezembro de 2026",
+ "sha256Origem": "5dc48d4764a6a21c4d9e2dc6c712bf6086732e202feef674d0d205f6a7ccb869",
+ "estruturadoEm": "2026-12-29T08:16:38.798Z",
+ "versaoEstruturador": 33,
+ "cabecalho": {
+  "tipoAto": "LEI",
+  "numero": "14732",
+  "ano": "2026",
+  "data": "2026-12-22",
+  "epigrafe": "PLL Nº 039/25",
+  "proveniencia": {
+   "promulgadoPor": "PREFEITO",
+   "motivoProvavel": "sancao_normal"
+  }
+ },
+ "cabecalhoTexto": "LEI Nº 14.732, DE 22 DE DEZEMBRO DE 2026.",
+ "ementa": "Institui o Programa Morar Seguro no Município de Porto Alegre.",
+ "preambulo": "O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:",
+ "fecho": "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de dezembro de 2026.\nSebastião Melo,\nPrefeito de Porto Alegre.\nRegistre-se e publique-se.\nSimone Somensi,\nProcuradora-Geral do Município, em exercício.",
+ "dispositivos": [
+  {
+   "id": "art-1",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 1º",
+   "texto": "Fica instituído o Programa Morar Seguro no Município de Porto Alegre."
+  },
+  {
+   "id": "art-2",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 2º",
+   "texto": "O Programa Morar Seguro disponibilizará a famílias ou pessoas em situação de risco de vida ou grave ameaça a sua integridade física, devido a conflitos nos territórios onde residem, cadastro para concorrer a usufruto, por tempo determinado, de imóvel ocioso pertencente ao Departamento Municipal de Habitação (Demhab) que esteja disponível em região do Município diversa da sua."
+  },
+  {
+   "id": "art-3",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 3º",
+   "texto": "Será considerada habilitada a realizar o cadastramento no Programa Morar Seguro a pessoa que cumprir os seguintes requisitos:"
+  },
+  {
+   "id": "art-3/inc-I",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "texto": "ter sido contemplada para uma habitação de interesse social por meio do cadastro do Demhab;"
+  },
+  {
+   "id": "art-3/inc-II",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "texto": "residir em imóvel próprio do Demhab ou do Programa Minha Casa Minha Vida, faixa I;"
+  },
+  {
+   "id": "art-3/inc-III",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "texto": "estar comprovadamente sob risco ou ameaça grave à vida;"
+  },
+  {
+   "id": "art-3/inc-IV",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "IV –",
+   "texto": "possuir renda familiar de até 1 (um) salário mínimo; e"
+  },
+  {
+   "id": "art-3/inc-V",
+   "pai": "art-3",
+   "tipo": "inciso",
+   "rotulo": "V –",
+   "texto": "estar com o Cadastro Unificado (CadÚnico) atualizado."
+  },
+  {
+   "id": "art-4",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 4º",
+   "texto": "O cadastramento das pessoas habilitadas ao Programa Morar Seguro deverá ser realizado e mantido pelo Demhab por meio da Diretoria de Projetos Sociais (DPS)."
+  },
+  {
+   "id": "art-5",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 5º",
+   "texto": "Para fins do Programa Morar Seguro, o usufruto do imóvel dar-se-á durante o período de 1 (um) ano, sendo prorrogável 1 (uma) vez e por igual período."
+  },
+  {
+   "id": "art-6",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 6º",
+   "texto": "Os imóveis que participarão do Programa Morar Seguro são os de propriedade do Demhab que estejam desocupados ou ociosos."
+  },
+  {
+   "id": "art-6/par-unico",
+   "pai": "art-6",
+   "tipo": "paragrafo",
+   "rotulo": "Parágrafo único.",
+   "texto": "VETADO",
+   "vetado": true
+  },
+  {
+   "id": "art-7",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 7º",
+   "texto": "Os beneficiários do Programa Morar Seguro ficam responsáveis pela plena manutenção do imóvel disponibilizado, inclusive pelas pequenas manutenções necessárias à sua ocupação inicial."
+  },
+  {
+   "id": "art-8",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 8º",
+   "texto": "Para fins de implementação do Programa Morar Seguro, poderão ser estabelecidos outros regramentos e normativas por meio de Instrução Normativa do Demhab, a ser amplamente divulgada no site do Executivo Municipal e nos meios de comunicação."
+  },
+  {
+   "id": "art-9",
+   "pai": null,
+   "tipo": "artigo",
+   "rotulo": "Art. 9º",
+   "texto": "Esta Lei entra em vigor na data de sua publicação."
+  }
+ ],
+ "verificacao": {
+  "situacao": "aceita",
+  "motivos": [],
+  "avisos": [],
+  "metricas": {
+   "artigos": 9,
+   "dispositivos": 15,
+   "cobertura": 0.961,
+   "blocosDeAlteracao": 0,
+   "lacunas": [],
+   "naoLocalizados": [],
+   "rotulosDivergentes": []
+  }
+ }
+}

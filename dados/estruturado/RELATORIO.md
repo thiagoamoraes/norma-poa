@@ -1,14 +1,14 @@
 # Estruturação — relatório
 
-Gerado em 2026-12-28T17:21:27.700Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
+Gerado em 2026-12-29T08:16:38.816Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
 
 Uma norma só é **aceita** quando passa em todas as conferências: cabeçalho igual ao do catálogo (número, data, tipo), artigos numerados sem salto, rótulos iguais aos do texto de origem, nenhum texto fora da árvore, fecho presente. O resto vai para **revisar**, com o motivo.
 
-Textos baixados: 8418 · com texto extraído e estruturados: 8375
+Textos baixados: 8421 · com texto extraído e estruturados: 8378
 
 | Situação | Normas | % |
 |---|---|---|
-| aceita | 6427 | 76.7% |
+| aceita | 6430 | 76.7% |
 | revisar | 1948 | 23.3% |
 
 ## Por época (corte: sanção da LC 611, 03/02/2009)
@@ -17,7 +17,7 @@ Antes do corte a técnica legislativa era outra: falhas de compilação são esp
 
 | Época | Aceitas | A revisar | Taxa de aceitação |
 |---|---|---|---|
-| recente | 4222 | 314 | 93.1% |
+| recente | 4225 | 314 | 93.1% |
 | antiga | 2205 | 1634 | 57.4% |
 
 ## Revisão humana
@@ -26,7 +26,7 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Situação | Recentes | Antigas | Total |
 |---|---|---|---|
-| aceita motor | 4222 | 2205 | 6427 |
+| aceita motor | 4225 | 2205 | 6430 |
 | aceita humano | 0 | 0 | 0 |
 | corrigida | 0 | 0 | 0 |
 | defeito de fonte | 0 | 0 | 0 |

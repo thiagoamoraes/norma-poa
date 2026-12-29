@@ -1,8 +1,8 @@
 # Conferência DOPA × catálogo
 
-Gerado em 2026-12-28T17:21:05.530Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
+Gerado em 2026-12-29T08:11:15.864Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
 
-Edições lidas: 110 · normas no catálogo: 41 · ausentes: 12 · atos que só o DOPA traz: 8
+Edições lidas: 112 · normas no catálogo: 44 · ausentes: 9 · atos que só o DOPA traz: 8
 
 ## Publicadas há mais de 7 dias e ausentes do catálogo
 
@@ -12,9 +12,6 @@ Nenhuma.
 
 | Norma | Publicada em | Republicação | Link |
 |---|---|---|---|
-| LEI Nº 14.731, DE 21 DE DEZEMBRO DE 2026. | 2026-12-23 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6279_ce_641788_1.pdf |
-| LEI Nº 14.733, DE 22 DE DEZEMBRO DE 2026. | 2026-12-23 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6279_ce_641987_1.pdf |
-| LEI Nº 14.732, DE 22 DE DEZEMBRO DE 2026. | 2026-12-23 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6279_ce_641990_1.pdf |
 | LEI Nº 14.735, DE 23 DE DEZEMBRO DE 2026. | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642178_1.pdf |
 | LEI Nº 14.738, DE 23 DE DEZEMBRO DE 2026. | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642179_1.pdf |
 | LEI Nº 14.734, DE 23 DE DEZEMBRO DE 2026. | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642180_1.pdf |
@@ -66,3 +63,4 @@ Nenhuma.
 - Edição 7912 (executivo, 18/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6292_ce_641537_1.pdf
 - Edição 7913 (executivo, 21/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6277_ce_641702_2.pdf
 - Edição 7914 (executivo, 22/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6278_ce_641674_1.pdf
+- Edição 7916 (executivo, 28/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6297_ce_642447_1.pdf
