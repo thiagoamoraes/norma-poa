@@ -1,8 +1,8 @@
 # Conferência DOPA × catálogo
 
-Gerado em 2026-12-29T08:11:15.864Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
+Gerado em 2026-12-29T17:19:01.165Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
 
-Edições lidas: 112 · normas no catálogo: 44 · ausentes: 9 · atos que só o DOPA traz: 8
+Edições lidas: 114 · normas no catálogo: 44 · ausentes: 17 · atos que só o DOPA traz: 10
 
 ## Publicadas há mais de 7 dias e ausentes do catálogo
 
@@ -21,11 +21,21 @@ Nenhuma.
 | LEI Nº 14.740, DE 23 DE DEZEMBRO DE 2026 | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642216_1.pdf |
 | LEI Nº 14.741, DE 23 DE DEZEMBRO DE 2026 | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642217_1.pdf |
 | LEI Nº 14.742, DE 23 DE DEZEMBRO DE 2026 | 2026-12-28 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6281_ce_642218_1.pdf |
+| LEI Nº 14.743, DE 28 DE DEZEMBRO DE 2026. | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642536_1.pdf |
+| LEI Nº 14.744, DE 29 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642605_1.pdf |
+| LEI COMPLEMENTAR Nº 1.085, DE 28 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642540_1.pdf |
+| LEI COMPLEMENTAR Nº 1.087, DE 28 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642543_1.pdf |
+| LEI COMPLEMENTAR Nº 1.089, DE 28 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642545_1.pdf |
+| LEI COMPLEMENTAR Nº 1.090, DE 28 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642547_1.pdf |
+| LEI COMPLEMENTAR Nº 1.086, DE 28 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642555_1.pdf |
+| LEI COMPLEMENTAR Nº 1.088, DE 28 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642556_1.pdf |
 
 ## Atos que só o DOPA traz (fora do catálogo do SAPL)
 
 | Norma | Publicada em | Republicação | Link |
 |---|---|---|---|
+| RESOLUÇÃO DE MESA Nº 679, DE 08 DE DEZEMBRO DE 2026. | 2026-12-29 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_cl_642437_1.pdf |
+| RESOLUÇÃO Nº 3.040, DE 22 DE DEZEMBRO DE 2026. | 2026-12-29 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_cl_642347_1.pdf |
 | RESOLUÇÃO DE MESA Nº 678, DE 19 DE NOVEMBRO DE 2026. | 2026-12-07 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6261_cl_639158_1.pdf |
 | RESOLUÇÃO Nº 3.039, DE 03 DE DEZEMBRO DE 2026. | 2026-12-04 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6254_cl_638989_1.pdf |
 | RESOLUÇÃO Nº 3.037, DE 30 DE NOVEMBRO DE 2026. | 2026-12-04 (legislativo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6254_cl_638926_1.pdf |
@@ -64,3 +74,4 @@ Nenhuma.
 - Edição 7913 (executivo, 21/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6277_ce_641702_2.pdf
 - Edição 7914 (executivo, 22/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6278_ce_641674_1.pdf
 - Edição 7916 (executivo, 28/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6297_ce_642447_1.pdf
+- Edição 7917 (executivo, 29/12/2026): http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642552_1.pdf
