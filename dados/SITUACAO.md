@@ -1,6 +1,6 @@
 # Situação do acervo
 
-Gerado em 2026-12-29T17:19:49.123Z por `ingestao/situacao.mjs`. Não editar à mão.
+Gerado em 2026-12-30T08:05:38.359Z por `ingestao/situacao.mjs`. Não editar à mão.
 
 **Estado: EM DIA**
 
@@ -22,22 +22,22 @@ Gerado em 2026-12-29T17:19:49.123Z por `ingestao/situacao.mjs`. Não editar à m
 
 ## Números
 
-- Fila de textos: 0 · situações dos arquivos já tratados: ok 8331 · texto_curto 47 · erro_definitivo 20 · ocr_sem_texto 20 · baixado 14 · formato_sem_extracao 9
-- Estruturação: 6430 aceita(s), 1948 em revisão (76.7% de aceitação)
+- Fila de textos: 0 · situações dos arquivos já tratados: ok 8339 · texto_curto 47 · erro_definitivo 20 · ocr_sem_texto 20 · baixado 14 · formato_sem_extracao 9
+- Estruturação: 6438 aceita(s), 1948 em revisão (76.8% de aceitação)
 - Histórico: 1196 lei(s) com alteradoras conhecidas; 193 completa(s), 534 incompleta(s), 469 aguardando o texto da lei-base
 - Diário Oficial: 0 ausente(s) do catálogo há mais de 7 dias; 10 ato(s) que só o Diário traz
-- Tamanho de `dados/` + `docs/`: 207 MB
+- Tamanho de `dados/` + `docs/`: 208 MB
 
 ## Últimas execuções da rotina
 
 | Quando (UTC) | Disparo | Duração | Erros | Etapas |
 |---|---|---|---|---|
+| 2026-12-30T08:05:38Z | schedule | 15 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-29T17:19:48Z | workflow_dispatch | 0 min | 0 | dopa: ok |
 | 2026-12-29T08:17:15Z | schedule | 11 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-28T17:22:07Z | workflow_dispatch | 1 min | 0 | dopa: ok |
 | 2026-12-28T08:04:56Z | schedule | 7 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-27T07:08:46Z | schedule | 7 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-26T07:17:09Z | schedule | 8 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
-| 2026-12-25T07:43:57Z | schedule | 7 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 
 Relatórios de detalhe: `dados/catalogo/COBERTURA.md` · `dados/estruturado/RELATORIO.md` · `dados/historico/RELATORIO.md` · `dados/dopa/CONFERENCIA.md`.

@@ -1,6 +1,6 @@
 # Histórico — relatório
 
-Gerado em 2026-12-29T17:19:34.382Z por `ingestao/gerar-historico.mjs`. Não editar à mão.
+Gerado em 2026-12-30T08:05:28.181Z por `ingestao/gerar-historico.mjs`. Não editar à mão.
 
 Vínculos lidos: 26223 · pares (lei, alteradora) propostos pelas ementas: 1697 · leis com alteradoras conhecidas ou candidatas: 1196
 
