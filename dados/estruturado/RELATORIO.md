@@ -1,15 +1,15 @@
 # Estruturação — relatório
 
-Gerado em 2026-12-30T17:19:18.331Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
+Gerado em 2026-12-31T08:13:58.373Z por `ingestao/estruturar.mjs` (versão do estruturador: 33). Não editar à mão.
 
 Uma norma só é **aceita** quando passa em todas as conferências: cabeçalho igual ao do catálogo (número, data, tipo), artigos numerados sem salto, rótulos iguais aos do texto de origem, nenhum texto fora da árvore, fecho presente. O resto vai para **revisar**, com o motivo.
 
-Textos baixados: 8429 · com texto extraído e estruturados: 8386
+Textos baixados: 8440 · com texto extraído e estruturados: 8397
 
 | Situação | Normas | % |
 |---|---|---|
-| aceita | 6438 | 76.8% |
-| revisar | 1948 | 23.2% |
+| aceita | 6448 | 76.8% |
+| revisar | 1949 | 23.2% |
 
 ## Por época (corte: sanção da LC 611, 03/02/2009)
 
@@ -17,7 +17,7 @@ Antes do corte a técnica legislativa era outra: falhas de compilação são esp
 
 | Época | Aceitas | A revisar | Taxa de aceitação |
 |---|---|---|---|
-| recente | 4233 | 314 | 93.1% |
+| recente | 4243 | 315 | 93.1% |
 | antiga | 2205 | 1634 | 57.4% |
 
 ## Revisão humana
@@ -26,12 +26,12 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Situação | Recentes | Antigas | Total |
 |---|---|---|---|
-| aceita motor | 4233 | 2205 | 6438 |
+| aceita motor | 4243 | 2205 | 6448 |
 | aceita humano | 0 | 0 | 0 |
 | corrigida | 0 | 0 | 0 |
 | defeito de fonte | 0 | 0 | 0 |
 | encaminhada | 0 | 0 | 0 |
-| pendente | 314 | 1634 | 1948 |
+| pendente | 315 | 1634 | 1949 |
 | desatualizada | 0 | 0 | 0 |
 
 
@@ -40,7 +40,7 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 
 | Motivo | Normas |
 |---|---|
-| `fecho_com_texto_demais` | 88 |
+| `fecho_com_texto_demais` | 89 |
 | `rotulo_nao_confere_com_a_origem` | 83 |
 | `data_diverge_do_catalogo` | 47 |
 | `cabecalho_nao_reconhecido` | 37 |
@@ -65,9 +65,9 @@ O motor lê; o revisor decide em `docs/revisao.html`. **Aceita pelo motor** e **
 | Motivo | Normas | % do total |
 |---|---|---|
 | `cabecalho_nao_reconhecido` | 1199 | 14.3% |
-| `rotulo_nao_confere_com_a_origem` | 1011 | 12.1% |
+| `rotulo_nao_confere_com_a_origem` | 1011 | 12% |
 | `sem_fecho` | 720 | 8.6% |
-| `fecho_com_texto_demais` | 410 | 4.9% |
+| `fecho_com_texto_demais` | 411 | 4.9% |
 | `sem_artigos` | 207 | 2.5% |
 | `tabela_no_corpo` | 196 | 2.3% |
 | `trecho_nao_localizado_na_origem` | 132 | 1.6% |
@@ -181,12 +181,12 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 
 | Aviso | Normas | % do total |
 |---|---|---|
-| `tem_anexo` | 1011 | 12.1% |
+| `tem_anexo` | 1015 | 12.1% |
 | `cabecalho_fora_do_padrao` | 841 | 10% |
-| `anexo_preservado_nao_interpretado` | 558 | 6.7% |
+| `anexo_preservado_nao_interpretado` | 562 | 6.7% |
 | `texto_de_ocr` | 476 | 5.7% |
 | `anexo_grafico_nao_lido` | 452 | 5.4% |
-| `revogacao_nao_interpretada` | 73 | 0.9% |
+| `revogacao_nao_interpretada` | 76 | 0.9% |
 | `dispositivo_muito_longo` | 66 | 0.8% |
 | `paragrafo_numerado_sem_irmao` | 42 | 0.5% |
 | `possivel_dispositivo_embutido` | 34 | 0.4% |
@@ -507,6 +507,7 @@ A fonte liga o mesmo texto a mais de um registro; o catálogo não é corrigido 
 - Lei municipal nº 10.621, de 18 de fevereiro de 2009 (`35989`): fecho_com_texto_demais
 - Lei municipal nº 10.620, de 18 de fevereiro de 2009 (`35988`): fecho_com_texto_demais
 - Lei municipal nº 12.112, de 22 de setembro de 2016 (`40844`): cabecalho_nao_reconhecido, sem_artigos, sem_fecho
+- Lei Complementar municipal nº 1.088, de 28 de dezembro de 2026 (`52127`): fecho_com_texto_demais
 
 ## Fila de revisão — antigas (antes da LC 611; revisão humana esperada)
 

@@ -1,13 +1,13 @@
 # Histórico — relatório
 
-Gerado em 2026-12-30T17:19:33.899Z por `ingestao/gerar-historico.mjs`. Não editar à mão.
+Gerado em 2026-12-31T08:14:09.695Z por `ingestao/gerar-historico.mjs`. Não editar à mão.
 
-Vínculos lidos: 26223 · pares (lei, alteradora) propostos pelas ementas: 1697 · leis com alteradoras conhecidas ou candidatas: 1196
+Vínculos lidos: 26223 · pares (lei, alteradora) propostos pelas ementas: 1706 · leis com alteradoras conhecidas ou candidatas: 1200
 
 | Situação | Leis |
 |---|---|
-| histórico apurado, todas as alteradoras aplicadas | 193 |
-| histórico apurado, mas incompleto (alguma alteradora não aplicada por inteiro) | 534 |
+| histórico apurado, todas as alteradoras aplicadas | 195 |
+| histórico apurado, mas incompleto (alguma alteradora não aplicada por inteiro) | 536 |
 | ainda sem o texto da lei-base | 469 |
 | erro do leitor | 0 |
 

@@ -1,8 +1,8 @@
 # Conferência DOPA × catálogo
 
-Gerado em 2026-12-30T17:19:01.023Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
+Gerado em 2026-12-31T08:00:43.275Z por `ingestao/conferencia-dopa.mjs`. Não editar à mão.
 
-Edições lidas: 116 · normas no catálogo: 53 · ausentes: 9 · atos que só o DOPA traz: 10
+Edições lidas: 116 · normas no catálogo: 62 · ausentes: 0 · atos que só o DOPA traz: 10
 
 ## Publicadas há mais de 7 dias e ausentes do catálogo
 
@@ -10,17 +10,7 @@ Nenhuma.
 
 ## Publicadas há pouco e ainda não catalogadas
 
-| Norma | Publicada em | Republicação | Link |
-|---|---|---|---|
-| LEI Nº 14.743, DE 28 DE DEZEMBRO DE 2026. | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642536_1.pdf |
-| LEI Nº 14.744, DE 29 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642605_1.pdf |
-| LEI COMPLEMENTAR Nº 1.085, DE 28 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642540_1.pdf |
-| LEI COMPLEMENTAR Nº 1.087, DE 28 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642543_1.pdf |
-| LEI COMPLEMENTAR Nº 1.089, DE 28 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642545_1.pdf |
-| LEI COMPLEMENTAR Nº 1.090, DE 28 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642547_1.pdf |
-| LEI COMPLEMENTAR Nº 1.086, DE 28 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642555_1.pdf |
-| LEI COMPLEMENTAR Nº 1.088, DE 28 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6280_ce_642556_1.pdf |
-| LEI COMPLEMENTAR Nº 1.092, DE 29 DE DEZEMBRO DE 2026 | 2026-12-29 (executivo) |  | http://dopaonlineupload.procempa.com.br/dopaonlineupload/6303_ce_642693_1.pdf |
+Nenhuma.
 
 ## Atos que só o DOPA traz (fora do catálogo do SAPL)
 

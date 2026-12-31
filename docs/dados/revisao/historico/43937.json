@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-11-27T17:09:18.419Z",
+ "geradoEm": "2026-12-31T08:14:09.113Z",
  "idSapl": 43937,
  "rotulo": "Lei Complementar municipal nº 942, de 25 de maio de 2022",
  "baseConferida": true,
@@ -29,6 +29,16 @@
     "rotulo": "Lei Complementar municipal nº 1.081, de 10 de setembro de 2026"
    },
    "comandosAplicados": 1
+  },
+  {
+   "indice": 3,
+   "id": "lc 942/2022@2026-12-28",
+   "data": "2026-12-28",
+   "fonte": {
+    "idSapl": 52124,
+    "rotulo": "Lei Complementar municipal nº 1.085, de 28 de dezembro de 2026"
+   },
+   "comandosAplicados": 5
   }
  ],
  "dispositivos": [
@@ -443,6 +453,15 @@
       "operacao": "replace_text",
       "lei": "Lei Complementar nº 1.011/2024"
      }
+    },
+    {
+     "desde": 3,
+     "texto": "A critério da Administração, será admitida a avaliação fundamentada na base territorial que compõe o cálculo do Solo Criado, em conformidade com a Lei Complementar nº 946, de 18 de julho de 2022, e com a norma técnica ABNT NBR 14.653:",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 1.085/2026"
+     }
     }
    ]
   },
@@ -458,6 +477,66 @@
      "situacao": "vigente",
      "origem": {
       "operacao": "promulgacao_original"
+     }
+    },
+    {
+     "desde": 3,
+     "texto": "A utilização da base territorial para fins de avaliação propiciará a geração de relatório individualizado da precificação do imóvel, automatizado ou não, sem que haja visita presencial.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "replace_text",
+      "lei": "Lei Complementar nº 1.085/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-I",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "I –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "nas hipóteses de venda de terrenos de até 250 m² (duzentos e cinquenta metros quadrados) em área urbana;",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.085/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-II",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "II –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "nos procedimentos de investidura, independentemente da metragem da área a ser alienada; e",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.085/2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-7/inc-III",
+   "pai": "art-7",
+   "tipo": "inciso",
+   "rotulo": "III –",
+   "estados": [
+    {
+     "desde": 3,
+     "texto": "para fins de cálculo de laudêmio relativo aos imóveis submetidos ao regime de aforamento ou enfiteuse, nas condições estabelecidas nesta Lei Complementar.",
+     "situacao": "vigente",
+     "origem": {
+      "operacao": "insert_node",
+      "lei": "Lei Complementar nº 1.085/2026"
      }
     }
    ]
@@ -2835,6 +2914,15 @@
     "art-2/inc-X",
     "art-3/inc-X"
    ]
+  },
+  {
+   "alteradora": {
+    "idSapl": 52124,
+    "rotulo": "Lei Complementar municipal nº 1.085, de 28 de dezembro de 2026"
+   },
+   "motivo": "aplicada_em_parte",
+   "detalhe": "operação \"indeterminado\" não gera alteração na árvore desta lei",
+   "enderecos": []
   }
  ],
  "aConferir": [
@@ -2908,6 +2996,18 @@
   },
   {
    "id": "art-33-A/par-2",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-7/inc-I",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-7/inc-II",
+   "desde": "2024-05-10"
+  },
+  {
+   "id": "art-7/inc-III",
    "desde": "2024-05-10"
   }
  ],
