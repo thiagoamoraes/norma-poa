@@ -1,8 +1,8 @@
 # Situação do acervo
 
-Gerado em 2027-01-01T17:19:25.783Z por `ingestao/situacao.mjs`. Não editar à mão.
+Gerado em 2027-01-02T09:21:22.211Z por `ingestao/situacao.mjs`. Não editar à mão.
 
-**Estado: EM CARGA**
+**Estado: EM DIA**
 
 ## O que fazer agora
 
@@ -14,7 +14,7 @@ Gerado em 2027-01-01T17:19:25.783Z por `ingestao/situacao.mjs`. Não editar à m
 
 | | Critério | Situação |
 |---|---|---|
-| ✗ | Catálogo completo (todos os tipos do escopo) | tipo 1: completo · tipo 2: completo · tipo 5: página 59 de 153 · tipo 6: completo |
+| ✓ | Catálogo completo (todos os tipos do escopo) | tipo 1: completo · tipo 2: completo · tipo 5: completo · tipo 6: completo |
 | ✓ | Vínculos completos | completos |
 | ✓ | Fila de textos vazia | 0 arquivo(s) a baixar |
 | ✓ | Últimas 3 execuções sem erro | 0 com erro entre as últimas 3 |
@@ -26,18 +26,18 @@ Gerado em 2027-01-01T17:19:25.783Z por `ingestao/situacao.mjs`. Não editar à m
 - Estruturação: 6448 aceita(s), 1949 em revisão (76.8% de aceitação)
 - Histórico: 1200 lei(s) com alteradoras conhecidas; 195 completa(s), 536 incompleta(s), 469 aguardando o texto da lei-base
 - Diário Oficial: 0 ausente(s) do catálogo há mais de 7 dias; 10 ato(s) que só o Diário traz
-- Tamanho de `dados/` + `docs/`: 213 MB
+- Tamanho de `dados/` + `docs/`: 208 MB
 
 ## Últimas execuções da rotina
 
 | Quando (UTC) | Disparo | Duração | Erros | Etapas |
 |---|---|---|---|---|
+| 2027-01-02T09:21:21Z | schedule | 101 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2027-01-01T17:19:25Z | workflow_dispatch | 0 min | 0 | dopa: ok |
 | 2027-01-01T09:21:18Z | schedule | 78 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-31T17:19:36Z | workflow_dispatch | 0 min | 0 | dopa: ok |
 | 2026-12-31T08:14:19Z | schedule | 21 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
 | 2026-12-30T17:19:48Z | workflow_dispatch | 0 min | 0 | dopa: ok |
 | 2026-12-30T08:05:38Z | schedule | 15 min | 0 | novidades: ok, dopa: ok, catalogo: ok, vinculos: ok, textos: ok |
-| 2026-12-29T17:19:48Z | workflow_dispatch | 0 min | 0 | dopa: ok |
 
 Relatórios de detalhe: `dados/catalogo/COBERTURA.md` · `dados/estruturado/RELATORIO.md` · `dados/historico/RELATORIO.md` · `dados/dopa/CONFERENCIA.md`.

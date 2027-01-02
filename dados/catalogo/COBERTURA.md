@@ -1,6 +1,6 @@
 # Cobertura do catálogo (fonte: SAPL da PGM)
 
-Gerado em 2027-01-01T17:18:52.357Z por `ingestao/relatorio-cobertura.mjs`. Não editar à mão.
+Gerado em 2027-01-02T09:20:27.516Z por `ingestao/relatorio-cobertura.mjs`. Não editar à mão.
 
 ## Integridade da coleta
 
@@ -8,7 +8,7 @@ Gerado em 2027-01-01T17:18:52.357Z por `ingestao/relatorio-cobertura.mjs`. Não 
 |---|---|---|---|---|
 | Lei Orgânica | 8 | 8 | 0 | concluída |
 | Emenda à Lei Orgânica | 68 | 68 | 0 | concluída |
-| Lei ordinária | 15207 | 15207 | 5807 | parcial (próxima página 59 de 153) |
+| Lei ordinária | 15207 | 15207 | 0 | concluída |
 | Lei Complementar | 1104 | 1104 | 0 | concluída |
 
 Se "registros únicos" ≠ "total declarado" numa coleta concluída, a base mudou durante a coleta: recolher de novo o tipo.
@@ -71,14 +71,14 @@ Lacunas de numeração (por série):
 | 1950 | 1674 | 45 | 17 | 1612 | 96% |
 | 1960 | 1319 | 126 | 10 | 1183 | 90% |
 | 1970 | 1343 | 156 | 7 | 1180 | 88% |
-| 1980 | 1852 | 404 | 16 | 1432 | 77% |
+| 1980 | 1852 | 405 | 15 | 1432 | 77% |
 | 1990 | 1882 | 311 | 167 | 1404 | 75% |
 | 2000 | 2301 | 269 | 1995 | 37 | 2% |
 | 2010 | 1855 | 1625 | 211 | 19 | 1% |
 | 2020 | 2078 | 2060 | 5 | 13 | 1% |
-| **Total** | **15207** | **5018** | **2441** | **7748** | **51%** |
+| **Total** | **15207** | **5019** | **2440** | **7748** | **51%** |
 
-Formatos dos arquivos: pdf 3938 · html 2434 · docx 815 · ppt 246 · jpg 11 · doc 7 · htm 6 · odt 2
+Formatos dos arquivos: pdf 3939 · html 2433 · docx 815 · ppt 246 · jpg 11 · doc 7 · htm 6 · odt 2
 
 Lacunas de numeração (por série):
 
